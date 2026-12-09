@@ -82,12 +82,12 @@ def category(times):
     return c
 
 
-def window_stats(t, X):
-    """Per 10-min window and link: mean, variance (n-1), SD (n-1), valid count. Cells with < MIN_VALID samples -> NaN."""
-    w = t.dt.floor(WIN).values
+def window_stats(t, X, win=WIN, min_valid=MIN_VALID):
+    """Per window (default 10 min) and link: mean, variance (n-1), SD (n-1), valid count. Cells with < min_valid samples -> NaN."""
+    w = t.dt.floor(win).values
     g = X.groupby(w)
     cnt = g.count()
-    ok = cnt >= MIN_VALID
+    ok = cnt >= min_valid
     mu, va, sd = g.mean().where(ok), g.var().where(ok), g.std().where(ok)
     n_exp = pd.Series(w).value_counts().sort_index()
     return mu, va, sd, cnt, n_exp
