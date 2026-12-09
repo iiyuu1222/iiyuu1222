@@ -1,0 +1,36 @@
+\begin{table*}[!t]
+\centering
+\caption{DBSCAN clustering of the long-term measurement (Building 5, 2026-11-21 to 11-27) with and without IF for different window lengths. ARI/NMI are computed against a proxy label (weekday daytime = active; weekend daytime and night = quiet; other windows not scored), with noise windows counted as one group. The number of detected clusters (without noise) and the noise ratio over all windows are reported. With IF: outlying samples replaced by the preceding value of the same link. Bold: highest ARI in each column.}
+\label{tab:longterm_dbscan_if_ffill}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{c|ccc|ccc||ccc|ccc}
+\toprule
+\multirow{3}{*}{\textbf{\shortstack{Window\\{[}min{]}}}}
+& \multicolumn{6}{c||}{\textbf{Variance (123-D)}}
+& \multicolumn{6}{c}{\textbf{Mean + variance (246-D)}} \\
+\cline{2-13}
+& \multicolumn{3}{c|}{\textbf{Without IF}}
+& \multicolumn{3}{c||}{\textbf{With IF}}
+& \multicolumn{3}{c|}{\textbf{Without IF}}
+& \multicolumn{3}{c}{\textbf{With IF}} \\
+\cline{2-13}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio} \\
+\midrule
+3  & 0.105/0.141 & 1 & 0.051 & 0.070/0.100 & 1 & 0.037 & 0.101/0.116 & 1 & 0.057 & 0.063/0.074 & 1 & 0.043 \\
+5  & 0.122/0.152 & 1 & 0.058 & 0.132/0.167 & 1 & 0.064 & 0.101/0.119 & 1 & 0.056 & 0.080/0.095 & 1 & 0.048 \\
+10 & 0.250/0.275 & 1 & 0.112 & 0.226/0.255 & 1 & 0.101 & 0.136/0.172 & 1 & 0.064 & 0.130/0.165 & 1 & 0.065 \\
+15 & 0.327/0.352 & 1 & 0.137 & 0.410/0.416 & 1 & 0.165 & 0.285/0.299 & 5 & 0.091 & \textbf{0.524/0.466} & 4 & 0.143 \\
+20 & 0.403/0.388 & 1 & 0.155 & 0.295/0.303 & 1 & 0.125 & 0.453/0.393 & 5 & 0.105 & 0.509/0.425 & 7 & 0.123 \\
+30 & \textbf{0.897/0.813} & 2 & 0.339 & 0.538/0.487 & 1 & 0.217 & 0.495/0.570 & 12 & 0.390 & 0.458/0.553 & 13 & 0.387 \\
+60 & 0.877/0.825 & 1 & 0.440 & \textbf{0.877/0.825} & 1 & 0.446 & \textbf{0.537/0.633} & 7 & 0.399 & 0.454/0.553 & 8 & 0.423 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+\end{table*}
