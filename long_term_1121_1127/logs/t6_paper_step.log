@@ -1,0 +1,160 @@
+w=  2 noIF z1 eps=paper  n= 8400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  2 noIF z1 eps=scaled n= 8400 clusters=  23 noise=0.546 ARI/NMI=0.003/0.015 noise act/quiet=1.00/0.27 NMI_date=0.641
+w=  2 noIF z2 eps=paper  n= 8400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  2 noIF z2 eps=scaled n= 8400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  2 IF   z1 eps=paper  n= 8400 clusters=  21 noise=0.989 ARI/NMI=nan/nan noise act/quiet=0.96/1.00 NMI_date=0.685
+w=  2 IF   z1 eps=scaled n= 8400 clusters=  43 noise=0.592 ARI/NMI=0.059/0.171 noise act/quiet=0.96/0.36 NMI_date=0.630
+w=  2 IF   z2 eps=paper  n= 8400 clusters=  21 noise=0.989 ARI/NMI=nan/nan noise act/quiet=0.96/1.00 NMI_date=0.685
+w=  2 IF   z2 eps=scaled n= 8400 clusters=  23 noise=0.988 ARI/NMI=nan/nan noise act/quiet=0.96/1.00 NMI_date=0.668
+w=  4 noIF z1 eps=paper  n= 4200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  4 noIF z1 eps=scaled n= 4200 clusters=  19 noise=0.480 ARI/NMI=nan/nan noise act/quiet=1.00/0.17 NMI_date=0.641
+w=  4 noIF z2 eps=paper  n= 4200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  4 noIF z2 eps=scaled n= 4200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  4 IF   z1 eps=paper  n= 4200 clusters=   6 noise=0.995 ARI/NMI=nan/nan noise act/quiet=0.98/1.00 NMI_date=0.938
+w=  4 IF   z1 eps=scaled n= 4200 clusters=  24 noise=0.503 ARI/NMI=0.024/0.095 noise act/quiet=0.98/0.21 NMI_date=0.638
+w=  4 IF   z2 eps=paper  n= 4200 clusters=   6 noise=0.995 ARI/NMI=nan/nan noise act/quiet=0.98/1.00 NMI_date=0.938
+w=  4 IF   z2 eps=scaled n= 4200 clusters=   6 noise=0.995 ARI/NMI=nan/nan noise act/quiet=0.98/1.00 NMI_date=0.938
+w=  6 noIF z1 eps=paper  n= 2800 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  6 noIF z1 eps=scaled n= 2800 clusters=  20 noise=0.431 ARI/NMI=0.006/0.029 noise act/quiet=0.99/0.10 NMI_date=0.633
+w=  6 noIF z2 eps=paper  n= 2800 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  6 noIF z2 eps=scaled n= 2800 clusters=   2 noise=0.996 ARI/NMI=nan/nan noise act/quiet=1.00/0.99 NMI_date=1.000
+w=  6 IF   z1 eps=paper  n= 2800 clusters=   1 noise=0.999 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=1.000
+w=  6 IF   z1 eps=scaled n= 2800 clusters=  20 noise=0.452 ARI/NMI=nan/nan noise act/quiet=1.00/0.12 NMI_date=0.635
+w=  6 IF   z2 eps=paper  n= 2800 clusters=   1 noise=0.999 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=1.000
+w=  6 IF   z2 eps=scaled n= 2800 clusters=   3 noise=0.996 ARI/NMI=nan/nan noise act/quiet=1.00/0.99 NMI_date=0.702
+w=  8 noIF z1 eps=paper  n= 2100 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  8 noIF z1 eps=scaled n= 2100 clusters=  19 noise=0.420 ARI/NMI=nan/nan noise act/quiet=1.00/0.07 NMI_date=0.640
+w=  8 noIF z2 eps=paper  n= 2100 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  8 noIF z2 eps=scaled n= 2100 clusters=   9 noise=0.971 ARI/NMI=nan/nan noise act/quiet=1.00/0.93 NMI_date=0.778
+w=  8 IF   z1 eps=paper  n= 2100 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  8 IF   z1 eps=scaled n= 2100 clusters=  16 noise=0.433 ARI/NMI=nan/nan noise act/quiet=1.00/0.08 NMI_date=0.643
+w=  8 IF   z2 eps=paper  n= 2100 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=  8 IF   z2 eps=scaled n= 2100 clusters=   6 noise=0.985 ARI/NMI=nan/nan noise act/quiet=1.00/0.97 NMI_date=0.832
+w= 10 noIF z1 eps=paper  n= 1680 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 10 noIF z1 eps=scaled n= 1680 clusters=  15 noise=0.411 ARI/NMI=nan/nan noise act/quiet=1.00/0.06 NMI_date=0.635
+w= 10 noIF z2 eps=paper  n= 1680 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 10 noIF z2 eps=scaled n= 1680 clusters=   9 noise=0.942 ARI/NMI=nan/nan noise act/quiet=1.00/0.87 NMI_date=0.777
+w= 10 IF   z1 eps=paper  n= 1680 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 10 IF   z1 eps=scaled n= 1680 clusters=  14 noise=0.417 ARI/NMI=nan/nan noise act/quiet=1.00/0.06 NMI_date=0.638
+w= 10 IF   z2 eps=paper  n= 1680 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 10 IF   z2 eps=scaled n= 1680 clusters=   8 noise=0.960 ARI/NMI=nan/nan noise act/quiet=1.00/0.91 NMI_date=0.788
+w= 12 noIF z1 eps=paper  n= 1400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 12 noIF z1 eps=scaled n= 1400 clusters=  15 noise=0.404 ARI/NMI=nan/nan noise act/quiet=1.00/0.04 NMI_date=0.644
+w= 12 noIF z2 eps=paper  n= 1400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 12 noIF z2 eps=scaled n= 1400 clusters=  10 noise=0.923 ARI/NMI=nan/nan noise act/quiet=1.00/0.84 NMI_date=0.742
+w= 12 IF   z1 eps=paper  n= 1400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 12 IF   z1 eps=scaled n= 1400 clusters=  13 noise=0.417 ARI/NMI=nan/nan noise act/quiet=1.00/0.05 NMI_date=0.647
+w= 12 IF   z2 eps=paper  n= 1400 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 12 IF   z2 eps=scaled n= 1400 clusters=   7 noise=0.942 ARI/NMI=nan/nan noise act/quiet=1.00/0.88 NMI_date=0.778
+w= 14 noIF z1 eps=paper  n= 1200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 14 noIF z1 eps=scaled n= 1200 clusters=  12 noise=0.403 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.648
+w= 14 noIF z2 eps=paper  n= 1200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 14 noIF z2 eps=scaled n= 1200 clusters=  11 noise=0.898 ARI/NMI=nan/nan noise act/quiet=1.00/0.78 NMI_date=0.818
+w= 14 IF   z1 eps=paper  n= 1200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 14 IF   z1 eps=scaled n= 1200 clusters=  13 noise=0.407 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.643
+w= 14 IF   z2 eps=paper  n= 1200 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 14 IF   z2 eps=scaled n= 1200 clusters=  10 noise=0.927 ARI/NMI=nan/nan noise act/quiet=1.00/0.85 NMI_date=0.813
+w= 16 noIF z1 eps=paper  n= 1050 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 16 noIF z1 eps=scaled n= 1050 clusters=  16 noise=0.390 ARI/NMI=0.015/0.061 noise act/quiet=0.99/0.02 NMI_date=0.639
+w= 16 noIF z2 eps=paper  n= 1050 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 16 noIF z2 eps=scaled n= 1050 clusters=  13 noise=0.878 ARI/NMI=nan/nan noise act/quiet=1.00/0.75 NMI_date=0.730
+w= 16 IF   z1 eps=paper  n= 1050 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 16 IF   z1 eps=scaled n= 1050 clusters=  15 noise=0.394 ARI/NMI=nan/nan noise act/quiet=1.00/0.01 NMI_date=0.640
+w= 16 IF   z2 eps=paper  n= 1050 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 16 IF   z2 eps=scaled n= 1050 clusters=  10 noise=0.907 ARI/NMI=nan/nan noise act/quiet=1.00/0.80 NMI_date=0.749
+w= 18 noIF z1 eps=paper  n=  933 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 18 noIF z1 eps=scaled n=  933 clusters=  14 noise=0.391 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.639
+w= 18 noIF z2 eps=paper  n=  933 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 18 noIF z2 eps=scaled n=  933 clusters=  12 noise=0.860 ARI/NMI=nan/nan noise act/quiet=1.00/0.70 NMI_date=0.735
+w= 18 IF   z1 eps=paper  n=  933 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 18 IF   z1 eps=scaled n=  933 clusters=  14 noise=0.401 ARI/NMI=nan/nan noise act/quiet=1.00/0.04 NMI_date=0.638
+w= 18 IF   z2 eps=paper  n=  933 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 18 IF   z2 eps=scaled n=  933 clusters=  12 noise=0.884 ARI/NMI=nan/nan noise act/quiet=1.00/0.74 NMI_date=0.764
+w= 20 noIF z1 eps=paper  n=  840 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 20 noIF z1 eps=scaled n=  840 clusters=  14 noise=0.382 ARI/NMI=0.033/0.104 noise act/quiet=0.98/0.02 NMI_date=0.641
+w= 20 noIF z2 eps=paper  n=  840 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 20 noIF z2 eps=scaled n=  840 clusters=  16 noise=0.832 ARI/NMI=nan/nan noise act/quiet=1.00/0.64 NMI_date=0.723
+w= 20 IF   z1 eps=paper  n=  840 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 20 IF   z1 eps=scaled n=  840 clusters=  13 noise=0.387 ARI/NMI=nan/nan noise act/quiet=1.00/0.02 NMI_date=0.642
+w= 20 IF   z2 eps=paper  n=  840 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 20 IF   z2 eps=scaled n=  840 clusters=  16 noise=0.861 ARI/NMI=nan/nan noise act/quiet=1.00/0.69 NMI_date=0.763
+w= 30 noIF z1 eps=paper  n=  560 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 30 noIF z1 eps=scaled n=  560 clusters=  12 noise=0.391 ARI/NMI=nan/nan noise act/quiet=1.00/0.02 NMI_date=0.636
+w= 30 noIF z2 eps=paper  n=  560 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 30 noIF z2 eps=scaled n=  560 clusters=  14 noise=0.761 ARI/NMI=nan/nan noise act/quiet=1.00/0.52 NMI_date=0.723
+w= 30 IF   z1 eps=paper  n=  560 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 30 IF   z1 eps=scaled n=  560 clusters=  12 noise=0.398 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.636
+w= 30 IF   z2 eps=paper  n=  560 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 30 IF   z2 eps=scaled n=  560 clusters=  10 noise=0.809 ARI/NMI=nan/nan noise act/quiet=1.00/0.58 NMI_date=0.775
+w= 40 noIF z1 eps=paper  n=  420 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 40 noIF z1 eps=scaled n=  420 clusters=  13 noise=0.388 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.641
+w= 40 noIF z2 eps=paper  n=  420 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 40 noIF z2 eps=scaled n=  420 clusters=  11 noise=0.755 ARI/NMI=nan/nan noise act/quiet=1.00/0.48 NMI_date=0.734
+w= 40 IF   z1 eps=paper  n=  420 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 40 IF   z1 eps=scaled n=  420 clusters=  14 noise=0.395 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.644
+w= 40 IF   z2 eps=paper  n=  420 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 40 IF   z2 eps=scaled n=  420 clusters=  11 noise=0.793 ARI/NMI=nan/nan noise act/quiet=1.00/0.59 NMI_date=0.727
+w= 50 noIF z1 eps=paper  n=  336 clusters=   1 noise=0.991 ARI/NMI=nan/nan noise act/quiet=1.00/0.97 NMI_date=1.000
+w= 50 noIF z1 eps=scaled n=  336 clusters=  11 noise=0.405 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.649
+w= 50 noIF z2 eps=paper  n=  336 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 50 noIF z2 eps=scaled n=  336 clusters=  10 noise=0.768 ARI/NMI=nan/nan noise act/quiet=1.00/0.49 NMI_date=0.765
+w= 50 IF   z1 eps=paper  n=  336 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 50 IF   z1 eps=scaled n=  336 clusters=  11 noise=0.408 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.649
+w= 50 IF   z2 eps=paper  n=  336 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 50 IF   z2 eps=scaled n=  336 clusters=  10 noise=0.801 ARI/NMI=nan/nan noise act/quiet=1.00/0.56 NMI_date=0.775
+w= 60 noIF z1 eps=paper  n=  280 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 60 noIF z1 eps=scaled n=  280 clusters=  11 noise=0.404 ARI/NMI=nan/nan noise act/quiet=1.00/0.03 NMI_date=0.647
+w= 60 noIF z2 eps=paper  n=  280 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 60 noIF z2 eps=scaled n=  280 clusters=   8 noise=0.775 ARI/NMI=nan/nan noise act/quiet=1.00/0.55 NMI_date=0.755
+w= 60 IF   z1 eps=paper  n=  280 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 60 IF   z1 eps=scaled n=  280 clusters=  11 noise=0.421 ARI/NMI=nan/nan noise act/quiet=1.00/0.05 NMI_date=0.652
+w= 60 IF   z2 eps=paper  n=  280 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 60 IF   z2 eps=scaled n=  280 clusters=   8 noise=0.804 ARI/NMI=nan/nan noise act/quiet=1.00/0.58 NMI_date=0.776
+w= 80 noIF z1 eps=paper  n=  210 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 80 noIF z1 eps=scaled n=  210 clusters=   9 noise=0.433 ARI/NMI=nan/nan noise act/quiet=1.00/0.01 NMI_date=0.663
+w= 80 noIF z2 eps=paper  n=  210 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 80 noIF z2 eps=scaled n=  210 clusters=   7 noise=0.786 ARI/NMI=nan/nan noise act/quiet=1.00/0.52 NMI_date=0.762
+w= 80 IF   z1 eps=paper  n=  210 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 80 IF   z1 eps=scaled n=  210 clusters=   9 noise=0.433 ARI/NMI=nan/nan noise act/quiet=1.00/0.01 NMI_date=0.663
+w= 80 IF   z2 eps=paper  n=  210 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w= 80 IF   z2 eps=scaled n=  210 clusters=   6 noise=0.833 ARI/NMI=nan/nan noise act/quiet=1.00/0.58 NMI_date=0.830
+w=100 noIF z1 eps=paper  n=  168 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=100 noIF z1 eps=scaled n=  168 clusters=   8 noise=0.446 ARI/NMI=nan/nan noise act/quiet=1.00/0.02 NMI_date=0.659
+w=100 noIF z2 eps=paper  n=  168 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=100 noIF z2 eps=scaled n=  168 clusters=   7 noise=0.750 ARI/NMI=nan/nan noise act/quiet=1.00/0.48 NMI_date=0.748
+w=100 IF   z1 eps=paper  n=  168 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=100 IF   z1 eps=scaled n=  168 clusters=   8 noise=0.452 ARI/NMI=nan/nan noise act/quiet=1.00/0.02 NMI_date=0.662
+w=100 IF   z2 eps=paper  n=  168 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=100 IF   z2 eps=scaled n=  168 clusters=   7 noise=0.815 ARI/NMI=nan/nan noise act/quiet=1.00/0.63 NMI_date=0.769
+w=150 noIF z1 eps=paper  n=  112 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=150 noIF z1 eps=scaled n=  112 clusters=   7 noise=0.473 ARI/NMI=nan/nan noise act/quiet=1.00/0.00 NMI_date=0.654
+w=150 noIF z2 eps=paper  n=  112 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=150 noIF z2 eps=scaled n=  112 clusters=   5 noise=0.812 ARI/NMI=nan/nan noise act/quiet=1.00/0.62 NMI_date=0.711
+w=150 IF   z1 eps=paper  n=  112 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=150 IF   z1 eps=scaled n=  112 clusters=   7 noise=0.473 ARI/NMI=nan/nan noise act/quiet=1.00/0.00 NMI_date=0.654
+w=150 IF   z2 eps=paper  n=  112 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=150 IF   z2 eps=scaled n=  112 clusters=   5 noise=0.857 ARI/NMI=nan/nan noise act/quiet=1.00/0.72 NMI_date=0.697
+w=200 noIF z1 eps=paper  n=   84 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=200 noIF z1 eps=scaled n=   84 clusters=   7 noise=0.464 ARI/NMI=nan/nan noise act/quiet=1.00/0.00 NMI_date=0.654
+w=200 noIF z2 eps=paper  n=   84 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=200 noIF z2 eps=scaled n=   84 clusters=   2 noise=0.917 ARI/NMI=nan/nan noise act/quiet=1.00/0.83 NMI_date=0.775
+w=200 IF   z1 eps=paper  n=   84 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=200 IF   z1 eps=scaled n=   84 clusters=   7 noise=0.464 ARI/NMI=nan/nan noise act/quiet=1.00/0.00 NMI_date=0.654
+w=200 IF   z2 eps=paper  n=   84 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=200 IF   z2 eps=scaled n=   84 clusters=   1 noise=0.964 ARI/NMI=nan/nan noise act/quiet=1.00/0.93 NMI_date=0.000
+w=300 noIF z1 eps=paper  n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=300 noIF z1 eps=scaled n=   56 clusters=   5 noise=0.554 ARI/NMI=nan/nan noise act/quiet=1.00/0.20 NMI_date=0.658
+w=300 noIF z2 eps=paper  n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=300 noIF z2 eps=scaled n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=300 IF   z1 eps=paper  n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=300 IF   z1 eps=scaled n=   56 clusters=   5 noise=0.554 ARI/NMI=nan/nan noise act/quiet=1.00/0.20 NMI_date=0.658
+w=300 IF   z2 eps=paper  n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=300 IF   z2 eps=scaled n=   56 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 noIF z1 eps=paper  n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 noIF z1 eps=scaled n=   42 clusters=   1 noise=0.762 ARI/NMI=nan/nan noise act/quiet=1.00/0.67 NMI_date=0.000
+w=400 noIF z2 eps=paper  n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 noIF z2 eps=scaled n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 IF   z1 eps=paper  n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 IF   z1 eps=scaled n=   42 clusters=   1 noise=0.762 ARI/NMI=nan/nan noise act/quiet=1.00/0.67 NMI_date=0.000
+w=400 IF   z2 eps=paper  n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
+w=400 IF   z2 eps=scaled n=   42 clusters=   0 noise=1.000 ARI/NMI=nan/nan noise act/quiet=1.00/1.00 NMI_date=nan
