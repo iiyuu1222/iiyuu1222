@@ -8,3 +8,6 @@ python3 t1_fluctuation.py 2>&1 | tee logs/t1_fluctuation.log
 python3 t2_dbscan.py     2>&1 | tee logs/t2_dbscan.log
 python3 t3_window_size.py 2>&1 | tee logs/t3_window_size.log
 python3 t4_dbscan_table.py 2>&1 | tee logs/t4_dbscan_table.log
+python3 t5_paper_dbscan.py 2>&1 | tee logs/t5_paper_dbscan.log        # paper method (delta = 1); the eps = 9.92 runs take most of the time
+python3 t6_paper_step.py 2>&1 | tee logs/t6_paper_step.log
+python3 t7_cluster_turnover.py 2>&1 | tee logs/t7_cluster_turnover.log

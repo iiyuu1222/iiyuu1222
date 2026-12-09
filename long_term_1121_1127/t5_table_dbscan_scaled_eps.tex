@@ -1,0 +1,50 @@
+\begin{table*}[!t]
+\centering
+\caption{DBSCAN clustering of the long-term measurement (Building 5, 2026-11-21 to 11-27, time slot 36\,s) with and without IF for different window sizes $w$ (sliding step $\delta = 1$), $\epsilon = 4.0\sqrt{D/D_\mathrm{paper}} = 9.92$ (paper value scaled to the dimension $D$), \texttt{min\_samples} $= 3$. ARI/NMI are computed against a proxy label (weekday daytime = active; weekend daytime and night = quiet; other windows not scored) without noise windows; -- = only one proxy class left. The number of detected clusters and the noise ratio over all windows are reported. Bold: highest ARI in each column.}
+\label{tab:longterm_dbscan_scaled}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{c|ccc|ccc||ccc|ccc}
+\toprule
+\multirow{3}{*}{\textbf{\shortstack{Window $w$\\(min)}}}
+& \multicolumn{6}{c||}{\textbf{246-D features}}
+& \multicolumn{6}{c}{\textbf{369-D features}} \\
+\cline{2-13}
+& \multicolumn{3}{c|}{\textbf{Without IF}}
+& \multicolumn{3}{c||}{\textbf{With IF}}
+& \multicolumn{3}{c|}{\textbf{Without IF}}
+& \multicolumn{3}{c}{\textbf{With IF}} \\
+\cline{2-13}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio}
+& \textbf{ARI/NMI} & \textbf{Clusters} & \textbf{Noise ratio} \\
+\midrule
+2 (1.2) & 0.032/0.104 & 92 & 0.463 & 0.114/0.241 & 143 & 0.489 & -- & 2 & 1.000 & -- & 76 & 0.977 \\
+4 (2.4) & 0.286/0.319 & 637 & 0.130 & 0.283/0.311 & 741 & 0.128 & 0.001/0.036 & 1181 & 0.416 & 0.001/0.059 & 1258 & 0.441 \\
+6 (3.6) & 0.293/0.331 & 465 & 0.040 & 0.287/0.325 & 508 & 0.028 & 0.025/0.197 & 922 & 0.168 & 0.021/0.190 & 1024 & 0.176 \\
+8 (4.8) & 0.285/0.333 & 293 & 0.013 & 0.280/0.332 & 269 & 0.008 & 0.052/0.246 & 734 & 0.073 & 0.043/0.237 & 853 & 0.068 \\
+10 (6) & 0.281/0.337 & 180 & 0.003 & 0.281/0.354 & 146 & 0.003 & 0.069/0.271 & 539 & 0.032 & 0.056/0.258 & 617 & 0.027 \\
+12 (7.2) & 0.281/0.345 & 120 & 0.001 & 0.285/0.364 & 85 & 0.001 & 0.150/0.302 & 387 & 0.014 & 0.106/0.287 & 427 & 0.012 \\
+14 (8.4) & 0.283/0.346 & 89 & 0.001 & 0.281/0.346 & 62 & 0.001 & 0.151/0.311 & 284 & 0.007 & 0.078/0.291 & 297 & 0.008 \\
+16 (9.6) & 0.284/0.353 & 63 & 0.001 & 0.286/0.360 & 47 & 0.001 & 0.151/0.318 & 214 & 0.004 & 0.149/0.316 & 221 & 0.004 \\
+18 (10.8) & 0.285/0.358 & 49 & 0.000 & 0.289/0.364 & 39 & 0.000 & 0.152/0.327 & 162 & 0.002 & 0.151/0.324 & 168 & 0.002 \\
+20 (12) & 0.284/0.353 & 32 & 0.000 & 0.290/0.369 & 34 & 0.000 & 0.149/0.312 & 135 & 0.002 & 0.152/0.331 & 126 & 0.001 \\
+\midrule
+30 (18) & 0.270/0.313 & 15 & 0.000 & 0.263/0.303 & 14 & 0.000 & 0.157/0.319 & 51 & 0.000 & 0.157/0.322 & 53 & 0.000 \\
+40 (24) & 0.269/0.349 & 13 & 0.000 & 0.269/0.349 & 11 & 0.000 & 0.190/0.341 & 32 & 0.000 & 0.283/0.348 & 35 & 0.000 \\
+50 (30) & 0.270/0.354 & 12 & 0.000 & 0.301/0.377 & 5 & 0.000 & 0.285/0.338 & 21 & 0.000 & 0.288/0.347 & 24 & 0.000 \\
+60 (36) & 0.275/0.366 & 9 & 0.000 & 0.304/0.381 & 5 & 0.000 & 0.297/0.339 & 17 & 0.000 & 0.287/0.343 & 17 & 0.000 \\
+80 (48) & \textbf{0.362/0.411} & 5 & 0.000 & \textbf{0.394/0.438} & 3 & 0.000 & 0.287/0.331 & 10 & 0.000 & 0.283/0.324 & 10 & 0.000 \\
+100 (60) & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & 0.289/0.337 & 9 & 0.000 & 0.289/0.337 & 7 & 0.000 \\
+150 (90) & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & 0.379/0.366 & 4 & 0.000 & 0.379/0.366 & 4 & 0.000 \\
+200 (120) & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & 0.421/0.463 & 3 & 0.000 & 0.421/0.463 & 3 & 0.000 \\
+300 (180) & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & \textbf{0.467/0.501} & 2 & 0.000 & \textbf{0.467/0.501} & 2 & 0.000 \\
+400 (240) & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 & 0.000/0.000 & 1 & 0.000 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{1mm}
+\end{table*}

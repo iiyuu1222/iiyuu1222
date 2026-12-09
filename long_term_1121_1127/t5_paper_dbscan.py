@@ -32,8 +32,8 @@ ARI/NMI with noise as one more group, NMI between clusters and the calendar date
 share of non-noise windows in clusters that are ONE unbroken run of consecutive windows (temporal chains), median time span
 of a cluster.
 
-Outputs: t5_paper_dbscan.csv, t5_table_dbscan_paper_eps.tex, t5_table_dbscan_scaled_eps.tex,
-         fig_paper_dbscan_vs_w.(pdf|png), fig_paper_cluster_timeline.(pdf|png)
+Outputs: t5_paper_dbscan.csv, t5_table_dbscan_paper_eps.tex, t5_table_dbscan_scaled_eps.tex, fig_paper_dbscan_vs_w.(pdf|png)
+(the cluster sequence in time and fig_paper_cluster_timeline are made by t7_cluster_turnover.py)
 """
 from common import *
 from sklearn.preprocessing import StandardScaler
@@ -46,7 +46,6 @@ SLOT_S = 36
 EPS_PAPER, MIN_SAMPLES = 4.0, 3
 FEATS = [("z1", "mean + variance"), ("z2", "mean + variance + $d$")]
 PAPER_DIM = {"z1": 40, "z2": 60}
-TIMELINE = [(20, "z1"), (100, "z1"), (400, "z1")]          # settings drawn in fig_paper_cluster_timeline (eps = 4.0)
 
 
 def prepare():
@@ -107,7 +106,7 @@ def score(p, truth, date, w):
 def main():
     t, X, versions, out = prepare()
     print(f"links: {X.shape[1]}, slots: {len(X)}, IF outlying slots: {int(out.sum())}")
-    rows, keep_labels = [], {}
+    rows = []
     for w in WINDOWS:
         truth, date = window_labels(t, w)
         for vname, P in versions.items():
@@ -119,8 +118,6 @@ def main():
                     rows.append({"w": w, "minutes": w * SLOT_S / 60, "IF": vname, "features": f, "dim": Z.shape[1],
                                  "eps_rule": rule, "eps": round(eps, 3), "windows": len(p), "scored_windows": int((truth != -9).sum()),
                                  "scored_active": int((truth == 1).sum()), **score(p, truth, date, w)})
-                    if rule == "paper" and (w, f) in TIMELINE:
-                        keep_labels[(w, f, vname)] = (p, truth)
                     r = rows[-1]
                     print(f"w={w:3d} {vname:4s} {f} eps={rule:6s} clusters={r['clusters']:5d} noise={r['noise_ratio']:.3f} "
                           f"ARI/NMI={r['ARI']:.3f}/{r['NMI']:.3f} one-run={r['share_in_one_run_clusters']:.2f} "
@@ -130,7 +127,6 @@ def main():
     for rule, fn in (("paper", "t5_table_dbscan_paper_eps.tex"), ("scaled", "t5_table_dbscan_scaled_eps.tex")):
         write_tex(R[R.eps_rule == rule], rule, fn)
     plot_vs_w(R)
-    plot_timeline(t, keep_labels)
 
 
 def write_tex(R, rule, fname):
@@ -203,34 +199,6 @@ def plot_vs_w(R):
              ha="center", fontsize=8, color=INK2)
     fig.tight_layout()
     save(fig, "fig_paper_dbscan_vs_w")
-
-
-def plot_timeline(t, keep):
-    days = pd.date_range("2026-11-21", "2026-11-28", freq="D")
-    fig, axes = plt.subplots(len(TIMELINE), 2, figsize=(13, 2.0 * len(TIMELINE)), sharex=True)
-    for i, (w, f) in enumerate(TIMELINE):
-        for j, v in enumerate(("noIF", "IF")):
-            ax = axes[i, j]
-            p, truth = keep[(w, f, v)]
-            x = t.iloc[:len(p)].values
-            for d in days[:-1]:
-                for h0, h1, col in ((0, 6, "#eef3f9"), (9, 18, "#fdf0e6" if d.strftime("%Y-%m-%d") in WEEKDAY + HOLIDAY else "#eef3f9")):
-                    ax.axvspan(d + pd.Timedelta(hours=h0), d + pd.Timedelta(hours=h1), color=col, lw=0)
-            n = p == -1
-            ax.scatter(x[~n], p[~n], s=1.2, color=C1, lw=0, rasterized=True)
-            ax.scatter(x[n], np.full(n.sum(), -0.03 * max(p.max(), 1)), s=1.2, color=C2, lw=0, rasterized=True)
-            k = len(set(p) - {-1})
-            ax.set_title(f"w = {w} ({w * SLOT_S / 60:g} min), {'with' if v == 'IF' else 'without'} IF: {k} clusters, "
-                         f"noise {np.mean(n):.1%}", fontsize=8.5, color=INK, loc="left")
-            ax.set_ylabel("Cluster ID")
-            ax.set_xlim(days[0], days[-1])
-            ax.set_xticks(days[:-1] + pd.Timedelta(hours=12))
-            ax.set_xticklabels([d.strftime("%m/%d %a") for d in days[:-1]], fontsize=7.5)
-            ax.tick_params(axis="x", length=0)
-    fig.text(0.5, -0.01, "Blue dots: cluster of each window (eps = 4.0, 246-D). Orange dots below 0: noise. "
-             "Shading: orange = weekday/holiday daytime 9-18, blue = weekend daytime and night 0-6.", ha="center", fontsize=8, color=INK2)
-    fig.tight_layout()
-    save(fig, "fig_paper_cluster_timeline")
 
 
 if __name__ == "__main__":

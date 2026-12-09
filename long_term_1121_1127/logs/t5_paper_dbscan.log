@@ -109,3 +109,57 @@ w= 60 noIF z2 eps=paper  clusters=  455 noise=0.010 ARI/NMI=0.033/0.249 one-run=
 w= 60 noIF z2 eps=scaled clusters=   17 noise=0.000 ARI/NMI=0.297/0.339 one-run=1.00 span=1.77h NMI_date=0.644
 w= 60 IF   z1 eps=paper  clusters=   42 noise=0.000 ARI/NMI=0.176/0.317 one-run=1.00 span=1.36h NMI_date=0.626
 w= 60 IF   z1 eps=scaled clusters=    5 noise=0.000 ARI/NMI=0.304/0.381 one-run=1.00 span=24.41h NMI_date=0.543
+w= 60 IF   z2 eps=paper  clusters=  504 noise=0.009 ARI/NMI=0.029/0.243 one-run=0.99 span=0.75h NMI_date=0.512
+w= 60 IF   z2 eps=scaled clusters=   17 noise=0.000 ARI/NMI=0.287/0.343 one-run=1.00 span=3.50h NMI_date=0.645
+w= 80 noIF z1 eps=paper  clusters=   29 noise=0.000 ARI/NMI=0.184/0.325 one-run=1.00 span=2.43h NMI_date=0.639
+w= 80 noIF z1 eps=scaled clusters=    5 noise=0.000 ARI/NMI=0.362/0.411 one-run=1.00 span=12.07h NMI_date=0.496
+w= 80 noIF z2 eps=paper  clusters=  291 noise=0.003 ARI/NMI=0.040/0.265 one-run=1.00 span=1.01h NMI_date=0.547
+w= 80 noIF z2 eps=scaled clusters=   10 noise=0.000 ARI/NMI=0.287/0.331 one-run=1.00 span=7.54h NMI_date=0.653
+w= 80 IF   z1 eps=paper  clusters=   19 noise=0.000 ARI/NMI=0.292/0.319 one-run=1.00 span=2.18h NMI_date=0.645
+w= 80 IF   z1 eps=scaled clusters=    3 noise=0.000 ARI/NMI=0.394/0.438 one-run=1.00 span=81.89h NMI_date=0.454
+w= 80 IF   z2 eps=paper  clusters=  331 noise=0.003 ARI/NMI=0.035/0.259 one-run=1.00 span=1.00h NMI_date=0.540
+w= 80 IF   z2 eps=scaled clusters=   10 noise=0.000 ARI/NMI=0.283/0.324 one-run=1.00 span=8.78h NMI_date=0.653
+w=100 noIF z1 eps=paper  clusters=   14 noise=0.000 ARI/NMI=0.285/0.328 one-run=1.00 span=2.71h NMI_date=0.642
+w=100 noIF z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=100 noIF z2 eps=paper  clusters=  210 noise=0.001 ARI/NMI=0.056/0.284 one-run=1.00 span=1.27h NMI_date=0.570
+w=100 noIF z2 eps=scaled clusters=    9 noise=0.000 ARI/NMI=0.289/0.337 one-run=1.00 span=12.07h NMI_date=0.655
+w=100 IF   z1 eps=paper  clusters=   16 noise=0.000 ARI/NMI=0.288/0.308 one-run=1.00 span=2.41h NMI_date=0.646
+w=100 IF   z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=100 IF   z2 eps=paper  clusters=  232 noise=0.001 ARI/NMI=0.044/0.276 one-run=1.00 span=1.30h NMI_date=0.561
+w=100 IF   z2 eps=scaled clusters=    7 noise=0.000 ARI/NMI=0.289/0.337 one-run=1.00 span=25.41h NMI_date=0.663
+w=150 noIF z1 eps=paper  clusters=   12 noise=0.000 ARI/NMI=0.283/0.377 one-run=1.00 span=3.00h NMI_date=0.565
+w=150 noIF z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=150 noIF z2 eps=paper  clusters=  108 noise=0.000 ARI/NMI=0.067/0.312 one-run=1.00 span=2.17h NMI_date=0.622
+w=150 noIF z2 eps=scaled clusters=    4 noise=0.000 ARI/NMI=0.379/0.366 one-run=1.00 span=43.80h NMI_date=0.593
+w=150 IF   z1 eps=paper  clusters=    8 noise=0.000 ARI/NMI=0.283/0.377 one-run=1.00 span=7.06h NMI_date=0.572
+w=150 IF   z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=150 IF   z2 eps=paper  clusters=  114 noise=0.000 ARI/NMI=0.065/0.310 one-run=1.00 span=2.26h NMI_date=0.603
+w=150 IF   z2 eps=scaled clusters=    4 noise=0.000 ARI/NMI=0.379/0.366 one-run=1.00 span=43.80h NMI_date=0.593
+w=200 noIF z1 eps=paper  clusters=    9 noise=0.000 ARI/NMI=0.292/0.387 one-run=1.00 span=3.99h NMI_date=0.573
+w=200 noIF z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=200 noIF z2 eps=paper  clusters=   63 noise=0.000 ARI/NMI=0.080/0.332 one-run=1.00 span=3.35h NMI_date=0.634
+w=200 noIF z2 eps=scaled clusters=    3 noise=0.000 ARI/NMI=0.421/0.463 one-run=1.00 span=81.89h NMI_date=0.461
+w=200 IF   z1 eps=paper  clusters=    5 noise=0.000 ARI/NMI=0.338/0.414 one-run=1.00 span=24.41h NMI_date=0.547
+w=200 IF   z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=200 IF   z2 eps=paper  clusters=   69 noise=0.000 ARI/NMI=0.074/0.325 one-run=1.00 span=3.50h NMI_date=0.625
+w=200 IF   z2 eps=scaled clusters=    3 noise=0.000 ARI/NMI=0.421/0.463 one-run=1.00 span=81.89h NMI_date=0.461
+w=300 noIF z1 eps=paper  clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=300 noIF z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=300 noIF z2 eps=paper  clusters=   38 noise=0.000 ARI/NMI=0.119/0.351 one-run=1.00 span=5.87h NMI_date=0.672
+w=300 noIF z2 eps=scaled clusters=    2 noise=0.000 ARI/NMI=0.467/0.501 one-run=1.00 span=85.50h NMI_date=0.456
+w=300 IF   z1 eps=paper  clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=300 IF   z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=300 IF   z2 eps=paper  clusters=   46 noise=0.000 ARI/NMI=0.102/0.361 one-run=1.00 span=5.46h NMI_date=0.660
+w=300 IF   z2 eps=scaled clusters=    2 noise=0.000 ARI/NMI=0.467/0.501 one-run=1.00 span=85.50h NMI_date=0.456
+w=400 noIF z1 eps=paper  clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=400 noIF z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=400 noIF z2 eps=paper  clusters=   30 noise=0.000 ARI/NMI=0.170/0.355 one-run=0.83 span=7.08h NMI_date=0.710
+w=400 noIF z2 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=400 IF   z1 eps=paper  clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=400 IF   z1 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+w=400 IF   z2 eps=paper  clusters=   29 noise=0.000 ARI/NMI=0.198/0.431 one-run=0.83 span=7.99h NMI_date=0.716
+w=400 IF   z2 eps=scaled clusters=    1 noise=0.000 ARI/NMI=0.000/0.000 one-run=1.00 span=168.00h NMI_date=0.000
+
+real	3m23.786s
+user	10m2.879s
+sys	0m5.228s
