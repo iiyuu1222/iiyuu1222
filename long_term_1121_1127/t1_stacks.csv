@@ -1,0 +1,7 @@
+stack,nodes,links_used,median_activity_weekday_day,median_activity_weekend_day,AUC_weekday_vs_weekend
+S1,3-12-23,6,1.286,0.439,0.887
+S2,4-14-10,6,0.385,0.287,0.729
+S3,6-18-17,5,0.717,0.577,0.727
+S4,7-22-24,5,0.51,0.403,0.786
+S5,8-11-15,4,0.562,0.375,0.877
+S6,9-13-16,6,1.328,0.318,0.994

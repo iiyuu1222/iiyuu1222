@@ -1,0 +1,39 @@
+item,value
+links used,123.0
+"activity median, weekday_day [dB]",0.7041
+"activity median, holiday1123_day [dB]",0.6801
+"activity median, weekend_day [dB]",0.4851
+"activity median, night [dB]",0.4472
+activity AUC weekday_day vs weekend_day,0.9987
+activity AUC weekday_day vs night,1.0
+activity AUC 1123_day vs weekend_day,0.9988
+links AUC_weekday_vs_weekend >= 0.9,27.0
+links AUC_weekday_vs_weekend >= 0.8,50.0
+links AUC_weekday_vs_weekend >= 0.7,77.0
+links AUC_weekday_vs_weekend < 0.6,27.0
+links AUC_weekday_vs_weekend < 0.5,12.0
+median AUC_weekday_vs_weekend,0.7655
+median AUC_weekday_vs_night,0.8024
+median AUC_1123_vs_weekend,0.7821
+median AUC_1123_vs_weekday,0.4896
+median ratio medSD weekday/weekend,1.3948
+same-stack links: n,32.0
+same-stack links: median AUC_weekday_vs_weekend,0.7659
+other links: median AUC_weekday_vs_weekend,0.7655
+mean shift weekday-weekend: median over links [dB],-0.0662
+mean shift: links <= -0.5 dB,43.0
+mean shift: links >= +0.5 dB,28.0
+reception weekday_day (median over links),0.9922
+reception weekend_day (median over links),0.995
+reception weekday-weekend: links lower by >= 0.05,16.0
+11/23 profile corr with weekdays (mean),0.8768
+11/23 profile corr with weekend (mean),0.4658
+weekday-weekday profile corr (mean),0.8914
+weekend-weekend profile corr,0.4032
+daytime activity median 2026-11-21 [dB],0.4851
+daytime activity median 2026-11-22 [dB],0.4787
+daytime activity median 2026-11-23 [dB],0.6801
+daytime activity median 2026-11-24 [dB],0.7414
+daytime activity median 2026-11-25 [dB],0.7181
+daytime activity median 2026-11-26 [dB],0.698
+daytime activity median 2026-11-27 [dB],0.6334

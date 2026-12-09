@@ -1,0 +1,6 @@
+category,samples,outliers,outlier_rate,share_of_all_outliers
+weekday_day,3600,634,0.1761,0.7548
+holiday1123_day,900,174,0.1933,0.2071
+weekend_day,1800,0,0.0,0.0
+night,4200,0,0.0,0.0
+other,6300,32,0.0051,0.0381

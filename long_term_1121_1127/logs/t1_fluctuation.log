@@ -1,0 +1,92 @@
+links used: 123 of 212 (availability >= 0.9); windows: 1008
+category windows: {'other': 378, 'night': 252, 'weekday_day': 216, 'weekend_day': 108, 'holiday1123_day': 54}
+item
+links used                                            123.000
+activity median, weekday_day [dB]                       0.704
+activity median, holiday1123_day [dB]                   0.680
+activity median, weekend_day [dB]                       0.485
+activity median, night [dB]                             0.447
+activity AUC weekday_day vs weekend_day                 0.999
+activity AUC weekday_day vs night                       1.000
+activity AUC 1123_day vs weekend_day                    0.999
+links AUC_weekday_vs_weekend >= 0.9                    27.000
+links AUC_weekday_vs_weekend >= 0.8                    50.000
+links AUC_weekday_vs_weekend >= 0.7                    77.000
+links AUC_weekday_vs_weekend < 0.6                     27.000
+links AUC_weekday_vs_weekend < 0.5                     12.000
+median AUC_weekday_vs_weekend                           0.765
+median AUC_weekday_vs_night                             0.802
+median AUC_1123_vs_weekend                              0.782
+median AUC_1123_vs_weekday                              0.490
+median ratio medSD weekday/weekend                      1.395
+same-stack links: n                                    32.000
+same-stack links: median AUC_weekday_vs_weekend         0.766
+other links: median AUC_weekday_vs_weekend              0.765
+mean shift weekday-weekend: median over links [dB]     -0.066
+mean shift: links <= -0.5 dB                           43.000
+mean shift: links >= +0.5 dB                           28.000
+reception weekday_day (median over links)               0.992
+reception weekend_day (median over links)               0.995
+reception weekday-weekend: links lower by >= 0.05      16.000
+11/23 profile corr with weekdays (mean)                 0.877
+11/23 profile corr with weekend (mean)                  0.466
+weekday-weekday profile corr (mean)                     0.891
+weekend-weekend profile corr                            0.403
+daytime activity median 2026-11-21 [dB]                 0.485
+daytime activity median 2026-11-22 [dB]                 0.479
+daytime activity median 2026-11-23 [dB]                 0.680
+daytime activity median 2026-11-24 [dB]                 0.741
+daytime activity median 2026-11-25 [dB]                 0.718
+daytime activity median 2026-11-26 [dB]                 0.698
+daytime activity median 2026-11-27 [dB]                 0.633
+
+top 15 links
+  link stack_sender stack_receiver  medSD_weekday_day  medSD_weekend_day  AUC_weekday_vs_weekend  mean_shift_weekday_minus_weekend_dB
+ 9-13           S6             S6              1.703              0.393                   0.988                               -1.182
+ 16-9           S6             S6              1.785              0.000                   0.986                               -4.182
+ 8-13           S5             S6              1.290              0.507                   0.983                               -3.294
+13-15           S6             S5              1.576              0.489                   0.980                               -1.829
+ 13-9           S6             S6              1.788              0.332                   0.977                               -1.325
+15-13           S5             S6              1.636              0.636                   0.977                               -2.066
+  8-9           S5             S6              1.596              0.359                   0.977                               -2.180
+13-11           S6             S5              1.963              0.447                   0.975                               -3.511
+16-23           S6             S1              1.020              0.332                   0.975                               -1.000
+11-13           S5             S6              1.983              0.496                   0.971                               -3.559
+ 9-15           S6             S5              0.710              0.243                   0.970                               -1.324
+ 9-16           S6             S6              1.887              0.470                   0.958                               -4.092
+ 15-9           S5             S6              0.719              0.342                   0.954                               -1.706
+16-15           S6             S5              1.113              0.250                   0.946                               -2.618
+ 8-15           S5             S5              1.458              0.482                   0.946                               -1.062
+
+weekday peaks
+  time  activity_dB  prominence_dB
+15:00        1.040          0.603
+13:10        0.988          0.345
+16:50        0.930          0.298
+10:40        0.920          0.316
+12:30        0.897          0.103
+09:20        0.751          0.163
+15:50        0.720          0.078
+14:00        0.708          0.055
+08:50        0.696          0.126
+18:40        0.650          0.068
+
+stacks
+ stack   nodes  links_used  median_activity_weekday_day  median_activity_weekend_day  AUC_weekday_vs_weekend
+   S1 3-12-23           6                        1.286                        0.439                   0.887
+   S2 4-14-10           6                        0.385                        0.287                   0.729
+   S3 6-18-17           5                        0.717                        0.577                   0.727
+   S4 7-22-24           5                        0.510                        0.403                   0.786
+   S5 8-11-15           4                        0.562                        0.375                   0.877
+   S6 9-13-16           6                        1.328                        0.318                   0.994
+
+day similarity
+ day         2026-11-21  2026-11-22  2026-11-23  2026-11-24  2026-11-25  2026-11-26  2026-11-27
+day                                                                                           
+2026-11-21        1.00        0.40        0.57        0.60        0.55        0.58        0.57
+2026-11-22        0.40        1.00        0.36        0.43        0.38        0.46        0.46
+2026-11-23        0.57        0.36        1.00        0.88        0.88        0.88        0.86
+2026-11-24        0.60        0.43        0.88        1.00        0.92        0.91        0.88
+2026-11-25        0.55        0.38        0.88        0.92        1.00        0.88        0.88
+2026-11-26        0.58        0.46        0.88        0.91        0.88        1.00        0.88
+2026-11-27        0.57        0.46        0.86        0.88        0.88        0.88        1.00
