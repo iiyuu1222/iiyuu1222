@@ -1,0 +1,28 @@
+pair,share_class_periods,share_breaks,share_evenings,floor,crosses,crosses_classroom
+6-8,0.68,0.88,0.2,2,"5274 57%, central WC/EV 22%",True
+8-9,0.24,0.0,0.0,2,"5251 60%, central corridor 40%",True
+7-8,0.12,0.32,0.0,2,"walls/other 53%, central corridor 34%, east stairs/EV 13%",False
+3-4,0.0,0.0,0.0,2,"walls/other 49%, east labs 48%",False
+4-7,0.0,0.08,0.0,2,"walls/other 44%, north-east corridor/labs 39%, east stairs/EV 17%",False
+4-8,0.0,0.32,0.0,2,"walls/other 54%, north-east corridor/labs 34%, central corridor 12%",False
+6-9,0.0,0.08,0.0,2,"west stairs/hall 76%, 5274 12%, 5251 12%",True
+11-13,0.88,0.76,0.8,3,"5351 61%, central corridor 35%",True
+11-22,0.72,0.24,0.4,3,"central corridor 53%, walls/other 35%, east stairs/EV 12%",False
+11-12,0.64,0.28,0.6,3,"east labs 46%, central corridor 29%, east WC/EV 22%",False
+10-11,0.16,0.04,0.2,3,"walls/other 54%, north-east corridor/labs 34%, central corridor 12%",False
+12-22,0.16,0.08,0.2,3,east labs 96%,False
+13-22,0.12,0.8,0.0,3,"walls/other 46%, 5351 33%, 5361/5362 17%",True
+10-22,0.04,0.24,0.2,3,"north-east corridor/labs 43%, east WC/EV 39%, walls/other 11%",False
+10-12,0.0,0.08,0.0,3,"east labs 68%, walls/other 30%",False
+12-13,0.0,0.64,0.2,3,"walls/other 34%, east labs 27%, 5351 22%, 5361/5362 12%",True
+13-18,0.0,0.0,0.0,3,west stairs/hall 99%,False
+15-16,0.36,0.32,0.0,4,"5451 61%, central corridor 35%",True
+14-23,0.32,0.32,0.4,4,"east labs 63%, walls/other 37%",False
+16-23,0.28,0.76,0.2,4,"walls/other 37%, east labs 28%, 5451 22%, 5461 12%",True
+16-24,0.28,0.72,0.4,4,"walls/other 46%, 5451 32%, 5461 16%",True
+14-24,0.2,0.56,0.2,4,"walls/other 47%, north-east corridor/labs 45%",False
+15-17,0.2,0.0,0.0,4,"4F room (no number) 55%, central WC/EV 20%, west stairs/hall 11%",True
+23-24,0.2,0.36,0.0,4,east labs 100%,False
+15-23,0.16,0.04,0.2,4,"east labs 47%, central corridor 28%, east WC/EV 22%",False
+14-15,0.0,0.08,0.0,4,"walls/other 52%, north-east corridor/labs 38%, central corridor 11%",False
+15-24,0.0,0.12,0.0,4,"central corridor 53%, walls/other 31%, east stairs/EV 16%",False

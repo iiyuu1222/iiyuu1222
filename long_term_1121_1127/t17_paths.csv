@@ -1,0 +1,36 @@
+pair,floor,places,crosses,crosses_classroom,signals_used
+3-4,2,east end (labs) - north-east corridor,"walls/other 49%, east labs 48%",False,3-4 recv; 4-3 recv
+3-8,2,east end (labs) - central corridor (WC / EV),"east labs 49%, central corridor 27%, east WC/EV 20%",False,none
+4-6,2,north-east corridor - west stairs / EV,"walls/other 61%, 5242 20%, north-east corridor/labs 12%",True,none
+4-7,2,north-east corridor - east stairs / EV,"walls/other 44%, north-east corridor/labs 39%, east stairs/EV 17%",False,4-7 recv
+4-8,2,north-east corridor - central corridor (WC / EV),"walls/other 54%, north-east corridor/labs 34%, central corridor 12%",False,4-8 fluct (r=0.52); 4-8 recv; 8-4 fluct (r=0.56); 8-4 recv
+6-8,2,west stairs / EV - central corridor (WC / EV),"5274 57%, central WC/EV 22%",True,8-6 recv
+6-9,2,west stairs / EV - classroom x251/x351/x451,"west stairs/hall 76%, 5274 12%, 5251 12%",True,"6-9 fluct (r=0.53); 6-9 recv (outage days left out: 11-23, 11-26); 9-6 recv"
+7-8,2,east stairs / EV - central corridor (WC / EV),"walls/other 53%, central corridor 34%, east stairs/EV 13%",False,8-7 fluct (r=0.71); 8-7 recv (outage days left out: 11-25)
+7-9,2,east stairs / EV - classroom x251/x351/x451,"walls/other 45%, 5251 32%, 5261/5262 18%",True,none
+8-9,2,central corridor (WC / EV) - classroom x251/x351/x451,"5251 60%, central corridor 40%",True,8-9 fluct (r=0.85); 8-9 recv; 9-8 fluct (r=0.86); 9-8 recv (outage days left out: 11-27)
+10-11,3,north-east corridor - central corridor (WC / EV),"walls/other 54%, north-east corridor/labs 34%, central corridor 12%",False,10-11 fluct (r=0.74); 10-11 recv; 11-10 fluct (r=0.64); 11-10 recv
+10-12,3,north-east corridor - east end (labs),"east labs 68%, walls/other 30%",False,10-12 recv; 12-10 recv
+10-13,3,north-east corridor - classroom x251/x351/x451,"walls/other 34%, 5351 31%, central WC/EV 18%, north-east corridor/labs 13%",True,none
+10-22,3,north-east corridor - east stairs / EV,"north-east corridor/labs 43%, east WC/EV 39%, walls/other 11%",False,10-22 fluct (r=0.71); 10-22 recv; 22-10 fluct (r=0.70); 22-10 recv
+11-12,3,central corridor (WC / EV) - east end (labs),"east labs 46%, central corridor 29%, east WC/EV 22%",False,11-12 fluct (r=0.58); 11-12 recv; 12-11 fluct (r=0.58); 12-11 recv
+11-13,3,central corridor (WC / EV) - classroom x251/x351/x451,"5351 61%, central corridor 35%",True,11-13 fluct (r=0.66); 11-13 recv; 13-11 fluct (r=0.65); 13-11 recv
+11-18,3,central corridor (WC / EV) - west stairs / EV,"5374 58%, central WC/EV 20%",True,none
+11-22,3,central corridor (WC / EV) - east stairs / EV,"central corridor 53%, walls/other 35%, east stairs/EV 12%",False,11-22 fluct (r=0.72); 11-22 recv; 22-11 fluct (r=0.71); 22-11 recv
+12-13,3,east end (labs) - classroom x251/x351/x451,"walls/other 34%, east labs 27%, 5351 22%, 5361/5362 12%",True,12-13 fluct (r=0.43); 12-13 recv; 13-12 recv
+12-22,3,east end (labs) - east stairs / EV,east labs 96%,False,12-22 fluct (r=0.40); 22-12 recv
+13-18,3,classroom x251/x351/x451 - west stairs / EV,west stairs/hall 99%,False,13-18 recv; 18-13 recv
+13-22,3,classroom x251/x351/x451 - east stairs / EV,"walls/other 46%, 5351 33%, 5361/5362 17%",True,13-22 recv; 22-13 recv
+14-15,4,north-east corridor - central corridor (WC / EV),"walls/other 52%, north-east corridor/labs 38%, central corridor 11%",False,14-15 fluct (r=0.43); 14-15 recv; 15-14 fluct (r=0.71); 15-14 recv
+14-16,4,north-east corridor - classroom x251/x351/x451,"walls/other 33%, 5451 30%, central WC/EV 18%, north-east corridor/labs 15%",True,none
+14-17,4,north-east corridor - west stairs / EV,"walls/other 59%, grad room 19%, north-east corridor/labs 13%, west stairs/hall 9%",True,none
+14-23,4,north-east corridor - east end (labs),"east labs 63%, walls/other 37%",False,14-23 recv; 23-14 fluct (r=0.48); 23-14 recv
+14-24,4,north-east corridor - east stairs / EV,"walls/other 47%, north-east corridor/labs 45%",False,14-24 fluct (r=0.46); 14-24 recv; 24-14 fluct (r=0.49); 24-14 recv
+15-16,4,central corridor (WC / EV) - classroom x251/x351/x451,"5451 61%, central corridor 35%",True,15-16 fluct (r=0.70); 15-16 recv; 16-15 fluct (r=0.71); 16-15 recv
+15-17,4,central corridor (WC / EV) - west stairs / EV,"4F room (no number) 55%, central WC/EV 20%, west stairs/hall 11%",True,17-15 fluct (r=0.44)
+15-23,4,central corridor (WC / EV) - east end (labs),"east labs 47%, central corridor 28%, east WC/EV 22%",False,15-23 fluct (r=0.72); 15-23 recv; 23-15 fluct (r=0.74); 23-15 recv
+15-24,4,central corridor (WC / EV) - east stairs / EV,"central corridor 53%, walls/other 31%, east stairs/EV 16%",False,15-24 fluct (r=0.74); 15-24 recv; 24-15 fluct (r=0.72); 24-15 recv
+16-17,4,classroom x251/x351/x451 - west stairs / EV,west stairs/hall 100%,False,none
+16-23,4,classroom x251/x351/x451 - east end (labs),"walls/other 37%, east labs 28%, 5451 22%, 5461 12%",True,16-23 fluct (r=0.55); 16-23 recv; 23-16 fluct (r=0.47); 23-16 recv
+16-24,4,classroom x251/x351/x451 - east stairs / EV,"walls/other 46%, 5451 32%, 5461 16%",True,16-24 fluct (r=0.50); 16-24 recv
+23-24,4,east end (labs) - east stairs / EV,east labs 100%,False,23-24 fluct (r=0.55); 23-24 recv; 24-23 fluct (r=0.54); 24-23 recv

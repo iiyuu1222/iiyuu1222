@@ -1,0 +1,104 @@
+same-floor pairs: 35, usable: 27
+ pair  floor                                                             crosses                                                                             signals_used
+  3-4      2                                      walls/other 49%, east labs 48%                                                                       3-4 recv; 4-3 recv
+  4-7      2   walls/other 44%, north-east corridor/labs 39%, east stairs/EV 17%                                                                                 4-7 recv
+  4-8      2 walls/other 54%, north-east corridor/labs 34%, central corridor 12%                               4-8 fluct (r=0.52); 4-8 recv; 8-4 fluct (r=0.56); 8-4 recv
+  6-8      2                                         5274 57%, central WC/EV 22%                                                                                 8-6 recv
+  6-9      2                            west stairs/hall 76%, 5274 12%, 5251 12%              6-9 fluct (r=0.53); 6-9 recv (outage days left out: 11-23, 11-26); 9-6 recv
+  7-8      2           walls/other 53%, central corridor 34%, east stairs/EV 13%                               8-7 fluct (r=0.71); 8-7 recv (outage days left out: 11-25)
+  8-9      2                                      5251 60%, central corridor 40% 8-9 fluct (r=0.85); 8-9 recv; 9-8 fluct (r=0.86); 9-8 recv (outage days left out: 11-27)
+10-11      3 walls/other 54%, north-east corridor/labs 34%, central corridor 12%                       10-11 fluct (r=0.74); 10-11 recv; 11-10 fluct (r=0.64); 11-10 recv
+10-12      3                                      east labs 68%, walls/other 30%                                                                   10-12 recv; 12-10 recv
+10-22      3       north-east corridor/labs 43%, east WC/EV 39%, walls/other 11%                       10-22 fluct (r=0.71); 10-22 recv; 22-10 fluct (r=0.70); 22-10 recv
+11-12      3                 east labs 46%, central corridor 29%, east WC/EV 22%                       11-12 fluct (r=0.58); 11-12 recv; 12-11 fluct (r=0.58); 12-11 recv
+11-13      3                                      5351 61%, central corridor 35%                       11-13 fluct (r=0.66); 11-13 recv; 13-11 fluct (r=0.65); 13-11 recv
+11-22      3           central corridor 53%, walls/other 35%, east stairs/EV 12%                       11-22 fluct (r=0.72); 11-22 recv; 22-11 fluct (r=0.71); 22-11 recv
+12-13      3             walls/other 34%, east labs 27%, 5351 22%, 5361/5362 12%                                             12-13 fluct (r=0.43); 12-13 recv; 13-12 recv
+12-22      3                                                       east labs 96%                                                         12-22 fluct (r=0.40); 22-12 recv
+13-18      3                                                west stairs/hall 99%                                                                   13-18 recv; 18-13 recv
+13-22      3                            walls/other 46%, 5351 33%, 5361/5362 17%                                                                   13-22 recv; 22-13 recv
+14-15      4 walls/other 52%, north-east corridor/labs 38%, central corridor 11%                       14-15 fluct (r=0.43); 14-15 recv; 15-14 fluct (r=0.71); 15-14 recv
+14-23      4                                      east labs 63%, walls/other 37%                                             14-23 recv; 23-14 fluct (r=0.48); 23-14 recv
+14-24      4                       walls/other 47%, north-east corridor/labs 45%                       14-24 fluct (r=0.46); 14-24 recv; 24-14 fluct (r=0.49); 24-14 recv
+15-16      4                                      5451 61%, central corridor 35%                       15-16 fluct (r=0.70); 15-16 recv; 16-15 fluct (r=0.71); 16-15 recv
+15-17      4    4F room (no number) 55%, central WC/EV 20%, west stairs/hall 11%                                                                     17-15 fluct (r=0.44)
+15-23      4                 east labs 47%, central corridor 28%, east WC/EV 22%                       15-23 fluct (r=0.72); 15-23 recv; 23-15 fluct (r=0.74); 23-15 recv
+15-24      4           central corridor 53%, walls/other 31%, east stairs/EV 16%                       15-24 fluct (r=0.74); 15-24 recv; 24-15 fluct (r=0.72); 24-15 recv
+16-23      4                  walls/other 37%, east labs 28%, 5451 22%, 5461 12%                       16-23 fluct (r=0.55); 16-23 recv; 23-16 fluct (r=0.47); 23-16 recv
+16-24      4                                 walls/other 46%, 5451 32%, 5461 16%                                                         16-24 fluct (r=0.50); 16-24 recv
+23-24      4                                                      east labs 100%                       23-24 fluct (r=0.55); 23-24 recv; 24-23 fluct (r=0.54); 24-23 recv
+
+share of class periods (25), breaks (25) and evenings 19:10-20:30 (5) with people between (11/23-27):
+       share_class_periods  share_breaks  share_evenings  floor                                                              crosses  crosses_classroom
+pair                                                                                                                                                   
+6-8                   0.68          0.88             0.2      2                                          5274 57%, central WC/EV 22%               True
+8-9                   0.24          0.00             0.0      2                                       5251 60%, central corridor 40%               True
+7-8                   0.12          0.32             0.0      2            walls/other 53%, central corridor 34%, east stairs/EV 13%              False
+3-4                   0.00          0.00             0.0      2                                       walls/other 49%, east labs 48%              False
+4-7                   0.00          0.08             0.0      2    walls/other 44%, north-east corridor/labs 39%, east stairs/EV 17%              False
+4-8                   0.00          0.32             0.0      2  walls/other 54%, north-east corridor/labs 34%, central corridor 12%              False
+6-9                   0.00          0.08             0.0      2                             west stairs/hall 76%, 5274 12%, 5251 12%               True
+11-13                 0.88          0.76             0.8      3                                       5351 61%, central corridor 35%               True
+11-22                 0.72          0.24             0.4      3            central corridor 53%, walls/other 35%, east stairs/EV 12%              False
+11-12                 0.64          0.28             0.6      3                  east labs 46%, central corridor 29%, east WC/EV 22%              False
+10-11                 0.16          0.04             0.2      3  walls/other 54%, north-east corridor/labs 34%, central corridor 12%              False
+12-22                 0.16          0.08             0.2      3                                                        east labs 96%              False
+13-22                 0.12          0.80             0.0      3                             walls/other 46%, 5351 33%, 5361/5362 17%               True
+10-22                 0.04          0.24             0.2      3        north-east corridor/labs 43%, east WC/EV 39%, walls/other 11%              False
+10-12                 0.00          0.08             0.0      3                                       east labs 68%, walls/other 30%              False
+12-13                 0.00          0.64             0.2      3              walls/other 34%, east labs 27%, 5351 22%, 5361/5362 12%               True
+13-18                 0.00          0.00             0.0      3                                                 west stairs/hall 99%              False
+15-16                 0.36          0.32             0.0      4                                       5451 61%, central corridor 35%               True
+14-23                 0.32          0.32             0.4      4                                       east labs 63%, walls/other 37%              False
+16-23                 0.28          0.76             0.2      4                   walls/other 37%, east labs 28%, 5451 22%, 5461 12%               True
+16-24                 0.28          0.72             0.4      4                                  walls/other 46%, 5451 32%, 5461 16%               True
+14-24                 0.20          0.56             0.2      4                        walls/other 47%, north-east corridor/labs 45%              False
+15-17                 0.20          0.00             0.0      4     4F room (no number) 55%, central WC/EV 20%, west stairs/hall 11%               True
+23-24                 0.20          0.36             0.0      4                                                       east labs 100%              False
+15-23                 0.16          0.04             0.2      4                  east labs 47%, central corridor 28%, east WC/EV 22%              False
+14-15                 0.00          0.08             0.0      4  walls/other 52%, north-east corridor/labs 38%, central corridor 11%              False
+15-24                 0.00          0.12             0.0      4            central corridor 53%, walls/other 31%, east stairs/EV 16%              False
+
+crosses a classroom = False: 17 pairs; median share in class 0.12, in breaks 0.12, in evenings 0.00
+crosses a classroom = True: 10 pairs; median share in class 0.26, in breaks 0.68, in evenings 0.10
+
+5251 (8-9): path flagged in {'class': '5/20', 'none': '1/2', 'unsure': '0/3'}
+5351 (11-13): path flagged in {'class': '15/17', 'none': '1/1', 'unsure': '6/7'}
+5451 (15-16): path flagged in {'class': '1/6', 'none': '5/13', 'unsure': '3/6'}
+
+margins x0.5 / x1 / x2 (share of class periods, breaks, evenings):
+       class_x0.5  class_x1  class_x2  breaks_x0.5  breaks_x1  breaks_x2  evenings_x0.5  evenings_x1  evenings_x2
+pair                                                                                                             
+6-8          0.76      0.68      0.56         0.96       0.88       0.76            0.2          0.2          0.2
+8-9          0.28      0.24      0.04         0.00       0.00       0.00            0.2          0.0          0.0
+7-8          0.20      0.12      0.04         0.32       0.32       0.20            0.0          0.0          0.0
+3-4          0.00      0.00      0.00         0.00       0.00       0.00            0.0          0.0          0.0
+4-7          0.04      0.00      0.00         0.08       0.08       0.08            0.0          0.0          0.0
+4-8          0.08      0.00      0.00         0.36       0.32       0.08            0.0          0.0          0.0
+6-9          0.04      0.00      0.00         0.12       0.08       0.04            0.0          0.0          0.0
+11-13        0.92      0.88      0.80         0.76       0.76       0.68            0.8          0.8          0.8
+11-22        0.72      0.72      0.48         0.32       0.24       0.04            0.4          0.4          0.4
+11-12        0.76      0.64      0.52         0.32       0.28       0.28            0.6          0.6          0.0
+10-11        0.28      0.16      0.04         0.04       0.04       0.00            0.6          0.2          0.0
+12-22        0.16      0.16      0.12         0.08       0.08       0.04            0.2          0.2          0.2
+13-22        0.12      0.12      0.00         0.88       0.80       0.44            0.0          0.0          0.0
+10-22        0.12      0.04      0.00         0.24       0.24       0.12            0.4          0.2          0.0
+10-12        0.00      0.00      0.00         0.16       0.08       0.08            0.0          0.0          0.0
+12-13        0.00      0.00      0.00         0.76       0.64       0.48            0.2          0.2          0.0
+13-18        0.00      0.00      0.00         0.00       0.00       0.00            0.0          0.0          0.0
+15-16        0.44      0.36      0.24         0.60       0.32       0.28            0.0          0.0          0.0
+14-23        0.44      0.32      0.20         0.32       0.32       0.28            0.4          0.4          0.0
+16-23        0.32      0.28      0.12         0.76       0.76       0.60            0.6          0.2          0.0
+16-24        0.40      0.28      0.12         0.76       0.72       0.48            0.4          0.4          0.0
+14-24        0.40      0.20      0.08         0.60       0.56       0.52            0.4          0.2          0.0
+15-17        0.32      0.20      0.00         0.00       0.00       0.00            0.4          0.0          0.0
+23-24        0.20      0.20      0.08         0.40       0.36       0.36            0.0          0.0          0.0
+15-23        0.32      0.16      0.16         0.04       0.04       0.04            0.2          0.2          0.0
+14-15        0.00      0.00      0.00         0.12       0.08       0.00            0.0          0.0          0.0
+15-24        0.04      0.00      0.00         0.16       0.12       0.08            0.0          0.0          0.0
+
+11-23 P1: 6-8 11-13 11-22 14-24 | P2: 11-22 14-23 14-24 15-16 | P3: 6-8 16-24 | P4: 6-8 7-8 10-11 11-13 11-22 12-22 13-22 14-23 23-24 | P5: 6-8 11-13 12-22 16-24
+11-24 P1: 11-12 11-13 11-22 14-24 15-16 15-17 | P2: 6-8 8-9 11-12 11-13 11-22 14-23 15-16 | P3: 6-8 8-9 11-12 11-13 12-22 13-22 14-23 15-16 | P4: 11-12 11-13 11-22 14-23 15-16 | P5: 11-13 12-22 15-23 16-24 23-24
+11-25 P1: 11-12 11-13 11-22 14-24 15-16 15-17 15-23 | P2: 6-8 10-22 11-12 11-13 11-22 14-23 15-17 16-23 | P3: 6-8 8-9 11-12 11-13 14-23 | P4: 11-12 13-22 15-16 15-23 | P5: 8-9 11-12 11-13 11-22 16-23 16-24
+11-26 P1: 6-8 11-12 11-13 11-22 16-23 16-24 | P2: 7-8 11-13 11-22 16-23 | P3: 6-8 11-13 11-22 16-23 | P4: 6-8 10-11 11-12 11-13 11-22 16-23 23-24 | P5: 6-8 11-13 15-23 16-23 16-24 23-24
+11-27 P1: 6-8 11-12 11-13 11-22 15-16 15-17 | P2: 6-8 8-9 11-12 11-13 11-22 15-16 | P3: 6-8 10-11 11-12 11-13 11-22 23-24 | P4: 6-8 8-9 11-12 11-13 11-22 14-23 16-24 | P5: 6-8 7-8 10-11 11-12 11-13 11-22 14-24 15-17
