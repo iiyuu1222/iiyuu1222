@@ -1,0 +1,106 @@
+room,day,break,before,after,kind,score
+5251,2026-11-23,08:50,none,class,class ends or starts,1.3098
+5351,2026-11-23,08:50,none,class,class ends or starts,0.6376
+5451,2026-11-23,08:50,none,class,class ends or starts,0.3385
+5251,2026-11-23,10:40,class,unsure,class ends or starts,1.3483
+5351,2026-11-23,10:40,class,class,class ends or starts,0.6081
+5451,2026-11-23,10:40,class,none,class ends or starts,0.602
+5251,2026-11-23,12:30,unsure,none,unsure,0.8817
+5351,2026-11-23,12:30,class,none,class ends or starts,0.7569
+5451,2026-11-23,12:30,none,none,no class before or after,0.3616
+5251,2026-11-23,13:10,none,unsure,unsure,0.5881
+5351,2026-11-23,13:10,none,unsure,unsure,0.2853
+5451,2026-11-23,13:10,none,none,no class before or after,0.2735
+5251,2026-11-23,15:00,unsure,class,class ends or starts,0.8382
+5351,2026-11-23,15:00,unsure,class,class ends or starts,0.6352
+5451,2026-11-23,15:00,none,none,no class before or after,0.2106
+5251,2026-11-23,16:50,class,unsure,class ends or starts,0.5476
+5351,2026-11-23,16:50,class,unsure,class ends or starts,0.3639
+5451,2026-11-23,16:50,none,none,no class before or after,0.2583
+5251,2026-11-23,18:40,unsure,none,unsure,0.3017
+5351,2026-11-23,18:40,unsure,none,unsure,0.2517
+5451,2026-11-23,18:40,none,none,no class before or after,-0.0106
+5251,2026-11-24,08:50,none,class,class ends or starts,0.9286
+5351,2026-11-24,08:50,none,unsure,unsure,0.4793
+5451,2026-11-24,08:50,none,none,no class before or after,0.3776
+5251,2026-11-24,10:40,class,class,class ends or starts,1.0411
+5351,2026-11-24,10:40,unsure,class,class ends or starts,0.3427
+5451,2026-11-24,10:40,none,none,no class before or after,0.4427
+5251,2026-11-24,12:30,class,none,class ends or starts,0.8284
+5351,2026-11-24,12:30,class,none,class ends or starts,0.5612
+5451,2026-11-24,12:30,none,none,no class before or after,0.0202
+5251,2026-11-24,13:10,none,class,class ends or starts,0.8645
+5351,2026-11-24,13:10,none,class,class ends or starts,0.4658
+5451,2026-11-24,13:10,none,none,no class before or after,0.4175
+5251,2026-11-24,15:00,class,class,class ends or starts,1.3003
+5351,2026-11-24,15:00,class,class,class ends or starts,0.465
+5451,2026-11-24,15:00,none,unsure,unsure,0.5103
+5251,2026-11-24,16:50,class,none,class ends or starts,0.564
+5351,2026-11-24,16:50,class,unsure,class ends or starts,0.2567
+5451,2026-11-24,16:50,unsure,none,unsure,0.5727
+5251,2026-11-24,18:40,none,none,no class before or after,0.0696
+5351,2026-11-24,18:40,unsure,none,unsure,0.1416
+5451,2026-11-24,18:40,none,none,no class before or after,0.0838
+5251,2026-11-25,08:50,none,class,class ends or starts,1.2682
+5351,2026-11-25,08:50,none,class,class ends or starts,0.6393
+5451,2026-11-25,08:50,none,unsure,unsure,0.1761
+5251,2026-11-25,10:40,class,class,class ends or starts,0.9708
+5351,2026-11-25,10:40,class,class,class ends or starts,0.6221
+5451,2026-11-25,10:40,unsure,class,class ends or starts,0.6348
+5251,2026-11-25,12:30,class,none,class ends or starts,1.1917
+5351,2026-11-25,12:30,class,none,class ends or starts,0.752
+5451,2026-11-25,12:30,class,none,class ends or starts,0.5726
+5251,2026-11-25,13:10,none,class,class ends or starts,1.1249
+5351,2026-11-25,13:10,none,class,class ends or starts,0.3937
+5451,2026-11-25,13:10,none,class,class ends or starts,0.4896
+5251,2026-11-25,15:00,class,class,class ends or starts,1.245
+5351,2026-11-25,15:00,class,class,class ends or starts,0.8359
+5451,2026-11-25,15:00,class,class,class ends or starts,0.453
+5251,2026-11-25,16:50,class,none,class ends or starts,1.2228
+5351,2026-11-25,16:50,class,none,class ends or starts,0.7639
+5451,2026-11-25,16:50,class,none,class ends or starts,0.285
+5251,2026-11-25,18:40,none,none,no class before or after,0.1391
+5351,2026-11-25,18:40,none,none,no class before or after,0.1102
+5451,2026-11-25,18:40,none,none,no class before or after,-0.1614
+5251,2026-11-26,08:50,none,class,class ends or starts,1.0695
+5351,2026-11-26,08:50,none,unsure,unsure,0.1986
+5451,2026-11-26,08:50,none,none,no class before or after,0.4722
+5251,2026-11-26,10:40,class,class,class ends or starts,1.5911
+5351,2026-11-26,10:40,unsure,class,class ends or starts,0.7501
+5451,2026-11-26,10:40,none,none,no class before or after,0.1854
+5251,2026-11-26,12:30,class,none,class ends or starts,1.1223
+5351,2026-11-26,12:30,class,none,class ends or starts,0.8331
+5451,2026-11-26,12:30,none,none,no class before or after,0.0844
+5251,2026-11-26,13:10,none,class,class ends or starts,1.0123
+5351,2026-11-26,13:10,none,unsure,unsure,0.5023
+5451,2026-11-26,13:10,none,unsure,unsure,0.2297
+5251,2026-11-26,15:00,class,class,class ends or starts,1.3664
+5351,2026-11-26,15:00,unsure,class,class ends or starts,0.3233
+5451,2026-11-26,15:00,unsure,class,class ends or starts,0.5654
+5251,2026-11-26,16:50,class,class,class ends or starts,1.3237
+5351,2026-11-26,16:50,class,class,class ends or starts,0.5594
+5451,2026-11-26,16:50,class,unsure,class ends or starts,0.6283
+5251,2026-11-26,18:40,class,none,class ends or starts,1.0035
+5351,2026-11-26,18:40,class,none,class ends or starts,0.1934
+5451,2026-11-26,18:40,unsure,none,unsure,0.4005
+5251,2026-11-27,08:50,none,class,class ends or starts,1.4499
+5351,2026-11-27,08:50,none,class,class ends or starts,0.6978
+5451,2026-11-27,08:50,none,none,no class before or after,0.3543
+5251,2026-11-27,10:40,class,class,class ends or starts,1.0158
+5351,2026-11-27,10:40,class,class,class ends or starts,0.4662
+5451,2026-11-27,10:40,none,unsure,unsure,0.4006
+5251,2026-11-27,12:30,class,none,class ends or starts,1.2156
+5351,2026-11-27,12:30,class,none,class ends or starts,0.4681
+5451,2026-11-27,12:30,unsure,none,unsure,0.5359
+5251,2026-11-27,13:10,none,class,class ends or starts,1.4169
+5351,2026-11-27,13:10,none,unsure,unsure,0.5607
+5451,2026-11-27,13:10,none,class,class ends or starts,0.1429
+5251,2026-11-27,15:00,class,class,class ends or starts,1.193
+5351,2026-11-27,15:00,unsure,class,class ends or starts,0.4013
+5451,2026-11-27,15:00,class,unsure,class ends or starts,0.4962
+5251,2026-11-27,16:50,class,class,class ends or starts,1.2031
+5351,2026-11-27,16:50,class,class,class ends or starts,0.5635
+5451,2026-11-27,16:50,unsure,none,unsure,0.0871
+5251,2026-11-27,18:40,class,none,class ends or starts,0.6062
+5351,2026-11-27,18:40,class,none,class ends or starts,0.1817
+5451,2026-11-27,18:40,none,none,no class before or after,0.2392

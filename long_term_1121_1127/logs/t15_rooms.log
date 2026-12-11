@@ -1,0 +1,111 @@
+links used: 164 of 212
+5251 {'evening_blocks': 10, 'evening_mean_x': np.float64(1.056), 'threshold_x': np.float64(1.212), 'weekend_blocks': 102, 'weekend_max_x': np.float64(1.118)}
+5351 {'evening_blocks': 10, 'evening_mean_x': np.float64(1.082), 'threshold_x': np.float64(1.125), 'weekend_blocks': 102, 'weekend_max_x': np.float64(1.057)}
+5451 {'evening_blocks': 10, 'evening_mean_x': np.float64(1.046), 'threshold_x': np.float64(1.164), 'weekend_blocks': 102, 'weekend_max_x': np.float64(1.052)}
+
+fluctuation of the classroom node, x weekend (period cores):
+      11-23 P1  11-23 P2  11-23 P3  11-23 P4  11-23 P5  11-24 P1  11-24 P2  11-24 P3  11-24 P4  11-24 P5  11-25 P1  11-25 P2  11-25 P3  11-25 P4  11-25 P5  11-26 P1  11-26 P2  11-26 P3  11-26 P4  11-26 P5  11-27 P1  11-27 P2  11-27 P3  11-27 P4  11-27 P5
+room                                                                                                                                                                                                                                                          
+5251      2.18      1.26      1.30      1.61      1.24      1.73      2.41      2.16      2.21      1.02      2.05      1.91      2.04      2.02      1.00      2.20      1.76      1.81      2.32      1.86      2.25      2.31      1.78      1.57      2.08
+5351      1.37      1.27      1.18      1.26      1.19      1.20      1.26      1.34      1.34      1.16      1.42      1.45      1.72      1.28      1.09      1.20      1.35      1.17      1.27      1.27      1.47      1.36      1.21      1.32      1.31
+5451      1.30      0.93      1.00      1.09      1.04      1.04      1.13      1.10      1.18      0.99      1.21      1.55      1.48      1.41      1.09      1.14      0.98      1.20      1.29      1.22      1.11      1.19      1.30      1.26      1.04
+
+     11-23 P1 11-23 P2 11-23 P3 11-23 P4 11-23 P5 11-24 P1 11-24 P2 11-24 P3 11-24 P4 11-24 P5 11-25 P1 11-25 P2 11-25 P3 11-25 P4 11-25 P5 11-26 P1 11-26 P2 11-26 P3 11-26 P4 11-26 P5 11-27 P1 11-27 P2 11-27 P3 11-27 P4 11-27 P5
+room                                                                                                                                                                                                                                 
+5251        C        ?        ?        C        ?        C        C        C        C        -        C        C        C        C        -        C        C        C        C        C        C        C        C        C        C
+5351        C        C        ?        C        ?        ?        C        C        C        ?        C        C        C        C        -        ?        C        ?        C        C        C        C        ?        C        C
+5451        C        -        -        -        -        -        -        -        ?        -        ?        C        C        C        -        -        -        ?        C        ?        -        ?        C        ?        -
+
+labels per room:
+label  class  none  unsure
+room                      
+5251      20     2       3
+5351      17     1       7
+5451       6    13       6
+
+night (0-6 h) mean of the node term, per day:
+             5251   5351   5451
+2026-11-21  0.029 -0.121 -0.038
+2026-11-22  0.080 -0.036 -0.087
+2026-11-23  0.033 -0.058  0.079
+2026-11-24  0.085 -0.089  0.194
+2026-11-25  0.129  0.023  0.147
+2026-11-26  0.062 -0.083  0.131
+2026-11-27 -0.002 -0.035 -0.079
+
+break windows (independent check):
+                               count  mean  median   min   max
+room kind                                                     
+5251 class ends or starts         30  1.11    1.16  0.55  1.59
+     no class before or after      2  0.10    0.10  0.07  0.14
+     unsure                        3  0.59    0.59  0.30  0.88
+5351 class ends or starts         27  0.54    0.56  0.18  0.84
+     no class before or after      1  0.11    0.11  0.11  0.11
+     unsure                        7  0.35    0.29  0.14  0.56
+5451 class ends or starts         11  0.47    0.50  0.14  0.63
+     no class before or after     16  0.23    0.25 -0.16  0.47
+     unsure                        8  0.36    0.40  0.09  0.57
+
+5251: break x weekend, class ends/starts median 2.23 (n=30) vs no class before/after median 1.08 (n=2); one-sided Mann-Whitney p = 0.0020
+5351: break x weekend, class ends/starts median 1.48 (n=27) vs no class before/after median 1.08 (n=1); one-sided Mann-Whitney p = 0.0357
+5451: break x weekend, class ends/starts median 1.41 (n=11) vs no class before/after median 1.19 (n=16); one-sided Mann-Whitney p = 0.0009
+
+agreement with the main labels: {'lambda 1 (main)': 1.0, 'lambda 0.3': 1.0, 'lambda 3': 1.0, '123 links': 0.867, 'node median, no split': 0.733}
+5251 {'lambda 1 (main)': 25, 'lambda 0.3': 25, 'lambda 3': 25, '123 links': 25, 'node median, no split': 24} of 25
+5351 {'lambda 1 (main)': 25, 'lambda 0.3': 25, 'lambda 3': 25, '123 links': 20, 'node median, no split': 12} of 25
+5451 {'lambda 1 (main)': 25, 'lambda 0.3': 25, 'lambda 3': 25, '123 links': 20, 'node median, no split': 19} of 25
+
+links of the classroom nodes (weekdays, median x weekend):
+room  link  other_node  other_floor other_place  class_x_weekend  break_x_weekend
+5251   9-8           8            2           C             4.06             9.76
+5251  13-9          13            3          CL             4.97             8.02
+5251   8-9           8            2           C             3.93             7.28
+5251  16-9          16            4          CL             5.67             6.37
+5251  9-13          13            3          CL             4.15             6.14
+5251  9-16          16            4          CL             3.93             4.56
+5251  9-15          15            4           C             2.08             4.25
+5251  11-9          11            3           C             1.95             4.03
+5251  15-9          15            4           C             1.85             3.66
+5251   6-9           6            2           W             1.31             1.73
+5251   9-6           6            2           W             1.06             1.15
+5251  9-11          11            3           C             0.71             1.15
+5251  17-9          17            4           W             0.96             0.99
+5351  13-9           9            2          CL             4.97             8.02
+5351 13-11          11            3           C             3.91             7.46
+5351 11-13          11            3           C             3.45             6.98
+5351  9-13           9            2          CL             4.15             6.14
+5351 13-15          15            4           C             2.84             4.62
+5351  8-13           8            2           C             2.29             3.69
+5351 15-13          15            4           C             2.37             3.27
+5351 12-13          12            3           E             1.25             1.72
+5351 16-13          16            4          CL             1.64             1.68
+5351 13-16          16            4          CL             1.44             1.57
+5351 22-13          22            3          EV             1.13             1.32
+5351 13-12          12            3           E             1.19             1.24
+5351  13-6           6            2           W             1.01             1.20
+5351 18-13          18            3           W             1.05             1.14
+5351 13-22          22            3          EV             1.01             1.12
+5351  6-13           6            2           W             0.99             1.05
+5351 17-13          17            4           W             0.92             0.99
+5351 13-18          18            3           W             0.63             0.73
+5351 13-17          17            4           W             0.25             0.33
+5451 16-15          15            4           C             3.18             9.28
+5451  16-9           9            2          CL             5.67             6.37
+5451 15-16          15            4           C             1.81             6.05
+5451 16-23          23            4           E             2.53             5.19
+5451  9-16           9            2          CL             3.93             4.56
+5451 16-24          24            4          EV             2.13             3.15
+5451 11-16          11            3           C             1.55             2.65
+5451 23-16          23            4           E             1.21             2.27
+5451 16-11          11            3           C             1.07             1.79
+5451 16-13          13            3          CL             1.64             1.68
+5451 13-16          13            3          CL             1.44             1.57
+5451  6-16           6            2           W             1.16             1.57
+5451  16-6           6            2           W             1.20             1.34
+5451  8-16           8            2           C             0.88             1.06
+5451  7-16           7            2          EV             0.99             1.01
+5451 17-16          17            4           W             0.79             0.98
+5451 24-16          24            4          EV             0.93             0.97
+5451 18-16          18            3           W             0.83             0.84
+5451 16-18          18            3           W             0.46             0.50
+
