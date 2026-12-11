@@ -1,0 +1,29 @@
+model,features,held_out_day,labelled_samples,false_present_rate,AUC,accuracy,present_detected,night_false_present,present_rate_9_18,present_rate_night
+LR,A: sd+mad,2026-11-21,1500.0,0.0,,,,,,
+LR,A: sd+mad,2026-11-22,1500.0,0.0,,,,,,
+LR,A: sd+mad,2026-11-24,1500.0,,1.0,0.9973,0.9956,0.0,,
+LR,A: sd+mad,2026-11-25,1500.0,,1.0,1.0,1.0,0.0,,
+LR,A: sd+mad,2026-11-26,1500.0,,1.0,0.998,0.9967,0.0,,
+LR,A: sd+mad,2026-11-27,1500.0,,1.0,1.0,1.0,0.0,,
+LR,A: sd+mad,2026-11-23 (never labelled),,,,,,,0.9967,0.0
+HGB,A: sd+mad,2026-11-21,1500.0,0.0473,,,,,,
+HGB,A: sd+mad,2026-11-22,1500.0,0.0,,,,,,
+HGB,A: sd+mad,2026-11-24,1500.0,,1.0,0.9893,0.9822,0.0,,
+HGB,A: sd+mad,2026-11-25,1500.0,,0.9985,0.9793,0.98,0.0217,,
+HGB,A: sd+mad,2026-11-26,1500.0,,1.0,1.0,1.0,0.0,,
+HGB,A: sd+mad,2026-11-27,1500.0,,1.0,1.0,1.0,0.0,,
+HGB,A: sd+mad,2026-11-23 (never labelled),,,,,,,0.9767,0.0
+LR,B: reception,2026-11-21,1500.0,0.0127,,,,,,
+LR,B: reception,2026-11-22,1500.0,0.0,,,,,,
+LR,B: reception,2026-11-24,1500.0,,1.0,0.9993,0.9989,0.0,,
+LR,B: reception,2026-11-25,1500.0,,0.971,0.6727,1.0,0.8183,,
+LR,B: reception,2026-11-26,1500.0,,0.9974,0.8387,0.7311,0.0,,
+LR,B: reception,2026-11-27,1500.0,,0.9988,0.612,1.0,0.97,,
+LR,B: reception,2026-11-23 (never labelled),,,,,,,0.6278,0.0
+LR,C: sd+mad+reception+level,2026-11-21,1500.0,0.0,,,,,,
+LR,C: sd+mad+reception+level,2026-11-22,1500.0,0.0,,,,,,
+LR,C: sd+mad+reception+level,2026-11-24,1500.0,,1.0,0.9707,0.9511,0.0,,
+LR,C: sd+mad+reception+level,2026-11-25,1500.0,,1.0,1.0,1.0,0.0,,
+LR,C: sd+mad+reception+level,2026-11-26,1500.0,,1.0,0.9993,0.9989,0.0,,
+LR,C: sd+mad+reception+level,2026-11-27,1500.0,,1.0,1.0,1.0,0.0,,
+LR,C: sd+mad+reception+level,2026-11-23 (never labelled),,,,,,,1.0,0.0

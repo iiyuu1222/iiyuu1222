@@ -1,0 +1,25 @@
+       category  samples  reception_all_212  reception_123_used  reception_89_weak
+    weekday_day     3600             0.7178              0.9726             0.3657
+holiday1123_day      900             0.7213              0.9689             0.3791
+    weekend_day     1800             0.7599              0.9900             0.4418
+          night     4200             0.7412              0.9890             0.3988
+          other     6300             0.7370              0.9831             0.3969
+       day  reception_all_212  reception_123_used  reception_89_weak
+2026-11-21             0.7576              0.9909             0.4352
+2026-11-22             0.7656              0.9913             0.4536
+2026-11-23             0.7362              0.9788             0.4010
+2026-11-24             0.7276              0.9779             0.3817
+2026-11-25             0.7203              0.9767             0.3660
+2026-11-26             0.7200              0.9812             0.3591
+2026-11-27             0.7214              0.9793             0.3651
+
+links with reception lower on weekday daytime by >= 5 points: 56 (of them weak links: 39); higher by >= 5 points: 24
+ link  availability  used_in_t1_t8  reception_weekday_day  reception_weekend_day  reception_night  change_weekday_minus_weekend
+ 14-7         0.705          False                  0.221                  0.955            0.826                        -0.734
+11-17         0.608          False                  0.305                  0.927            0.704                        -0.622
+ 12-4         0.745          False                  0.396                  0.992            0.901                        -0.596
+ 4-12         0.760          False                  0.419                  0.994            0.904                        -0.575
+ 6-14         0.634          False                  0.393                  0.955            0.682                        -0.562
+ 12-7         0.592          False                  0.361                  0.889            0.676                        -0.528
+17-14         0.202          False                  0.028                  0.541            0.251                        -0.513
+ 24-7         0.712          False                  0.497                  0.998            0.712                        -0.502

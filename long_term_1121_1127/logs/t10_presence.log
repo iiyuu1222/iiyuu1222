@@ -1,0 +1,65 @@
+model                  features                held_out_day  labelled_samples  false_present_rate   AUC  accuracy  present_detected  night_false_present  present_rate_9_18  present_rate_night
+   LR                 A: sd+mad                  2026-11-21            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR                 A: sd+mad                  2026-11-22            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR                 A: sd+mad                  2026-11-24            1500.0                 NaN 1.000     0.997             0.996                0.000                NaN                 NaN
+   LR                 A: sd+mad                  2026-11-25            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+   LR                 A: sd+mad                  2026-11-26            1500.0                 NaN 1.000     0.998             0.997                0.000                NaN                 NaN
+   LR                 A: sd+mad                  2026-11-27            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+   LR                 A: sd+mad 2026-11-23 (never labelled)               NaN                 NaN   NaN       NaN               NaN                  NaN              0.997                 0.0
+  HGB                 A: sd+mad                  2026-11-21            1500.0               0.047   NaN       NaN               NaN                  NaN                NaN                 NaN
+  HGB                 A: sd+mad                  2026-11-22            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+  HGB                 A: sd+mad                  2026-11-24            1500.0                 NaN 1.000     0.989             0.982                0.000                NaN                 NaN
+  HGB                 A: sd+mad                  2026-11-25            1500.0                 NaN 0.999     0.979             0.980                0.022                NaN                 NaN
+  HGB                 A: sd+mad                  2026-11-26            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+  HGB                 A: sd+mad                  2026-11-27            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+  HGB                 A: sd+mad 2026-11-23 (never labelled)               NaN                 NaN   NaN       NaN               NaN                  NaN              0.977                 0.0
+   LR              B: reception                  2026-11-21            1500.0               0.013   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR              B: reception                  2026-11-22            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR              B: reception                  2026-11-24            1500.0                 NaN 1.000     0.999             0.999                0.000                NaN                 NaN
+   LR              B: reception                  2026-11-25            1500.0                 NaN 0.971     0.673             1.000                0.818                NaN                 NaN
+   LR              B: reception                  2026-11-26            1500.0                 NaN 0.997     0.839             0.731                0.000                NaN                 NaN
+   LR              B: reception                  2026-11-27            1500.0                 NaN 0.999     0.612             1.000                0.970                NaN                 NaN
+   LR              B: reception 2026-11-23 (never labelled)               NaN                 NaN   NaN       NaN               NaN                  NaN              0.628                 0.0
+   LR C: sd+mad+reception+level                  2026-11-21            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR C: sd+mad+reception+level                  2026-11-22            1500.0               0.000   NaN       NaN               NaN                  NaN                NaN                 NaN
+   LR C: sd+mad+reception+level                  2026-11-24            1500.0                 NaN 1.000     0.971             0.951                0.000                NaN                 NaN
+   LR C: sd+mad+reception+level                  2026-11-25            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+   LR C: sd+mad+reception+level                  2026-11-26            1500.0                 NaN 1.000     0.999             0.999                0.000                NaN                 NaN
+   LR C: sd+mad+reception+level                  2026-11-27            1500.0                 NaN 1.000     1.000             1.000                0.000                NaN                 NaN
+   LR C: sd+mad+reception+level 2026-11-23 (never labelled)               NaN                 NaN   NaN       NaN               NaN                  NaN              1.000                 0.0
+
+       day arrival departure  hours_present  minutes_present_before_9  minutes_present_after_18  mean_probability_9_18  max_probability_9_18_smoothed
+2026-11-21                             0.00                       0.0                       0.0                   0.03                           0.22
+2026-11-22                             0.00                       0.0                       0.0                   0.00                           0.03
+2026-11-23   08:34     20:39          11.73                      28.2                     135.6                   0.99                           1.00
+2026-11-24   08:19     20:27          11.33                      41.4                      98.4                   0.98                           1.00
+2026-11-25   08:28     20:00          11.54                      31.8                     120.6                   1.00                           1.00
+2026-11-26   08:30     19:57          11.65                      49.2                     109.8                   0.98                           1.00
+2026-11-27   08:34     20:44          10.90                      37.8                      76.2                   0.99                           1.00
+
+day   2026-11-21  2026-11-22  2026-11-23  2026-11-24  2026-11-25  2026-11-26  2026-11-27
+hour                                                                                    
+0           0.00        0.00        0.00        0.00        0.02        0.00        0.00
+1           0.00        0.00        0.00        0.00        0.01        0.00        0.00
+2           0.00        0.00        0.00        0.00        0.00        0.00        0.00
+3           0.00        0.00        0.00        0.00        0.01        0.00        0.00
+4           0.00        0.00        0.00        0.00        0.00        0.00        0.00
+5           0.00        0.00        0.00        0.00        0.00        0.00        0.00
+6           0.00        0.00        0.01        0.03        0.10        0.17        0.04
+7           0.00        0.00        0.00        0.01        0.09        0.16        0.09
+8           0.00        0.00        0.54        0.59        0.53        0.59        0.61
+9           0.00        0.00        1.00        0.99        1.00        0.90        1.00
+10          0.00        0.00        1.00        1.00        1.00        0.98        0.98
+11          0.00        0.00        0.90        1.00        1.00        0.99        0.95
+12          0.02        0.00        1.00        1.00        1.00        1.00        1.00
+13          0.03        0.00        1.00        1.00        1.00        1.00        1.00
+14          0.07        0.00        1.00        1.00        1.00        1.00        1.00
+15          0.07        0.00        1.00        1.00        1.00        1.00        1.00
+16          0.02        0.01        1.00        1.00        1.00        1.00        1.00
+17          0.04        0.00        1.00        0.87        0.98        0.99        1.00
+18          0.00        0.00        0.99        0.96        0.99        1.00        0.80
+19          0.00        0.01        0.68        0.50        0.88        0.78        0.36
+20          0.00        0.00        0.51        0.24        0.10        0.14        0.16
+21          0.00        0.00        0.03        0.02        0.00        0.03        0.00
+22          0.00        0.00        0.00        0.05        0.00        0.00        0.00
+23          0.00        0.00        0.00        0.01        0.00        0.00        0.00

@@ -1,0 +1,6 @@
+category,samples,reception_all_212,reception_123_used,reception_89_weak
+weekday_day,3600,0.7178,0.9726,0.3657
+holiday1123_day,900,0.7213,0.9689,0.3791
+weekend_day,1800,0.7599,0.99,0.4418
+night,4200,0.7412,0.989,0.3988
+other,6300,0.737,0.9831,0.3969
