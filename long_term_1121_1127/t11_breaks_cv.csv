@@ -1,0 +1,7 @@
+day,role,break_samples,class_samples,AUC_model,balanced_accuracy_model,AUC_activity_index
+2026-11-24,held-out weekday,83,666,0.9895,0.9172,0.9932
+2026-11-25,held-out weekday,83,666,1.0,0.9932,0.9835
+2026-11-26,held-out weekday,83,666,0.9703,0.9195,0.9637
+2026-11-27,held-out weekday,83,666,0.9963,0.8916,0.9931
+2026-11-23,unseen holiday (11/23),83,666,0.9822,0.9104,0.9757
+all weekdays,pooled out-of-fold,332,2664,0.9882,0.9304,0.9772

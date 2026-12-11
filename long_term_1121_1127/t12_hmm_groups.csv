@@ -1,0 +1,16 @@
+model,group,state_0,state_1,state_2
+"A: whole week, 10-min, k=2",break,0.0,1.0,0.0
+"A: whole week, 10-min, k=2",class core,0.005,0.995,0.0
+"A: whole week, 10-min, k=2",lunch,0.0,1.0,0.0
+"A: whole week, 10-min, k=2","quiet (night, weekend 9-18)",0.995,0.005,0.0
+"A: whole week, 10-min, k=2",NMI=0.819  ARI=0.889,,,
+"A: whole week, 10-min, k=3",break,0.0,0.0,1.0
+"A: whole week, 10-min, k=3",class core,0.0,0.013,0.987
+"A: whole week, 10-min, k=3",lunch,0.0,0.0,1.0
+"A: whole week, 10-min, k=3","quiet (night, weekend 9-18)",0.732,0.263,0.005
+"A: whole week, 10-min, k=3",NMI=0.663  ARI=0.606,,,
+"B: 11/23-27 8:00-19:30, 5.4-min, k=3",break,0.0,0.031,0.969
+"B: 11/23-27 8:00-19:30, 5.4-min, k=3",class core,0.393,0.498,0.108
+"B: 11/23-27 8:00-19:30, 5.4-min, k=3",lunch,0.012,0.352,0.636
+"B: 11/23-27 8:00-19:30, 5.4-min, k=3",other,0.525,0.214,0.26
+"B: 11/23-27 8:00-19:30, 5.4-min, k=3",break vs class: NMI=0.267  ARI=0.164,,,

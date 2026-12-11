@@ -12,3 +12,8 @@ python3 t5_paper_dbscan.py 2>&1 | tee logs/t5_paper_dbscan.log        # paper me
 python3 t6_paper_step.py 2>&1 | tee logs/t6_paper_step.log
 python3 t7_cluster_turnover.py 2>&1 | tee logs/t7_cluster_turnover.log
 python3 t8_timetable.py 2>&1 | tee logs/t8_timetable.log
+python3 t9_reception.py 2>&1 | tee logs/t9_reception.log
+python3 t10_presence.py 2>&1 | tee logs/t10_presence.log
+python3 t11_breaks.py 2>&1 | tee logs/t11_breaks.log
+python3 t12_hmm.py 2>&1 | tee logs/t12_hmm.log                       # needs hmmlearn (pip install hmmlearn)
+python3 t13_areas.py 2>&1 | tee logs/t13_areas.log                   # reads t8_nodes.csv
