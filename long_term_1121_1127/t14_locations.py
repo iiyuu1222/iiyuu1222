@@ -219,9 +219,13 @@ def plot_check(summ, fitted, P, true_place):
         ax.annotate("", xy=(tx, ty), xytext=(x, y), arrowprops=dict(arrowstyle="->", color=AXIS, lw=0.9))
         ax.scatter([x], [y], s=60, facecolor="white", edgecolor=C2, lw=1.4, zorder=3)
         ax.text(x + 12, y, s, ha="left", va="center", fontsize=8, color=C2)
+    # place label on the side away from its matched stack, so the two never overlap
+    stack_of = {pl: s for s, pl in true_place.items()}
     for p, (x, y) in P.iterrows():
         ax.scatter([x], [-y], s=60, color=C1, zorder=4)
-        ax.text(x, -y - 14, PLACES[p][0], ha="center", va="top", fontsize=7, color=INK2)
+        below = fitted.loc[stack_of[p], "y"] >= -y if p in stack_of else True
+        ax.text(x, -y - 14 if below else -y + 14, PLACES[p][0], ha="center",
+                va="top" if below else "bottom", fontsize=7, color=INK2)
     ax.set_aspect("equal", adjustable="datalim"); ax.set_xticks([]); ax.set_yticks([])
     for sp in ax.spines.values():
         sp.set_visible(False)
