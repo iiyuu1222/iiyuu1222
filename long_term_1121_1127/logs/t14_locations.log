@@ -1,0 +1,57 @@
+stack nodes_in_assumed_floor_order_2F_3F_4F real_place  same_place real_floors  floor_order_correct
+   S1                               3-12-23          E        True       2-3-4                 True
+   S2                               4-14-10         NE        True       2-4-3                False
+   S3                               6-18-17          W        True       2-3-4                 True
+   S4                               7-22-24         EV        True       2-3-4                 True
+   S5                               8-11-15          C        True       2-3-4                 True
+   S6                               9-13-16         CL        True       2-3-4                 True
+
+{'assignments': 720, 'true_assignment_rank': 1, 'true_residual': np.float64(0.277), 'best_residual': np.float64(0.277), 'median_residual': 0.884, 'rank_when_classroom_rule_applied': 1, 'assignments_left_by_rule': 120, 'correct_places_in_best_geometric': 6}
+
+same floor: 33 pairs observed of 45; RSSI = -29.5 -25.5 log10(map distance), corr -0.45
+vertical, 1 floor(s) apart: observed 12/12, median night RSSI -64.0 dBm
+vertical, 2 floor(s) apart: observed 6/6, median night RSSI -74.2 dBm
+other places, 1 floor(s) apart: observed 35/60, median night RSSI -91.5 dBm
+other places, 2 floor(s) apart: observed 20/30, median night RSSI -95.5 dBm
+
+phase             before P1  class  break  lunch  evening
+floor place node                                         
+2     C     8          2.17   1.19   2.92   2.44     1.20
+      CL    9          2.34   3.00   4.42   2.72     1.26
+      E     3          1.08   1.31   1.46   1.49     1.10
+      EV    7          1.00   1.26   1.60   1.53     1.03
+      NE    4          1.03   1.08   1.30   1.34     0.96
+      W     6          1.04   1.18   1.46   1.30     1.14
+3     C     11         1.31   1.55   2.94   2.34     1.33
+      CL    13         1.44   1.35   1.63   1.47     1.29
+      E     12         1.09   1.24   1.37   1.41     1.16
+      EV    22         1.09   1.30   1.39   1.73     1.21
+      NE    10         1.03   1.42   1.55   1.46     1.25
+      W     18         0.88   0.98   1.03   1.00     0.98
+4     C     15         1.51   1.69   3.29   2.35     1.13
+      CL    16         1.49   1.59   2.46   1.70     1.26
+      E     23         1.07   1.74   2.13   2.63     1.22
+      EV    24         1.22   1.49   2.01   2.07     1.00
+      NE    14         1.01   1.29   1.44   1.53     1.19
+      W     17         0.85   0.99   1.24   1.13     1.09
+
+by place (median of the 3 floors):
+phase  before P1  class  break  lunch  evening
+place                                         
+C           1.51   1.55   2.94   2.35     1.20
+CL          1.49   1.59   2.46   1.70     1.26
+E           1.08   1.31   1.46   1.49     1.16
+EV          1.09   1.30   1.60   1.73     1.03
+NE          1.03   1.29   1.44   1.46     1.19
+W           0.88   0.99   1.24   1.13     1.09
+
+by floor (median of the 6 places):
+phase  before P1  class  break  lunch  evening
+floor                                         
+2           1.06   1.22   1.53   1.51     1.12
+3           1.09   1.32   1.47   1.47     1.23
+4           1.15   1.54   2.07   1.89     1.16
+
+break / class per node: {8: 2.47, 15: 1.95, 11: 1.9, 16: 1.54, 9: 1.47, 24: 1.35, 7: 1.27, 17: 1.25, 6: 1.23, 23: 1.23, 13: 1.21, 4: 1.2, 14: 1.12, 3: 1.11, 12: 1.11, 10: 1.09, 22: 1.07, 18: 1.06}
+
+same-floor links per phase: {'before P1': 52, 'break': 53, 'class': 53, 'evening': 53, 'lunch': 53}

@@ -1,0 +1,19 @@
+node,floor,place,place_en,place_ja,x,y,stack_from_rssi
+6,2,W,west stairs / EV,西の階段・EV 前（廊下）,-187,-76,S3
+9,2,CL,classroom x251/x351/x451,教室 5251・5351・5451 の中,-154,35,S6
+8,2,C,central corridor (WC / EV),中央の廊下（WC・EV 前）,0,0,S5
+7,2,EV,east stairs / EV,東の階段・EV 前,124,40,S4
+4,2,NE,north-east corridor,北東の廊下（研究室側）,125,-93,S2
+3,2,E,east end (labs),東端（研究室側）,260,-31,S1
+18,3,W,west stairs / EV,西の階段・EV 前（廊下）,-193,-75,S3
+13,3,CL,classroom x251/x351/x451,教室 5251・5351・5451 の中,-157,37,S6
+11,3,C,central corridor (WC / EV),中央の廊下（WC・EV 前）,0,0,S5
+22,3,EV,east stairs / EV,東の階段・EV 前,122,27,S4
+10,3,NE,north-east corridor,北東の廊下（研究室側）,125,-94,S2
+12,3,E,east end (labs),東端（研究室側）,247,4,S1
+17,4,W,west stairs / EV,西の階段・EV 前（廊下）,-197,-79,S3
+16,4,CL,classroom x251/x351/x451,教室 5251・5351・5451 の中,-158,37,S6
+15,4,C,central corridor (WC / EV),中央の廊下（WC・EV 前）,0,0,S5
+24,4,EV,east stairs / EV,東の階段・EV 前,128,27,S4
+14,4,NE,north-east corridor,北東の廊下（研究室側）,130,-97,S2
+23,4,E,east end (labs),東端（研究室側）,252,0,S1

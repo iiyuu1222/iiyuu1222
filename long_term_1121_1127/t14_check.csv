@@ -1,0 +1,7 @@
+stack,nodes_in_assumed_floor_order_2F_3F_4F,real_place,same_place,real_floors,floor_order_correct
+S1,3-12-23,E,True,2-3-4,True
+S2,4-14-10,NE,True,2-4-3,False
+S3,6-18-17,W,True,2-3-4,True
+S4,7-22-24,EV,True,2-3-4,True
+S5,8-11-15,C,True,2-3-4,True
+S6,9-13-16,CL,True,2-3-4,True

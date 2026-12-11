@@ -17,3 +17,4 @@ python3 t10_presence.py 2>&1 | tee logs/t10_presence.log
 python3 t11_breaks.py 2>&1 | tee logs/t11_breaks.log
 python3 t12_hmm.py 2>&1 | tee logs/t12_hmm.log                       # needs hmmlearn (pip install hmmlearn)
 python3 t13_areas.py 2>&1 | tee logs/t13_areas.log                   # reads t8_nodes.csv
+python3 t14_locations.py 2>&1 | tee logs/t14_locations.log              # needs t13_node_layout.csv
