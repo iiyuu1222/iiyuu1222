@@ -1,0 +1,17 @@
+[what] 13-9: T 2.498x, 1.1T 2.748x; reference windows 2572, above 1.1T 0.93%; 11/24 class 1-4 above 91.9% (n 603); breaks above 88.0% (n 50)
+[window] 11/22（日）授業なし 10:35 window of 13-9: SD 0.493 dB, base 0.332 dB, ratio 1.48x
+[window] 11/24（火）授業あり 10:35 window of 13-9: SD 1.409 dB, base 0.332 dB, ratio 4.24x
+[ratio] base 13-9 0.332 dB, 8-6 1.704 dB; base over all 165 links median 0.493 dB
+[make T] 13-9: reference windows with data 2572 (evening 670, weekend 1902); T 2.498x between ranks 26 and 27; max 3.76x; windows above T 26, above 1.1T 24
+  check: 99th percentile recomputed 2.4984x vs cached 2.4984x
+[compare] 13-9 11/24 7-21: windows 1400, reaction 53.6%, unsure 1.5%, none 44.9%, no data 0.0%
+[week] 13-9 T without 2026-11-21: 2.239x
+[week] 13-9 T without 2026-11-22: 3.175x
+[week] 13-9 2026-11-21: reaction 1.4%
+[week] 13-9 2026-11-22: reaction 0.0%
+[week] 13-9 2026-11-23: reaction 25.5%
+[week] 13-9 2026-11-24: reaction 34.7%
+[week] 13-9 2026-11-25: reaction 37.3%
+[week] 13-9 2026-11-26: reaction 42.5%
+[week] 13-9 2026-11-27: reaction 35.9%
+[T all] median 2.244x, quartiles 1.69-3.36x, min 1.18, max 11.06; same floor median 2.57, between floors median 2.15
