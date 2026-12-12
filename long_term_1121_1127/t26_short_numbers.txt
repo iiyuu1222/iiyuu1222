@@ -8,3 +8,10 @@
     sd T= 99: median T 2.24x; reaction share  class 6.4%, lunch 12.6%, break 21.8%, early 1.6%, night 0.4%, weekend 0.5%
   mean T=max: median T 2.29 dB; reaction share  class 4.6%, lunch 4.3%, break 5.6%, early 4.1%, night 1.0%, weekend 0.6%
   mean T= 99: median T 1.84 dB; reaction share  class 7.3%, lunch 7.6%, break 9.3%, early 6.9%, night 2.2%, weekend 1.0%
+[check, 10-min sd, 99th] links reacting more on weekday daytime than weekend daytime: 131 of 165 (equal 3); classroom-node links 46: weekday 16.8%, weekend 0.4%; others weekday 5.2%, weekend 0.6%
+  深夜 0〜6 時（全日）: 0.40%
+  土日の昼 9〜18:40: 0.52%
+  平日の早朝 6〜8 時: 1.59%
+  平日の授業中: 6.41%
+  平日の昼休み: 12.60%
+  平日の休み時間: 21.82%

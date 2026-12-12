@@ -218,9 +218,85 @@ def figure(t, X, links, d, sec, res):
     save(fig, "fig_short_examples")
 
 
+def check_figure(t, X, links, d, sec, res):
+    """Does the judgement work? (a) times that should be empty vs busy, (b) around the breaks, (c) every link weekday vs weekend."""
+    import matplotlib.pyplot as plt
+    from common import save, INK, INK2, GRID, C1, C2
+    plt.rcParams["font.sans-serif"] = ["IPAPGothic", "IPAGothic"] + plt.rcParams["font.sans-serif"]
+    L = 17
+    lab = res[(L, "sd", 99)]["lab"]
+    m = masks(d, sec, L)
+    lo, hi = covered(sec, L)
+    WD = np.isin(d, CLS)
+    fig = plt.figure(figsize=(14, 5.4))
+    gs = fig.add_gridspec(1, 3, width_ratios=[1.15, 1.25, 1.0], wspace=0.42)
+    # (a)
+    ax = fig.add_subplot(gs[0])
+    cats = [("深夜 0〜6 時（全日）", m["night"], False), ("土日の昼 9〜18:40", m["we_" + WE[0]] | m["we_" + WE[1]], False),
+            ("平日の早朝 6〜8 時", m["early"], False), ("平日の授業中", m["class"], True), ("平日の昼休み", m["lunch"], True),
+            ("平日の休み時間", m["break"], True)]
+    vals = [np.nanmean(lab[mk] == 2) * 100 for _, mk, _ in cats]
+    y = np.arange(len(cats))[::-1]
+    ax.barh(y, vals, color=[C2 if busy else "#9e9e9e" for _, _, busy in cats], height=0.62)
+    for yy, v in zip(y, vals):
+        ax.text(v + 0.4, yy, f"{v:.1f} %", va="center", fontsize=9.5)
+    ax.set_yticks(y); ax.set_yticklabels([c for c, _, _ in cats], fontsize=9.5)
+    ax.set_xlim(0, 27); ax.set_xlabel("反応ありの割合（%、165 本 × 窓）", fontsize=9.5)
+    ax.axhline(2.5, color=INK2, lw=0.8, ls=(0, (3, 2)))
+    ax.text(26.5, 4.0, "人がいない\nはずの時間", ha="right", va="center", fontsize=9, color="#6f6f6f")
+    ax.text(26.5, 1.0, "人がいる\n平日の昼", ha="right", va="center", fontsize=9, color=C2)
+    ax.set_title("(a) 人がいないはずの時間は\nほとんど反応しない", loc="left", fontsize=11.5)
+    # (b) around the 10-min breaks (10:40, 15:00, 16:50), by window start time
+    ax = fig.add_subplot(gs[1])
+    offs = np.arange(-40 * 60, 50 * 60 + 1, 36)
+    for days, col, nm in ((CLS, C2, "平日（11/23〜27）"), (WE, C1, "土日の同じ時刻")):
+        curve = []
+        for o in offs:
+            mk = np.isin(d, days) & np.any([(sec - hm(b) >= o) & (sec - hm(b) < o + 36) for b in ("10:40", "15:00", "16:50")], axis=0)
+            curve.append(np.nanmean(lab[mk] == 2) * 100 if mk.any() else np.nan)
+        ax.plot(offs / 60, curve, color=col, lw=1.8, label=nm)
+    ax.axvspan(0, 10, color="#fde0cf", lw=0, zorder=0)
+    ax.axvspan(-10, 0, color="#fff4ec", lw=0, zorder=0)
+    ax.text(5, 31.5, "休み時間", ha="center", va="top", fontsize=9)
+    ax.text(-5, 31.5, "直前\n10 分", ha="center", va="top", fontsize=8, color="#6f6f6f")
+    ax.set_xlim(-40, 50); ax.set_ylim(0, 32)
+    ax.set_xlabel("休み時間の始まりからの時間（分、窓の最初の時刻）", fontsize=9.5)
+    ax.set_ylabel("反応ありのリンクの割合（%）", fontsize=9.5)
+    ax.legend(loc="upper right", bbox_to_anchor=(1.0, 0.80), fontsize=9, frameon=False)
+    ax.yaxis.grid(True, color=GRID, lw=0.6); ax.set_axisbelow(True)
+    ax.set_title("(b) 時間割を使っていないのに、\n休み時間（10:40・15:00・16:50）に山ができる", loc="left", fontsize=11.5)
+    # (c) every link: weekday daytime vs weekend daytime
+    ax = fig.add_subplot(gs[2])
+    wd = WD & (lo >= 9 * 3600) & (hi < hm("18:40"))
+    we = m["we_" + WE[0]] | m["we_" + WE[1]]
+    xs = np.nanmean(lab[we] == 2, axis=0) * 100; ys = np.nanmean(lab[wd] == 2, axis=0) * 100
+    room = np.array([any(n in (9, 13, 16) for n in map(int, l.split("-"))) for l in links])
+    ax.scatter(xs[~room], ys[~room], s=18, color="#9e9e9e", lw=0, label="それ以外のリンク")
+    ax.scatter(xs[room], ys[room], s=22, color=C2, lw=0, label="教室のノード（9・13・16）を含むリンク")
+    ax.plot([0, 12], [0, 12], color=INK, lw=0.8, ls=(0, (3, 2)))
+    above = int((ys > xs).sum()); same = int((ys == xs).sum())
+    ax.text(11.8, 13.5, "点線＝平日と土日が同じ\nこれより上＝平日のほうがよく反応", ha="right", va="bottom", fontsize=8.4, color=INK2)
+    ax.set_xlim(-0.5, 12); ax.set_ylim(-1, 66)
+    ax.set_xlabel("土日の昼に反応した割合（%）", fontsize=9.5); ax.set_ylabel("平日の昼に反応した割合（%）", fontsize=9.5)
+    ax.legend(loc="upper right", fontsize=8.3, frameon=False)
+    ax.set_title(f"(c) リンクごと：165 本中 {above} 本が\n平日のほうがよく反応する", loc="left", fontsize=11.5)
+    for a_ in fig.axes:
+        for s_ in ("top", "right"):
+            a_.spines[s_].set_visible(False)
+    fig.text(0.01, 0.995, "短い窓（10 分）の揺れによる判定は、人の動きに反応しているか", fontsize=13.5, va="top")
+    fig.subplots_adjust(left=0.12, right=0.99, top=0.8, bottom=0.12)
+    save(fig, "fig_short_check")
+    note(f"[check, 10-min sd, 99th] links reacting more on weekday daytime than weekend daytime: {above} of {len(links)} (equal {same}); "
+         f"classroom-node links {room.sum()}: weekday {np.nanmean(lab[wd][:, room] == 2):.1%}, weekend {np.nanmean(lab[we][:, room] == 2):.1%}; "
+         f"others weekday {np.nanmean(lab[wd][:, ~room] == 2):.1%}, weekend {np.nanmean(lab[we][:, ~room] == 2):.1%}")
+    for nm, mk, _ in cats:
+        note(f"  {nm}: {np.nanmean(lab[mk] == 2):.2%}")
+
+
 def main():
     out = run()
     figure(*out)
+    check_figure(*out)
     with open(OUT, "w") as f:
         f.write("\n".join(LINES) + "\n")
     return out
