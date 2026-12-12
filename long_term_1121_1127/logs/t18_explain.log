@@ -1,0 +1,26 @@
+t15 labels with other widths of the unsure band (class / unsure / none of 25 periods):
+            class                    unsure                    none                   
+unsure band   0 % 10 % 20 % 30 % 5 %    0 % 10 % 20 % 30 % 5 %  0 % 10 % 20 % 30 % 5 %
+room                                                                                  
+5251           23   20   20   19  21      0    3    3    4   2    2    2    2    2   2
+5351           24   17    6    2  21      0    7   18   22   3    1    1    1    1   1
+5451           12    6    3    1   7      0    6    9   11   5   13   13   13   13  13
+
+  5251 threshold = evening max (used): 1.212 x -> class (more than 10 % above) 20, none 2
+  5251 threshold = evening 2nd highest: 1.143 x -> class (more than 10 % above) 22, none 2
+  5251 threshold = evening mean + 2 SD: 1.204 x -> class (more than 10 % above) 20, none 2
+  5351 threshold = evening max (used): 1.125 x -> class (more than 10 % above) 17, none 1
+  5351 threshold = evening 2nd highest: 1.121 x -> class (more than 10 % above) 17, none 1
+  5351 threshold = evening mean + 2 SD: 1.144 x -> class (more than 10 % above) 16, none 1
+  5451 threshold = evening max (used): 1.164 x -> class (more than 10 % above) 6, none 13
+  5451 threshold = evening 2nd highest: 1.142 x -> class (more than 10 % above) 7, none 13
+  5451 threshold = evening mean + 2 SD: 1.167 x -> class (more than 10 % above) 6, none 13
+
+HMM k=3, room 5251: state means x weekend [1.01 1.27 2.04] SD (log2) [0.1   0.199 0.218]
+transition matrix per 10 min (rows = now, cols = next; empty / a few people / class):
+       empty    few  class
+empty  0.971  0.028  0.001
+few    0.160  0.705  0.135
+class  0.009  0.049  0.942
+expected stay [min]: {'empty': np.float64(346.0), 'few': np.float64(34.0), 'class': np.float64(174.0)}
+

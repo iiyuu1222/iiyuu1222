@@ -105,6 +105,8 @@ def building(ax, fills=None, label_rooms=True, floor_labels="right"):
                 room(ax, zk, f, fill=fills.get((f, zk), ROOM_FLOOR), label=label_rooms)
             elif (f, zk) in fills:
                 room(ax, zk, f, fill=fills[(f, zk)], wall=0, label=False, zorder=2)
+        if floor_labels is None:
+            continue
         if floor_labels == "right":
             u, v = P(BX1, BD0, FLOOR_Z[f])
             ax.text(u + 10, v - 2, f"{f} 階", ha="left", va="center", fontsize=13, color=INK)

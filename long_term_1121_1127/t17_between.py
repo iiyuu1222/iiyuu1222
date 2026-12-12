@@ -121,8 +121,8 @@ def spans_mask(m, d, spans, days):
     return k & np.isin(d, days)
 
 
-def main():
-    pd.set_option("display.width", 220)
+def path_scores():
+    """Per same-floor pair: the path table and the per-window scores {pair: (floor, fluct Series or None, recv Series or None)}."""
     Y, d, m, ref = window_ratios("cover")
     t, Xall = load_rssi()
     REC = Xall.notna().groupby(t.dt.floor("10min").values).mean()
@@ -168,7 +168,13 @@ def main():
                      "crosses": cross_txt, "crosses_classroom": any(z in CLASSROOMS for z in cr), "signals_used": "; ".join(used) or "none"})
         if F is not None or Rr is not None:
             scores[f"{a}-{b}"] = (floor, F, Rr)
-    Pth = pd.DataFrame(prow); B = flag(scores, d, m)
+    return pd.DataFrame(prow), scores, d, m
+
+
+def main():
+    pd.set_option("display.width", 220)
+    Pth, scores, d, m = path_scores()
+    B = flag(scores, d, m)
     Pth.round(3).to_csv(os.path.join(HERE, "t17_paths.csv"), index=False)
     B.round(4).to_csv(os.path.join(HERE, "t17_between.csv"), index=False)
     usable = Pth[Pth.signals_used != "none"]
