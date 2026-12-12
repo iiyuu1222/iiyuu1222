@@ -1,0 +1,25 @@
+[8-9] weekend-daytime median SD 0.354 dB (windows below 0.3 dB there: 35.1%)
+  evening spans 85: 0.969-1.509, max on 2026-11-26 from 19:00:00
+  weekend spans 1668: max 2.148 on 2026-11-21 from 12:19:48; 11/21 max 2.148, 11/22 max 1.551
+  T 2.148, 1.1T 2.363
+  2026-11-23: 1限 3.12 (117 windows), 2限 1.60 (117 windows), 3限 1.87 (117 windows), 4限 2.08 (118 windows), 5限 2.32 (117 windows)
+  2026-11-24: 1限 3.50 (117 windows), 2限 6.94 (117 windows), 3限 5.06 (117 windows), 4限 5.47 (118 windows), 5限 1.15 (117 windows)
+  2026-11-25: 1限 3.80 (117 windows), 2限 2.46 (117 windows), 3限 5.00 (117 windows), 4限 3.47 (118 windows), 5限 1.63 (117 windows)
+  2026-11-26: 1限 4.82 (117 windows), 2限 4.39 (117 windows), 3限 3.58 (117 windows), 4限 5.81 (118 windows), 5限 3.42 (117 windows)
+  2026-11-27: 1限 4.26 (117 windows), 2限 6.17 (117 windows), 3限 2.85 (117 windows), 4限 2.80 (118 windows), 5限 2.83 (117 windows)
+  2026-11-21: 1限 0.85 (117 windows), 2限 0.86 (117 windows), 3限 1.37 (117 windows), 4限 1.43 (118 windows), 5限 1.14 (117 windows)
+  2026-11-22: 1限 0.98 (117 windows), 2限 0.97 (117 windows), 3限 0.93 (117 windows), 4限 1.47 (118 windows), 5限 1.06 (117 windows)
+  11/24 1限: 117 windows, first from 09:10:26, last from 10:20:02; SD median 1.278 dB, windows below 0.3 dB 0, mean ratio (log2) 3.496
+[sensitivity] usable links 165; weekend check leaves one weekend day out
+  T= max margin 1.0: class reaction 957 (23.2%), unsure 0, weekend reaction 78 (4.7%), median T 1.53
+  T= max margin 1.1: class reaction 646 (15.7%), unsure 311, weekend reaction 29 (1.8%), median T 1.53
+  T= max margin 1.2: class reaction 483 (11.7%), unsure 474, weekend reaction 11 (0.7%), median T 1.53
+  T=  99 margin 1.0: class reaction 1300 (31.5%), unsure 0, weekend reaction 85 (5.2%), median T 1.44
+  T=  99 margin 1.1: class reaction 927 (22.5%), unsure 373, weekend reaction 35 (2.1%), median T 1.44
+  T=  99 margin 1.2: class reaction 673 (16.3%), unsure 627, weekend reaction 12 (0.7%), median T 1.44
+  T=  95 margin 1.0: class reaction 1750 (42.4%), unsure 0, weekend reaction 179 (10.8%), median T 1.31
+  T=  95 margin 1.1: class reaction 1369 (33.2%), unsure 381, weekend reaction 83 (5.0%), median T 1.31
+  T=  95 margin 1.2: class reaction 1086 (26.3%), unsure 664, weekend reaction 40 (2.4%), median T 1.31
+  T=  90 margin 1.0: class reaction 1994 (48.3%), unsure 0, weekend reaction 282 (17.1%), median T 1.24
+  T=  90 margin 1.1: class reaction 1572 (38.1%), unsure 422, weekend reaction 151 (9.2%), median T 1.24
+  T=  90 margin 1.2: class reaction 1299 (31.5%), unsure 695, weekend reaction 80 (4.8%), median T 1.24

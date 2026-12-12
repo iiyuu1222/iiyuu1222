@@ -1234,6 +1234,7 @@ LR・A の確率（10 分の移動平均）から、人がいる時間を推定�
 | `t22_sliding_rooms.py` | 教室の判定を、窓を 1 サンプル（36 秒）ずつずらしてやり直したもの（しきい値は最大・平均・平均＋2SD）。`t22_sliding_rooms.csv`、`fig_sliding_rooms`。時限の値の差は中央値 −0.3 %、最大での判定は 75 時限中 4 つだけ変わる（授業あり → 判定できない） |
 | `t23_links_periods.py` | 全リンク（212 本、判定できたのは 165 本）に 1 本ずつ同じしきい値の方法を使った判定（窓は 36 秒ずつずらす。しきい値は夜の最大・夜の平均・夜と土日の昼の最大）。`t23_links_periods.csv`、`t23_links_summary.csv`、`fig_links_count`、`fig_links_periods_max/mean`、`fig_links_3d_1124`。土日の反応ありは①10 %、②23 %、③2 %（1 日ずつ外して確かめ） |
 | `t24_doc_figs.py` | 新しい報告資料（Claude Doc「5号館 長期 RSSI 測定の報告資料（11/21〜27）」）の図と数値。窓はすべて 1 個（36 秒）ずつずらす（17 個、休み時間だけ 9 個）。窓の値は窓の**最初の時刻**に書く（`mlfeat.ALIGN = "start"`。t1〜t23 は真ん中の時刻のまま）。`fig_doc_raw3days`（日・月・火の代表 4 リンク）、`fig_doc_activity`、`fig_doc_presence`、`fig_doc_breaks`、`fig_doc_hmm`、`fig_doc_dbscan`、`fig_doc_threshold`、`fig_doc_rooms`（③の閾値、`t24_rooms_v3.csv`）、`fig_doc_links_count`、`fig_doc_links_3d`（全リンクの判定は `t24_links_periods.csv`、`t24_links_summary.csv`）。数値は `t24_doc_numbers.txt` |
+| `t25_threshold_steps.py` | 閾値だけの Claude Doc「閾値による判定の方法と結果（5号館 長期 RSSI 測定 11/21〜27）」の説明図と数値。`fig_doc_threshold_steps`（8→9 の 11/21 土と 11/24 火：生の RSSI → 窓の標準偏差 → 土日の昼の何倍か・80 分の平均・T と 1.1T。窓は最初の時刻に表示）。`t25_threshold_numbers.txt` に計算例（8→9 の T＝2.15、11/24 1 限 3.50 倍）と、T を上位 1 %・5 %・10 % や 1.0T・1.2T に変えたときの反応数（土日は 1 日ずつ外して確かめ）|
 | `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |
 | `report_overleaf/` | 先生への報告書（Overleaf 用 LaTeX、`main.tex`）。`build_zip.sh` で図をコピーして zip を作る。コンパイラは LuaLaTeX |
 | `t17_between.csv` | 組 × 授業中・休み時間・夜 × 日 × 時限の値と判定 |
