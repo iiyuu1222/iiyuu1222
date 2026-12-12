@@ -1,0 +1,34 @@
+links 165: same floor 53, between floors 112
+reaction share (%), windows lying wholly inside the band; class days 11/23-27 | weekend 11/21-22
+band              all   same  between |    all   same  between
+深夜 00:00-06:00          0.4    0.2    0.5 |     0.3    0.2    0.4
+早朝 06:00-08:00          1.6    0.5    2.1 |     0.7    0.5    0.8
+1限前 08:00-09:00         4.7    4.6    4.7 |     0.2    0.1    0.3
+1限 09:00-10:40          6.9    5.9    7.3 |     0.3    0.3    0.3
+2限 10:50-12:30          6.5    6.3    6.5 |     0.9    0.2    1.2
+昼休み 12:30-13:20        12.6   14.8   11.6 |     0.7    1.0    0.6
+3限 13:20-15:00          7.4    6.6    7.8 |     0.3    0.2    0.3
+4限 15:10-16:50          7.4    7.7    7.2 |     0.5    0.2    0.6
+5限 17:00-18:40          3.9    3.8    4.0 |     0.5    0.4    0.5
+5限後 18:40-19:00         4.2    5.3    3.8 |     0.2    0.1    0.2
+夜（T に使用） 19:00-20:30    0.8    0.8    0.8 |     0.4    0.6    0.3
+夜 20:30-23:59           0.4    0.4    0.5 |     0.2    0.3    0.1
+same clock times on the weekend: all 0.3
+breaks 15:00 and 16:50 (class days): all 21.8, same 28.7, between 18.6
+pairs drawn (share >= 10 %): band, same floor, between floors, mean share of all links
+  1限前（08:00〜09:00）: same 3, between 10, all-link share 4.7 %
+  1限（09:00〜10:40）: same 6, between 8, all-link share 6.9 %
+  2限（10:50〜12:30）: same 4, between 12, all-link share 6.5 %
+  昼休み（12:30〜13:20）: same 14, between 23, all-link share 12.6 %
+  3限（13:20〜15:00）: same 6, between 15, all-link share 7.4 %
+  4限（15:10〜16:50）: same 8, between 9, all-link share 7.4 %
+  5限（17:00〜18:40）: same 2, between 5, all-link share 3.9 %
+  5限後（18:40〜19:00）: same 7, between 11, all-link share 4.2 %
+  休み時間（15:00・16:50 の 10 分）: same 20, between 27, all-link share 21.8 %
+  土日の昼（9:00〜18:40）: same 0, between 0, all-link share 0.5 %
+[80-min, 11/24] pairs with a reaction: period, same floor, between floors
+  period 1: links 29; pairs same 9, between 9
+  period 2: links 35; pairs same 11, between 12
+  period 3: links 34; pairs same 9, between 15
+  period 4: links 37; pairs same 14, between 13
+  period 5: links 14; pairs same 4, between 6
