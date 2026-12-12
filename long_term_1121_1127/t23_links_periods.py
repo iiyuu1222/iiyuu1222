@@ -20,6 +20,7 @@ Outputs: t23_links_periods.csv, t23_links_summary.csv, fig_links_count, fig_link
          fig_links_3d_1124 (pdf|png)
 """
 import warnings
+import mlfeat
 from t15_rooms import TT_CORE, MARGIN, hm, CLASS_DAYS
 from t18_raw_table import ORDER, node_label
 from t14_locations import NODE_INFO
@@ -40,7 +41,8 @@ COL = {"reaction": C2, "unsure": "#fde0cf", "none": "#e4e4e4", "nodata": "#fffff
 
 
 def span_mean(Yv, d, sec, day, a, b):
-    msk = (d == day) & (sec - SPAN >= a) & (sec + SPAN < b)
+    lo, hi = mlfeat.covered(sec, 2 * HALF + 1)
+    msk = (d == day) & (lo >= a) & (hi < b)
     blk = Yv[msk]
     ok = np.isfinite(blk).mean(axis=0) >= 0.5
     return np.where(ok, np.nanmean(blk, axis=0), np.nan)
@@ -57,7 +59,7 @@ def compute():
     links = [f"{a}-{b}" for a in ORDER for b in ORDER if f"{a}-{b}" in X.columns]
     X = X[links]
     tt = pd.DatetimeIndex(t)
-    S = X.rolling(2 * HALF + 1, center=True, min_periods=5).std().clip(lower=0.3)
+    S = mlfeat.roll(X, 2 * HALF + 1, 5).std().clip(lower=0.3)
     cat = category(tt)
     d = np.asarray(tt.strftime("%Y-%m-%d")); sec = np.asarray(tt.hour * 3600 + tt.minute * 60 + tt.second)
     ref = cat == "weekend_day"

@@ -20,6 +20,7 @@ Outputs: t22_sliding_rooms.csv (per room, day, period: value and label for each 
          fig_sliding_rooms.(pdf|png)
 """
 import warnings
+import mlfeat
 from t15_rooms import *
 from scipy.stats import mannwhitneyu
 from matplotlib.gridspec import GridSpec
@@ -38,7 +39,7 @@ NAME = {"class": "授業あり", "unsure": "判定できない", "none": "授業
 def sliding_terms(links):
     t, Xall = load_rssi()
     tt = pd.DatetimeIndex(t)
-    S = Xall[links].rolling(2 * HALF + 1, center=True, min_periods=5).std().clip(lower=0.3)
+    S = mlfeat.roll(Xall[links], 2 * HALF + 1, 5).std().clip(lower=0.3)
     S.index = tt
     ref = category(tt) == "weekend_day"
     Y = np.log2(S / S[ref].median())
@@ -48,8 +49,9 @@ def sliding_terms(links):
 
 
 def inside(d, sec, day, a, b):
-    """windows (by centre) whose first and last sample lie in [a, b) (seconds of the day)"""
-    return (d == day) & (sec - SPAN >= a) & (sec + SPAN < b)
+    """windows whose first and last sample lie in [a, b) (seconds of the day); stamp as set by mlfeat.ALIGN"""
+    lo, hi = mlfeat.covered(sec, 2 * HALF + 1)
+    return (d == day) & (lo >= a) & (hi < b)
 
 
 def period_scores(U, d, sec):

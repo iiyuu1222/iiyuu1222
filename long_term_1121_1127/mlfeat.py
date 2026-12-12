@@ -13,6 +13,28 @@ Day / time labels (proxy, for interpretation only; there is no ground truth of o
   category()  of common.py; phase() below uses the class timetable of t8.
 """
 from common import *
+from pandas.api.indexers import FixedForwardWindowIndexer
+
+# Which sample a window's value is written at. "center": the middle sample (t1-t23, default).
+# "start": the first sample, so the window stamped t covers t, t+36 s, ..., t+(L-1)*36 s (t24, the report doc).
+# The windows themselves are the same in both cases; only the time stamp moves by (L-1)/2 samples.
+ALIGN = "center"
+
+
+def roll(obj, L, min_periods):
+    """rolling object over L samples, sliding by 1 sample, stamped as set by ALIGN"""
+    if ALIGN == "start":
+        return obj.rolling(FixedForwardWindowIndexer(window_size=L), min_periods=min_periods)
+    return obj.rolling(L, center=True, min_periods=min_periods)
+
+
+def covered(sec, L):
+    """first and last second of the day covered by the window stamped at sec"""
+    if ALIGN == "start":
+        return sec, sec + (L - 1) * 36
+    h = (L - 1) // 2 * 36
+    return sec - h, sec + h
+
 
 TT_PERIODS = [("09:00", "10:40"), ("10:50", "12:30"), ("13:20", "15:00"), ("15:10", "16:50"), ("17:00", "18:40")]
 TT_CORE = [("09:10", "10:30"), ("11:00", "12:20"), ("13:30", "14:50"), ("15:20", "16:40"), ("17:10", "18:30")]
@@ -42,11 +64,14 @@ def base():
 
 def rolling_features(X, Xall, L):
     mp = int(np.ceil(0.6 * L))
-    r = X.rolling(L, center=True, min_periods=mp)
+    r = roll(X, L, mp)
     sd = r.std()
-    mad = X.diff().abs().rolling(L, center=True, min_periods=max(mp - 1, 1)).mean()
+    if ALIGN == "start":   # the L-1 differences inside the window t..t+L-1
+        mad = roll(X.diff().abs().shift(-1), L - 1, max(mp - 1, 1)).mean()
+    else:
+        mad = X.diff().abs().rolling(L, center=True, min_periods=max(mp - 1, 1)).mean()
     level = r.mean() - X.median()
-    recv = Xall.notna().astype(float).rolling(L, center=True, min_periods=1).mean()
+    recv = roll(Xall.notna().astype(float), L, 1).mean()
     return {"sd": sd.add_prefix("sd_"), "mad": mad.add_prefix("mad_"), "level": level.add_prefix("lvl_"), "recv": recv.add_prefix("rcv_")}
 
 

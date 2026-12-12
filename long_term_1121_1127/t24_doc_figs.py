@@ -2,8 +2,9 @@
 """
 Figures and numbers for the new report document (Claude Doc), with SLIDING windows only.
 
-Rule for this script: every window slides by 1 sample (36 s). A window is 17 samples (about 10 min), centred,
-and needs at least 5 valid values (else NaN). Missing values are never filled in.
+Rule for this script: every window slides by 1 sample (36 s). A window is 17 samples (about 10 min) and its value is
+written at its FIRST sample (the window stamped t covers t ... t + 16 x 36 s; mlfeat.ALIGN = "start"), and needs at least
+5 valid values (else NaN). Missing values are never filled in.
 
 Outputs:
   fig_doc_raw3days      Thu 11/26, Fri 11/27 and Sat 11/21, representative links in ONE graph (raw 36-s RSSI)
@@ -18,7 +19,10 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
 from common import load_rssi, select_links, save, HERE, INK, INK2, GRID, AXIS, C1, C2, C3
-from mlfeat import TT_PERIODS, TT_BREAKS
+import mlfeat
+from mlfeat import TT_PERIODS, TT_BREAKS, roll, covered
+
+mlfeat.ALIGN = "start"   # every window in this script is stamped at its first sample (also inside mlfeat, t22, t23)
 
 plt.rcParams["font.sans-serif"] = ["IPAPGothic", "IPAGothic"] + plt.rcParams["font.sans-serif"]
 
@@ -43,7 +47,7 @@ def hm(s):
 
 
 def sliding_sd(X):
-    return X.rolling(L, center=True, min_periods=MINP).std()
+    return roll(X, L, MINP).std()
 
 
 # ---------------------------------------------------------------- raw, 3 days, one graph
@@ -153,7 +157,7 @@ def fig_activity(t, X):
            "holiday_day(11/23)": (d == "2026-11-23").values & day_m,
            "weekend_day(11/21-22)": d.isin(["2026-11-21", "2026-11-22"]).values & day_m,
            "night(0-6h, all days)": night}
-    note("[activity] links used:", Xs.shape[1], "  window", L, "samples, shift 1 sample, centred, min", MINP)
+    note("[activity] links used:", Xs.shape[1], "  window", L, "samples, shift 1 sample, stamped at", mlfeat.ALIGN, ", min", MINP)
     note("  samples with activity NaN:", int(act.isna().sum()), " median links with a valid SD per sample:", int(nvalid.median()),
          " min:", int(nvalid.min()))
     for k, m in cat.items():
@@ -171,14 +175,15 @@ def fig_activity(t, X):
     # class vs break (fully inside), weekdays + 11/23
     from mlfeat import TT_CORE
     cd = d.isin(["2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"]).values
+    lo, hi = covered(sec, L)
     def inside(a_, b_):
-        return (sec - 8 * 36 >= hm(a_) * 3600) & (sec + 8 * 36 < hm(b_) * 3600)
+        return (lo >= hm(a_) * 3600) & (hi < hm(b_) * 3600)
     core = np.zeros(len(t), bool); brk = np.zeros(len(t), bool)
     for a_, b_ in TT_CORE:
         core |= inside(a_, b_)
     for a_, b_ in TT_BREAKS:
-        brk |= (sec >= hm(a_) * 3600) & (sec < hm(b_) * 3600)       # window centre inside the break
-    note(f"  class days, class core median {act[cd & core].median():.3f}, break (centre in break) median {act[cd & brk].median():.3f}")
+        brk |= (sec >= hm(a_) * 3600) & (sec < hm(b_) * 3600)       # window time stamp inside the break
+    note(f"  class days, class core median {act[cd & core].median():.3f}, break (time stamp in break) median {act[cd & brk].median():.3f}")
     # links per node
     nodes = {}
     for c in Xs.columns:
@@ -235,7 +240,7 @@ def presence_and_breaks(t):
         note(f"  held out {dd}: judged present {np.mean(P[k] > 0.5):.2%}")
     hh = minute[h] / 60
     note(f"  11/23 (never labelled): present 9-18h {np.mean(P[h][(hh >= 9) & (hh < 18)] > 0.5):.1%}, night {np.mean(P[h][hh < 6] > 0.5):.1%}")
-    sm = pd.Series(P).rolling(17, center=True, min_periods=5).mean().values
+    sm = roll(pd.Series(P), 17, 5).mean().values
     arr = {}
     for dd in DAYS:
         m = day == dd; hd = minute[m] / 60; p = sm[m]; above = p > 0.5
@@ -298,7 +303,7 @@ def presence_and_breaks(t):
     k = (yb >= 0) & np.isin(day, WEEKDAY)
     note(f"[breaks LR] labelled samples: break {int((k & (yb == 1)).sum())}, class {int((k & (yb == 0)).sum())}; "
          f"pooled out-of-fold AUC {roc_auc_score(yb[k], Pb[k]):.3f}")
-    smb = pd.Series(Pb).rolling(5, center=True, min_periods=3).mean().values
+    smb = roll(pd.Series(Pb), 5, 3).mean().values
     order = HOLIDAY + WEEKDAY
     fig, axes = plt.subplots(len(order), 1, figsize=(13, 7.2), sharex=True)
     found, false, lags = 0, [], []
@@ -484,7 +489,7 @@ CLASS_DAYS_ = ["2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-
 def link_ratio(t, X, links):
     from common import category
     tt = pd.DatetimeIndex(t)
-    S = X[links].rolling(L, center=True, min_periods=MINP).std().clip(lower=0.3)
+    S = roll(X[links], L, MINP).std().clip(lower=0.3)
     ref = category(tt) == "weekend_day"
     Y = np.log2(S / S[ref].median())
     d = np.asarray(tt.strftime("%Y-%m-%d")); sec = np.asarray(tt.hour * 3600 + tt.minute * 60 + tt.second)
@@ -492,7 +497,8 @@ def link_ratio(t, X, links):
 
 
 def spans(Yv, d, sec, day, a, b):
-    m = (d == day) & (sec - 8 * 36 >= a) & (sec + 8 * 36 < b)
+    lo, hi = covered(sec, L)
+    m = (d == day) & (lo >= a) & (hi < b)
     blk = Yv[m]
     ok = np.isfinite(blk).mean(axis=0) >= 0.5
     return np.where(ok, np.nanmean(blk, axis=0), np.nan), int(m.sum())
@@ -650,18 +656,28 @@ def rooms_v3():
     return R
 
 
-# ---------------------------------------------------------------- every link with variant 3 (results of t23_links_periods.py)
+# ---------------------------------------------------------------- every link with variant 3 (method of t23_links_periods.py)
 def links_v3():
     import matplotlib.patches as mpatches
     from matplotlib.colors import LinearSegmentedColormap
     import t17_explain3d as E
     from t14_locations import NODE_INFO
     from t18_raw_table import ORDER, node_label
+    import warnings
+    warnings.filterwarnings("ignore")
+    import t23_links_periods as T23
     from t23_links_periods import matrix, axes_labels
     from mlfeat import TT_CORE
-    R = pd.read_csv(os.path.join(HERE, "t23_links_periods.csv"))
-    S = pd.read_csv(os.path.join(HERE, "t23_links_summary.csv"))
+    R, Tt, links = T23.compute()          # windows stamped at their first sample (mlfeat.ALIGN)
+    S = T23.summary(R, Tt, links)
+    R.to_csv(os.path.join(HERE, "t24_links_periods.csv"), index=False)
+    S.to_csv(os.path.join(HERE, "t24_links_summary.csv"), index=False)
     U = S[S.usable]
+    c = U["class_days_reaction_max_ev_we"]; cls = R[R.day.isin(CLASS_DAYS_) & R.link.isin(U.link)]
+    we = R[~R.day.isin(CLASS_DAYS_) & R.link.isin(U.link)]
+    note(f"[links v3] usable {len(U)} of {len(S)}; reactions {int(c.sum())} of {len(U) * 25}; weekend (leave one day out) "
+         f"{int((we.label_max_ev_we_loo == 'reaction').sum())} of {len(we)}; links >=1 {int((c > 0).sum())}, >=13 {int((c >= 13).sum())}, "
+         f"none {int((c == 0).sum())}; nodata periods {(cls.label_max_ev_we == 'nodata').mean():.1%}")
     # (1) count matrix
     fig, ax = plt.subplots(figsize=(9.6, 8.6))
     cmap = LinearSegmentedColormap.from_list("c", ["#fff4ec", "#fdd0a2", "#fd8d3c", "#d94801", "#7f2704"])
@@ -719,6 +735,23 @@ def links_v3():
     note("[links v3] figures written")
 
 
+# ---------------------------------------------------------------- missing values (section 10)
+def missing_numbers(t, X):
+    from common import category
+    cat = category(pd.DatetimeIndex(t))
+    S = pd.read_csv(os.path.join(HERE, "t24_links_summary.csv"))
+    usable = list(S[S.usable].link)
+    Xs, _ = select_links(X)
+    note(f"[missing] blank cells {X.isna().values.mean():.1%}; values per row {int(X.notna().sum(1).min())}-{int(X.notna().sum(1).max())}")
+    for name, cols in (("123 links", list(Xs.columns)), (f"{len(usable)} usable links", usable)):
+        nan = sliding_sd(X[cols]).isna().values
+        note(f"  NaN windows, {name}: all {nan.mean():.1%}, weekday day {nan[cat == 'weekday_day'].mean():.1%}, "
+             f"weekend day {nan[cat == 'weekend_day'].mean():.1%}, night {nan[cat == 'night'].mean():.1%}")
+    rec = X.notna().values
+    note(f"  received (212 links): weekday day {rec[cat == 'weekday_day'].mean():.0%}, weekend day {rec[cat == 'weekend_day'].mean():.0%}, "
+         f"night {rec[cat == 'night'].mean():.0%}")
+
+
 def main():
     t, X = load_rssi()
     fig_raw3days(t, X)
@@ -729,6 +762,7 @@ def main():
     fig_threshold(t, X)
     rooms_v3()
     links_v3()
+    missing_numbers(t, X)
     with open(OUT_TXT, "w") as f:
         f.write("\n".join(LINES) + "\n")
 
