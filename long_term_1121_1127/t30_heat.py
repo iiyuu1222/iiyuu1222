@@ -2,8 +2,9 @@
 """
 Task 30: WHERE on the map the judgement reacts - a heat map on the floor plans. RSSI sheet only.
 
-Judgement: t26 (window 17 samples about 10 min, shift 36 s, stamped at the FIRST sample, SD ratio, T = 99th percentile of
-the no-class windows, reaction above 1.1 T; weekend judged with that day left out of T). Cached in _cache_t26_judgement.npz.
+Judgement: t34 in four steps (window 17 samples about 10 min, shift 36 s, stamped at the FIRST sample, SD in dB,
+T per link = 99th percentile of the no-class windows, reaction above 1.1 T; weekend judged with that day left out of T).
+Cached in _cache_t34_judgement.npz.
 
 From links to places (an estimate, in the spirit of radio tomographic imaging):
   - each floor is cut into square cells of CELL map units (only cells inside the building outline of building_layout.csv);
@@ -27,7 +28,6 @@ import t29_map as M
 mlfeat.ALIGN = "start"   # windows are stamped at their FIRST sample, as in t24-t28 (covered() depends on this)
 
 HERE = M.HERE
-CACHE = os.path.join(HERE, "_cache_t26_judgement.npz")
 WCACHE = os.path.join(HERE, "_cache_t30_weights.npz")
 CELL = 4.0
 LAMBDA = 12.0
@@ -38,22 +38,10 @@ CLS = ["2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"]
 
 
 def judgement(refresh=False):
-    """t (datetime64[s]), d (str day), sec, links, lab (int8: 0 none, 1 unsure, 2 reaction, -1 no data),
-    v (log2 SD ratio), T (log2 threshold per link)"""
-    if os.path.exists(CACHE) and not refresh:
-        z = np.load(CACHE, allow_pickle=False)
-        return {k: z[k] for k in z.files}
-    import t26_short_windows as S
-    from common import category
-    t, X, links, d, sec, res = S.run()
-    r = res[(17, "sd", 99)]
-    lab = np.where(np.isfinite(r["lab"]), r["lab"], -1).astype(np.int8)
-    tt = pd.DatetimeIndex(t)
-    v = S.indicators(X, links, 17, category(tt) == "weekend_day")["sd"].astype(np.float32)
-    out = dict(t=np.asarray(tt.values, "datetime64[s]"), d=np.asarray(d, dtype="U10"), sec=np.asarray(sec, np.int32),
-               links=np.asarray(links, dtype="U8"), lab=lab, v=v, T=np.asarray(r["T"], np.float32))
-    np.savez_compressed(CACHE, **out)
-    return out
+    """t34 four-step judgement: t (datetime64[s]), d (str day), sec, links, lab (int8: 0 none, 1 unsure, 2 reaction,
+    -1 no data), v (window SD in dB), T (dB per link), T_<weekend day> (T without that day)"""
+    import t34_judge_db as J4
+    return J4.load(refresh)
 
 
 def grid():

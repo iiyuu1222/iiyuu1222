@@ -1,0 +1,119 @@
+[bands] all-link share and the five hottest places (heat, cells grouped by place)
+  1限前（8:00〜9:00）: all links 5.0 %; 2F 教室 x251 21%, 3F 教室 x251 14%, 2F 中央の廊下・WC・EV 11%, 4F 教室 x251 9%, 3F 中央の廊下・WC・EV 7%
+  授業中（1〜4限）: all links 7.5 %; 2F 教室 x251 19%, 3F 教室 x251 13%, 2F 中央の廊下・WC・EV 10%, 2F 西のホール・階段・EV 9%, 4F 教室 x251 9%
+  休み時間（10:40・15:00・16:50）: all links 22.5 %; 2F 教室 x251 56%, 3F 教室 x251 44%, 4F 教室 x251 38%, 2F 中央の廊下・WC・EV 36%, 4F 中央の廊下・WC・EV 33%
+  昼休み（12:30〜13:20）: all links 13.4 %; 2F 教室 x251 36%, 3F 教室 x251 25%, 2F 中央の廊下・WC・EV 22%, 4F 教室 x251 18%, 3F 中央の廊下・WC・EV 15%
+  5限（17:00〜18:40）: all links 4.2 %; 2F 教室 x251 9%, 2F 西のホール・階段・EV 7%, 3F 教室 x251 6%, 2F 中央の廊下・WC・EV 5%, 2F 教室 x261・x262 4%
+  5限後（18:40〜19:00）: all links 4.5 %; 2F 教室 x251 15%, 2F 中央の廊下・WC・EV 11%, 3F 教室 x251 10%, 2F 教室 x261・x262 8%, 2F 中央〜東の廊下・階段 7%
+  夜（20:30〜24:00）: all links 0.5 %; 3F 西のホール・階段・EV 1%, 4F 東の研究室 1%, 3F 東の研究室 1%, 3F 教室 x251 0%, 2F 東の研究室 0%
+  土日の昼（9:00〜18:40）: all links 0.5 %; 2F 教室 x261・x262 1%, 2F 東の廊下・WC・EV 1%, 3F 西のホール・階段・EV 1%, 4F 教室 x261・x262 1%, 2F 中央の廊下・WC・EV 1%
+[nodes] 1限前（8:00〜9:00）: node 9 25%, node 8 13%, node 13 10%, node 16 10%, node 15 7%
+[nodes] 授業中（1〜4限）: node 9 34%, node 13 16%, node 16 15%, node 8 13%, node 6 8%
+[nodes] 休み時間（10:40・15:00・16:50）: node 9 64%, node 8 53%, node 15 41%, node 13 33%, node 16 33%
+[nodes] 昼休み（12:30〜13:20）: node 9 40%, node 8 31%, node 15 20%, node 13 19%, node 16 17%
+[nodes] 5限（17:00〜18:40）: node 9 15%, node 6 9%, node 13 7%, node 18 7%, node 16 6%
+[nodes] 5限後（18:40〜19:00）: node 9 12%, node 8 12%, node 12 8%, node 18 7%, node 13 6%
+[nodes] 夜（20:30〜24:00）: node 18 2%, node 13 1%, node 8 1%, node 10 1%, node 6 1%
+[nodes] 土日の昼（9:00〜18:40）: node 7 2%, node 24 1%, node 17 1%, node 11 1%, node 18 1%
+[hours] 2026-11-24 7:00-8:00: all links 0.4 %
+[hours] 2026-11-24 8:00-9:00: all links 5.0 %
+[hours] 2026-11-24 9:00-10:00: all links 6.8 %
+[hours] 2026-11-24 10:00-11:00: all links 14.1 %
+[hours] 2026-11-24 11:00-12:00: all links 8.9 %
+[hours] 2026-11-24 12:00-13:00: all links 17.2 %
+[hours] 2026-11-24 13:00-14:00: all links 15.6 %
+[hours] 2026-11-24 14:00-15:00: all links 11.8 %
+[hours] 2026-11-24 15:00-16:00: all links 11.2 %
+[hours] 2026-11-24 16:00-17:00: all links 10.5 %
+[hours] 2026-11-24 17:00-18:00: all links 1.6 %
+[hours] 2026-11-24 18:00-19:00: all links 4.0 %
+[hours] 2026-11-24 19:00-20:00: all links 1.6 %
+[hours] 2026-11-24 20:00-21:00: all links 0.5 %
+[hours] 2026-11-21 7:00-8:00: all links 0.2 %
+[hours] 2026-11-21 8:00-9:00: all links 0.2 %
+[hours] 2026-11-21 9:00-10:00: all links 0.1 %
+[hours] 2026-11-21 10:00-11:00: all links 0.1 %
+[hours] 2026-11-21 11:00-12:00: all links 0.5 %
+[hours] 2026-11-21 12:00-13:00: all links 0.9 %
+[hours] 2026-11-21 13:00-14:00: all links 0.9 %
+[hours] 2026-11-21 14:00-15:00: all links 0.0 %
+[hours] 2026-11-21 15:00-16:00: all links 0.6 %
+[hours] 2026-11-21 16:00-17:00: all links 0.1 %
+[hours] 2026-11-21 17:00-18:00: all links 0.7 %
+[hours] 2026-11-21 18:00-19:00: all links 0.4 %
+[hours] 2026-11-21 19:00-20:00: all links 0.5 %
+[hours] 2026-11-21 20:00-21:00: all links 0.2 %
+[matrix] class days, mean over 9:00-18:40 per place
+  4F 教室 x251: class 11.5%, weekend 0.3%
+  4F 教室 x274（4F は番号なし）: class 3.8%, weekend 0.6%
+  4F 教室 x242・x241（4F は院生室・5441）: class 0.8%, weekend 0.6%
+  4F 教室 x261・x262: class 6.2%, weekend 0.6%
+  4F 西のホール・階段・EV: class 0.8%, weekend 0.4%
+  4F 北側の部屋と廊下: class 1.0%, weekend 0.6%
+  4F 中央の廊下・WC・EV: class 7.9%, weekend 0.5%
+  4F 中央〜東の廊下・階段: class 4.9%, weekend 0.4%
+  4F 東の廊下・WC・EV: class 4.9%, weekend 0.4%
+  4F 東の研究室: class 5.7%, weekend 0.3%
+  3F 教室 x251: class 15.9%, weekend 0.4%
+  3F 教室 x274（4F は番号なし）: class 3.5%, weekend 0.5%
+  3F 教室 x242・x241（4F は院生室・5441）: class 1.4%, weekend 0.6%
+  3F 教室 x261・x262: class 6.6%, weekend 0.6%
+  3F 西のホール・階段・EV: class 3.2%, weekend 0.7%
+  3F 北側の部屋と廊下: class 1.9%, weekend 0.6%
+  3F 中央の廊下・WC・EV: class 7.7%, weekend 0.5%
+  3F 中央〜東の廊下・階段: class 4.5%, weekend 0.5%
+  3F 東の廊下・WC・EV: class 4.0%, weekend 0.5%
+  3F 東の研究室: class 3.7%, weekend 0.3%
+  2F 教室 x251: class 22.7%, weekend 0.6%
+  2F 教室 x274（4F は番号なし）: class 5.4%, weekend 0.5%
+  2F 教室 x242・x241（4F は院生室・5441）: class 1.4%, weekend 0.6%
+  2F 教室 x261・x262: class 9.4%, weekend 0.8%
+  2F 西のホール・階段・EV: class 10.0%, weekend 0.4%
+  2F 北側の部屋と廊下: class 1.4%, weekend 0.6%
+  2F 中央の廊下・WC・EV: class 12.9%, weekend 0.7%
+  2F 中央〜東の廊下・階段: class 5.0%, weekend 0.6%
+  2F 東の廊下・WC・EV: class 4.1%, weekend 0.8%
+  2F 東の研究室: class 3.4%, weekend 0.5%
+[days] 2026-11-21 9:00-18:40: all links 0.4 %
+[days] 2026-11-22 9:00-18:40: all links 0.6 %
+[days] 2026-11-23 9:00-18:40: all links 7.5 %
+[days] 2026-11-24 9:00-18:40: all links 10.5 %
+[days] 2026-11-25 9:00-18:40: all links 9.6 %
+[days] 2026-11-26 9:00-18:40: all links 9.7 %
+[days] 2026-11-27 9:00-18:40: all links 7.5 %
+[links bands] 1限前（08:00〜09:00）: all 5.0 %, pairs >= 10 % 13 (same floor 3, between 10)
+[links bands] 1限（09:00〜10:40）: all 7.3 %, pairs >= 10 % 14 (same floor 6, between 8)
+[links bands] 2限（10:50〜12:30）: all 6.8 %, pairs >= 10 % 16 (same floor 4, between 12)
+[links bands] 昼休み（12:30〜13:20）: all 13.4 %, pairs >= 10 % 37 (same floor 14, between 23)
+[links bands] 3限（13:20〜15:00）: all 7.9 %, pairs >= 10 % 21 (same floor 6, between 15)
+[links bands] 4限（15:10〜16:50）: all 7.9 %, pairs >= 10 % 17 (same floor 8, between 9)
+[links bands] 5限（17:00〜18:40）: all 4.2 %, pairs >= 10 % 7 (same floor 2, between 5)
+[links bands] 5限後（18:40〜19:00）: all 4.5 %, pairs >= 10 % 18 (same floor 7, between 11)
+[links bands] 休み時間（10:40・15:00・16:50）: all 22.5 %, pairs >= 10 % 40 (same floor 19, between 21)
+[links bands] 土日の昼（9:00〜18:40）: all 0.5 %, pairs >= 10 % 0 (same floor 0, between 0)
+[links 11/24] 1. 1限前 (08:00〜09:00): all 3.9 %, pairs >= 10 % 12; top 8-9 55%, 6-18 49%, 15-24 32%, 15-16 29%, 9-15 27%
+[links 11/24] 2. 1限 (09:00〜10:40): all 7.3 %, pairs >= 10 % 18; top 6-18 85%, 9-13 75%, 8-13 70%, 8-9 54%, 11-16 49%
+[links 11/24] 3. 休み (10:40 をまたぐ窓): all 26.0 %, pairs >= 10 % 37; top 15-16 100%, 11-16 100%, 9-15 100%, 9-13 100%, 8-13 100%
+[links 11/24] 4. 2限 (10:50〜12:30): all 10.7 %, pairs >= 10 % 23; top 9-13 100%, 8-9 100%, 8-13 82%, 6-18 81%, 14-23 64%
+[links 11/24] 5. 昼休み (12:30〜13:20): all 19.0 %, pairs >= 10 % 42; top 8-13 99%, 8-9 98%, 11-16 75%, 14-23 74%, 22-23 72%
+[links 11/24] 6. 3限 (13:20〜15:00): all 10.0 %, pairs >= 10 % 20; top 9-16 93%, 9-13 91%, 8-9 74%, 7-14 65%, 14-23 63%
+[links 11/24] 7. 休み (15:00 をまたぐ窓): all 25.5 %, pairs >= 10 % 36; top 15-16 100%, 14-23 100%, 10-24 100%, 9-15 100%, 9-13 100%
+[links 11/24] 8. 4限 (15:10〜16:50): all 8.9 %, pairs >= 10 % 18; top 9-16 88%, 9-13 87%, 8-9 72%, 4-10 45%, 22-23 43%
+[links 11/24] 9. 休み (16:50 をまたぐ窓): all 19.3 %, pairs >= 10 % 29; top 16-23 100%, 11-16 100%, 8-9 100%, 6-18 100%, 3-10 91%
+[links 11/24] 10. 5限 (17:00〜18:40): all 2.6 %, pairs >= 10 % 7; top 6-18 58%, 3-4 28%, 3-10 24%, 10-24 21%, 23-24 14%
+[links 11/24] 11. 5限後 (18:40〜19:00): all 3.6 %, pairs >= 10 % 6; top 11-13 85%, 13-15 53%, 12-13 47%, 10-11 41%, 10-12 26%
+[links 11/24] 12. 夜 (20:30〜24:00): all 0.5 %, pairs >= 10 % 0; top 10-12 6%, 8-14 5%, 8-13 5%, 7-12 4%, 7-10 4%
+[quiet] heat per cell; blue at or below 2%
+  band 1限前（8:00〜9:00）: cells 7993; = 0 1.4%, <= 1 % 15.9%, <= 2 % 49.7%; median 2.02 %, p99 25.35 %, max 34.6 %
+  band 授業中（1〜4限）: cells 7993; = 0 0.1%, <= 1 % 13.9%, <= 2 % 40.2%; median 2.33 %, p99 23.65 %, max 44.2 %
+  band 休み時間（10:40・15:00・16:50）: cells 7993; = 0 10.5%, <= 1 % 11.1%, <= 2 % 11.6%; median 17.75 %, p99 68.09 %, max 81.6 %
+  band 昼休み（12:30〜13:20）: cells 7993; = 0 10.5%, <= 1 % 11.6%, <= 2 % 14.3%; median 7.91 %, p99 44.03 %, max 57.9 %
+  band 5限（17:00〜18:40）: cells 7993; = 0 0.2%, <= 1 % 22.8%, <= 2 % 56.8%; median 1.73 %, p99 10.60 %, max 20.8 %
+  band 5限後（18:40〜19:00）: cells 7993; = 0 14.7%, <= 1 % 18.1%, <= 2 % 22.2%; median 3.92 %, p99 19.28 %, max 23.6 %
+  band 夜（20:30〜24:00）: cells 7993; = 0 0.6%, <= 1 % 98.2%, <= 2 % 99.9%; median 0.23 %, p99 1.32 %, max 2.8 %
+  band 土日の昼（9:00〜18:40）: cells 7993; = 0 0.2%, <= 1 % 96.8%, <= 2 % 99.8%; median 0.53 %, p99 1.44 %, max 3.0 %
+  video frames, class-day night 0-6 h (every 5th window, mean of +-2 windows): cells 4561757; = 0 94.8%, <= 1 % 95.1%, <= 2 % 95.6%; median 0.00 %, p99 8.57 %, max 78.0 %
+  video frames, weekend 9:00-18:40 (every 5th window, mean of +-2 windows): cells 3087912; = 0 92.7%, <= 1 % 93.1%, <= 2 % 94.0%; median 0.00 %, p99 12.50 %, max 100.0 %
+  video frames, class periods 1-4 (every 5th window, mean of +-2 windows): cells 4552076; = 0 62.7%, <= 1 % 63.4%, <= 2 % 65.5%; median 0.00 %, p99 40.00 %, max 100.0 %
+ok
+exit 0

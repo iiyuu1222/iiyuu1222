@@ -1,0 +1,29 @@
+[what] 13-9: T 0.830 dB, 1.1T 0.913 dB; no-class windows 2572, above 1.1T 0.93%, above T 1.01%; 11/24 class 1-4 above 1.1T 91.9% (n 603); breaks above 1.1T 88.0% (n 50)
+[window] 11/22（日）授業なし 10:35 window of 13-9: RSSI -69 to -68 dBm, SD 0.493 dB, label 反応なし
+[window] 11/24（火）授業あり 10:35 window of 13-9: RSSI -70 to -65 dBm, SD 1.409 dB, label 反応あり
+[make T] 13-9: no-class windows with data 2572 (evening 670, weekend 1902); T 0.830 dB between ranks 26 and 27 (0.883 and 0.809 dB); max 1.249 dB; windows above T 26, above 1.1T 24; <= 0.5 dB 85.9%, at the 0.3 dB floor 42.2%; check 99th percentile recomputed 0.8304 dB
+[compare] 13-9 11/24 7-21: windows 1400, reaction 53.6%, unsure 1.5%, none 44.9%, no data 0.0%
+[compare] 13-9 11/24 9:00-9:50 runs (window start): 9:00:14-9:10:26 反応あり; 9:11:02-9:11:38 どちらとも言えない; 9:12:14-9:12:50 反応なし; 9:13:26-9:13:26 どちらとも言えない; 9:14:02-9:29:02 反応なし; 9:29:38-9:49:26 反応あり
+[example] 13-9 11/24 window 07:39:50: SD 0.300 dB -> 反応なし
+[example] 13-9 11/24 window 07:40:26: SD 0.728 dB -> 反応なし
+[example] 13-9 11/24 window 07:42:14: SD 0.827 dB -> 反応なし
+[example] 13-9 11/24 window 07:43:26: SD 0.866 dB -> どちらとも言えない
+[example] 13-9 11/24 window 07:46:26: SD 0.899 dB -> どちらとも言えない
+[example] 13-9 11/24 window 07:47:02: SD 0.928 dB -> 反応あり
+[example] 13-9 2026-11-22 window 10:35:02: SD 0.493 dB -> 反応なし
+[example] 13-9 2026-11-24 window 10:35:02: SD 1.409 dB -> 反応あり
+[example] 13-9 2026-11-24 window 10:40:26: SD 3.085 dB -> 反応あり
+[week] 13-9 T without 2026-11-21: 0.744 dB (recomputed 0.744)
+[week] 13-9 T without 2026-11-22: 1.055 dB (recomputed 1.055)
+[week] 13-9 2026-11-21: reaction 1.4%
+[week] 13-9 2026-11-22: reaction 0.0%
+[week] 13-9 2026-11-23: reaction 25.5%
+[week] 13-9 2026-11-24: reaction 34.7%
+[week] 13-9 2026-11-25: reaction 37.3%
+[week] 13-9 2026-11-26: reaction 42.5%
+[week] 13-9 2026-11-27: reaction 35.9%
+[week] 13-9 class days 6:00-7:00 (window start): reaction 38.0%
+[T all] median 1.360 dB, quartiles 0.95-1.90 dB, min 0.51, max 4.55; same floor 53 links median 1.58 dB, between floors 112 links median 1.25 dB
+[T all] 13-9: T 0.830 dB, 1.1T 0.913 dB; 11/24 7-21 reaction 53.6%
+[T all] 8-15: T 2.317 dB, 1.1T 2.549 dB; 11/24 7-21 reaction 12.1%
+ok

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Task 31: pictures of WHERE and WHEN the judgement reacts, on the new map (t29) - several patterns. RSSI sheet only.
-Judgement as in t26 (10-min windows, SD ratio, T = 99th percentile of no-class windows, reaction above 1.1 T), cached by t30.
+Judgement: t34 in four steps (10-min windows, SD in dB, T per link = 99th percentile of no-class windows, reaction above 1.1 T).
 
 Patterns
   fig_where_bands   heat on the floor plans per time band (class days 11/23-27; one panel weekend daytime)          [t30 heat]
@@ -202,6 +202,8 @@ def fig_nodes(J):
         for n in M.NODES:
             idx = [i for i, (a, b) in enumerate(ends) if n in (a, b) and ok[i]]
             node_val[n] = float(np.mean(rate[idx])) if idx else np.nan
+        top = sorted(((v, n) for n, v in node_val.items() if np.isfinite(v)), reverse=True)[:5]
+        note(f"[nodes] {name}: " + ", ".join(f"node {n} {v:.0%}" for v, n in top))
         x0, y0, w, h = 0.01 + c * 0.247, 0.5 - r * 0.455, 0.235, 0.40
         hh = h / 3
         for i, f in enumerate((4, 3, 2)):
@@ -238,6 +240,7 @@ def fig_hours(J, G, W):
             r, c = divmod(k, 7)
             m = (J["d"] == day) & (J["sec"] >= hr * 3600) & (J["sec"] < (hr + 1) * 3600)
             h, tot = heat_of(J, W, m)
+            note(f"[hours] {day} {hr}:00-{hr + 1}:00: all links {tot:.1f} %")
             ims = stack(fig, 0.005 + c * 0.142, 0.505 - r * 0.47, 0.137, 0.42, G, h, title=f"{hr}:00〜{hr + 1}:00　{tot:.1f} %",
                         node_size=28, node_fs=0, tfs=10)
             im = ims[0]
@@ -353,6 +356,7 @@ def fig_days(J, G, W):
     im = None
     for k, day in enumerate(days):
         h, tot = heat_of(J, W, mask_of(J, [("09:00", "18:40")], [day]))
+        note(f"[days] {day} 9:00-18:40: all links {tot:.1f} %")
         ims = stack(fig, 0.005 + k * 0.142, 0.1, 0.137, 0.76, G, h, title=f"{lab[day]}\n全体 {tot:.1f} %", node_size=28, node_fs=0)
         im = ims[0]
     colorbar(fig, im, [0.30, 0.045, 0.3, 0.025])
@@ -408,6 +412,7 @@ def fig_links3d_new(J):
         n = draw_pairs_new(ax, T27.pair_shares(lab, links, m))
         M.draw_nodes_3d(ax, size=95, fs=6.5)
         tot = share(J, m)
+        note(f"[links bands] {title}: all {tot:.1f} %, pairs >= 10 % {n['same'] + n['between']} (same floor {n['same']}, between {n['between']})")
         ax.set_title(f"{title}　全体 {tot:.1f} %\n10 % 以上 {n['same'] + n['between']} 組（同じ階 {n['same']}・階をまたぐ {n['between']}）",
                      fontsize=10, loc="left")
     legend_levels(fig)
@@ -437,6 +442,9 @@ def fig_day_links3d_new(J):
         if b == "23:59":
             when = f"{a}〜24:00"
         ax.set_title(f"{i + 1}. {n}（{when}）\n全体 {tot:.1f} %　10 % 以上 {k['same'] + k['between']} 組", fontsize=10, loc="left")
+        top = sorted(((s_, p_) for p_, s_ in T27.pair_shares(lab, links, m).items() if np.isfinite(s_)), reverse=True)[:5]
+        note(f"[links 11/24] {i + 1}. {n} ({when}): all {tot:.1f} %, pairs >= 10 % {k['same'] + k['between']}; top "
+             + ", ".join(f"{a}-{b} {s_:.0%}" for s_, (a, b) in top))
     legend_levels(fig)
     fig.text(0.01, 0.995, "11/24（火）を時間の順に：どのノードの間が反応したか（10 分の窓、階をまたぐ線も）", fontsize=15, va="top")
     save(fig, "fig_day_links3d_new")
@@ -478,6 +486,25 @@ def fig_links3d_80min_new():
     save(fig, "fig_links3d_80min_new")
 
 
+def quiet_check(J, W):
+    """how the heat looks at empty times: the basis of the blue (H.QUIET) level"""
+    import t32_video as V
+    def pct(h, name):
+        v = h[np.isfinite(h)]
+        note(f"  {name}: cells {len(v)}; = 0 {np.mean(v == 0):.1%}, <= 1 % {np.mean(v <= 0.01):.1%}, <= 2 % {np.mean(v <= 0.02):.1%}; "
+             f"median {np.percentile(v, 50) * 100:.2f} %, p99 {np.percentile(v, 99) * 100:.2f} %, max {v.max() * 100:.1f} %")
+    note(f"[quiet] heat per cell; blue at or below {H.QUIET:.0%}")
+    for name, spans, days in bands():
+        r, ok = H.band_rates(J, mask_of(J, spans, days))
+        pct(H.heat(W, r, ok), "band " + name)
+    for name, m in (("video frames, class-day night 0-6 h", np.isin(J["d"], H.CLS) & (J["sec"] < 6 * 3600)),
+                    ("video frames, weekend 9:00-18:40", np.isin(J["d"], H.WE) & (J["sec"] >= 9 * 3600) & (J["sec"] < hm("18:40"))),
+                    ("video frames, class periods 1-4", mask_of(J, PERIODS[:4], H.CLS))):
+        idx = np.where(m)[0][::5]
+        h, _ = V.series(J, W, idx, 2)
+        pct(h.ravel(), name + " (every 5th window, mean of +-2 windows)")
+
+
 def main():
     J, G, W = H.setup()
     LINES.clear()
@@ -490,6 +517,7 @@ def main():
     fig_links3d_new(J)
     fig_day_links3d_new(J)
     fig_links3d_80min_new()
+    quiet_check(J, W)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write("\n".join(LINES) + "\n")
     print("ok")
