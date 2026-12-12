@@ -29,5 +29,6 @@ python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data tab
 python3 t20_raw_views.py                                            # raw data figures with the same axes (fig_raw_grid, fig_raw_heat_*)
 python3 t21_threshold_steps.py 2>&1 | tee logs/t21_threshold_steps.log  # threshold explained step by step (fig_threshold_steps)
 python3 t21_threshold_variants.py 2>&1 | tee logs/t21_threshold_variants.log  # threshold from the mean, mean + 2 SD, ... compared
+python3 t22_sliding_rooms.py 2>&1 | tee logs/t22_sliding_rooms.log        # classroom judgement with windows moved by one sample
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

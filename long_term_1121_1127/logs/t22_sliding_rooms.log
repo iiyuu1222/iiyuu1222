@@ -1,0 +1,50 @@
+links 164; sliding windows per period core: 117-118
+
+threshold T (times weekend daytime), number of evening spans, evening spans called class (not none) by their own threshold
+  5251 nonoverlap max       T=1.212  1.1T=1.333  spans= 10  class=0  not-none=0
+  5251 nonoverlap mean      T=1.056  1.1T=1.162  spans= 10  class=1  not-none=4
+  5251 nonoverlap mean+2SD  T=1.204  1.1T=1.325  spans= 10  class=0  not-none=1
+  5251 sliding    max       T=1.237  1.1T=1.360  spans= 85  class=0  not-none=0
+  5251 sliding    mean      T=1.072  1.1T=1.179  spans= 85  class=17  not-none=34
+  5251 sliding    mean+2SD  T=1.227  1.1T=1.350  spans= 85  class=0  not-none=2
+  5351 nonoverlap max       T=1.125  1.1T=1.238  spans= 10  class=0  not-none=0
+  5351 nonoverlap mean      T=1.082  1.1T=1.191  spans= 10  class=0  not-none=4
+  5351 nonoverlap mean+2SD  T=1.144  1.1T=1.258  spans= 10  class=0  not-none=0
+  5351 sliding    max       T=1.121  1.1T=1.233  spans= 85  class=0  not-none=0
+  5351 sliding    mean      T=1.078  1.1T=1.186  spans= 85  class=0  not-none=54
+  5351 sliding    mean+2SD  T=1.139  1.1T=1.253  spans= 85  class=0  not-none=0
+  5451 nonoverlap max       T=1.164  1.1T=1.280  spans= 10  class=0  not-none=0
+  5451 nonoverlap mean      T=1.046  1.1T=1.151  spans= 10  class=1  not-none=2
+  5451 nonoverlap mean+2SD  T=1.167  1.1T=1.284  spans= 10  class=0  not-none=0
+  5451 sliding    max       T=1.157  1.1T=1.273  spans= 85  class=0  not-none=0
+  5451 sliding    mean      T=1.043  1.1T=1.147  spans= 85  class=11  not-none=28
+  5451 sliding    mean+2SD  T=1.160  1.1T=1.276  spans= 85  class=0  not-none=0
+
+labels per room: class / unsure / none (25 periods each)
+  5251: nonoverlap|max 20/3/2   sliding|max 20/3/2   nonoverlap|mean 23/0/2   sliding|mean 23/0/2   nonoverlap|mean+2SD 20/3/2   sliding|mean+2SD 20/3/2
+  5351: nonoverlap|max 17/7/1   sliding|max 14/10/1   nonoverlap|mean 21/4/0   sliding|mean 20/4/1   nonoverlap|mean+2SD 16/8/1   sliding|mean+2SD 14/10/1
+  5451: nonoverlap|max 6/6/13   sliding|max 5/7/13   nonoverlap|mean 12/6/7   sliding|mean 12/7/6   nonoverlap|mean+2SD 6/6/13   sliding|mean+2SD 5/7/13
+
+period value: sliding vs non-overlapping (times weekend daytime)
+  relative difference: median -0.295%, range -3.75% .. +6.71%
+
+periods whose label differs between non-overlapping and sliding (same kind of threshold)
+  max: 4 of 75
+room        day  period  score_nonoverlap_x  score_sliding_x nonoverlap|max sliding|max
+5351 2026-11-23       4            1.255901         1.230530          class      unsure
+5351 2026-11-24       2            1.259194         1.231575          class      unsure
+5351 2026-11-26       5            1.267425         1.227031          class      unsure
+5451 2026-11-27       3            1.304964         1.264850          class      unsure
+  mean: 3 of 75
+room        day  period  score_nonoverlap_x  score_sliding_x nonoverlap|mean sliding|mean
+5351 2026-11-23       5            1.194163         1.179359           class       unsure
+5351 2026-11-25       5            1.086495         1.074123          unsure         none
+5451 2026-11-27       5            1.039412         1.055499            none       unsure
+
+break check (windows not used for the labels; centres inside the 10-min break)
+  sliding|max   5251: next to class 2.18 (n=30)  no class either side 1.08 (n=2)  p=0.0020
+  sliding|max   5351: next to class 1.45 (n=22)  no class either side 1.12 (n=1)  p=0.0435
+  sliding|max   5451: next to class 1.42 (n=9)  no class either side 1.17 (n=16)  p=0.0008
+  sliding|mean  5251: next to class 2.17 (n=33)  no class either side 1.08 (n=2)  p=0.0017
+  sliding|mean  5351: next to class 1.42 (n=30)  no class either side 1.12 (n=1)  p=0.0323
+  sliding|mean  5451: next to class 1.37 (n=19)  no class either side 1.13 (n=6)  p=0.0056
