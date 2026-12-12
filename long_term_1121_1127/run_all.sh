@@ -31,5 +31,6 @@ python3 t21_threshold_steps.py 2>&1 | tee logs/t21_threshold_steps.log  # thresh
 python3 t21_threshold_variants.py 2>&1 | tee logs/t21_threshold_variants.log  # threshold from the mean, mean + 2 SD, ... compared
 python3 t22_sliding_rooms.py 2>&1 | tee logs/t22_sliding_rooms.log        # classroom judgement with windows moved by one sample
 python3 t23_links_periods.py 2>&1 | tee logs/t23_links_periods.log        # threshold judgement for every link
+python3 t24_doc_figs.py 2>&1 | tee logs/t24_doc_figs.log            # figures for the new report doc (all windows moved by one sample; after t23)
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)
