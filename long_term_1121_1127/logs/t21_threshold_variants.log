@@ -1,0 +1,38 @@
+5251 max       T=1.212 1.1T=1.333  periods class/unsure/none 20/3/2 | evening blocks (10) called class 0, not-none 0 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5251 mean      T=1.056 1.1T=1.162  periods class/unsure/none 23/0/2 | evening blocks (10) called class 1, not-none 4 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5251 mean+1SD  T=1.128 1.1T=1.241  periods class/unsure/none 23/0/2 | evening blocks (10) called class 0, not-none 2 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5251 mean+2SD  T=1.204 1.1T=1.325  periods class/unsure/none 20/3/2 | evening blocks (10) called class 0, not-none 1 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5251 2nd       T=1.143 1.1T=1.257  periods class/unsure/none 22/1/2 | evening blocks (10) called class 0, not-none 1 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5251 evening blocks x: [0.979 0.996 1.012 1.02  1.026 1.052 1.07  1.074 1.143 1.212] geo-mean 1.056 SD(log2) 0.094
+5351 max       T=1.125 1.1T=1.238  periods class/unsure/none 17/7/1 | evening blocks (10) called class 0, not-none 0 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5351 mean      T=1.082 1.1T=1.191  periods class/unsure/none 21/4/0 | evening blocks (10) called class 0, not-none 4 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5351 mean+1SD  T=1.113 1.1T=1.224  periods class/unsure/none 17/7/1 | evening blocks (10) called class 0, not-none 2 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5351 mean+2SD  T=1.144 1.1T=1.258  periods class/unsure/none 16/8/1 | evening blocks (10) called class 0, not-none 0 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5351 2nd       T=1.121 1.1T=1.233  periods class/unsure/none 17/7/1 | evening blocks (10) called class 0, not-none 1 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5351 evening blocks x: [1.043 1.044 1.067 1.068 1.07  1.08  1.103 1.107 1.121 1.125] geo-mean 1.082 SD(log2) 0.04
+5451 max       T=1.164 1.1T=1.280  periods class/unsure/none 6/6/13 | evening blocks (10) called class 0, not-none 0 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5451 mean      T=1.046 1.1T=1.151  periods class/unsure/none 12/6/7 | evening blocks (10) called class 1, not-none 2 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5451 mean+1SD  T=1.105 1.1T=1.215  periods class/unsure/none 8/7/10 | evening blocks (10) called class 0, not-none 2 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5451 mean+2SD  T=1.167 1.1T=1.284  periods class/unsure/none 6/6/13 | evening blocks (10) called class 0, not-none 0 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5451 2nd       T=1.142 1.1T=1.256  periods class/unsure/none 7/5/13 | evening blocks (10) called class 0, not-none 1 | 20:30-22:00 blocks called class 0% (n=10) | weekend-day blocks called class 0%
+5451 evening blocks x: [0.977 1.007 1.019 1.023 1.023 1.035 1.04  1.046 1.142 1.164] geo-mean 1.046 SD(log2) 0.079
+--- break check (windows not used for labels)
+max 5251 next to class: 2.23 (n=30)  no class either side: 1.08 (n=2)  p=0.0020
+max 5351 next to class: 1.48 (n=27)  no class either side: 1.08 (n=1)  p=0.0357
+max 5451 next to class: 1.41 (n=11)  no class either side: 1.19 (n=16)  p=0.0009
+mean 5251 next to class: 2.18 (n=33)  no class either side: 1.08 (n=2)  p=0.0017
+mean 5351 next to class: 1.47 (n=31)  no class either side: nan (n=0)  p=nan
+mean 5451 next to class: 1.40 (n=19)  no class either side: 1.18 (n=7)  p=0.0028
+       day  period        x    max   mean
+2026-11-23       4 1.094067   none unsure
+2026-11-24       2 1.133177   none unsure
+2026-11-24       3 1.095041   none unsure
+2026-11-24       4 1.184157 unsure  class
+2026-11-25       1 1.214323 unsure  class
+2026-11-25       5 1.091517   none unsure
+2026-11-26       1 1.139629   none unsure
+2026-11-26       3 1.195753 unsure  class
+2026-11-26       5 1.219490 unsure  class
+2026-11-27       1 1.114585   none unsure
+2026-11-27       2 1.191853 unsure  class
+2026-11-27       4 1.258500 unsure  class
