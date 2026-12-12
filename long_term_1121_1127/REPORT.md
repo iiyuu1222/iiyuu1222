@@ -1230,7 +1230,7 @@ LR・A の確率（10 分の移動平均）から、人がいる時間を推定�
 | `t18_explain.py` | 7-11 節の説明用の図（`fig_explain_sd`、`fig_explain_shift`、`fig_explain_threshold`、`fig_explain_hmm`）、しきい値の幅を変えたとき |
 | `t18_raw_table.py` | 生データを横に並べた表 `t18_raw_rssi.xlsx`（リポジトリには入れない） |
 | `t20_raw_views.py` | 生データの図：`fig_raw_grid`（18 × 18、どのマスも同じ軸）、`fig_raw_heat_2F/3F/4F`（1 行＝1 リンク、1 列＝10 分の表の形。平均 RSSI と揺らぎ） |
-| `t21_threshold_steps.py` | しきい値の決め方を順に示す図 `fig_threshold_steps`（教室 5251：比べる値、夜の基準、10 個の最大、時限との比較） |
+| `t21_threshold_steps.py` | しきい値を 1 本のものさしで見る図 `fig_threshold_ruler` と、決め方を順に示す図 `fig_threshold_steps`（教室 5251：比べる値、夜の基準、10 個の最大、時限との比較） |
 | `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |
 | `report_overleaf/` | 先生への報告書（Overleaf 用 LaTeX、`main.tex`）。`build_zip.sh` で図をコピーして zip を作る。コンパイラは LuaLaTeX |
 | `t17_between.csv` | 組 × 授業中・休み時間・夜 × 日 × 時限の値と判定 |
