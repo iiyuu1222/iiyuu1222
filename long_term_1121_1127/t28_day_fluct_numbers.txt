@@ -1,0 +1,27 @@
+[2026-11-24 in time order] pairs with share >= 10 %: band, same floor, between floors, all-link share
+  1限前 08:00〜09:00: same 5, between 7, all-link share 3.7 %
+  1限 09:00〜10:40: same 8, between 10, all-link share 6.9 %
+  休み 10:40 をまたぐ窓: same 14, between 23, all-link share 24.6 %
+  2限 10:50〜12:30: same 8, between 15, all-link share 10.2 %
+  昼休み 12:30〜13:20: same 14, between 28, all-link share 18.0 %
+  3限 13:20〜15:00: same 5, between 15, all-link share 9.4 %
+  休み 15:00 をまたぐ窓: same 14, between 22, all-link share 23.7 %
+  4限 15:10〜16:50: same 7, between 11, all-link share 8.4 %
+  休み 16:50 をまたぐ窓: same 11, between 18, all-link share 18.4 %
+  5限 17:00〜18:40: same 2, between 5, all-link share 2.5 %
+  5限後 18:40〜19:00: same 5, between 1, all-link share 3.5 %
+  夜 20:30〜24:00: same 0, between 0, all-link share 0.4 %
+median SD ratio over links and windows (times), windows wholly inside the band | class days 11/23-27, weekend
+  深夜 00:00-06:00: class days median 0.97, p90 1.43 | weekend median 1.00, p90 1.39
+  早朝 06:00-08:00: class days median 1.00, p90 1.71 | weekend median 1.00, p90 1.43
+  1限前 08:00-09:00: class days median 1.10, p90 2.72 | weekend median 0.97, p90 1.30
+  1限 09:00-10:40: class days median 1.19, p90 3.38 | weekend median 1.00, p90 1.31
+  2限 10:50-12:30: class days median 1.24, p90 3.15 | weekend median 1.00, p90 1.41
+  昼休み 12:30-13:20: class days median 1.48, p90 4.24 | weekend median 1.00, p90 1.55
+  3限 13:20-15:00: class days median 1.32, p90 3.49 | weekend median 1.00, p90 1.53
+  4限 15:10-16:50: class days median 1.31, p90 3.61 | weekend median 1.00, p90 1.46
+  5限 17:00-18:40: class days median 1.20, p90 2.96 | weekend median 1.00, p90 1.50
+  5限後 18:40-19:00: class days median 1.20, p90 3.01 | weekend median 1.00, p90 1.45
+  夜（T に使用） 19:00-20:30: class days median 1.09, p90 2.19 | weekend median 1.00, p90 1.43
+  夜 20:30-23:59: class days median 1.00, p90 1.55 | weekend median 1.00, p90 1.33
+  breaks 15:00/16:50: class days median 1.62, p90 5.48 | weekend median 1.00, p90 1.46
