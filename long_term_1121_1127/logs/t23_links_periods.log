@@ -1,0 +1,55 @@
+links: 212; usable 165 (same floor 53, cross floor 112); not enough data 47
+
+[max] class days (25 periods): links with >= 1 reaction 123, >= 13 24, all 25 0; total reactions 896 of 4125
+  weekend (10 period times): reactions 161 of 1650; links with any weekend reaction 44
+  evening spans called reaction by the link's own threshold: median share 0.0%, mean 0.0%
+  reactions per period (links):
+period       1   2   3   4   5
+day                           
+2026-11-23  41  29  33  50  17
+2026-11-24  41  43  43  50  26
+2026-11-25  40  41  45  42  25
+2026-11-26  26  42  44  43  27
+2026-11-27  34  29  30  31  24
+  same floor: mean reactions per link 7.3; cross floor 4.6
+  most reacting links: 13-9(23), 23-24(23), 23-15(22), 8-9(22), 13-15(21), 9-16(20), 16-9(20), 15-9(20), 9-15(19), 9-13(19), 11-9(18), 9-8(18), 8-13(18), 15-14(18), 24-22(16)
+
+[mean] class days (25 periods): links with >= 1 reaction 160, >= 13 87, all 25 3; total reactions 2134 of 4125
+  weekend (10 period times): reactions 386 of 1650; links with any weekend reaction 88
+  evening spans called reaction by the link's own threshold: median share 27.1%, mean 27.3%
+  reactions per period (links):
+period       1   2    3    4   5
+day                             
+2026-11-23  90  78   99  112  78
+2026-11-24  85  93  105  112  80
+2026-11-25  77  82   90   81  72
+2026-11-26  60  94   93   99  75
+2026-11-27  68  65   86   85  75
+  same floor: mean reactions per link 14.5; cross floor 12.2
+  most reacting links: 13-15(25), 23-24(25), 15-23(25), 8-9(24), 8-13(24), 13-9(24), 11-13(24), 15-14(24), 15-24(24), 8-15(24), 9-15(23), 16-11(23), 24-22(23), 13-11(23), 15-13(23)
+
+[max_ev_we] class days (25 periods): links with >= 1 reaction 92, >= 13 19, all 25 0; total reactions 646 of 4125
+  weekend (10 period times): reactions 0 of 1650; links with any weekend reaction 0
+  reactions per period (links):
+period       1   2   3   4   5
+day                           
+2026-11-23  28  18  22  34   7
+2026-11-24  29  35  34  37  14
+2026-11-25  34  25  36  31  15
+2026-11-26  20  28  35  36  21
+2026-11-27  31  18  20  24  14
+  same floor: mean reactions per link 5.4; cross floor 3.2
+  most reacting links: 13-9(23), 13-15(21), 23-15(21), 15-9(20), 9-16(20), 16-9(20), 8-9(19), 9-13(19), 9-15(19), 15-14(18), 8-13(18), 11-13(16), 16-15(15), 15-24(15), 11-9(14)
+
+[max_ev_we_loo] class days (25 periods): links with >= 1 reaction 92, >= 13 19, all 25 0; total reactions 646 of 4125
+  weekend (10 period times): reactions 29 of 1650; links with any weekend reaction 21
+  reactions per period (links):
+period       1   2   3   4   5
+day                           
+2026-11-23  28  18  22  34   7
+2026-11-24  29  35  34  37  14
+2026-11-25  34  25  36  31  15
+2026-11-26  20  28  35  36  21
+2026-11-27  31  18  20  24  14
+  same floor: mean reactions per link 5.4; cross floor 3.2
+  most reacting links: 13-9(23), 13-15(21), 23-15(21), 15-9(20), 9-16(20), 16-9(20), 8-9(19), 9-13(19), 9-15(19), 15-14(18), 8-13(18), 11-13(16), 16-15(15), 15-24(15), 11-9(14)
