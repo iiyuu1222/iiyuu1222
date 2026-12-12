@@ -1,0 +1,86 @@
+[raw 3 days] links: 8-11, 13-9, 8-9, 8-6
+  8-11 2026-11-22: received 97.5%, mean -53.0 dBm, day mean -53.0, night mean -53.1, day min/max -54/-52, night min/max -55/-52, SD day med 0.24, SD night med 0.24
+  8-11 2026-11-23: received 98.9%, mean -53.0 dBm, day mean -53.0, night mean -52.9, day min/max -59/-51, night min/max -54/-52, SD day med 0.35, SD night med 0.33
+  8-11 2026-11-24: received 99.8%, mean -53.1 dBm, day mean -53.2, night mean -53.0, day min/max -60/-51, night min/max -54/-53, SD day med 0.49, SD night med 0.24
+  13-9 2026-11-22: received 99.8%, mean -68.1 dBm, day mean -68.2, night mean -68.0, day min/max -69/-68, night min/max -69/-68, SD day med 0.39, SD night med 0.00
+  13-9 2026-11-23: received 99.6%, mean -71.4 dBm, day mean -73.0, night mean -68.6, day min/max -85/-64, night min/max -76/-66, SD day med 1.04, SD night med 0.44
+  13-9 2026-11-24: received 99.9%, mean -70.2 dBm, day mean -70.9, night mean -75.2, day min/max -90/-63, night min/max -77/-71, SD day med 1.95, SD night med 0.24
+  8-9 2026-11-22: received 98.8%, mean -78.2 dBm, day mean -78.2, night mean -78.3, day min/max -81/-76, night min/max -79/-76, SD day med 0.34, SD night med 0.47
+  8-9 2026-11-23: received 99.7%, mean -77.5 dBm, day mean -76.8, night mean -78.3, day min/max -91/-72, night min/max -81/-76, SD day med 0.85, SD night med 0.44
+  8-9 2026-11-24: received 99.5%, mean -79.7 dBm, day mean -82.1, night mean -77.5, day min/max -94/-74, night min/max -80/-75, SD day med 2.14, SD night med 0.49
+  8-6 2026-11-22: received 89.9%, mean -95.1 dBm, day mean -95.1, night mean -95.2, day min/max -98/-92, night min/max -98/-92, SD day med 1.86, SD night med 1.86
+  8-6 2026-11-23: received 82.3%, mean -95.2 dBm, day mean -95.8, night mean -95.3, day min/max -98/-91, night min/max -98/-92, SD day med 1.50, SD night med 1.89
+  8-6 2026-11-24: received 83.7%, mean -94.4 dBm, day mean -95.8, night mean -93.8, day min/max -98/-92, night min/max -97/-91, SD day med 1.35, SD night med 1.77
+[activity] links used: 123   window 17 samples, shift 1 sample, centred, min 5
+  samples with activity NaN: 0  median links with a valid SD per sample: 123  min: 118
+  weekday_day(11/24-27): median 0.702 dB  (p25 0.624, p75 0.793), n=3600
+  holiday_day(11/23): median 0.686 dB  (p25 0.624, p75 0.748), n=900
+  weekend_day(11/21-22): median 0.485 dB  (p25 0.470, p75 0.493), n=1800
+  night(0-6h, all days): median 0.437 dB  (p25 0.437, p75 0.470), n=4200
+  2026-11-21 9-18h median 0.493
+  2026-11-22 9-18h median 0.470
+  2026-11-23 9-18h median 0.686
+  2026-11-24 9-18h median 0.748
+  2026-11-25 9-18h median 0.707
+  2026-11-26 9-18h median 0.686
+  2026-11-27 9-18h median 0.647
+  AUC weekday-day vs weekend-day (activity index alone): 1.000
+  class days, class core median 0.653, break (centre in break) median 0.920
+  links per node (123 links): {3: 11, 4: 16, 6: 8, 7: 10, 8: 7, 9: 10, 10: 18, 11: 18, 12: 14, 13: 18, 14: 18, 15: 22, 16: 14, 17: 6, 18: 9, 22: 17, 23: 15, 24: 15}  nodes covered: 18
+  2026-11-24 top times: 15:06, 15:05, 15:07, 13:11, 13:20, 15:05, 13:11, 15:06
+  2026-11-26 top times: 13:15, 13:14, 13:14, 13:12, 13:13, 13:16, 13:17, 13:12
+[presence LR] features 246  labelled samples 9600  (1: 3600  0: 6000 )
+  share of NaN feature cells in labelled samples (filled with the training median): 1.14%
+  held out 2026-11-24: AUC 1.000, correct 99.733%
+  held out 2026-11-25: AUC 1.000, correct 100.000%
+  held out 2026-11-26: AUC 1.000, correct 99.800%
+  held out 2026-11-27: AUC 1.000, correct 100.000%
+  held out 2026-11-21: judged present 0.00%
+  held out 2026-11-22: judged present 0.00%
+  11/23 (never labelled): present 9-18h 99.7%, night 0.0%
+  2026-11-21: arrival , departure 
+  2026-11-22: arrival , departure 
+  2026-11-23: arrival 08:34, departure 20:39
+  2026-11-24: arrival 08:19, departure 20:27
+  2026-11-25: arrival 08:28, departure 20:00
+  2026-11-26: arrival 08:30, departure 19:57
+  2026-11-27: arrival 08:34, departure 20:44
+[breaks LR] labelled samples: break 332, class 2664; pooled out-of-fold AUC 0.988
+  breaks found 24/25, lag median 3.4 min (range -4.6 to 9.4), false peaks 11: 11-23 08:56, 11-24 09:02, 11-24 12:20, 11-24 14:42, 11-24 16:30, 11-25 08:49, 11-25 14:20, 11-26 08:52, 11-26 16:02, 11-26 18:39, 11-27 08:56
+[HMM] summary NaN rows before fill: 4
+  k=2: ARI vs (night+weekend day | class-day 9-18 timetable phases) 0.981
+  2026-11-21: busy state 9-18h 2.0%, 0-6h 0.3%, start , end 20:55
+  2026-11-22: busy state 9-18h 0.0%, 0-6h 0.0%, start , end 
+  2026-11-23: busy state 9-18h 98.0%, 0-6h 1.7%, start 08:19, end 20:46
+  2026-11-24: busy state 9-18h 100.0%, 0-6h 0.0%, start 08:15, end 22:11
+  2026-11-25: busy state 9-18h 100.0%, 0-6h 0.0%, start 08:28, end 19:00
+  2026-11-26: busy state 9-18h 100.0%, 0-6h 0.0%, start 08:14, end 20:42
+  2026-11-27: busy state 9-18h 100.0%, 0-6h 0.0%, start 08:16, end 20:48
+  k=3 (9-sample): break: state shares 0:0.0%, 1:3.1%, 2:96.9%
+  k=3 (9-sample): class core: state shares 0:39.3%, 1:49.8%, 2:10.8%
+  k=3 (9-sample): lunch: state shares 0:1.2%, 1:35.2%, 2:63.6%
+  busiest state: 24.0% of 8:00-19:30; of it break 29.2%
+[DBSCAN sliding w=17, eps 4.0, 246-D] clusters 625, noise 5.8%, ARI/NMI 0.033/0.238, share in one-run clusters 98.0%, median cluster span 14.4 min, noise active 20.8% quiet 0.2%
+  eps 9.92: clusters 55, noise 0.0%, ARI/NMI 0.282/0.350, one-run 59.9%
+  non-overlapping (start every 17), eps 9.92: clusters 13, noise weekday-day 100.0%, noise quiet 1.7%
+[threshold] evening spans 85, weekend daytime spans 1668
+  windows inside one period core: 117
+  8-9: evening max 1.509, weekend max 2.148, T 2.148, evening mean 1.333; periods: reaction 19, unsure 1, none 5; period range 1.15-6.94
+  8-11: evening max 1.425, weekend max 1.583, T 1.583, evening mean 1.147; periods: reaction 0, unsure 0, none 25; period range 1.00-1.56
+[rooms v3] links 164
+  5251: T evening-only 1.237, weekend max 1.144, T v3 1.237
+    label_v3: class days class/unsure/none 20/3/2; weekend class/unsure 0/0 of 10
+    label_v1: class days class/unsure/none 20/3/2; weekend class/unsure 0/0 of 10
+    none periods: 11-24 5限 1.04, 11-25 5限 1.02
+  5351: T evening-only 1.121, weekend max 1.055, T v3 1.121
+    label_v3: class days class/unsure/none 14/10/1; weekend class/unsure 0/0 of 10
+    label_v1: class days class/unsure/none 14/10/1; weekend class/unsure 0/0 of 10
+    none periods: 11-25 5限 1.07
+  5451: T evening-only 1.157, weekend max 1.053, T v3 1.157
+    label_v3: class days class/unsure/none 5/7/13; weekend class/unsure 0/0 of 10
+    label_v1: class days class/unsure/none 5/7/13; weekend class/unsure 0/0 of 10
+    none periods: 11-23 2限 0.93, 11-23 3限 0.99, 11-23 4限 1.10, 11-23 5限 1.03, 11-24 1限 1.00, 11-24 2限 1.09, 11-24 3限 1.08, 11-24 5限 0.99, 11-25 5限 1.10, 11-26 1限 1.11, 11-26 2限 0.97, 11-27 1限 1.08, 11-27 5限 1.06
+  break check 5251: next to class 2.18 (n=30), no class either side 1.08 (n=2), p=0.0020
+  break check 5351: next to class 1.45 (n=22), no class either side 1.12 (n=1), p=0.0435
+  break check 5451: next to class 1.42 (n=9), no class either side 1.17 (n=16), p=0.0008
+[links v3] figures written

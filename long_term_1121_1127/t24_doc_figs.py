@@ -53,7 +53,7 @@ RAW_LINKS = [  # (link, label, colour)
     ("8-9", "8→9　2階 中央の廊下 → 2階 教室5251の中", C1),
     ("8-6", "8→6　2階 中央の廊下 → 2階 西の階段（弱い・よく途切れる）", C3),
 ]
-RAW_DAYS = ["2026-11-26", "2026-11-27", "2026-11-21"]
+RAW_DAYS = ["2026-11-22", "2026-11-23", "2026-11-24"]
 
 
 def fig_raw3days(t, X):
@@ -65,7 +65,7 @@ def fig_raw3days(t, X):
             for a, b in TT_PERIODS:
                 ax.axvspan(x0 + hm(a), x0 + hm(b), color="#fff1e3", lw=0, zorder=0)
         ax.axvline(x0, color=AXIS, lw=0.8, zorder=1)
-        ax.text(x0 + 12, -46.5, DAY_JA[day] + ("（測定の初日）" if day == "2026-11-21" else ""), ha="center", va="bottom",
+        ax.text(x0 + 12, -46.5, DAY_JA[day] + ("　授業あり" if day == "2026-11-23" else ""), ha="center", va="bottom",
                 fontsize=11, color=INK)
     for link, lab, col in RAW_LINKS:
         for k, day in enumerate(RAW_DAYS):

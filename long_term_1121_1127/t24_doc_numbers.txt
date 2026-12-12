@@ -1,16 +1,16 @@
 [raw 3 days] links: 8-11, 13-9, 8-9, 8-6
-  8-11 2026-11-26: received 99.8%, mean -53.1 dBm, day mean -53.1, night mean -53.0, day min/max -61/-51, night min/max -54/-52, SD day med 0.39, SD night med 0.24
-  8-11 2026-11-27: received 99.8%, mean -53.3 dBm, day mean -53.4, night mean -53.1, day min/max -59/-52, night min/max -54/-53, SD day med 0.47, SD night med 0.24
-  8-11 2026-11-21: received 98.2%, mean -53.2 dBm, day mean -53.2, night mean -53.4, day min/max -55/-52, night min/max -54/-53, SD day med 0.39, SD night med 0.49
-  13-9 2026-11-26: received 99.9%, mean -69.5 dBm, day mean -69.7, night mean -69.4, day min/max -86/-61, night min/max -74/-66, SD day med 1.61, SD night med 0.44
-  13-9 2026-11-27: received 99.8%, mean -69.8 dBm, day mean -70.0, night mean -69.7, day min/max -93/-64, night min/max -76/-64, SD day med 1.69, SD night med 0.39
-  13-9 2026-11-21: received 99.9%, mean -70.3 dBm, day mean -69.8, night mean -72.2, day min/max -73/-67, night min/max -75/-71, SD day med 0.24, SD night med 0.24
-  8-9 2026-11-26: received 99.7%, mean -78.5 dBm, day mean -80.9, night mean -77.7, day min/max -93/-73, night min/max -85/-77, SD day med 1.73, SD night med 0.47
-  8-9 2026-11-27: received 99.4%, mean -77.7 dBm, day mean -79.8, night mean -75.0, day min/max -93/-74, night min/max -78/-74, SD day med 1.46, SD night med 0.00
-  8-9 2026-11-21: received 99.9%, mean -77.8 dBm, day mean -78.8, night mean -76.1, day min/max -82/-75, night min/max -77/-76, SD day med 0.39, SD night med 0.25
-  8-6 2026-11-26: received 77.5%, mean -94.5 dBm, day mean -96.0, night mean -93.8, day min/max -98/-92, night min/max -97/-91, SD day med 1.22, SD night med 1.69
-  8-6 2026-11-27: received 49.6%, mean -94.3 dBm, day mean -96.2, night mean -93.6, day min/max -98/-92, night min/max -97/-91, SD day med 0.54, SD night med 1.80
-  8-6 2026-11-21: received 92.3%, mean -95.3 dBm, day mean -95.3, night mean -95.3, day min/max -97/-92, night min/max -98/-92, SD day med 1.55, SD night med 1.77
+  8-11 2026-11-22: received 97.5%, mean -53.0 dBm, day mean -53.0, night mean -53.1, day min/max -54/-52, night min/max -55/-52, SD day med 0.24, SD night med 0.24
+  8-11 2026-11-23: received 98.9%, mean -53.0 dBm, day mean -53.0, night mean -52.9, day min/max -59/-51, night min/max -54/-52, SD day med 0.35, SD night med 0.33
+  8-11 2026-11-24: received 99.8%, mean -53.1 dBm, day mean -53.2, night mean -53.0, day min/max -60/-51, night min/max -54/-53, SD day med 0.49, SD night med 0.24
+  13-9 2026-11-22: received 99.8%, mean -68.1 dBm, day mean -68.2, night mean -68.0, day min/max -69/-68, night min/max -69/-68, SD day med 0.39, SD night med 0.00
+  13-9 2026-11-23: received 99.6%, mean -71.4 dBm, day mean -73.0, night mean -68.6, day min/max -85/-64, night min/max -76/-66, SD day med 1.04, SD night med 0.44
+  13-9 2026-11-24: received 99.9%, mean -70.2 dBm, day mean -70.9, night mean -75.2, day min/max -90/-63, night min/max -77/-71, SD day med 1.95, SD night med 0.24
+  8-9 2026-11-22: received 98.8%, mean -78.2 dBm, day mean -78.2, night mean -78.3, day min/max -81/-76, night min/max -79/-76, SD day med 0.34, SD night med 0.47
+  8-9 2026-11-23: received 99.7%, mean -77.5 dBm, day mean -76.8, night mean -78.3, day min/max -91/-72, night min/max -81/-76, SD day med 0.85, SD night med 0.44
+  8-9 2026-11-24: received 99.5%, mean -79.7 dBm, day mean -82.1, night mean -77.5, day min/max -94/-74, night min/max -80/-75, SD day med 2.14, SD night med 0.49
+  8-6 2026-11-22: received 89.9%, mean -95.1 dBm, day mean -95.1, night mean -95.2, day min/max -98/-92, night min/max -98/-92, SD day med 1.86, SD night med 1.86
+  8-6 2026-11-23: received 82.3%, mean -95.2 dBm, day mean -95.8, night mean -95.3, day min/max -98/-91, night min/max -98/-92, SD day med 1.50, SD night med 1.89
+  8-6 2026-11-24: received 83.7%, mean -94.4 dBm, day mean -95.8, night mean -93.8, day min/max -98/-92, night min/max -97/-91, SD day med 1.35, SD night med 1.77
 [activity] links used: 123   window 17 samples, shift 1 sample, centred, min 5
   samples with activity NaN: 0  median links with a valid SD per sample: 123  min: 118
   weekday_day(11/24-27): median 0.702 dB  (p25 0.624, p75 0.793), n=3600
