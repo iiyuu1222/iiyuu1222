@@ -141,7 +141,7 @@ def floor_panel(fig, rect, f, G, node_size=210, node_fs=9.5, label_fs=13):
     ax.text(P.PX[0] + 2, P.PY[1] + 4, f"{f}F", ha="left", va="top", fontsize=label_fs, color="#222222", zorder=40)
     # spots no path covers (static: all links counted)
     H.draw_heat(ax, G, COVER, f, vmax=VMAX, uncovered=True).remove()
-    im = ax.imshow(H.to_image(G, np.full(len(G["x"]), np.nan), f), extent=H.extent(G), cmap=H.heat_cmap(), vmin=0,
+    im = ax.imshow(H.to_image(G, np.full(len(G["x"]), np.nan), f), extent=H.extent(G), cmap=H.heat_cmap(VMAX), vmin=0,
                    vmax=VMAX, zorder=5, interpolation="bilinear")
     M.draw_nodes_plan(ax, f, size=node_size, fs=node_fs)
     return ax, im
@@ -160,7 +160,7 @@ def cover(G, W):
 def colorbar(fig, rect, fs=9):
     import matplotlib as mpl
     cx = fig.add_axes(rect)
-    cb = fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(0, VMAX), cmap=H.heat_cmap()), cax=cx,
+    cb = fig.colorbar(mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(0, VMAX), cmap=H.heat_cmap(VMAX)), cax=cx,
                       orientation="horizontal", ticks=[0, 0.1, 0.2, 0.3, 0.4])
     cb.ax.set_xticklabels(["0 %", "10 %", "20 %", "30 %", "40 %〜"], fontsize=fs)
     cb.outline.set_visible(False)
@@ -173,7 +173,7 @@ def shade_periods(ax, x_of, days, y1):
             continue
         for n, a, b in SEGS:
             if n[-1] == "限":
-                ax.axvspan(x_of(day, hm(a)), x_of(day, hm(b)), color="#e9eef5", zorder=0, lw=0)
+                ax.axvspan(x_of(day, hm(a)), x_of(day, hm(b)), color="#f1e8da", zorder=0, lw=0)
 
 
 class Writer:
@@ -233,11 +233,12 @@ def video_day(J, G, W, day, tag, t0="07:00", t1="21:00", step=2, half=2, fps=20)
         ax, im = floor_panel(fig, [0.005, 0.615 - i * 0.297, 0.575, 0.287], f, G)
         ims.append((f, im))
     fig.text(0.012, 0.985, "どこが反応しているか（5 号館 2〜4 階、RSSI の揺れから判定）", fontsize=15, va="top")
-    fig.text(0.012, 0.945, "色＝その場所の上を通る電波の通り道のうち、いま「反応あり」の割合。濃いほど人が動いていそう。"
-                           "○＝ノード、灰色＝通り道が少なく分からない所。", fontsize=8.8, va="top", color="#555555")
+    fig.text(0.012, 0.945, "色＝その場所を通る電波の通り道のうち「反応あり」の割合。青＝反応なし、灰色＝分からない所、○＝ノード。",
+             fontsize=8.8, va="top", color="#555555")
     T = side_texts(fig, 0.615, 0.93)
-    colorbar(fig, [0.615, 0.40, 0.33, 0.018])
-    fig.text(0.615, 0.435, "色の目盛り", fontsize=9.5, color="#555555")
+    colorbar(fig, [0.615, 0.425, 0.33, 0.018])
+    fig.text(0.615, 0.457, "色の目盛り", fontsize=9.5, color="#555555")
+    H.key(fig, 0.615, 0.375, fs=9, row=True, short=True, dx=0.17)
     cx = fig.add_axes([0.63, 0.075, 0.345, 0.25])
     hx = lambda d_, s_: s_ / 3600
     shade_periods(cx, hx, [day], 1)
@@ -248,7 +249,7 @@ def video_day(J, G, W, day, tag, t0="07:00", t1="21:00", step=2, half=2, fps=20)
     cx.tick_params(axis="y", labelsize=8.5)
     for sp in ("top", "right"):
         cx.spines[sp].set_visible(False)
-    cx.set_title("建物全体で「反応あり」の割合（%）　青い帯＝授業の時間", fontsize=9.5, loc="left", color="#333333")
+    cx.set_title("建物全体で「反応あり」の割合（%）　薄茶の帯＝授業の時間", fontsize=9.5, loc="left", color="#333333")
     cur = cx.axvline(0, color="#111111", lw=1.2)
     dot, = cx.plot([], [], "o", color="#111111", ms=5)
     os.makedirs(OUTDIR, exist_ok=True)
@@ -295,8 +296,9 @@ def video_pair(J, G, W, days=("2026-11-21", "2026-11-24"), t0="07:00", t1="21:00
     fig.text(0.01, 0.985, "土曜日と火曜日を同じ時刻で並べる：どこが反応しているか", fontsize=16, va="top")
     t_clk = fig.text(0.99, 0.985, "", fontsize=30, va="top", ha="right")
     fig.text(0.01, 0.945, "色＝その場所の上を通る電波の通り道のうち「反応あり」の割合（濃いほど人が動いていそう）。"
-                          "○＝ノード、灰色＝分からない所。", fontsize=9.5, va="top", color="#555555")
+                          "青＝反応なし、灰色＝分からない所、○＝ノード。", fontsize=9.5, va="top", color="#555555")
     colorbar(fig, [0.06, 0.035, 0.25, 0.018])
+    H.key(fig, 0.06, 0.095, fs=9, row=True, short=True, dx=0.15)
     cx = fig.add_axes([0.40, 0.04, 0.57, 0.09])
     shade_periods(cx, lambda d_, s_: s_ / 3600, [days[1]], 1)
     for d, col in zip(days, ("#888888", "#c2410c")):
@@ -348,11 +350,12 @@ def video_week(J, G, W, step=10, half=5, fps=24):
         ax, im = floor_panel(fig, [0.005, 0.615 - i * 0.297, 0.575, 0.287], f, G)
         ims.append((f, im))
     fig.text(0.012, 0.985, "1 週間を早送り：どこが反応しているか（11/21〜27）", fontsize=15, va="top")
-    fig.text(0.012, 0.945, "色＝その場所の上を通る電波の通り道のうち「反応あり」の割合。1 コマ＝6 分。"
-                           "○＝ノード、灰色＝分からない所。", fontsize=8.8, va="top", color="#555555")
+    fig.text(0.012, 0.945, "色＝その場所を通る電波の通り道のうち「反応あり」の割合。1 コマ＝6 分。青＝反応なし、灰色＝分からない所。",
+             fontsize=8.8, va="top", color="#555555")
     T = side_texts(fig, 0.615, 0.93)
-    colorbar(fig, [0.615, 0.40, 0.33, 0.018])
-    fig.text(0.615, 0.435, "色の目盛り", fontsize=9.5, color="#555555")
+    colorbar(fig, [0.615, 0.425, 0.33, 0.018])
+    fig.text(0.615, 0.457, "色の目盛り", fontsize=9.5, color="#555555")
+    H.key(fig, 0.615, 0.375, fs=9, row=True, short=True, dx=0.17)
     cx = fig.add_axes([0.63, 0.075, 0.345, 0.25])
     for k, d in enumerate(days):
         if d in H.WE:
@@ -367,7 +370,7 @@ def video_week(J, G, W, step=10, half=5, fps=24):
         cx.axvline(k, color="#cccccc", lw=0.6)
     for sp in ("top", "right"):
         cx.spines[sp].set_visible(False)
-    cx.set_title("建物全体で「反応あり」の割合（%）　灰色＝土日", fontsize=9.5, loc="left")
+    cx.set_title("建物全体で「反応あり」の割合（%）　灰色＝土日、薄茶＝授業の時間", fontsize=9.5, loc="left")
     cur = cx.axvline(0, color="#111111", lw=1.2)
     path = os.path.join(OUTDIR, "v3_week.mp4")
     wr = Writer(fig, path, fps)

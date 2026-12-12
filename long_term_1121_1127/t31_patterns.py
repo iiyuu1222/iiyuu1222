@@ -127,10 +127,11 @@ def fig_bands(J, G, W):
         ims = stack(fig, 0.01 + c * 0.247, 0.5 - r * 0.455, 0.235, 0.40, G, h, title=f"{name}\n全体 {tot:.1f} %")
         im = ims[0]
         note(f"  {name}: all links {tot:.1f} %; " + ", ".join(f"{p} {v:.0%}" for p, v in top_places(G, h)))
-    colorbar(fig, im, [0.36, 0.035, 0.3, 0.014])
+    colorbar(fig, im, [0.30, 0.035, 0.3, 0.014])
+    H.key(fig, 0.64, 0.036, fs=9.5)
     fig.text(0.01, 0.995, "どこが反応しているか（地図の上の色）：時間帯ごと（11/23〜27 の平均。右下だけ土日）", fontsize=15, va="top")
     fig.text(0.01, 0.97, "色＝その場所を通るリンク（2 台のノードを結ぶ電波の通り道）のうち、反応ありになった割合。"
-                         "灰色の点々＝通るリンクが 3 本未満で分からない場所。○＝ノード。", fontsize=9.5, va="top", color="#555555")
+                         "青＝反応なし（人のいない時間と同じ 2 % 以下）。灰色＝通るリンクが 3 本未満で分からない場所。○＝ノード。", fontsize=9.5, va="top", color="#555555")
     save(fig, "fig_where_bands")
 
 
@@ -216,12 +217,12 @@ def fig_nodes(J):
             if i == 0:
                 ax.set_title(f"{name}\n全体 {share(J, m):.1f} %", fontsize=10, loc="left", pad=3)
     ax = fig.add_axes([0.38, 0.01, 0.26, 0.05]); ax.axis("off"); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-    for j, v in enumerate([0.05, 0.1, 0.2, 0.4]):
-        ax.scatter([0.1 + j * 0.22], [0.5], s=node_area(v), color=cmap(float(v / VMAX)), edgecolor="#7a2a05", lw=0.8)
-        ax.text(0.1 + j * 0.22 + 0.05, 0.5, f"{v:.0%}", va="center", fontsize=9)
+    for j, v in enumerate([0.01, 0.05, 0.1, 0.2, 0.4]):
+        ax.scatter([0.06 + j * 0.19], [0.5], s=node_area(v), color=cmap(float(v / VMAX)), edgecolor="#7a2a05", lw=0.8)
+        ax.text(0.06 + j * 0.19 + 0.045, 0.5, f"{v:.0%}" + ("（青）" if v <= H.QUIET else ""), va="center", fontsize=9)
     fig.text(0.01, 0.995, "ノードごとに見る：そのノードにつながるリンクのうち反応ありの割合（円が大きく濃いほど多い）", fontsize=15, va="top")
     fig.text(0.01, 0.97, "地図の上の色（ヒートマップ）を使わない見方です。11/23〜27 の平均（右下だけ土日）。"
-                         "40 % 以上はすべて同じ大きさ・同じ色です。", fontsize=9.5, va="top", color="#555555")
+                         "40 % 以上はすべて同じ大きさ・同じ色です。2 % 以下（人のいない時間と同じくらい）は青です。", fontsize=9.5, va="top", color="#555555")
     save(fig, "fig_where_nodes")
 
 
@@ -240,7 +241,8 @@ def fig_hours(J, G, W):
             ims = stack(fig, 0.005 + c * 0.142, 0.505 - r * 0.47, 0.137, 0.42, G, h, title=f"{hr}:00〜{hr + 1}:00　{tot:.1f} %",
                         node_size=28, node_fs=0, tfs=10)
             im = ims[0]
-        colorbar(fig, im, [0.36, 0.03, 0.3, 0.014])
+        colorbar(fig, im, [0.30, 0.03, 0.3, 0.014])
+        H.key(fig, 0.64, 0.040, fs=9.5)
         fig.text(0.01, 0.995, f"{title}を 1 時間ごとに：どこが反応しているか", fontsize=15, va="top")
         fig.text(0.01, 0.965, "各パネルの数字＝その 1 時間に始まる窓で反応ありになったリンクの割合（全体）。各パネルは上から 4F・3F・2F。○＝ノード（番号は省略）。",
                  fontsize=9.5, va="top", color="#555555")
@@ -273,7 +275,7 @@ def fig_matrix(J, G, W):
     for p, (tag, title) in enumerate((("class", "(a) 授業のある日（11/23〜27 の平均）"), ("weekend", "(b) 土日（11/21・22 の平均）"))):
         ax = fig.add_axes([0.24, 0.505 - p * 0.465, 0.70, 0.40])
         mat = A[tag][keep]
-        im = ax.imshow(mat, aspect="auto", cmap=H.heat_cmap(), vmin=0, vmax=0.3, interpolation="nearest",
+        im = ax.imshow(mat, aspect="auto", cmap=H.heat_cmap(0.3), vmin=0, vmax=0.3, interpolation="nearest",
                        extent=[t0 / 3600, t1 / 3600, len(keep), 0])
         ax.set_facecolor("#f3f3f3")
         ax.set_yticks(np.arange(len(keep)) + 0.5)
@@ -298,7 +300,8 @@ def fig_matrix(J, G, W):
     cb.set_label("その場所を通るリンクのうち反応ありの割合", fontsize=9)
     fig.text(0.01, 0.995, "場所 × 時刻：どの場所が、いつ反応しているか", fontsize=15, va="top")
     fig.text(0.01, 0.973, "場所は地図の部屋や廊下をまとめたもの（x は階の数字：2F なら 5251、3F なら 5351）。点線＝1〜5 限の始まりと終わり。"
-                          "灰色＝通るリンクが少なく分からない時間。", fontsize=9.5, va="top", color="#555555")
+                          "青＝反応なし（2 % 以下）。灰色＝通るリンクが少なく分からない時間。", fontsize=9.5, va="top", color="#555555")
+    H.key(fig, 0.70, 0.957, fs=9.5)
     save(fig, "fig_where_matrix")
     note("[matrix] class days, mean over 9:00-18:40 per place")
     j0, j1 = (9 * 3600 - t0) // step, (int(18.67 * 3600) - t0) // step
@@ -330,7 +333,11 @@ def fig_3d(J, G, W):
         M.draw_nodes_3d(ax, size=150, fs=7.5)
         ax.set_title(f"{name}　全体 {tot:.1f} %", fontsize=12, loc="left")
     fig.text(0.01, 0.995, "ななめ上から見た、どこが反応しているか（11/23〜27 の平均。右下だけ土日）", fontsize=15, va="top")
-    fig.text(0.01, 0.975, "色の意味は平面の図と同じです（その場所を通るリンクのうち反応ありの割合、濃いほど多い）。", fontsize=9.5, va="top", color="#555555")
+    fig.text(0.01, 0.975, "色の意味は平面の図と同じです（その場所を通るリンクのうち反応ありの割合、濃いほど多い。"
+                          "青＝反応なし。通るリンクが 3 本未満の所は色をつけていません）。", fontsize=9.5, va="top", color="#555555")
+    import matplotlib as mpl
+    colorbar(fig, mpl.cm.ScalarMappable(norm=mpl.colors.Normalize(0, VMAX), cmap=cmap), [0.30, 0.03, 0.3, 0.012])
+    H.key(fig, 0.64, 0.045, fs=9.5)
     save(fig, "fig_where_3d")
 
 
@@ -348,7 +355,8 @@ def fig_days(J, G, W):
         h, tot = heat_of(J, W, mask_of(J, [("09:00", "18:40")], [day]))
         ims = stack(fig, 0.005 + k * 0.142, 0.1, 0.137, 0.76, G, h, title=f"{lab[day]}\n全体 {tot:.1f} %", node_size=28, node_fs=0)
         im = ims[0]
-    colorbar(fig, im, [0.36, 0.045, 0.3, 0.025])
+    colorbar(fig, im, [0.30, 0.045, 0.3, 0.025])
+    H.key(fig, 0.64, 0.075, fs=9.5)
     fig.text(0.01, 0.995, "日ごとに見る：9:00〜18:40 にどこが反応したか", fontsize=15, va="top")
     save(fig, "fig_where_days")
 

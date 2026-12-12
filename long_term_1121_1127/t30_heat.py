@@ -149,26 +149,50 @@ def zones(G):
     return out, names
 
 
-def heat_cmap():
-    """0 = see-through (the plan shows), then yellow -> orange -> dark red"""
+QUIET = 0.02   # at or below this share a place is drawn blue: "no reaction", the level of the times without people
+#                (no-class nights and weekend daytime: 99 % of the cells are at or below 1.4 %, the highest 3.0 %)
+QUIET_COLOR = (0.23, 0.47, 0.76)
+UNKNOWN_COLOR = "#d9d9d9"
+
+
+def heat_cmap(vmax=0.4, quiet=QUIET):
+    """0 .. quiet: blue (no reaction, as in the empty building), then pale yellow -> orange -> dark red up to vmax"""
     from matplotlib.colors import LinearSegmentedColormap
-    c = [(0.00, (1.00, 1.00, 1.00, 0.00)), (0.08, (1.00, 0.93, 0.62, 0.55)), (0.30, (0.99, 0.70, 0.30, 0.80)),
-         (0.60, (0.93, 0.35, 0.13, 0.90)), (1.00, (0.55, 0.05, 0.05, 0.95))]
+    q = quiet / vmax
+    c = [(0.00, QUIET_COLOR + (0.72,)), (q * 0.5, (0.50, 0.69, 0.89, 0.58)), (q, (0.84, 0.91, 0.98, 0.42)),
+         (q + 0.015, (1.00, 0.96, 0.80, 0.42)), (max(q + 0.04, 0.12), (1.00, 0.90, 0.55, 0.60)),
+         (0.30, (0.99, 0.70, 0.30, 0.80)), (0.60, (0.93, 0.35, 0.13, 0.90)), (1.00, (0.55, 0.05, 0.05, 0.95))]
     cm = LinearSegmentedColormap.from_list("heat", [(p, col) for p, col in c])
     cm.set_bad((0, 0, 0, 0))
     return cm
 
 
+def key(fig, x, y, fs=9.5, row=False, short=False, dx=0.2, sw=0.012, sh=0.014):
+    """the two colours that are not on the colour bar: blue = no reaction, grey = unknown (figure coordinates).
+    row=True puts them side by side (dx apart), else one under the other"""
+    import matplotlib.patches as mp
+    if short:
+        items = [(QUIET_COLOR + (0.72,), f"青＝反応なし（{QUIET * 100:.0f} % 以下）"), (UNKNOWN_COLOR, "灰色＝分からない")]
+    else:
+        items = [(QUIET_COLOR + (0.72,), f"青＝反応なし（{QUIET * 100:.0f} % 以下。人のいない土日の昼や夜と同じくらい）"),
+                 (UNKNOWN_COLOR, "灰色＝分からない（上を通る線が 3 本未満）")]
+    for k, (col, text) in enumerate(items):
+        xx, yy = (x + k * dx, y) if row else (x, y - k * 0.024)
+        fig.patches.append(mp.Rectangle((xx, yy - sh / 2), sw, sh, transform=fig.transFigure, facecolor=col,
+                                        edgecolor="#888888", lw=0.5))
+        fig.text(xx + sw + 0.004, yy, text, fontsize=fs, va="center", color="#333333")
+
+
 def draw_heat(ax, G, h, floor, vmax=0.4, zorder=5, uncovered=True):
     """heat on a 2-D plan drawn by t29_map.draw_plan; cells passed by too few links are dotted grey"""
     img = to_image(G, h, floor)
-    im = ax.imshow(img, extent=extent(G), cmap=heat_cmap(), vmin=0, vmax=vmax, zorder=zorder, interpolation="bilinear")
+    im = ax.imshow(img, extent=extent(G), cmap=heat_cmap(vmax), vmin=0, vmax=vmax, zorder=zorder, interpolation="bilinear")
     if uncovered:
         unc = np.full(img.shape, np.nan)
         m = G["floor"] == floor
         miss = ~np.isfinite(h[m])
         unc[G["iy"][m][miss], G["ix"][m][miss]] = 1
-        ax.imshow(unc, extent=extent(G), cmap=__import__("matplotlib.colors", fromlist=["x"]).ListedColormap(["#d9d9d9"]),
+        ax.imshow(unc, extent=extent(G), cmap=__import__("matplotlib.colors", fromlist=["x"]).ListedColormap([UNKNOWN_COLOR]),
                   alpha=0.55, zorder=zorder - 0.5, interpolation="nearest")
     return im
 
@@ -214,7 +238,7 @@ def fig_how(J, G, W):
     for i, f in enumerate((4, 3, 2)):
         ax = panel([0.01 + i * 0.33, 0.12, 0.32, 0.3], f, "(c) 1 つのマスを通るリンクの数" if i == 0 else None)
         v = np.where(n >= MIN_LINKS, n, np.nan)
-        im = ax.imshow(to_image(G, v, f), extent=extent(G), cmap="Blues", vmin=0, vmax=30, alpha=0.85, zorder=6, interpolation="nearest")
+        im = ax.imshow(to_image(G, v, f), extent=extent(G), cmap="Purples", vmin=0, vmax=30, alpha=0.85, zorder=6, interpolation="nearest")
         u = np.where(n < MIN_LINKS, 1.0, np.nan)
         ax.imshow(to_image(G, u, f), extent=extent(G), cmap=ListedColormap(["#9a9a9a"]), alpha=0.6, zorder=6, interpolation="nearest")
         M.draw_nodes_plan(ax, f, size=90, fs=6.5)
@@ -235,6 +259,7 @@ def main():
     for f in M.FLOORS:
         m = G["floor"] == f
         print(f"  {f}F: cells {m.sum()}, covered {np.mean(cov[m] >= MIN_LINKS):.1%}")
+    fig_how(J, G, W)
 
 
 if __name__ == "__main__":
