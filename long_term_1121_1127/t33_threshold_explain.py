@@ -14,6 +14,8 @@ Figures
   fig_th6_week      the same link over the whole week
   fig_th7_T_all     T of all 165 links
 Numbers: t33_threshold_numbers.txt
+This is the EARLIER five-step explanation (with "divide by the usual SD"). It rebuilds that judgement itself from t26
+(old_judgement), because the heat maps now use the four-step judgement of t34 (explained by t35_threshold_4steps.py).
 Run: python t33_threshold_explain.py
 """
 import os
@@ -58,9 +60,22 @@ def arrow_name(lk):
     return f"{a}→{b}"
 
 
+def old_judgement():
+    """the five-step judgement as the earlier t30 cached it: labels of t26 (17 samples, sd, 99th percentile) and
+    v = log2 of the SD divided by the link's weekend-daytime median SD, T on the same scale"""
+    import t26_short_windows as S26
+    t, X, links, d, sec, res = S26.run()
+    r = res[(17, "sd", 99)]
+    lab = np.where(np.isfinite(r["lab"]), r["lab"], -1).astype(np.int8)
+    tt = pd.DatetimeIndex(t)
+    v = S26.indicators(X, links, 17, category(tt) == "weekend_day")["sd"].astype(np.float32)
+    return dict(t=np.asarray(tt.values, "datetime64[s]"), d=np.asarray(d, dtype="U10"), sec=np.asarray(sec, np.int32),
+                links=np.asarray(links, dtype="U8"), lab=lab, v=v, T=np.asarray(r["T"], np.float32))
+
+
 def data():
     t, X = load_rssi()
-    J = H.judgement()
+    J = old_judgement()
     links = [str(x) for x in J["links"]]
     tt = pd.DatetimeIndex(t)
     ref = category(tt) == "weekend_day"

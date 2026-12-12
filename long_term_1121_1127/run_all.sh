@@ -37,9 +37,12 @@ python3 t26_short_windows.py 2>&1 | tee logs/t26_short_windows.log    # 10-min w
 python3 t27_timeline_links.py 2>&1 | tee logs/t27_timeline_links.log  # day timeline, links in 3-D per time band
 python3 t28_day_fluct.py 2>&1 | tee logs/t28_day_fluct.log            # 11/24 in time order, fluctuation of all 165 links
 python3 t29_map.py                                                    # building map from building_layout.csv / building_nodes.csv
+python3 t34_judge_db.py 2>&1 | tee logs/t34_judge_db.log              # 4-step judgement in dB (no division step); writes the judgement cache used by t30-t32
 python3 t30_heat.py 2>&1 | tee logs/t30_heat.log                      # heat on the map (link paths over 0.6 m cells)
 python3 t31_patterns.py 2>&1 | tee logs/t31_patterns.log              # image patterns of where/when (fig_where_*, fig_*links3d_new)
 python3 t32_video.py v1 v2 v3 gif 2>&1 | tee logs/t32_video.log       # videos in video/ (needs ffmpeg; takes 10+ minutes)
-python3 t33_threshold_explain.py 2>&1 | tee logs/t33_threshold_explain.log  # step-by-step threshold figures (fig_th0..th7)
+python3 t33_threshold_explain.py 2>&1 | tee logs/t33_threshold_explain.log  # earlier 5-step threshold figures (fig_th0..th7), kept for comparison
+python3 t35_threshold_4steps.py 2>&1 | tee logs/t35_threshold_4steps.log  # 4-step threshold figures in dB (fig_s0..s6)
+python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

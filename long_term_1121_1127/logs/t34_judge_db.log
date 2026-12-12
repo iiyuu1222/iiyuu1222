@@ -1,0 +1,9 @@
+[setup] 165 links, 16800 windows each (stamped every 36 s); no-class windows 2572 (evenings 670, weekend 1902)
+[T] median 1.360 dB, quartiles 0.947-1.902 dB, min 0.509, max 4.545
+[share] no-class windows (in T): reaction 0.60%, unsure 0.94%, none 98.46%
+[share] weekend daytime (that day left out): reaction 0.52%, unsure 0.84%, none 98.63%
+[share] class-day evenings 19:00-20:30 (in T): reaction 0.84%, unsure 1.21%, none 97.95%
+[share] night 0-6 h (never in T): reaction 0.41%, unsure 0.59%, none 98.99%
+[share] class periods 1-4: reaction 7.48%, unsure 2.81%, none 89.70%
+[check] old 5-step labels vs new 4-step labels: 2639300 windows with data, same 2639240, different 60 (0.0023%); at the different windows SD / T is within 0.00015 of 1 or 1.1 (they lie on a line)
+ok
