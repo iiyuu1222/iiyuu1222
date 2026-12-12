@@ -26,3 +26,5 @@ python3 t17_explain3d.py                                            # 3-D explan
 python3 t18_day.py 2>&1 | tee logs/t18_day.log                    # whole day, uses t17_between.py
 python3 t18_explain.py 2>&1 | tee logs/t18_explain.log            # explanation figures; needs hmmlearn
 python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data table (xlsx, not committed) and fig_raw_grid
+python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
+bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

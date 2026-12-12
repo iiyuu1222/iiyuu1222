@@ -1221,6 +1221,8 @@ LR・A の確率（10 分の移動平均）から、人がいる時間を推定�
 | `t18_day_where.csv`、`t18_day_where_mean.csv` | 場所 × 10 分の値（全日）、平日・11/23・土日の時刻ごとの平均 |
 | `t18_explain.py` | 7-11 節の説明用の図（`fig_explain_sd`、`fig_explain_shift`、`fig_explain_threshold`、`fig_explain_hmm`）、しきい値の幅を変えたとき |
 | `t18_raw_table.py` | 生データを横に並べた表 `t18_raw_rssi.xlsx`（リポジトリには入れない）と `fig_raw_grid` |
+| `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |
+| `report_overleaf/` | 先生への報告書（Overleaf 用 LaTeX、`main.tex`）。`build_zip.sh` で図をコピーして zip を作る。コンパイラは LuaLaTeX |
 | `t17_between.csv` | 組 × 授業中・休み時間・夜 × 日 × 時限の値と判定 |
 | `t17_between_summary.csv`、`t17_between_variants.csv` | 組ごとの「いる」の割合、判定の幅を変えたとき |
 | `t16_rooms_unsup.csv` | 方法 × 教室 × 日 × 時限の判定（土日も含む） |

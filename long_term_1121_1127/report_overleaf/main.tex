@@ -1,0 +1,450 @@
+% ------------------------------------------------------------
+% Overleaf での使い方
+%   1. New Project → Upload Project でこの zip をアップロード
+%   2. 左上の Menu → Compiler を「LuaLaTeX」にする
+%   3. Recompile
+% 図は figures/ に入っています（作ったプログラムは long_term_1121_1127/ の t*.py）。
+% ------------------------------------------------------------
+\documentclass[a4paper,11pt]{ltjsarticle}
+\usepackage[margin=22mm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage[section]{placeins}
+\usepackage{caption}
+\usepackage{float}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.15}
+% 図の置き方（図だけのページや大きな空白を減らす）
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+\title{5号館 長期 RSSI 測定（2026/11/21〜27）の解析報告\\[2pt]
+\large RSSI だけから、人がいる時間・場所・授業をしている教室をどこまで推定できるか}
+\author{}   % 名前を入れてください
+\date{\today}
+
+\begin{document}
+\maketitle
+
+% ============================================================
+\section*{要旨}
+
+5号館の 2〜4 階に置いた LoRa ノード 18 台の RSSI（受信電波の強さ）を 1 週間記録したデータから，
+建物に人がいる時間，人が多い場所，授業をしている教室を推定した．
+使ったのは RSSI だけで，同時に記録された温度・湿度などの環境データは使っていない．
+人数の記録や部屋ごとの時間割（正解データ）はないので，大学の時間割，土日，夜と比べて確かめた．
+
+\begin{table}[H]
+\centering
+\caption{この解析で分かったこと・分からないこと}
+\label{tab:summary}
+\begin{tabularx}{\linewidth}{@{}p{30mm}L@{}}
+\toprule
+\textbf{分かった} &
+・建物に人がいる時間帯（平日の昼だけ揺れが大きい．土日・夜は小さい）\newline
+・休み時間に人が動くこと（揺れの山が時間割の休み時間と $-3$〜$+1$ 分でそろう）\newline
+・11/23（祝日）は平日と同じ動き $\to$ 授業日だったと考えられる\newline
+・人が多い場所（休み時間は中央の廊下，授業中は教室 5251）\newline
+・教室 5251 の時限ごとの授業の有無（25 時限中 20 で授業あり）\\
+\midrule
+\textbf{だいたい分かった} &
+・人が来る・帰る時刻（来る 8:19〜8:34，帰る 19:57〜20:44）\newline
+・教室 5351・5451 の授業の有無（揺れが小さく，判定できない時限が多い）\newline
+・中にノードがない教室 5274 の使用（「5274 かその前あたり」まで）\newline
+・授業のある日だけ早朝（5:50〜8:00）に人が動くこと\\
+\midrule
+\textbf{分からない} &
+・人数，部屋の中のどこにいるか\newline
+・ノードもノード間の線もない部屋（5241・5242・5341・5441 など）\newline
+・推定の正確さ（正解データがないため，確かめた範囲は間接的）\newline
+・11/27 夜の 5274 の線の変化，ノード 17 だけ平日に揺れが小さい理由\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+% ============================================================
+\section{測定とデータ}
+
+\begin{itemize}
+  \item 期間：2026/11/21（土）〜11/27（金）の 7 日間．11/21・22 は土日，11/23（月）は祝日（勤労感謝の日），11/24〜27 は平日．
+  \item ノード：2・3・4 階に 6 台ずつ，計 18 台．各階でほぼ同じ位置に置かれている（図~\ref{fig:setup}）．
+  \item 記録：36 秒ごとに，各ノードがほかのノードから受け取った電波の強さ（RSSI，単位 dBm）．7 日で 16,800 行．
+  \item リンク：「送信ノード$\to$受信ノード」の組を 1 本のリンクと呼ぶ．値が記録されたリンクは 212 本（同じ階 66 本，ほかの階 146 本）．
+  \item 使ったデータ：RSSI のシートだけ．
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.62\linewidth]{fig_3d_setup}
+  \caption{建物とノードの配置．3 つの階を重ねて描いた．丸がノード（番号つき）．
+  部屋の形は設置図から読み取ったおおよそのもの．}
+  \label{fig:setup}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.72\linewidth]{fig_raw_grid}
+  \caption{生データ：18 × 18 の各マスが「行のノードが送り，列のノードが受けた」リンクの 1 週間の RSSI．
+  空白のマスは一度も受信されなかった組．平日の昼に値が上下するリンクが多い．
+  全リンクの数値は Excel の表（\texttt{t18\_raw\_rssi.xlsx}）にまとめた．}
+  \label{fig:raw}
+\end{figure}
+
+% ============================================================
+\section{使った方法と，それぞれが何か}
+
+\subsection{揺らぎ（10 分間の標準偏差）}
+
+\textbf{何か}：人が電波の通り道の近くで動くと，電波がさえぎられたり反射したりして RSSI が上下する．
+人がいないと値はほとんど変わらない．
+そこで，10 分間（16〜17 個の値）の標準偏差（SD，単位 dB）を「揺らぎ」とし，人の動きの目安にした（図~\ref{fig:sd}）．
+人が止まって立っているだけだと平均は下がるが SD はあまり大きくならないので，SD は主に「人の動き」を見ている．
+
+\textbf{なぜ 10 分か}：
+\begin{itemize}
+  \item 休み時間が 10 分なので，休み時間 1 回が窓 1 つに入る．
+  \item RSSI は 1 dB 刻みの整数なので，値が 5 個程度だと SD が飛び飛びになる．10 分なら 16〜17 個ある．
+  \item 最初に決めた値で，結果に合わせて選んだものではない．3〜60 分でも試し，結論は変わらなかった．
+\end{itemize}
+
+\textbf{活動指数}：値が 90\% 以上そろっている 123 本のリンク（18 台すべてを含む）の揺らぎの中央値．建物全体の動きの目安．
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_explain_sd}
+  \caption{揺らぎの例（リンク 9$\to$8：教室 5251 から中央の廊下）．点は 36 秒ごとの値．
+  平日（11/25）の 10 時台は 10 分の SD が 1.1〜3.8 dB，日曜（11/22）は 0〜0.6 dB．}
+  \label{fig:sd}
+\end{figure}
+
+\subsection{ノードの項（リンクの揺らぎを 2 台に分ける）}
+
+\textbf{何か}：あるノードのすぐ近くで人が動くと，そのノードが送る・受けるリンクがまとめて揺れる．
+そこで各リンクの揺らぎ（土日の昼を 1 としたときの比の対数）を
+\[
+  y_{a \to b} = u_a + u_b + r_{a \to b}
+\]
+と，送信ノード $a$ の分 $u_a$，受信ノード $b$ の分 $u_b$，残り $r$ に分けた（リッジ回帰，$\lambda = 1$）．
+$u$ が大きいノードの近くで人が動いている，と考える．
+教室 5251・5351・5451 はそれぞれ中にノード 9・13・16 があるので，そのノードの項を教室の値として使った．
+
+\subsection{受信率}
+
+10 分間に届いたパケットの割合．人の体で電波が弱まると，もともと弱いリンクは届かなくなる．
+中にノードがない部屋を「2 台のノードの間」として調べるときに使った（\ref{sec:between} 節）．
+
+\subsection{機械学習}
+
+\begin{description}
+  \item[ロジスティック回帰（教師あり学習）]
+  揺らぎなどの特徴から「人がいる確率」を出すモデル．正解ラベルがないので，
+  「平日の昼 ＝ いる，土日の昼と夜 ＝ いない」という仮のラベルで学習した．
+  1 日分を学習から外し，その日を推定する（leave-one-day-out）ことで，学習に使っていない日に当てはまるかを確かめた．
+  \item[隠れマルコフモデル（HMM，教師なし学習）]
+  外から見えない状態（例：空・少し人がいる・授業）があり，状態ごとに出やすい揺れの大きさが決まっている，と考えるモデル．
+  状態は 10 分ごとに決まった確率でだけ移る．ラベルを使わずに，揺れの並びだけから状態を推定する．
+  時間の順番を使うので，1 回だけ大きく揺れた窓に引きずられにくい（図~\ref{fig:hmm}）．
+  \item[DBSCAN（これまでの方法）]
+  近くに点が多く集まっているところをクラスタとし，どこにも属さない点をノイズとするクラスタリング．
+  \item[Isolation Forest（IF）]
+  ほかと違う点（外れ値）を見つける方法．DBSCAN の前処理として外れ値を除く・埋める場合と比べた．
+\end{description}
+
+\subsection{しきい値による判定（教室の授業）}
+
+平日の夜 19:00〜20:30 は建物に人がいるが授業はない．
+この時間の 80 分の平均（各日 2 つ × 5 日 ＝ 10 個）の最大を「授業がなくても出る大きさ」とし，しきい値にした．
+しきい値すれすれの時限を無理に決めないように，その 10\% 上までは「判定できない」とした（図~\ref{fig:threshold}）．
+
+% ============================================================
+\section{結果}
+
+\subsection{建物に人がいる時間}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_r_activity}
+  \caption{日 × 時刻ごとの活動指数（10 分ごと）．平日と 11/23 の 8 時台〜20 時ごろだけ色が濃い．}
+  \label{fig:activity}
+\end{figure}
+
+\begin{itemize}
+  \item 活動指数（中央値）は，平日の昼 0.70 dB，11/23 の昼 0.68 dB，土日の昼 0.49 dB，夜中 0.45 dB（図~\ref{fig:activity}）．
+  \item 平日の昼と土日の昼の窓は，活動指数だけでほぼ完全に分けられる（AUC 0.999）．
+  \item 11/23 は祝日だが，1 日の動きの形が平日と相関 0.88，土日と 0.47 で，授業日だったと考えられる（大学の暦で確認が必要）．
+\end{itemize}
+
+\subsection{休み時間と時間割}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_explain_shift}
+  \caption{休み時間がそろっているかの確かめ方．
+  ① 時間割で決まる「教室を移る 10 分」7 か所（橙）の揺らぎを，その日の 8:00〜19:30 の平均と比べる．
+  ② 7 か所をまとめて $-60$〜$+60$ 分，1 分ずつずらして同じ計算をし，最も大きくなるずれを調べる．}
+  \label{fig:shift}
+\end{figure}
+
+\begin{itemize}
+  \item 5 回の休み時間の揺らぎは，授業中の 1.32〜1.51 倍．山は 10:44，12:34，13:14，15:03，16:55．土日は 0.99〜1.02 倍で山がない．
+  \item ずらして調べると（図~\ref{fig:shift}），平日 4 日と 11/23 はすべて $-3$〜$+1$ 分で最大になった．
+        ずれ 0 分で 0.10〜0.17 dB，15 分以上ずらすと 0.05 dB 以下．揺れの山は時間割と分単位でそろっている．
+  \item 使ったのは 123 本のリンクの中央値で，特定のノードではなく建物全体の動きを見ている．
+\end{itemize}
+
+\subsection{機械学習による「人がいる確率」と，来る・帰る時刻}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_r_presence}
+  \caption{ロジスティック回帰で推定した，建物に人がいる確率（1 時間ごとの平均）．
+  各日はその日を学習に使わずに推定した．印は推定した来る・帰る時刻．}
+  \label{fig:presence}
+\end{figure}
+
+\begin{itemize}
+  \item 学習に使っていない平日を AUC 1.000 で分け，土日を「いる」とした割合は 0\%．11/23 は 9〜18 時の 99.7\% が「いる」（図~\ref{fig:presence}）．
+  \item 来る時刻は 8:19〜8:34，帰る時刻は 19:57〜20:44（平日と 11/23 の 5 日）．
+  \item ラベルを使わない HMM（2 状態）でも同じ分け方になった（ARI 0.889）．
+  \item 時間割を使わずに確率の山を探すと，休み時間 25 回中 24 回が見つかった（休み時間の始まりから中央値 $+3$ 分）．
+  \item ただし，活動指数だけでもほぼ同じくらい分けられる（AUC 0.977・0.988）．機械学習で大きく良くなったわけではない．
+\end{itemize}
+
+\subsection{受信率}
+
+人がいると，弱いリンクを中心にパケットが届かなくなる．
+212 本の平均で 0.76（土日の昼）$\to$ 0.72（平日の昼），最も下がったリンク 14$\to$7 は 0.955 $\to$ 0.221．
+
+\subsection{人が多い場所}\label{sec:place}
+
+\begin{itemize}
+  \item RSSI だけで「各階で同じ位置にあるノードの組」（6 組・18 台）を推定し，設置図と照らし合わせると，すべて正しかった．
+  \item 休み時間は中央の廊下（土日の 2.9〜3.3 倍），授業中は教室，特に 2 階の 5251 が 3.0 倍で最も大きい（図~\ref{fig:class}，\ref{fig:break}）．
+  \item 西の階段・EV 前はほとんど人が通らない．
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_3d_class}
+  \caption{授業中に人がいたところ（平日 11/23〜27 の 1〜5 限，RSSI だけから推定）．}
+  \label{fig:class}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_3d_break}
+  \caption{休み時間に人が動いたところ．中央の廊下は休み時間に土日の約 3 倍揺れる．
+  線は休み時間にだけ「2 台の間に人がいる」となった組．数字は 25 回（5 日 × 5 回）のうちの数．}
+  \label{fig:break}
+\end{figure}
+
+\subsection{教室ごとの授業の有無（中にノードがある 3 教室）}
+
+対象は中にノードがある 5251（2 階，ノード 9），5351（3 階，ノード 13），5451（4 階，ノード 16）．
+各時限の中ほどのノードの項を，しきい値と比べた（図~\ref{fig:threshold}）．
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_explain_threshold}
+  \caption{しきい値の決め方．黒線が平日の夜（授業なし）の最大，帯がその 10\% 上まで（判定できない）．
+  点は各時限の値．}
+  \label{fig:threshold}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{教室ごとの授業の判定（11/23〜27 の 25 時限ずつ）．しきい値は土日の昼の何倍か．}
+\label{tab:rooms}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & しきい値 & \multicolumn{3}{c}{しきい値による判定} & \multicolumn{3}{c}{HMM（教師なし）} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+教室 & （倍） & あり & 判定できない & なし & あり & 判定できない & なし \\
+\midrule
+5251 & 1.21 & 20 & 3 & 2  & 18 & 2 & 5  \\
+5351 & 1.13 & 17 & 7 & 1  & 15 & 4 & 6  \\
+5451 & 1.16 & 6  & 6 & 13 & 6  & 4 & 15 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_r_rooms}
+  \caption{時限ごとの判定（上：しきい値，下：HMM）．両方が判定した時限で，授業あり・なしが食い違ったものはない．}
+  \label{fig:rooms}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_explain_hmm}
+  \caption{HMM のしくみ（教室 5251）．状態は空・少し人がいる・授業の 3 つ．
+  授業の状態にいると 10 分後も授業の確率は 94\%．空と授業の間を直接移る確率は 1\% 未満．}
+  \label{fig:hmm}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{5251}：授業なしは 11/24・25 の 5 限だけ（土日と同じ 1.00〜1.02 倍）．ほかの 20 時限は 1.57〜2.41 倍ではっきり授業あり．
+  \item \textbf{5351}：授業ありの値が 1.26〜1.72 倍と小さく，しきい値に近いので 7 時限が判定できなかった．
+  \item \textbf{5451}：授業ありは 6 時限，13 時限は平日の夜と同じ大きさ．
+  \item \textbf{確かめ}：判定に使っていない休み時間で比べると，前後に「授業あり」の時限がある休み時間の方が揺れが大きい
+        （5251：$p = 0.002$，5451：$p = 0.0009$，片側 Mann--Whitney 検定）．
+  \item \textbf{設定を変えたとき}：「判定できない」の幅を 0〜30\% に変えても「授業なし」の数は変わらない．
+        しきい値を夜の 2 番目の値や平均 $+2$SD にしても，授業ありは 5251 で 20〜22，5351 で 16〜17，5451 で 6〜7．
+        人が決めた値を使わない HMM でも同じ結論になった．
+\end{itemize}
+
+\subsection{中にノードがない教室（2 台のノードの間の部屋）}
+\label{sec:between}
+
+\textbf{考え方}：2 台のノードを結ぶ線の上やその近くに人がいると，その 2 台の間のリンクだけが揺れたり届かなくなったりする（図~\ref{fig:idea}）．
+両端のノードのほかのリンクで説明できる分は差し引いた．
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_3d_idea}
+  \caption{「2 台の間に人がいる」の判定のしくみ．}
+  \label{fig:idea}
+\end{figure}
+
+次の 4 つがそろうほど，「その部屋に人がいる」と言いやすい．
+\begin{enumerate}
+  \item 線の長さの半分以上がその部屋を通る．
+  \item 両端のノードのほかのリンクでは説明できない．
+  \item 授業の時限に反応する（休み時間だけなら廊下や出入りの可能性）．
+  \item 土日には反応しない．
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_explain_5274}
+  \caption{例：2 階のノード 6 と 8 を結ぶ線は 57\% が教室 5274 を通る．8$\to$6 のパケットは平日の昼にだけ届かなくなる．}
+  \label{fig:5274}
+\end{figure}
+
+\begin{itemize}
+  \item 4 つを満たすのは \textbf{2 階の 5274（線 6-8）だけ}．授業中 25 時限中 17，休み時間 25 回中 22 で「いる」，
+        平日の夜は 5 回中 1 回（11/27），土日は 0.09 以下（図~\ref{fig:5274}）．
+  \item ただし使えるのは 8$\to$6 の受信率だけで，線の東の端（中央の WC・EV 前）を通る人も入る．「5274 かその前あたり」までしか言えない．
+  \item 4 階の番号のない部屋（線 15-17）は信号が弱い．3 階の 5374（線 11-18）は電波がほとんど届かず使えない．
+        5361/5362・5461 を通る線は通る長さが 12〜17\% と短く，反応は主に休み時間．
+        5241・5242・5341・5441 などは使える線が通らない．
+\end{itemize}
+
+\subsection{1 日を通して，どこに人がいるか}\label{sec:day}
+
+0〜24 時の 10 分ごとに，場所ごとの値（ノードの項，5274 は線 6-8）を土日と比べ，
+「土日の最大を超えたか」を数えた（図~\ref{fig:day3d}，\ref{fig:daywhere}，表~\ref{tab:day}）．
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\linewidth]{fig_3d_day}
+  \caption{1 日の 9 つの時刻の様子（平日 11/24〜27 の平均）．人の印は，その場所の値が土日の最大を超えたところ．}
+  \label{fig:day3d}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.7\linewidth]{fig_day_where}
+  \caption{場所 × 時刻（10 分ごと）の値（土日の昼の何倍か）．上から平日（11/24〜27），11/23，土日の平均．}
+  \label{fig:daywhere}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{土日の最大を超えた 10 分の割合（平日 11/24〜27 の平均）．}
+\label{tab:day}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+場所 & 0〜6 時 & 6〜8:50 & 8:50〜18:40 & 18:40〜21 時 & 21〜24 時 \\
+\midrule
+2 階 5251             & 0.06 & 0.41 & 1.00 & 0.14 & 0    \\
+2 階 5274 の線        & 0.03 & 0.06 & 1.00 & 0.64 & 0.39 \\
+2 階 東の端           & 0    & 0    & 0.83 & 0.86 & 0    \\
+3 階 5351             & 0    & 0.35 & 0.92 & 0.07 & 0    \\
+4 階 5451             & 0    & 0.71 & 0.71 & 0.07 & 0    \\
+4 階 中央の廊下       & 0    & 0.53 & 0.81 & 0.07 & 0    \\
+3 階 北東の廊下       & 0    & 0    & 0.81 & 0.43 & 0    \\
+4 階 北東の廊下       & 0.03 & 0    & 0.78 & 0.64 & 0.11 \\
+3 階 東の階段         & 0    & 0.06 & 0.71 & 0.50 & 0    \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+  \item 夜中（0〜6 時）はどこにもいない．
+  \item 授業のある日だけ，朝 5:50〜6:30 に 5251 が授業中並みに揺れ（土日の 1.9〜2.6 倍），6:30〜8:00 は 4 階が揺れる．土日にはない．
+        清掃や見回りの可能性があるが，何かは分からない．
+  \item 18:40 以降は研究室側（東の端・北東の廊下）にだけ残り，21 時以降はほぼいない．
+  \item 西の階段，2 階の北東，2 階の東の階段は 1 日中ほとんど反応しない．
+  \item ノード 17 は平日のどの時刻も土日の 0.6〜0.8 倍と小さい．人では説明できず，理由は分からない．
+\end{itemize}
+
+\subsection{DBSCAN（これまでの方法）との比較}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_r_dbscan}
+  \caption{DBSCAN（10 分の窓，eps はひざ点）でノイズになった窓．上：外れ値処理なし，下：IF で見つけた外れ値を前の値で埋めた場合（特徴量はどちらも分散）．}
+  \label{fig:dbscan}
+\end{figure}
+
+\begin{itemize}
+  \item ノイズになった窓は，平日の昼 37\%，土日の昼 1\%，夜中 0\%（図~\ref{fig:dbscan}）．
+        DBSCAN は「平日の昼 ＝ いつもと違う」として，人の影響をノイズとして取り出している．
+  \item IF で外れ値を除く（23\%）・埋める（34\%）と，平日の昼のノイズが減るだけで，結論は同じ．IF の外れ値の 96\% は授業のある日の窓だった．
+        外れ値の多くは人の影響そのものなので，除くと人の情報を消すことになる．
+  \item 窓を長くすると（3 $\to$ 30 $\to$ 60 分）ノイズが 18 $\to$ 94 $\to$ 100\% と増え，判定にならない．
+  \item 論文の方法（窓を 1 サンプルずつずらす）では，隣の窓がほぼ同じなのでクラスタが時間の連続した区間になる．
+        窓を重ねないと「平日の昼 ＝ ノイズ」に戻る．
+  \item DBSCAN は「人がいるかどうか」は分かるが，「どこに」「どの教室で授業か」は分からない．そのために \ref{sec:place}〜\ref{sec:day} 節の方法を使った．
+\end{itemize}
+
+% ============================================================
+\section{まとめ}
+
+\begin{table}[H]
+\centering
+\caption{調べたことと結果}
+\label{tab:conclusion}
+\begin{tabularx}{\linewidth}{@{}p{30mm}p{42mm}Lc@{}}
+\toprule
+調べたこと & 方法 & 結果 & 確かさ \\
+\midrule
+人がいる時間 & 揺らぎ（活動指数），ロジスティック回帰，HMM & 平日・11/23 の 8 時台〜20 時ごろ．土日・夜中はいない & 高 \\
+休み時間 & 時間割をずらして比べる & 時間割と $-3$〜$+1$ 分でそろう & 高 \\
+人が多い場所 & ノードの項 & 休み時間は中央の廊下，授業中は 5251 & 高 \\
+教室の授業 & しきい値，HMM & 5251 は 25 時限中 20 で授業あり．5351・5451 は判定できない時限が多い & 中〜高 \\
+中にノードがない教室 & 2 台の間の線（受信率・揺らぎ） & 5274 だけ判定できる（その前あたりを含む） & 中 \\
+1 日を通して & 土日の最大と比べる & 早朝に 5251・4 階，夜は研究室側だけ & 中 \\
+人数・部屋の中の位置 & --- & 分からない & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+\section{確かめるために必要なもの（今後）}
+
+\begin{itemize}
+  \item 部屋ごとの時間割（どの教室が何限に使われたか）：教室の判定の正しさを直接確かめられる．
+  \item 人数の記録（数えた人数や出席数）：人数の推定を試せる．
+  \item 大学の暦：11/23 が授業日だったかを確かめる．
+  \item 清掃・見回りの時刻：早朝の揺れが何かを確かめる．
+  \item ノードの追加：2 本以上の線が同じ部屋で交わるように置けば，中にノードがない部屋も絞り込める．
+\end{itemize}
+
+\end{document}
