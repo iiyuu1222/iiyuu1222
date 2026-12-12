@@ -1,0 +1,10 @@
+[window 9 samples = 5.4 min] reference windows: evening 710, weekend 1918; links 165
+    sd T=max: median T 3.43x; reaction share  class 2.0%, lunch 3.4%, break 6.9%, early 0.4%, night 0.1%, weekend 0.1%
+    sd T= 99: median T 2.33x; reaction share  class 5.6%, lunch 10.8%, break 18.3%, early 1.3%, night 0.4%, weekend 0.5%
+  mean T=max: median T 2.58 dB; reaction share  class 3.5%, lunch 3.3%, break 4.8%, early 2.7%, night 0.6%, weekend 0.3%
+  mean T= 99: median T 1.98 dB; reaction share  class 6.7%, lunch 7.3%, break 9.3%, early 5.8%, night 1.8%, weekend 0.7%
+[window 17 samples = 10.2 min] reference windows: evening 670, weekend 1902; links 165
+    sd T=max: median T 3.02x; reaction share  class 3.0%, lunch 5.8%, break 11.5%, early 0.7%, night 0.1%, weekend 0.2%
+    sd T= 99: median T 2.24x; reaction share  class 6.4%, lunch 12.6%, break 21.8%, early 1.6%, night 0.4%, weekend 0.5%
+  mean T=max: median T 2.29 dB; reaction share  class 4.6%, lunch 4.3%, break 5.6%, early 4.1%, night 1.0%, weekend 0.6%
+  mean T= 99: median T 1.84 dB; reaction share  class 7.3%, lunch 7.6%, break 9.3%, early 6.9%, night 2.2%, weekend 1.0%
