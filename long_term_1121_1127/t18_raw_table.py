@@ -12,7 +12,7 @@ Task 18b: the raw RSSI data side by side - every directed link of the 18 nodes i
       受信率_18x18      sender x receiver: share of the 16,800 samples with a value
       揺らぎ比_18x18    sender x receiver: median 10-min SD on weekday daytime / on weekend daytime
       リンク一覧        one row per link: floors, places, reception, mean / min / max RSSI, used in which analysis
-  fig_raw_grid        18 x 18 small plots: the raw RSSI of every sender -> receiver over the week
+  (fig_raw_grid, the 18 x 18 small plots, is drawn by t20_raw_views.py with the same axes in every panel)
 
 Usage: python t18_raw_table.py [xlsx]  (output next to this script)
 """
@@ -143,56 +143,6 @@ def main():
     wb.close()
     print("written", OUT, f"{os.path.getsize(OUT) / 1e6:.1f} MB")
     print("links per floor pair:", pd.Series([head(L)[1] for L in links]).value_counts().to_dict())
-    plot_grid(t, X, av)
-
-
-def plot_grid(t, X, av):
-    n = len(ORDER)
-    fig = plt.figure(figsize=(19.5, 19.5))
-    gs = GridSpec(n + 2, n + 2, figure=fig, left=0.085, right=0.995, bottom=0.03, top=0.895,
-                  width_ratios=[1] * 6 + [0.12] + [1] * 6 + [0.12] + [1] * 6, height_ratios=[1] * 6 + [0.12] + [1] * 6 + [0.12] + [1] * 6,
-                  wspace=0.06, hspace=0.06)
-    pos = lambda i: i + i // 6                                       # skip the gap rows/columns between floors
-    tt = pd.DatetimeIndex(t)
-    xh = (tt - tt[0]).total_seconds().values / 3600
-    wk_shade = [(0, 48)]                                            # 11/21 0:00 - 11/23 0:00 (weekend)
-    floor_col = {2: C2, 3: C3, 4: C1}
-    for i, a in enumerate(ORDER):
-        for j, b in enumerate(ORDER):
-            ax = fig.add_subplot(gs[pos(i), pos(j)])
-            ax.set_xticks([]); ax.set_yticks([])
-            for s_ in ax.spines.values():
-                s_.set_visible(True); s_.set_color("#d8d8d8"); s_.set_linewidth(0.5)
-            L = f"{a}-{b}"
-            if a == b:
-                ax.set_facecolor("#f1f1f1")
-                ax.text(0.5, 0.5, str(a), ha="center", va="center", fontsize=13, color=INK, transform=ax.transAxes)
-                continue
-            if L not in X.columns:
-                ax.set_facecolor("#fafafa")
-                ax.text(0.5, 0.5, "届かない", ha="center", va="center", fontsize=6, color="#b0b0b0", transform=ax.transAxes)
-                continue
-            y = X[L].values
-            for s0, s1 in wk_shade:
-                ax.axvspan(s0, s1, color="#eef3f9", lw=0, zorder=0)
-            same = NODE_INFO[a][0] == NODE_INFO[b][0]
-            ax.plot(xh, y, color=floor_col[NODE_INFO[a][0]] if same else "#7a7a7a", lw=0.25, rasterized=True)
-            ax.set_xlim(0, 168)
-            lo, hi = np.nanpercentile(y, [0.5, 99.5]); pad = max(1.5, 0.15 * (hi - lo))
-            ax.set_ylim(lo - pad, hi + pad)
-            ax.text(0.03, 0.04, f"{np.nanmean(y):.0f}", fontsize=5.4, color=INK2, transform=ax.transAxes, va="bottom")
-            if av[L] < 0.9:
-                ax.text(0.97, 0.04, f"{av[L]:.0%}", fontsize=5.4, color=C2, transform=ax.transAxes, va="bottom", ha="right")
-    for i, a in enumerate(ORDER):
-        ax = fig.add_subplot(gs[pos(i), 0]); bb = ax.get_position(); ax.remove()
-        fig.text(bb.x0 - 0.004, (bb.y0 + bb.y1) / 2, node_label(a, short=True), ha="right", va="center", fontsize=8.5)
-        ax = fig.add_subplot(gs[0, pos(i)]); bb = ax.get_position(); ax.remove()
-        fig.text((bb.x0 + bb.x1) / 2, bb.y1 + 0.004, node_label(a, short=True), ha="left", va="bottom", fontsize=8.5, rotation=40)
-    fig.text(0.006, 0.985, "生データ：18 台のすべての組の RSSI（36 秒ごと、11/21〜27 の 1 週間）", fontsize=17, va="top")
-    fig.text(0.006, 0.962, "行＝送るノード、列＝受け取るノード。各マスの横軸は 1 週間（左の薄い青＝土日）、縦軸は RSSI [dBm]（マスごとに範囲が違う）。"
-             "左下の数字＝平均 RSSI、右下の橙の数字＝受信率（90 % 未満のとき）。\n色つきの線＝同じ階の組（橙 2 階、緑 3 階、青 4 階）、灰色＝階をまたぐ組。"
-             "「届かない」＝1 週間に一度も受け取らなかった組。太い区切りは階の境目（上・左から 2 階、3 階、4 階）。", fontsize=10, va="top", color=INK2)
-    save(fig, "fig_raw_grid")
 
 
 if __name__ == "__main__":

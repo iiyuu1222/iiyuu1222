@@ -25,6 +25,7 @@ python3 t17_explain.py                                              # explanatio
 python3 t17_explain3d.py                                            # 3-D explanation figures (Japanese labels)
 python3 t18_day.py 2>&1 | tee logs/t18_day.log                    # whole day, uses t17_between.py
 python3 t18_explain.py 2>&1 | tee logs/t18_explain.log            # explanation figures; needs hmmlearn
-python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data table (xlsx, not committed) and fig_raw_grid
+python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data table (xlsx, not committed)
+python3 t20_raw_views.py                                            # raw data figures with the same axes (fig_raw_grid, fig_raw_heat_*)
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)
