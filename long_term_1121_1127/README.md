@@ -1,0 +1,65 @@
+# 5号館 長期 RSSI 測定（2026-11-21 土 〜 11-27 金）
+
+5号館の 2〜4 階に LoRa ノードを 18 台置き、ノード同士の電波の強さ（RSSI）を 36 秒ごとに 1 週間記録したデータの解析。
+使うのは RSSI のシートだけ（温度・湿度などの環境のシートは使わない）。
+
+## まず見るもの
+
+| 何を見たいか | ファイル |
+| --- | --- |
+| **いちばん新しいまとめ**：4 つの手順の閾値判定と、地図・動画 | [docs/04_map_threshold_4steps.md](docs/04_map_threshold_4steps.md)（[PDF](docs/04_map_threshold_4steps.pdf)） |
+| 前の版（5 つの手順、「いつもの揺れで割る」手順あり） | [docs/03_map_threshold_5steps.md](docs/03_map_threshold_5steps.md)（[PDF](docs/03_map_threshold_5steps.pdf)） |
+| 最初の閾値判定（80 分の区間と、10 分の窓の 2 通りを試した版） | [docs/02_threshold_first.md](docs/02_threshold_first.md)（[PDF](docs/02_threshold_first.pdf)） |
+| 全体のレポート（生データ、揺らぎ、学習、HMM、DBSCAN、閾値） | [docs/01_report.md](docs/01_report.md)（[PDF](docs/01_report.pdf)） |
+| 動画（11/24 の 1 日、11/21 と 11/24 の比較、1 週間） | [video/](video/)（`v1_1124.mp4`・`v2_1121_1124.mp4`・`v3_week.mp4`。`index.html` をブラウザで開くと説明つきで見られる） |
+| 全部の数字・手順の記録（技術的なメモ） | [REPORT.md](REPORT.md) |
+| 先生向けの報告書（LaTeX） | [report_overleaf/](report_overleaf/)（`main.tex` と `figures/`、組んだ結果は `main_preview.pdf`） |
+
+`docs/` の 4 つは Claude Docs の文書を 2026-12-13 に書き出したもの。図はこのフォルダの画像ファイルにつないである。
+前の版の文書に貼った当時の画像で、そのあと描き直したものは `docs/img_before_4steps/` に残してある。
+
+Claude の上の元の文書・ページ（ログインが必要）：
+
+- 4 つの手順による閾値判定（最新）：https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk
+- 動画のページ（4 つの手順）：https://claude.ai/artifact/UwsQRhwW4YabDGdhUWDmbZ
+- 閾値判定のていねいな説明（前の版、5 つの手順）：https://claude.ai/artifact/UTypoxZaxV8Q2LDTn4NfCs
+- 閾値による判定の方法と結果（最初の版）：https://claude.ai/artifact/XwwRJs6c74E7eok2zqYT2a
+- 全体のレポート：https://claude.ai/artifact/B5gdFadwH2qU689rcKomXN
+- 動画のページ（前の版）：https://claude.ai/artifact/X5uoyQY6JVCPfQQSJFYSgh
+
+## フォルダの中身
+
+| 場所 | 中身 |
+| --- | --- |
+| `data/2026-11-21_to_2026-11-27_36s_5sheets.xlsx` | 元のデータ（36 秒ごと 16,800 行。RSSI・Temperature・Humidity・Pressure・TVOC の 5 シート） |
+| `_cache_rssi.pkl` | RSSI シートを読んだ結果のキャッシュ（Excel を読むのは遅いので） |
+| `_cache_t26_judgement.npz` | 前の版（5 つの手順）の窓ごとの判定 |
+| `_cache_t34_judgement.npz` | 最新（4 つの手順）の窓ごとの判定 |
+| `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
+| `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
+| `t1_*.py` 〜 `t36_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
+| `fig_*.png`・`fig_*.pdf` | 図 |
+| `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
+| `logs/` | スクリプトを走らせたときの出力 |
+| `docs/` | 上の 4 つの文書の書き出し（Markdown と PDF） |
+| `video/` | 動画・GIF・静止画と、説明のページ |
+| `report_overleaf/` | LaTeX の報告書 |
+
+## 計算をやり直すとき
+
+```bash
+cd long_term_1121_1127
+bash run_all.sh
+```
+
+元のデータは `data/` から読む。キャッシュ（`_cache_*`）があるとそれを使い、消すと Excel から読み直して作り直す。
+最新の判定だけなら `python3 t34_judge_db.py`、地図は `t30_heat.py`・`t31_patterns.py`、動画は `t32_video.py`。
+
+## 入れていないもの
+
+このリポジトリは公開なので、次のものは入れていない。
+
+- ノードの設置図（PDF・画像）：他の人の名前・メールアドレス・機器の MAC アドレスが書かれているため。地図は部屋番号だけで作り直した `building_layout.csv` を使う。
+- 論文の PDF：著作権があるため。
+- この測定とは別のプロジェクトの資料：まだ公開前のため。

@@ -5,7 +5,8 @@ Shared settings for the analysis of the long-term measurement in Building 5 (202
 Only the RSSI sheet is read. The environment sheets (Temperature, Humidity, Pressure, TVOC) are NOT used.
 Link names are "sender-receiver" (3-4 = node 3 -> node 4).
 
-Data file: set LONG_XLSX=/path/to/2026-11-21_to_2026-11-27_36s_5sheets.xlsx, or pass it as the first argument.
+Data file: data/2026-11-21_to_2026-11-27_36s_5sheets.xlsx (in this repository) is used by default.
+To use another copy, set LONG_XLSX=/path/to/file.xlsx, or pass it as the first argument.
 """
 import os
 import sys
@@ -17,7 +18,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_XLSX = "/root/.claude/uploads/2ec27510-e7da-5ee5-8f9c-f8fd72149781/52a40fce-2026-11-21_to_2026-11-27_36s_5sheets.xlsx"
+DEFAULT_XLSX = os.path.join(HERE, "data", "2026-11-21_to_2026-11-27_36s_5sheets.xlsx")
 CACHE = os.path.join(HERE, "_cache_rssi.pkl")
 
 MIN_AVAIL = 0.90      # links whose RSSI is present in at least 90 % of the 16,800 samples

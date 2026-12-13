@@ -2,7 +2,7 @@
 """
 Task 18b: the raw RSSI data side by side - every directed link of the 18 nodes in one table, and in one figure.  RSSI sheet only.
 
-  t18_raw_rssi.xlsx   (NOT committed: it holds the raw data; see .gitignore)
+  t18_raw_rssi.xlsx   (committed, like the raw data in data/)
       説明              what each sheet holds
       ノード            the 18 nodes: floor, place (installation map), vertical column
       RSSI_36秒         the RSSI sheet as measured: 16,800 rows (36 s) x 212 links, grouped by sender, floors 2F -> 4F, west -> east

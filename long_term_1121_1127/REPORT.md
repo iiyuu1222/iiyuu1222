@@ -1117,7 +1117,7 @@ LR・A の確率（10 分の移動平均）から、人がいる時間を推定�
 
 **生データの表**（`t18_raw_table.py`、`fig_raw_grid`）
 
-- `t18_raw_rssi.xlsx` に、212 本のリンクすべてを横に並べた表（36 秒ごと、10 分平均、10 分の SD）と、送信 × 受信の 18 × 18 の表（平均 RSSI、受信率、平日昼 ÷ 土日昼の揺らぎ比）を入れました。生データなのでリポジトリには入れていません（スクリプトで作れます）。
+- `t18_raw_rssi.xlsx` に、212 本のリンクすべてを横に並べた表（36 秒ごと、10 分平均、10 分の SD）と、送信 × 受信の 18 × 18 の表（平均 RSSI、受信率、平日昼 ÷ 土日昼の揺らぎ比）を入れました。（2026-12-13 から、元データ `data/` と一緒にリポジトリに入れてあります。スクリプトでも作れます。）
 - `fig_raw_grid` は、18 × 18 のマスに各リンクの 1 週間の RSSI を並べた図です。212 本のうち、同じ階の組は 66 本、階をまたぐ組は 146 本です。94 の組は一度も受け取りませんでした。
 
 ### 7-12. まとめ：RSSI だけから推定できたこと
@@ -1261,7 +1261,7 @@ t26 の判定（10 分の窓、36 秒ずつずらす、窓の最初の時刻に�
 | `t18_day.py` | 7-10 節（1 日を通して、どこに人がいるか。`fig_day_where`、`fig_day_where_days`、`fig_3d_day`） |
 | `t18_day_where.csv`、`t18_day_where_mean.csv` | 場所 × 10 分の値（全日）、平日・11/23・土日の時刻ごとの平均 |
 | `t18_explain.py` | 7-11 節の説明用の図（`fig_explain_sd`、`fig_explain_shift`、`fig_explain_threshold`、`fig_explain_hmm`）、しきい値の幅を変えたとき |
-| `t18_raw_table.py` | 生データを横に並べた表 `t18_raw_rssi.xlsx`（リポジトリには入れない） |
+| `t18_raw_table.py` | 生データを横に並べた表 `t18_raw_rssi.xlsx` |
 | `t20_raw_views.py` | 生データの図：`fig_raw_grid`（18 × 18、どのマスも同じ軸）、`fig_raw_heat_2F/3F/4F`（1 行＝1 リンク、1 列＝10 分の表の形。平均 RSSI と揺らぎ） |
 | `t21_threshold_steps.py` | しきい値を 1 本のものさしで見る図 `fig_threshold_ruler` と、決め方を順に示す図 `fig_threshold_steps`（教室 5251：比べる値、夜の基準、10 個の最大、時限との比較） |
 | `t22_sliding_rooms.py` | 教室の判定を、窓を 1 サンプル（36 秒）ずつずらしてやり直したもの（しきい値は最大・平均・平均＋2SD）。`t22_sliding_rooms.csv`、`fig_sliding_rooms`。時限の値の差は中央値 −0.3 %、最大での判定は 75 時限中 4 つだけ変わる（授業あり → 判定できない） |
@@ -1277,7 +1277,7 @@ t26 の判定（10 分の窓、36 秒ずつずらす、窓の最初の時刻に�
 | `t31_patterns.py` | 画像のパターン 9 種：`fig_where_bands`（時間帯ごと）、`fig_where_nodes`（ノードの円）、`fig_where_3d`（ななめ上から）、`fig_where_hours_1124`・`fig_where_hours_1121`（1 時間ごと）、`fig_where_matrix`（場所 × 時刻）、`fig_where_days`（日ごと）、`fig_links3d_new`・`fig_day_links3d_new`（リンクの線、新しい地図）、`fig_links3d_80min_new`（80 分の方法の 11/24、新しい地図）。割合はデータのない窓を除いて数える（t27・t28 はデータのない窓を「反応なし」に入れていたので少し小さい）。数値は `t31_where_numbers.txt` |
 | `t32_video.py`、`video/` | 動画：`v1_1124.mp4`（11/24 の 7〜21 時、35 秒）、`v2_1121_1124.mp4`（土曜と火曜を並べる、35 秒）、`v3_week.mp4`（1 週間、70 秒）、`v1_1124.gif`・`v3_week.gif`（2 倍速）、`still_1124_1038.png`（1 コマ）。`video/index.html` は再生ページ（時刻へ飛ぶボタンつき）。ffmpeg が必要 |
 | `t33_threshold_explain.py` | 前の版（5 つの手順）の閾値のていねいな説明の図（リンク 13→9 の例）：`fig_th0_flow`（流れ）、`fig_th1_what`（閾値とは：体温計）、`fig_th2_window`（10 分の窓）、`fig_th3_ratio`（いつもの何倍か）、`fig_th4_make_T`（T の作り方：2,572 個の上位 1 %）、`fig_th5_compare`（比べ方）、`fig_th6_week`（1 週間）、`fig_th7_T_all`（165 本の T）。数値は `t33_threshold_numbers.txt` |
-| `t34_judge_db.py` | 4 つの手順の判定（10 分の窓の SD を dB のまま、リンクごとの T＝授業のない時間の 99 パーセンタイルと比べる、1.1T で反応あり）。判定のキャッシュ `_cache_t34_judgement.npz`（コミットしない）を作り、t30〜t32 はこれを使う。前の版（割り算あり）との比べ合わせも行う。数値は `t34_judge_numbers.txt` |
+| `t34_judge_db.py` | 4 つの手順の判定（10 分の窓の SD を dB のまま、リンクごとの T＝授業のない時間の 99 パーセンタイルと比べる、1.1T で反応あり）。判定のキャッシュ `_cache_t34_judgement.npz` を作り、t30〜t32 はこれを使う。前の版（割り算あり）との比べ合わせも行う。数値は `t34_judge_numbers.txt` |
 | `t35_threshold_4steps.py` | 4 つの手順の説明の図（リンク 13→9）：`fig_s0_flow`（流れ）、`fig_s1_what`（閾値とは）、`fig_s2_window`（10 分の窓）、`fig_s3_make_T`（T の作り方）、`fig_s4_compare`（比べ方）、`fig_s5_week`（1 週間）、`fig_s6_T_all`（165 本の T と 8→15）。数値は `t35_threshold_numbers.txt` |
 | `t36_video_numbers.py` | 動画ページとドキュメントに書いた動画の数字（建物全体の割合の山、上位 3 つの場所の一瞬の値と 1 日の平均、1 コマの時刻）。数値は `t36_video_numbers.txt` |
 | `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |
@@ -1295,7 +1295,9 @@ t26 の判定（10 分の窓、36 秒ずつずらす、窓の最初の時刻に�
 
 ```bash
 cd long_term_1121_1127
-LONG_XLSX=/path/to/2026-11-21_to_2026-11-27_36s_5sheets.xlsx bash run_all.sh
+bash run_all.sh
 ```
+
+元のデータ（`data/2026-11-21_to_2026-11-27_36s_5sheets.xlsx`）はリポジトリに入っているので、そのまま動く。別の場所のファイルを使うときだけ `LONG_XLSX=/path/to/file.xlsx bash run_all.sh` とする。途中結果のキャッシュ（`_cache_*.pkl`・`_cache_*.npz`）も入っている。消すと最初から計算し直す。
 
 **実行環境**：Python 3.13、pandas 3.0.5、numpy、scikit-learn 1.9.1、scipy 1.18.1、matplotlib 3.11.2、openpyxl、hmmlearn 0.3.3（`t12_hmm.py` だけで使用。`pip install hmmlearn`）。

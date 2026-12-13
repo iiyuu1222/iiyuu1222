@@ -1,6 +1,7 @@
 #!/bin/bash
 # Runs the whole analysis of the long-term measurement (RSSI only). Usage:
-#   LONG_XLSX=/path/to/2026-11-21_to_2026-11-27_36s_5sheets.xlsx bash run_all.sh
+#   bash run_all.sh            (reads data/2026-11-21_to_2026-11-27_36s_5sheets.xlsx)
+#   LONG_XLSX=/path/to/other.xlsx bash run_all.sh
 set -e
 cd "$(dirname "$0")"
 mkdir -p logs
@@ -25,7 +26,7 @@ python3 t17_explain.py                                              # explanatio
 python3 t17_explain3d.py                                            # 3-D explanation figures (Japanese labels)
 python3 t18_day.py 2>&1 | tee logs/t18_day.log                    # whole day, uses t17_between.py
 python3 t18_explain.py 2>&1 | tee logs/t18_explain.log            # explanation figures; needs hmmlearn
-python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data table (xlsx, not committed)
+python3 t18_raw_table.py 2>&1 | tee logs/t18_raw_table.log        # raw data table (xlsx)
 python3 t20_raw_views.py                                            # raw data figures with the same axes (fig_raw_grid, fig_raw_heat_*)
 python3 t21_threshold_steps.py 2>&1 | tee logs/t21_threshold_steps.log  # threshold explained step by step (fig_threshold_steps)
 python3 t21_threshold_variants.py 2>&1 | tee logs/t21_threshold_variants.log  # threshold from the mean, mean + 2 SD, ... compared
