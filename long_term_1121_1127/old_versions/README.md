@@ -1,0 +1,36 @@
+# 古い版（地図の図と動画）
+
+地図の図と動画は、判定のしかたを変えるたびに、同じファイル名で描き直している。
+描き直す前のものを、版ごとにこのフォルダに残す。今の版は 1 つ上のフォルダ（`long_term_1121_1127/`）にある。
+
+| フォルダ | 版 | T（閾値）をつくった時間 | 文書の書き出し | Claude の上の文書・動画ページ |
+| --- | --- | --- | --- | --- |
+| `1_5steps/` | 5 つの手順（揺れを土日の昼の揺れで割ってから T と比べる、`t26`） | 土日の昼 9:00〜18:40 ＋ 授業日の夜 19:00〜20:30 | [docs/03_map_threshold_5steps.md](../docs/03_map_threshold_5steps.md) | 文書 https://claude.ai/artifact/UTypoxZaxV8Q2LDTn4NfCs ・動画 https://claude.ai/artifact/X5uoyQY6JVCPfQQSJFYSgh |
+| `2_4steps/` | 4 つの手順（揺れを dB のまま T と比べる、`t34`） | 土日の昼 9:00〜18:40 ＋ 授業日の夜 19:00〜20:30 | [docs/04_map_threshold_4steps.md](../docs/04_map_threshold_4steps.md) | 文書 https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk ・動画 https://claude.ai/artifact/UwsQRhwW4YabDGdhUWDmbZ |
+| （今の版。1 つ上のフォルダ） | 4 つの手順（`t37`） | 土日の昼 9:00〜18:40 だけ | [docs/05_map_threshold_weekend.md](../docs/05_map_threshold_weekend.md) | 文書 https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1 ・動画 https://claude.ai/artifact/5hX5cnQqJtLnC3UQ6Ebxec |
+
+## 中身
+
+- 地図の図（`fig_where_*`・`fig_links3d_new`・`fig_day_links3d_new` など）、動画と GIF（`video/`）、その数字（`t31_where_numbers.txt`・`t36_video_numbers.txt`）、走らせたときの記録（`logs/`、`2_4steps/` だけ）。
+- ファイル名と置き場所は今の版と同じ。今の版と中身が同じファイルは入れていない。
+- `video/index.html` を同じフォルダの mp4 と一緒にダウンロードしてブラウザで開くと、その版の動画のページが見られる。
+- `1_5steps/` と `2_4steps/` は、判定が窓の 99.998 % で同じ（REPORT.md の 7-14）。そのため 2 つの図はほとんど同じに見える。
+- 古い文書（`docs/02`〜`04`）に貼った当時の図は、`docs/img_before_4steps/` と `docs/img_before_weekend_T/` にある。
+- 地図より前の版の図（`fig_short_*`・`fig_doc_*` など）は名前が別なので、1 つ上のフォルダにそのまま残っている。
+
+## その版のファイルを全部見るとき（スクリプトも）
+
+今の `t30`〜`t32`・`t36` は今の判定（`t37`）を読むので、古い版の図を描き直すには、そのときのスクリプトを使う。GitHub でそのときのコミットを開くと、全部のファイルがその時の中身で見られる。
+
+- `1_5steps/`：https://github.com/iiyuu1222/iiyuu1222/tree/64403e29963ed14ca605aa3ccb451dcf2d2d6f87/long_term_1121_1127
+  （青い色をつける前の、いちばん最初の地図と動画は https://github.com/iiyuu1222/iiyuu1222/tree/ec28ab7df5282a04922b7af1f84142fec723a0ec/long_term_1121_1127 ）
+- `2_4steps/`：https://github.com/iiyuu1222/iiyuu1222/tree/ab60ed341a06f4c0c865a96033f9f421a4f08aac/long_term_1121_1127
+- 今の版を最初に入れたとき：https://github.com/iiyuu1222/iiyuu1222/tree/c4e5c15d71931d081feb4b8d75e34b48ee538098/long_term_1121_1127
+
+## 次に描き直すとき
+
+先に今の図と動画をここへ写してから、新しい判定で走らせる。
+
+```bash
+bash keep_old_version.sh 3_weekend_T
+```

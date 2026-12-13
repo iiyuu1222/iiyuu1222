@@ -1,0 +1,40 @@
+[bands] all-link share and the five hottest places (heat, cells grouped by place)
+  1限前（8:00〜9:00）: all links 5.0 %; 2F 教室 x251 21%, 3F 教室 x251 14%, 2F 中央の廊下・WC・EV 11%, 4F 教室 x251 9%, 3F 中央の廊下・WC・EV 7%
+  授業中（1〜4限）: all links 7.5 %; 2F 教室 x251 19%, 3F 教室 x251 13%, 2F 中央の廊下・WC・EV 10%, 2F 西のホール・階段・EV 9%, 4F 教室 x251 9%
+  休み時間（10:40・15:00・16:50）: all links 22.5 %; 2F 教室 x251 56%, 3F 教室 x251 44%, 4F 教室 x251 38%, 2F 中央の廊下・WC・EV 36%, 4F 中央の廊下・WC・EV 33%
+  昼休み（12:30〜13:20）: all links 13.4 %; 2F 教室 x251 36%, 3F 教室 x251 25%, 2F 中央の廊下・WC・EV 22%, 4F 教室 x251 18%, 3F 中央の廊下・WC・EV 15%
+  5限（17:00〜18:40）: all links 4.2 %; 2F 教室 x251 9%, 2F 西のホール・階段・EV 7%, 3F 教室 x251 6%, 2F 中央の廊下・WC・EV 5%, 2F 教室 x261・x262 4%
+  5限後（18:40〜19:00）: all links 4.5 %; 2F 教室 x251 15%, 2F 中央の廊下・WC・EV 11%, 3F 教室 x251 10%, 2F 教室 x261・x262 8%, 2F 中央〜東の廊下・階段 7%
+  夜（20:30〜24:00）: all links 0.5 %; 3F 西のホール・階段・EV 1%, 4F 東の研究室 1%, 3F 東の研究室 1%, 3F 教室 x251 0%, 2F 東の研究室 0%
+  土日の昼（9:00〜18:40）: all links 0.5 %; 2F 教室 x261・x262 1%, 2F 東の廊下・WC・EV 1%, 3F 西のホール・階段・EV 1%, 4F 教室 x261・x262 1%, 2F 中央の廊下・WC・EV 1%
+[matrix] class days, mean over 9:00-18:40 per place
+  4F 教室 x251: class 11.5%, weekend 0.3%
+  4F 教室 x274（4F は番号なし）: class 3.8%, weekend 0.6%
+  4F 教室 x242・x241（4F は院生室・5441）: class 0.8%, weekend 0.6%
+  4F 教室 x261・x262: class 6.2%, weekend 0.6%
+  4F 西のホール・階段・EV: class 0.8%, weekend 0.4%
+  4F 北側の部屋と廊下: class 1.0%, weekend 0.6%
+  4F 中央の廊下・WC・EV: class 7.9%, weekend 0.5%
+  4F 中央〜東の廊下・階段: class 4.9%, weekend 0.4%
+  4F 東の廊下・WC・EV: class 4.9%, weekend 0.4%
+  4F 東の研究室: class 5.7%, weekend 0.3%
+  3F 教室 x251: class 15.9%, weekend 0.4%
+  3F 教室 x274（4F は番号なし）: class 3.5%, weekend 0.5%
+  3F 教室 x242・x241（4F は院生室・5441）: class 1.4%, weekend 0.6%
+  3F 教室 x261・x262: class 6.6%, weekend 0.6%
+  3F 西のホール・階段・EV: class 3.2%, weekend 0.7%
+  3F 北側の部屋と廊下: class 1.9%, weekend 0.6%
+  3F 中央の廊下・WC・EV: class 7.7%, weekend 0.5%
+  3F 中央〜東の廊下・階段: class 4.5%, weekend 0.5%
+  3F 東の廊下・WC・EV: class 4.0%, weekend 0.5%
+  3F 東の研究室: class 3.7%, weekend 0.3%
+  2F 教室 x251: class 22.7%, weekend 0.6%
+  2F 教室 x274（4F は番号なし）: class 5.4%, weekend 0.5%
+  2F 教室 x242・x241（4F は院生室・5441）: class 1.4%, weekend 0.6%
+  2F 教室 x261・x262: class 9.4%, weekend 0.8%
+  2F 西のホール・階段・EV: class 10.0%, weekend 0.4%
+  2F 北側の部屋と廊下: class 1.4%, weekend 0.6%
+  2F 中央の廊下・WC・EV: class 12.9%, weekend 0.7%
+  2F 中央〜東の廊下・階段: class 5.0%, weekend 0.6%
+  2F 東の廊下・WC・EV: class 4.1%, weekend 0.8%
+  2F 東の研究室: class 3.4%, weekend 0.5%

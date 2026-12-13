@@ -8,7 +8,7 @@ Everything else as in t1 / t2: 123 links, SD/variance with n-1, the same proxy t
 IsolationForest(contamination=0.05, random_state=42) on the 36-s samples (independent of the window), IF_drop / IF_ffill,
 features mean+var and var, StandardScaler, DBSCAN with eps = knee of the k-th neighbour distance (k = min_samples).
 min_samples:
-  "1h"    : the number of windows in 1 h, at least 3 (the ICOIN value) -> 3 min: 20, 5: 12, 10: 6, 15: 4, 20/30/60: 3
+  "1h"    : the number of windows in 1 h, at least 3 (the other project's value) -> 3 min: 20, 5: 12, 10: 6, 15: 4, 20/30/60: 3
   "fixed6": 6 for every length (as t2)
 Outputs: t3_fluctuation_by_window.csv, t3_dbscan_by_window.csv, fig_window_size.pdf/png
 """

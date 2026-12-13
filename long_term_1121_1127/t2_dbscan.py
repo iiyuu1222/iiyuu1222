@@ -3,21 +3,21 @@
 Task 2: DBSCAN clustering of the 10-min windows, without / with Isolation Forest.  (RSSI only; no environment data)
 
 Windows and links as in t1 (1,008 windows of 10 min, 123 links with RSSI in >= 90 % of samples).
-Isolation Forest (as in the ICOIN analysis): IsolationForest(contamination=0.05, random_state=42) on the 16,800 samples
+Isolation Forest (as in the other project's analysis): IsolationForest(contamination=0.05, random_state=42) on the 16,800 samples
 of 36 s x 123 links. IF cannot take NaN, so for the detection only, gaps are filled per link with the previous value
 (the first values with the next one). The flagged samples (5 % = 840) are then handled in two ways:
   IF_drop : the flagged samples are left out of the window statistics (set to NaN). Windows are fixed clock intervals,
-            so leaving samples out does not join distant times (the problem of the ICOIN windows does not arise).
-  IF_ffill: the flagged samples take the previous value of the same link (as the final ICOIN clustering).
+            so leaving samples out does not join distant times (the problem of the other project's windows does not arise).
+  IF_ffill: the flagged samples take the previous value of the same link (as the other project's final clustering).
 Features per window (StandardScaler over all windows, column-wise):
-  mean+var : mean and variance (n-1) of each link (246-D), as in the ICOIN clustering
+  mean+var : mean and variance (n-1) of each link (246-D), as in the other project's clustering
   var      : variance only (123-D), i.e. only the fluctuation
   A window-link cell with < 5 valid samples is set to the median of that column.
 DBSCAN: min_samples = 6 (a cluster needs at least 1 h of windows). eps from the distance to the 6th nearest neighbour:
   knee (main; the point of the sorted curve farthest below the chord, Kneedle) and, for sensitivity, its 50/80/90/95 %
   quantiles. DBSCAN is deterministic: one run, no SD.
 There is no ground truth. The clusters are read against the proxy time categories of t1 and against the calendar day.
-NMI(day) is computed on the non-noise windows only (as the ICOIN DBSCAN).
+NMI(day) is computed on the non-noise windows only (as the other project's DBSCAN).
 
 Outputs: t2_if_outliers_by_category.csv, t2_if_outliers_by_day_hour.csv, t2_dbscan_summary.csv,
 t2_cluster_composition.csv, t2_labels_knee.csv, t2_kdist.csv, fig_dbscan_timeline.pdf/png

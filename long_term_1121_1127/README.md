@@ -13,6 +13,7 @@
 | 最初の閾値判定（80 分の区間と、10 分の窓の 2 通りを試した版） | [docs/02_threshold_first.md](docs/02_threshold_first.md)（[PDF](docs/02_threshold_first.pdf)） |
 | 全体のレポート（生データ、揺らぎ、学習、HMM、DBSCAN、閾値） | [docs/01_report.md](docs/01_report.md)（[PDF](docs/01_report.pdf)） |
 | 動画（11/24 の 1 日、11/21 と 11/24 の比較、1 週間） | [video/](video/)（`v1_1124.mp4`・`v2_1121_1124.mp4`・`v3_week.mp4`。`index.html` をブラウザで開くと説明つきで見られる） |
+| 古い版の地図・動画（描き直す前のもの） | [old_versions/](old_versions/)（版ごとのフォルダと説明） |
 | 全部の数字・手順の記録（技術的なメモ） | [REPORT.md](REPORT.md) |
 | 先生向けの報告書（LaTeX） | [report_overleaf/](report_overleaf/)（`main.tex` と `figures/`、組んだ結果は `main_preview.pdf`） |
 
@@ -48,7 +49,9 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
 | `logs/` | スクリプトを走らせたときの出力 |
 | `docs/` | 上の 5 つの文書の書き出し（Markdown と PDF） |
-| `video/` | 動画・GIF・静止画と、説明のページ |
+| `video/` | 動画・GIF・静止画と、説明のページ（今の版） |
+| `old_versions/` | 描き直す前の地図の図・動画・数字を版ごとに（`1_5steps/`・`2_4steps/`） |
+| `keep_old_version.sh` | 地図・動画を描き直す前に、今のものを `old_versions/` に写すスクリプト |
 | `report_overleaf/` | LaTeX の報告書 |
 
 ## 計算をやり直すとき
@@ -61,6 +64,15 @@ bash run_all.sh
 元のデータは `data/` から読む。キャッシュ（`_cache_*`）があるとそれを使い、消すと Excel から読み直して作り直す。
 最新の判定だけなら `python3 t37_judge_weekend.py`、地図は `t30_heat.py`・`t31_patterns.py`、動画は `t32_video.py`。
 対照実験（T を土日の夜でつくった判定）と比べる図は `t39_control_night.py`。`T37_REF=night` をつけて `t31_patterns.py`・`t32_video.py` を走らせると夜の T で描けるが、同じ名前の図・動画を上書きするので、終わったら `T37_REF` なしで走らせ直す。
+
+## 古い版の残し方
+
+新しい版を作っても、古いものは消さずに残す。作ったものはその都度 GitHub に入れる。
+
+- **文書**：版ごとに新しい文書を作り、`docs/` に番号をつけて書き出す（`01`〜`05`）。古い文書には新しい版へのリンクを入れる。
+- **判定**：版ごとに別のスクリプトとキャッシュにする（`t26`→`t34`→`t37`）。古いものもそのまま走る。
+- **同じ名前で描き直す地図の図・動画**：描き直す前に `bash keep_old_version.sh <番号_名前>` で `old_versions/` に写す。
+- **どの時点のものでも**：GitHub のコミットの一覧（https://github.com/iiyuu1222/iiyuu1222/commits/claude/compassionate-tesla-16olpg ）から、その時のファイルを全部見られる。履歴は書き換えない。
 
 ## 入れていないもの
 
