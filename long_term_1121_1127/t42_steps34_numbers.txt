@@ -1,0 +1,72 @@
+[A] coordinates
+  map units: 1 unit ~ 0.16 m (installation map, not surveyed); cell 4 units = 0.64 m, area 0.4096 m2; floor height 25 units = 4.00 m
+  cell centres x = -350, -346, ... 286; y = -114, ... 74; only cells inside the building outline
+  2F: z = (2 - 2) x 25 = 0 units = 0.0 m, cells 3627
+  3F: z = (3 - 2) x 25 = 25 units = 4.0 m, cells 3627
+  4F: z = (4 - 2) x 25 = 50 units = 8.0 m, cells 3627
+  all floors: cells 10881
+  node 11: 3F, (x, y, z) = (0, 0, 25) units
+  node 13: 3F, (x, y, z) = (-157, 37, 25) units
+  node 15: 4F, (x, y, z) = (0, 0, 50) units
+  node 9: 2F, (x, y, z) = (-154, 35, 0) units
+[B] the ellipse of 11->13 (3F, both nodes on the same floor)
+  d = 25.81 m, lambda = 1.92 m; semi-major (d + lambda)/2 = 13.86 m, focus to centre d/2 = 12.90 m, beyond each node (lambda/2) = 0.96 m
+  semi-minor = half-width at the middle = sqrt(2 d lambda + lambda^2)/2 = 5.07 m; half-width at a node (semi-latus rectum b^2/a) = 1.85 m
+  area pi a b = 220.8 m2 = 539 cells; cells inside on 3F: 541 on the whole grid, 454 inside the building (186.0 m2)
+  example cell: sum of distances 26.43 m, excess path length 0.63 m (<= lambda 1.92 m)
+  outside cell: sum of distances 31.60 m, excess path length 5.79 m (> lambda 1.92 m)
+  half-width at the middle of 11->13 (d = 25.81 m) and of a 10 m link for each excess path length:
+    VRTI [1] Table I (lambda 0.1 ft): 0.030 m -> 11->13 +-0.63 m, 10 m link +-0.39 m, 0.09 wavelengths
+    first Fresnel zone at 920 MHz (half a wavelength): 0.163 m -> 11->13 +-1.45 m, 10 m link +-0.91 m, 0.50 wavelengths
+    detector-based RTI [2] 'Delta_t close to a wavelength, e.g. 1.2 c0/fc', at 920 MHz: 0.391 m -> 11->13 +-2.25 m, 10 m link +-1.41 m, 1.20 wavelengths
+    detector-based RTI [2] Table I 15.625 cm at 2.4425 GHz, in wavelengths -> 920 MHz: 0.415 m -> 11->13 +-2.32 m, 10 m link +-1.46 m, 1.27 wavelengths
+    this map (12 units): 1.920 m -> 11->13 +-5.07 m, 10 m link +-3.24 m, 5.89 wavelengths
+[C] the ellipsoid in 3-D: cells per floor
+  11->13 (3F->3F): horizontal 25.81 m, height 0.00 m, straight 3-D 25.81 m, half-width at the middle +-5.07 m; cells 2F 205, 3F 454, 4F 205
+  15->9 (4F->2F): horizontal 25.27 m, height 8.00 m, straight 3-D 26.50 m, half-width at the middle +-5.13 m; cells 2F 236, 3F 385, 4F 271
+  11->16 (3F->4F): horizontal 25.96 m, height 4.00 m, straight 3-D 26.27 m, half-width at the middle +-5.11 m; cells 2F 0, 3F 402, 4F 372
+  example cell (3F, z = 4.0 m) and 15->9: to 15 18.74 m + to 9 8.54 m = 27.28 m, limit 26.50 + 1.92 = 28.42 m -> inside
+  same-floor links 53: 53 also pass cells on another floor (their ellipsoid is more than 4.0 m high at the middle when d > 15.7 m); share of their cells on other floors: median 30.1%, all same-floor links together 41.3%
+  cells per link (all floors): median 417, min 16, max 3640
+[D] the cell value at 11/24 10:38 (3F)
+  window starts 11/24 10:38:02; links with data 155 of 165, reaction 54, unsure 9, none 92, no data 10
+  example cell: links through it 16, with data (denominator) 15, reaction (numerator) 9, value 0.600
+  3F: cells 3627; denominator median 8 (max 37); grey (denominator < 3) 31.4%; of the coloured cells: <= 2 % 2.3%, 2-40 % 58.7%, >= 40 % 39.0%
+  weights 1/A, area by eq. (2) of [2]: [2] as written (no-data links stay in the normalisation) 0.612; no-data links left out of both 0.663
+  weights 1/A, area = cells passed (as t40): [2] as written (no-data links stay in the normalisation) 0.614; no-data links left out of both 0.667
+  equal weights: [2] as written 9 / 16 = 0.562; this map 9 / 15 = 0.600
+  links through the example cell (length, area A by eq. 2, cells passed, decision):
+    9->11    25.6 m  A  218.1 m2  cells   764  none
+    9->15    26.5 m  A  229.3 m2  cells   892  reaction
+    8->13    26.1 m  A  224.5 m2  cells   767  reaction
+    8->16    27.2 m  A  237.4 m2  cells   907  none
+    13->11   25.8 m  A  220.8 m2  cells   864  unsure
+    13->22   44.7 m  A  484.3 m2  cells  1609  none
+    13->12   64.9 m  A  833.7 m2  cells  3640  none
+    13->15   26.1 m  A  224.5 m2  cells   767  reaction
+    11->9    25.6 m  A  218.1 m2  cells   764  no data
+    11->13   25.8 m  A  220.8 m2  cells   864  reaction
+    11->16   26.3 m  A  226.4 m2  cells   774  reaction
+    22->13   44.7 m  A  484.3 m2  cells  1609  unsure
+    12->13   64.9 m  A  833.7 m2  cells  3640  reaction
+    16->11   26.3 m  A  226.4 m2  cells   774  reaction
+    15->9    26.5 m  A  229.3 m2  cells   892  reaction
+    15->13   26.1 m  A  224.5 m2  cells   767  reaction
+[E] the band map of the breaks: per-link reaction rates of the links through the example cell
+    9->11   windows with data 250  reaction rate 0.032
+    9->15   windows with data 250  reaction rate 1.000
+    8->13   windows with data 250  reaction rate 1.000
+    8->16   windows with data 249  reaction rate 0.024
+    13->11  windows with data 250  reaction rate 0.964
+    13->22  windows with data 204  reaction rate 0.098
+    13->12  windows with data 240  reaction rate 0.300
+    13->15  windows with data 250  reaction rate 0.984
+    11->9   windows with data 200  reaction rate 0.970
+    11->13  windows with data 250  reaction rate 1.000
+    11->16  windows with data 250  reaction rate 0.916
+    22->13  windows with data 245  reaction rate 0.155
+    12->13  windows with data 237  reaction rate 0.439
+    16->11  windows with data 250  reaction rate 0.484
+    15->9   windows with data 250  reaction rate 0.984
+    15->13  windows with data 250  reaction rate 0.876
+  windows in the band 250; cell value = mean of the 16 rates = 0.6391 (t30 0.6391)

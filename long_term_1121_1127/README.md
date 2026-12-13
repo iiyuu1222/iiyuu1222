@@ -7,6 +7,7 @@
 
 | 何を見たいか | ファイル |
 | --- | --- |
+| **手順 3・4 の詳しい説明**：リンクが通るマス（だ円・階をまたぐだ円体）とマスの値（分子と分母、逆投影）の式の意味、実際の数字、論文のどの式・どの節にあたるか、参考文献 6 つ | [docs/08_steps34_detail.md](docs/08_steps34_detail.md)（[PDF](docs/08_steps34_detail.pdf)） |
 | **先生への報告用：地図の色の決め方**：4 つの手順の式・その式を使う理由・実際の数字での計算例（11/24 10:38、リンク 11→13、教室 5351 の 1 マスが 9／15＝60 % になるまで） | [docs/07_heat_worked_example.md](docs/07_heat_worked_example.md)（[PDF](docs/07_heat_worked_example.pdf)） |
 | **地図の色（ヒートマップ）のつくり方の根拠**：使った式と参考文献、論文と数字が違う理由、データでの確かめ | [docs/06_heat_rationale.md](docs/06_heat_rationale.md)（[PDF](docs/06_heat_rationale.pdf)） |
 | **いちばん新しいまとめ**：T（閾値）を土日の昼だけでつくった判定と、地図・動画・対照実験（T を土日の夜でつくった場合） | [docs/05_map_threshold_weekend.md](docs/05_map_threshold_weekend.md)（[PDF](docs/05_map_threshold_weekend.pdf)） |
@@ -19,11 +20,12 @@
 | 全部の数字・手順の記録（技術的なメモ） | [REPORT.md](REPORT.md) |
 | 先生向けの報告書（LaTeX） | [report_overleaf/](report_overleaf/)（`main.tex` と `figures/`、組んだ結果は `main_preview.pdf`） |
 
-`docs/` の 7 つは Claude Docs の文書を 2026-12-13 に書き出したもの。図はこのフォルダの画像ファイルにつないである。
+`docs/` の 8 つは Claude Docs の文書を 2026-12-13 に書き出したもの。図はこのフォルダの画像ファイルにつないである。
 前の版の文書に貼った当時の画像で、そのあと描き直したものは `docs/img_before_4steps/`（4 つの手順にしたとき）と `docs/img_before_weekend_T/`（T を土日の昼だけにしたとき）に残してある。
 
 Claude の上の元の文書・ページ（ログインが必要）：
 
+- 手順 3・4 の詳しい説明（だ円と逆投影の式、参考文献）：https://claude.ai/artifact/HHugNRpRERhXqhxAsDuutf
 - 地図の色の決め方（先生への報告用、式・理由・計算例）：https://claude.ai/artifact/DPBm8j4KoG6SBfjpTzyESy
 - 地図の色（ヒートマップ）のつくり方の根拠（使った式と参考文献）：https://claude.ai/artifact/MQTNQRzbjiZhTNhLNpeebm
 - T を土日の昼だけでつくった判定（最新）：https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1
@@ -47,7 +49,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t41_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t42_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |

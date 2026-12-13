@@ -49,6 +49,7 @@ python3 t38_threshold_weekend.py 2>&1 | tee logs/t38_threshold_weekend.log  # th
 python3 t39_control_night.py 2>&1 | tee logs/t39_control_night.log      # evening evidence and weekend-night control (fig_c0..c3)
 python3 t40_heat_check.py 2>&1 | tee logs/t40_heat_check.log            # checks of the map-colour numbers (ellipse width, floor height, cells, blue level, paper weights and widths)
 python3 t41_worked_example.py 2>&1 | tee logs/t41_worked_example.log    # worked example for the professor: one link, one window, one cell (fig_ex1_sd, fig_ex2_map)
+python3 t42_steps34_detail.py 2>&1 | tee logs/t42_steps34_detail.log    # steps 3-4 in detail: ellipse size vs paper widths, cells per floor, numerator/denominator, paper 1/A weights (fig_ex3..5)
 python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)
