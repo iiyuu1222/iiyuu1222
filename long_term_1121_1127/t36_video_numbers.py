@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-Task 36: the numbers that the video page and the document quote about the videos, recomputed from the t34 four-step
-judgement with the same frame rules as t32 (one frame every 2 windows, mean over +-2 windows; windows stamped at their
+Task 36: the numbers that the video page and the document quote about the videos, recomputed from the t37 four-step
+judgement (T from weekend daytime) with the same frame rules as t32 (one frame every 2 windows, mean over +-2 windows; windows stamped at their
 first sample). RSSI sheet only.
 
   - whole-building share curve on 11/21 (Sat) and 11/24 (Tue), 7:00-21:00, and its peak around each break

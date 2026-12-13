@@ -3,7 +3,7 @@
 Task 32: videos of WHERE on the map the judgement reacts, moving through the day. RSSI sheet only.
 
 Each frame = the heat of t30 (share of the radio paths over a spot that are "reaction") for the 10-min windows that start
-at that moment (t34 four-step judgement, windows stamped at their FIRST sample), averaged over a few neighbouring windows so that the
+at that moment (t37 four-step judgement with T from weekend daytime, windows stamped at their FIRST sample), averaged over a few neighbouring windows so that the
 picture does not flicker. The right-hand side shows the clock, which part of the timetable the 10 minutes cover, the
 places with the most reaction, and the whole-building share through the day with a cursor.
 

@@ -1,0 +1,72 @@
+== t34 (T from weekend daytime + class-day evenings 19:00-20:30), for comparison
+[t34] reference windows: class-day evenings 670, 2026-11-21 951, 2026-11-22 951; T median 1.360 dB, quartiles 0.947-1.902, min 0.509, max 4.545
+[t34]   class periods 1-4: reaction 7.48%, unsure 2.81%, none 89.70%
+[t34]   breaks (start within 5 min of 10:40, 15:00, 16:50): reaction 22.46%, unsure 5.37%, none 72.17%
+[t34]   period 5 17:00-18:40: reaction 4.20%, unsure 1.94%, none 93.86%
+[t34]   class-day evenings 19:00-20:30: reaction 0.84%, unsure 1.21%, none 97.95%
+[t34]   class-day nights 20:30-24:00: reaction 0.46%, unsure 0.61%, none 98.92%
+[t34]   night 0-6 h (all 7 days): reaction 0.41%, unsure 0.59%, none 98.99%
+[t34]   weekend daytime 9:00-18:40: reaction 0.52%, unsure 0.84%, none 98.63%
+[t34]   weekend nights (Sat, Sun 19:00-06:00): reaction 0.23%, unsure 0.47%, none 99.30%
+== MAIN: T from weekend daytime 9:00-18:40 only
+[day] reference windows: 2026-11-21 951, 2026-11-22 951; T median 1.105 dB, quartiles 0.760-1.805, min 0.437, max 3.975
+[day]   class periods 1-4: reaction 14.94%, unsure 4.51%, none 80.55%
+[day]   breaks (start within 5 min of 10:40, 15:00, 16:50): reaction 32.87%, unsure 5.47%, none 61.66%
+[day]   period 5 17:00-18:40: reaction 10.10%, unsure 3.84%, none 86.06%
+[day]   class-day evenings 19:00-20:30: reaction 5.16%, unsure 2.87%, none 91.97%
+[day]   class-day nights 20:30-24:00: reaction 1.76%, unsure 1.67%, none 96.57%
+[day]   night 0-6 h (all 7 days): reaction 1.34%, unsure 1.21%, none 97.45%
+[day]   weekend daytime 9:00-18:40: reaction 2.63%, unsure 1.76%, none 95.61%
+[day]   weekend nights (Sat, Sun 19:00-06:00): reaction 1.03%, unsure 1.20%, none 97.77%
+== CONTROL: T from weekend nights 19:00-06:00 only
+[night] reference windows: night1 1084, night2 1084; T median 0.976 dB, quartiles 0.618-1.502, min 0.300, max 2.743
+[night]   class periods 1-4: reaction 23.86%, unsure 5.23%, none 70.91%
+[night]   breaks (start within 5 min of 10:40, 15:00, 16:50): reaction 41.95%, unsure 5.06%, none 53.00%
+[night]   period 5 17:00-18:40: reaction 18.07%, unsure 5.04%, none 76.89%
+[night]   class-day evenings 19:00-20:30: reaction 11.02%, unsure 4.13%, none 84.85%
+[night]   class-day nights 20:30-24:00: reaction 4.44%, unsure 2.40%, none 93.16%
+[night]   night 0-6 h (all 7 days): reaction 2.55%, unsure 1.87%, none 95.58%
+[night]   weekend daytime 9:00-18:40: reaction 2.71%, unsure 1.92%, none 95.37%
+[night]   weekend nights (Sat, Sun 19:00-06:00): reaction 1.55%, unsure 1.61%, none 96.84%
+[T] night / day per link: median 0.899, quartiles 0.729-1.005; night T lower in 73% of the links, lower by more than 10 % in 50%
+[T]   neither end on the lab side: day median 1.254 dB, night median 1.108 dB, night/day median 0.926
+[T]   one end on the lab side: day median 1.328 dB, night median 1.200 dB, night/day median 0.957
+[T]   both ends on the lab side: day median 0.899 dB, night median 0.721 dB, night/day median 0.787
+[day] reference windows of 2026-11-21 judged with T of 2026-11-22: reaction 2.99% (neither end 1.7%, one end 1.4%, both ends 5.5%)
+[day] reference windows of 2026-11-22 judged with T of 2026-11-21: reaction 2.27% (neither end 0.8%, one end 3.3%, both ends 2.7%)
+[night] reference windows of night1 judged with T of night2: reaction 1.16% (neither end 0.5%, one end 1.1%, both ends 1.8%)
+[night] reference windows of night2 judged with T of night1: reaction 1.94% (neither end 0.8%, one end 2.4%, both ends 2.5%)
+[evening] class-day evening windows 19:00-20:30 (670 per link) above the weekend-daytime T: 7.88% (about 1 % if the evenings were as quiet as the weekend daytime)
+[evening]   neither end on the lab side (54 links): above T 7.24%, reaction (above 1.1 T) 4.50%
+[evening]   one end on the lab side (51 links): above T 5.40%, reaction (above 1.1 T) 3.19%
+[evening]   both ends on the lab side (60 links): above T 10.61%, reaction (above 1.1 T) 7.46%
+[evening]   2026-11-23: reaction 3.97% (neither end 2.3%, one end 3.4%, both ends 6.0%)
+[evening]   2026-11-24: reaction 7.09% (neither end 4.4%, one end 3.3%, both ends 12.9%)
+[evening]   2026-11-25: reaction 4.98% (neither end 2.4%, one end 4.0%, both ends 8.1%)
+[evening]   2026-11-26: reaction 6.18% (neither end 7.9%, one end 2.5%, both ends 7.8%)
+[evening]   2026-11-27: reaction 3.58% (neither end 5.4%, one end 2.7%, both ends 2.7%)
+[evening]   p99 of the evening windows / p99 of the weekend daytime, neither end on the lab side: median 1.140, links above 1.2: 43%
+[evening]   p99 of the evening windows / p99 of the weekend daytime, one end on the lab side: median 1.046, links above 1.2: 27%
+[evening]   p99 of the evening windows / p99 of the weekend daytime, both ends on the lab side: median 1.287, links above 1.2: 57%
+[evening] T(weekend daytime) / T(t34: weekend daytime + evenings): median 0.960; links lowered by more than 10 %: 40%; unchanged: 35%
+[evening]   neither end on the lab side: median 0.953, lowered by more than 10 %: 41%
+[evening]   one end on the lab side: median 0.988, lowered by more than 10 %: 24%
+[evening]   both ends on the lab side: median 0.862, lowered by more than 10 %: 53%
+[evening] class days, reaction by the half hour the window starts in (T = weekend daytime):
+[evening]   16:00  all 15.7%  neither end 25.9%  one end  8.3%  both ends 12.8%
+[evening]   16:30  all 25.0%  neither end 36.4%  one end 19.8%  both ends 19.2%
+[evening]   17:00  all 10.3%  neither end 14.0%  one end  5.7%  both ends 10.9%
+[evening]   17:30  all  9.7%  neither end 12.0%  one end  4.5%  both ends 12.1%
+[evening]   18:00  all 10.3%  neither end 14.8%  one end  4.6%  both ends 11.0%
+[evening]   18:30  all 11.8%  neither end 14.9%  one end  7.0%  both ends 13.1%
+[evening]   19:00  all  6.2%  neither end  5.6%  one end  4.0%  both ends  8.5%
+[evening]   19:30  all  5.5%  neither end  4.9%  one end  3.6%  both ends  7.9%
+[evening]   20:00  all  3.4%  neither end  2.9%  one end  1.7%  both ends  5.2%
+[evening]   20:30  all  3.3%  neither end  3.5%  one end  2.1%  both ends  4.0%
+[evening]   21:00  all  1.8%  neither end  1.4%  one end  0.8%  both ends  3.0%
+[evening]   21:30  all  2.2%  neither end  2.0%  one end  0.9%  both ends  3.5%
+[evening]   22:00  all  1.4%  neither end  0.9%  one end  0.6%  both ends  2.6%
+[evening]   22:30  all  1.2%  neither end  0.9%  one end  0.5%  both ends  2.1%
+[evening]   23:00  all  1.2%  neither end  1.3%  one end  0.5%  both ends  1.6%
+[evening]   23:30  all  1.0%  neither end  0.9%  one end  0.7%  both ends  1.4%
+ok

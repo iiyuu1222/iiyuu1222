@@ -2,9 +2,10 @@
 """
 Task 30: WHERE on the map the judgement reacts - a heat map on the floor plans. RSSI sheet only.
 
-Judgement: t34 in four steps (window 17 samples about 10 min, shift 36 s, stamped at the FIRST sample, SD in dB,
-T per link = 99th percentile of the no-class windows, reaction above 1.1 T; weekend judged with that day left out of T).
-Cached in _cache_t34_judgement.npz.
+Judgement: t37 in four steps (window 17 samples about 10 min, shift 36 s, stamped at the FIRST sample, SD in dB,
+T per link = 99th percentile of the WEEKEND DAYTIME windows 9:00-18:40, reaction above 1.1 T; a weekend day is judged with
+T from the other weekend day). Cached in _cache_t37_day.npz. (Before 2026-12-13 this was t34, whose T also used the
+class-day evenings 19:00-20:30.) Set T37_REF=night to draw with the control judgement (T from weekend nights).
 
 From links to places (an estimate, in the spirit of radio tomographic imaging):
   - each floor is cut into square cells of CELL map units (only cells inside the building outline of building_layout.csv);
@@ -35,13 +36,14 @@ FLOOR_H = 25.0
 MIN_LINKS = 3
 WE = ["2026-11-21", "2026-11-22"]
 CLS = ["2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"]
+REF = os.environ.get("T37_REF", "day")     # "day" (main) or "night" (control)
 
 
 def judgement(refresh=False):
-    """t34 four-step judgement: t (datetime64[s]), d (str day), sec, links, lab (int8: 0 none, 1 unsure, 2 reaction,
-    -1 no data), v (window SD in dB), T (dB per link), T_<weekend day> (T without that day)"""
-    import t34_judge_db as J4
-    return J4.load(refresh)
+    """t37 four-step judgement: t (datetime64[s]), d (str day), sec, links, lab (int8: 0 none, 1 unsure, 2 reaction,
+    -1 no data), v (window SD in dB), T (dB per link), T_<unit> (T made without that weekend day / night)"""
+    import t37_judge_weekend as J7
+    return J7.load(REF, refresh)
 
 
 def grid():
@@ -137,8 +139,8 @@ def zones(G):
     return out, names
 
 
-QUIET = 0.02   # at or below this share a place is drawn blue: "no reaction", the level of the times without people
-#                (no-class nights and weekend daytime: 99 % of the cells are at or below 1.4 %, the highest 3.0 %)
+QUIET = 0.02   # at or below this share a place is drawn blue: "no reaction", the usual level of the times without people
+#                (t37: median cell 1.3 % on class-day nights 20:30-24:00 and 1.4 % on weekend daytime; see t31 quiet_check)
 QUIET_COLOR = (0.23, 0.47, 0.76)
 UNKNOWN_COLOR = "#d9d9d9"
 
@@ -162,7 +164,7 @@ def key(fig, x, y, fs=9.5, row=False, short=False, dx=0.2, sw=0.012, sh=0.014):
     if short:
         items = [(QUIET_COLOR + (0.72,), f"青＝反応なし（{QUIET * 100:.0f} % 以下）"), (UNKNOWN_COLOR, "灰色＝分からない")]
     else:
-        items = [(QUIET_COLOR + (0.72,), f"青＝反応なし（{QUIET * 100:.0f} % 以下。人のいない土日の昼や夜と同じくらい）"),
+        items = [(QUIET_COLOR + (0.72,), f"青＝反応なし（{QUIET * 100:.0f} % 以下。人のいない時間のふつうの値）"),
                  (UNKNOWN_COLOR, "灰色＝分からない（上を通る線が 3 本未満）")]
     for k, (col, text) in enumerate(items):
         xx, yy = (x + k * dx, y) if row else (x, y - k * 0.024)
