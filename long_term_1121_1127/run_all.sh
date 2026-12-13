@@ -47,6 +47,7 @@ python3 t33_threshold_explain.py 2>&1 | tee logs/t33_threshold_explain.log  # ea
 python3 t35_threshold_4steps.py 2>&1 | tee logs/t35_threshold_4steps.log  # previous version: 4-step threshold figures in dB (fig_s0..s6)
 python3 t38_threshold_weekend.py 2>&1 | tee logs/t38_threshold_weekend.log  # threshold figures with T from weekend daytime (fig_w0..w6)
 python3 t39_control_night.py 2>&1 | tee logs/t39_control_night.log      # evening evidence and weekend-night control (fig_c0..c3)
+python3 t40_heat_check.py 2>&1 | tee logs/t40_heat_check.log            # checks of the map-colour numbers (ellipse width, floor height, cells, blue level)
 python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

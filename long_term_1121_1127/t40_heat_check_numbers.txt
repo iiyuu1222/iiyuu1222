@@ -1,0 +1,107 @@
+[scale] one map unit = about 0.16 m (read off the installation map, not surveyed)
+  classroom: 15 shapes; short side median 6.6 m (min 4.8, max 7.7); long side median 10.1 m
+  corridor: 12 shapes; short side median 2.9 m (min 1.0, max 3.7); long side median 10.2 m
+    5284 演習室: 9.4 m x 5.3 m
+    演習室: 4.8 m x 5.3 m
+    5274 教室: 15.5 m x 6.6 m
+    5374 教室: 15.5 m x 6.6 m
+    5251 教室: 15.2 m x 7.7 m
+    5351 教室: 15.2 m x 7.7 m
+    5451 教室: 15.2 m x 7.7 m
+    5242 教室: 8.8 m x 5.4 m
+    5342 教室: 8.8 m x 5.4 m
+    5241 教室: 6.6 m x 4.8 m
+    5341 教室: 6.6 m x 4.8 m
+    5441 教室: 6.6 m x 4.8 m
+    5261・5262 演習室: 6.9 m x 10.1 m
+    5361・5362: 6.9 m x 10.1 m
+    5461: 6.9 m x 10.1 m
+  building length west-east: 98 m
+  link length (straight, m): same floor 53 links median 25.0 (min 18.5, max 65.9); across floors 112 links median 21.0 (min 4.0, max 54.1)
+
+[fresnel] wavelength at 920 MHz = 0.326 m; first Fresnel zone = ellipse with path excess wavelength/2 = 0.163 m (= 1.0 map units). t30 uses excess 12 units = 1.92 m (= 12 x wavelength/2)
+  half width of the ellipse at the middle of the link, b = sqrt(2 d e + e^2) / 2 (d = link length, e = excess):
+    d =  5 m: first Fresnel zone +-0.64 m, t30 ellipse +-2.39 m
+    d = 10 m: first Fresnel zone +-0.91 m, t30 ellipse +-3.24 m
+    d = 15 m: first Fresnel zone +-1.11 m, t30 ellipse +-3.91 m
+    d = 20 m: first Fresnel zone +-1.28 m, t30 ellipse +-4.49 m
+    d = 30 m: first Fresnel zone +-1.57 m, t30 ellipse +-5.45 m
+  link straight up one floor (floor height 19 units = 3.0 m): reaches cells within 1.55 m of each node
+  link straight up one floor (floor height 25 units = 4.0 m): reaches cells within 1.61 m of each node
+  link straight up one floor (floor height 31 units = 5.0 m): reaches cells within 1.65 m of each node
+
+[cv] class days 8:00-19:00: 1375 windows, 165 links, 91 node pairs; links scored by every predictor: 142
+     share of scored link-windows that react: 16.9%
+  all other links                    AUC median 0.691, mean 0.673; better than 'all other links' on 0% of links (mean gain +0.000)
+  links sharing a node               AUC median 0.748, mean 0.710; better than 'all other links' on 80% of links (mean gain +0.037)
+  ellipse 2 units (0.3 m)            AUC median 0.724, mean 0.681; better than 'all other links' on 61% of links (mean gain +0.008)
+  ellipse 4 units (0.6 m)            AUC median 0.732, mean 0.689; better than 'all other links' on 63% of links (mean gain +0.015)
+  ellipse 8 units (1.3 m)            AUC median 0.735, mean 0.692; better than 'all other links' on 67% of links (mean gain +0.019)
+  ellipse 12 units (1.9 m)           AUC median 0.732, mean 0.696; better than 'all other links' on 68% of links (mean gain +0.023)
+  ellipse 16 units (2.6 m)           AUC median 0.732, mean 0.698; better than 'all other links' on 69% of links (mean gain +0.025)
+  ellipse 24 units (3.8 m)           AUC median 0.731, mean 0.700; better than 'all other links' on 72% of links (mean gain +0.027)
+  ellipse 32 units (5.1 m)           AUC median 0.727, mean 0.701; better than 'all other links' on 73% of links (mean gain +0.028)
+  ellipse 48 units (7.7 m)           AUC median 0.726, mean 0.702; better than 'all other links' on 74% of links (mean gain +0.029)
+  ellipse 80 units (12.8 m)          AUC median 0.726, mean 0.702; better than 'all other links' on 79% of links (mean gain +0.029)
+
+[cv] whole week: 4200 windows, 165 links, 91 node pairs; links scored by every predictor: 156
+     share of scored link-windows that react: 6.9%
+  all other links                    AUC median 0.802, mean 0.735; better than 'all other links' on 0% of links (mean gain +0.000)
+  links sharing a node               AUC median 0.818, mean 0.769; better than 'all other links' on 75% of links (mean gain +0.034)
+  ellipse 2 units (0.3 m)            AUC median 0.790, mean 0.740; better than 'all other links' on 46% of links (mean gain +0.005)
+  ellipse 4 units (0.6 m)            AUC median 0.799, mean 0.750; better than 'all other links' on 55% of links (mean gain +0.014)
+  ellipse 8 units (1.3 m)            AUC median 0.801, mean 0.747; better than 'all other links' on 51% of links (mean gain +0.012)
+  ellipse 12 units (1.9 m)           AUC median 0.808, mean 0.751; better than 'all other links' on 53% of links (mean gain +0.015)
+  ellipse 16 units (2.6 m)           AUC median 0.809, mean 0.752; better than 'all other links' on 54% of links (mean gain +0.016)
+  ellipse 24 units (3.8 m)           AUC median 0.813, mean 0.751; better than 'all other links' on 54% of links (mean gain +0.016)
+  ellipse 32 units (5.1 m)           AUC median 0.819, mean 0.751; better than 'all other links' on 56% of links (mean gain +0.016)
+  ellipse 48 units (7.7 m)           AUC median 0.814, mean 0.749; better than 'all other links' on 60% of links (mean gain +0.014)
+  ellipse 80 units (12.8 m)          AUC median 0.804, mean 0.748; better than 'all other links' on 65% of links (mean gain +0.013)
+
+[pairs] class days 8:00-19:00: correlation of the reaction series of two links (pairs of directed links)
+  same two nodes (a->b and b->a)                       pairs    61: raw median 0.336 (mean 0.304); day rhythm taken out median 0.364 (mean 0.385)
+  one node shared                                      pairs  2373: raw median 0.054 (mean 0.083); day rhythm taken out median 0.033 (mean 0.076)
+  no shared node, paths cross (0.6 m ellipses overlap) pairs   840: raw median 0.043 (mean 0.071); day rhythm taken out median -0.000 (mean 0.047)
+  no shared node, paths near (2 m ellipses overlap)    pairs  1169: raw median 0.026 (mean 0.049); day rhythm taken out median -0.013 (mean 0.052)
+  no shared node, far apart                            pairs  6364: raw median 0.015 (mean 0.031); day rhythm taken out median -0.026 (mean 0.037)
+
+[pairs] whole week: correlation of the reaction series of two links (pairs of directed links)
+  same two nodes (a->b and b->a)                       pairs    71: raw median 0.362 (mean 0.315); day rhythm taken out median 0.364 (mean 0.387)
+  one node shared                                      pairs  2839: raw median 0.037 (mean 0.102); day rhythm taken out median 0.031 (mean 0.060)
+  no shared node, paths cross (0.6 m ellipses overlap) pairs   974: raw median 0.038 (mean 0.093); day rhythm taken out median 0.010 (mean 0.039)
+  no shared node, paths near (2 m ellipses overlap)    pairs  1494: raw median 0.002 (mean 0.055); day rhythm taken out median -0.004 (mean 0.039)
+  no shared node, far apart                            pairs  7654: raw median 0.013 (mean 0.058); day rhythm taken out median -0.021 (mean 0.015)
+
+[sens] t30 numbers: CELL 4, LAMBDA 12, FLOOR_H 25, MIN_LINKS 3
+  1限前（8:00〜9:00）: top 3 = 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  授業中（1〜4限）: top 3 = 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  休み時間（10:40・15:00・16:50）: top 3 = 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  昼休み（12:30〜13:20）: top 3 = 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  5限（17:00〜18:40）: top 3 = 3F 教室 x251 / 2F 教室 x251 / 4F 教室 x251
+  5限後（18:40〜19:00）: top 3 = 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  夜（20:30〜24:00）: top 3 = 4F 東の研究室 / 4F 教室 x261・x262 / 4F 教室 x251
+  土日の昼（9:00〜18:40）: top 3 = 3F 東の研究室 / 4F 東の研究室 / 2F 教室 x261・x262
+  width 1 m (LAMBDA 6)     cells coloured 55.1% (t30 73.5%); Spearman per band 0.85 0.90 0.85 0.86 0.86 0.82 0.86 0.77; top 3 shared 3 3 3 3 3 2 3 3; same top place in 6/8 bands
+  width 3 m (LAMBDA 18)    cells coloured 79.5% (t30 73.5%); Spearman per band 0.87 0.91 0.89 0.88 0.89 0.89 0.86 0.83; top 3 shared 3 3 3 3 3 3 2 2; same top place in 7/8 bands
+  width 4 m (LAMBDA 24)    cells coloured 81.5% (t30 73.5%); Spearman per band 0.80 0.86 0.82 0.82 0.83 0.82 0.80 0.76; top 3 shared 3 3 3 3 3 3 2 2; same top place in 7/8 bands
+  width 0.6 m (LAMBDA 4)   cells coloured 43.2% (t30 73.5%); Spearman per band 0.82 0.88 0.84 0.83 0.84 0.79 0.80 0.69; top 3 shared 2 2 1 1 2 2 3 2; same top place in 6/8 bands
+  floor height 3 m (19)    cells coloured 76.1% (t30 73.5%); Spearman per band 0.93 0.97 0.95 0.95 0.95 0.96 0.92 0.91; top 3 shared 3 3 3 3 3 3 2 2; same top place in 7/8 bands
+  floor height 5 m (31)    cells coloured 69.4% (t30 73.5%); Spearman per band 0.96 0.97 0.94 0.95 0.95 0.94 0.96 0.91; top 3 shared 3 3 3 3 3 2 3 3; same top place in 7/8 bands
+  MIN_LINKS 1              cells coloured 78.1% (t30 73.5%); Spearman per band 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00; top 3 shared 3 3 3 3 3 3 3 3; same top place in 8/8 bands
+  MIN_LINKS 5              cells coloured 61.3% (t30 73.5%); Spearman per band 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00; top 3 shared 3 3 3 3 3 3 3 3; same top place in 6/8 bands
+  cell 0.3 m (2)           cells coloured 73.3% (t30 73.5%); Spearman per band 0.99 0.99 0.99 0.98 0.98 0.98 0.99 0.98; top 3 shared 3 3 3 3 3 3 3 3; same top place in 8/8 bands
+  cell 1.3 m (8)           cells coloured 75.0% (t30 73.5%); Spearman per band 0.97 0.97 0.97 0.97 0.96 0.96 0.97 0.96; top 3 shared 3 3 3 3 3 3 3 3; same top place in 7/8 bands
+  (bands in order: 1限前（8:00〜9:00） / 授業中（1〜4限） / 休み時間（10:40・15:00・16:50） / 昼休み（12:30〜13:20） / 5限（17:00〜18:40） / 5限後（18:40〜19:00） / 夜（20:30〜24:00） / 土日の昼（9:00〜18:40）)
+
+[blue] cells at empty times with the current T (blue at or below 2% in t30)
+  1限前（8:00〜9:00）: median 5.92%, <= 2 % 19%, p95 28.9%, p99 33.8%, max 48.8%
+  授業中（1〜4限）: median 7.61%, <= 2 % 24%, p95 28.9%, p99 35.9%, max 57.3%
+  休み時間（10:40・15:00・16:50）: median 28.71%, <= 2 % 11%, p95 63.4%, p99 75.7%, max 96.5%
+  昼休み（12:30〜13:20）: median 17.39%, <= 2 % 11%, p95 45.5%, p99 55.6%, max 69.7%
+  5限（17:00〜18:40）: median 5.76%, <= 2 % 30%, p95 16.1%, p99 19.7%, max 36.3%
+  5限後（18:40〜19:00）: median 9.54%, <= 2 % 16%, p95 24.1%, p99 31.2%, max 52.5%
+  夜（20:30〜24:00）: median 1.25%, <= 2 % 69%, p95 3.9%, p99 5.4%, max 13.5%
+  土日の昼（9:00〜18:40）: median 1.44%, <= 2 % 68%, p95 4.2%, p99 8.1%, max 21.0%
+  level keeping 95 % of the cells of both empty bands blue: 4.2%; then the share of cells above it: 1限前 65%, 授業中 63%, 休み時間 89%, 昼休み 86%, 5限 65%, 5限後 78%, 夜 4%, 土日の昼 5%
+  level keeping 99 % of the cells of both empty bands blue: 8.1%; then the share of cells above it: 1限前 36%, 授業中 49%, 休み時間 86%, 昼休み 78%, 5限 32%, 5限後 59%, 夜 0%, 土日の昼 1%
+
