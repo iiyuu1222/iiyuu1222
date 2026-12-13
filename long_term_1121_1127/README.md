@@ -7,6 +7,7 @@
 
 | 何を見たいか | ファイル |
 | --- | --- |
+| **地図の色（ヒートマップ）のつくり方の根拠**：使った式と参考文献、論文と数字が違う理由、データでの確かめ | [docs/06_heat_rationale.md](docs/06_heat_rationale.md)（[PDF](docs/06_heat_rationale.pdf)） |
 | **いちばん新しいまとめ**：T（閾値）を土日の昼だけでつくった判定と、地図・動画・対照実験（T を土日の夜でつくった場合） | [docs/05_map_threshold_weekend.md](docs/05_map_threshold_weekend.md)（[PDF](docs/05_map_threshold_weekend.pdf)） |
 | 前の版（4 つの手順。T に授業日の夜 19:00〜20:30 も使った版） | [docs/04_map_threshold_4steps.md](docs/04_map_threshold_4steps.md)（[PDF](docs/04_map_threshold_4steps.pdf)） |
 | その前の版（5 つの手順、「いつもの揺れで割る」手順あり） | [docs/03_map_threshold_5steps.md](docs/03_map_threshold_5steps.md)（[PDF](docs/03_map_threshold_5steps.pdf)） |
@@ -17,11 +18,12 @@
 | 全部の数字・手順の記録（技術的なメモ） | [REPORT.md](REPORT.md) |
 | 先生向けの報告書（LaTeX） | [report_overleaf/](report_overleaf/)（`main.tex` と `figures/`、組んだ結果は `main_preview.pdf`） |
 
-`docs/` の 5 つは Claude Docs の文書を 2026-12-13 に書き出したもの。図はこのフォルダの画像ファイルにつないである。
+`docs/` の 6 つは Claude Docs の文書を 2026-12-13 に書き出したもの。図はこのフォルダの画像ファイルにつないである。
 前の版の文書に貼った当時の画像で、そのあと描き直したものは `docs/img_before_4steps/`（4 つの手順にしたとき）と `docs/img_before_weekend_T/`（T を土日の昼だけにしたとき）に残してある。
 
 Claude の上の元の文書・ページ（ログインが必要）：
 
+- 地図の色（ヒートマップ）のつくり方の根拠（使った式と参考文献）：https://claude.ai/artifact/MQTNQRzbjiZhTNhLNpeebm
 - T を土日の昼だけでつくった判定（最新）：https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1
 - 動画のページ（最新、T を土日の昼だけでつくった判定）：https://claude.ai/artifact/5hX5cnQqJtLnC3UQ6Ebxec
 - 4 つの手順による閾値判定（前の版、T に授業日の夜も使った）：https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk

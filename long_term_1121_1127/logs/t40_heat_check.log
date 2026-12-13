@@ -30,7 +30,7 @@
   link straight up one floor (floor height 25 units = 4.0 m): reaches cells within 1.61 m of each node
   link straight up one floor (floor height 31 units = 5.0 m): reaches cells within 1.65 m of each node
 
-/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:201: RuntimeWarning: Mean of empty slice
+/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:203: RuntimeWarning: Mean of empty slice
   v = np.nanmean(h, axis=0)
 [cv] class days 8:00-19:00: 1375 windows, 165 links, 91 node pairs; links scored by every predictor: 142
      share of scored link-windows that react: 16.9%
@@ -46,7 +46,7 @@
   ellipse 48 units (7.7 m)           AUC median 0.726, mean 0.702; better than 'all other links' on 74% of links (mean gain +0.029)
   ellipse 80 units (12.8 m)          AUC median 0.726, mean 0.702; better than 'all other links' on 79% of links (mean gain +0.029)
 
-/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:201: RuntimeWarning: Mean of empty slice
+/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:203: RuntimeWarning: Mean of empty slice
   v = np.nanmean(h, axis=0)
 [cv] whole week: 4200 windows, 165 links, 91 node pairs; links scored by every predictor: 156
      share of scored link-windows that react: 6.9%
@@ -69,7 +69,7 @@
   no shared node, paths near (2 m ellipses overlap)    pairs  1169: raw median 0.026 (mean 0.049); day rhythm taken out median -0.013 (mean 0.052)
   no shared node, far apart                            pairs  6364: raw median 0.015 (mean 0.031); day rhythm taken out median -0.026 (mean 0.037)
 
-/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:235: RuntimeWarning: Mean of empty slice
+/home/user/iiyuu1222/long_term_1121_1127/t40_heat_check.py:237: RuntimeWarning: Mean of empty slice
   gm = np.nanmean(r, axis=1, keepdims=True)
 [pairs] whole week: correlation of the reaction series of two links (pairs of directed links)
   same two nodes (a->b and b->a)                       pairs    71: raw median 0.362 (mean 0.315); day rhythm taken out median 0.364 (mean 0.387)
@@ -98,6 +98,20 @@
   cell 0.3 m (2)           cells coloured 73.3% (t30 73.5%); Spearman per band 0.99 0.99 0.99 0.98 0.98 0.98 0.99 0.98; top 3 shared 3 3 3 3 3 3 3 3; same top place in 8/8 bands
   cell 1.3 m (8)           cells coloured 75.0% (t30 73.5%); Spearman per band 0.97 0.97 0.97 0.97 0.96 0.96 0.97 0.96; top 3 shared 3 3 3 3 3 3 3 3; same top place in 7/8 bands
   (bands in order: 1限前（8:00〜9:00） / 授業中（1〜4限） / 休み時間（10:40・15:00・16:50） / 昼休み（12:30〜13:20） / 5限（17:00〜18:40） / 5限後（18:40〜19:00） / 夜（20:30〜24:00） / 土日の昼（9:00〜18:40）)
+
+[ref] detector-based RTI weight 1/A: cells per link median 417 (min 16, max 3640)
+  1限前（8:00〜9:00）: Spearman equal vs 1/A 0.965; top 3 equal 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251; 1/A 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  授業中（1〜4限）: Spearman equal vs 1/A 0.977; top 3 equal 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251; 1/A 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  休み時間（10:40・15:00・16:50）: Spearman equal vs 1/A 0.946; top 3 equal 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251; 1/A 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  昼休み（12:30〜13:20）: Spearman equal vs 1/A 0.966; top 3 equal 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251; 1/A 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  5限（17:00〜18:40）: Spearman equal vs 1/A 0.973; top 3 equal 3F 教室 x251 / 2F 教室 x251 / 4F 教室 x251; 1/A 3F 教室 x251 / 2F 教室 x251 / 4F 教室 x251
+  5限後（18:40〜19:00）: Spearman equal vs 1/A 0.944; top 3 equal 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251; 1/A 2F 教室 x251 / 3F 教室 x251 / 4F 教室 x251
+  夜（20:30〜24:00）: Spearman equal vs 1/A 0.960; top 3 equal 4F 東の研究室 / 4F 教室 x261・x262 / 4F 教室 x251; 1/A 4F 東の研究室 / 3F 東の研究室 / 3F 西のホール・階段・EV
+  土日の昼（9:00〜18:40）: Spearman equal vs 1/A 0.964; top 3 equal 3F 東の研究室 / 4F 東の研究室 / 2F 教室 x261・x262; 1/A 3F 東の研究室 / 2F 教室 x261・x262 / 4F 東の研究室
+  width VRTI lambda 0.1 ft = 0.03 m (0.030 m = 0.19 units): cells passed by >= 3 links 2.5%, by >= 1 link 15.1%
+  width first Fresnel zone 0.16 m (0.163 m = 1.02 units): cells passed by >= 3 links 16.2%, by >= 1 link 32.4%
+  width detector-based RTI 15.625 cm at 2.4425 GHz, scaled by wavelength to 920 MHz (0.415 m = 2.59 units): cells passed by >= 3 links 33.0%, by >= 1 link 48.9%
+  width t30 (1.920 m = 12.00 units): cells passed by >= 3 links 73.5%, by >= 1 link 78.1%
 
 [blue] cells at empty times with the current T (blue at or below 2% in t30)
   1限前（8:00〜9:00）: median 5.92%, <= 2 % 19%, p95 28.9%, p99 33.8%, max 48.8%

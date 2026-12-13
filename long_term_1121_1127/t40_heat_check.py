@@ -15,8 +15,10 @@ This script checks them:
             Both directions of the pair are left out (a->b and b->a run along the same path).
   [sens]    the band maps (as fig_where_bands) with other widths, floor heights, MIN_LINKS and cell sizes, against the
             t30 numbers: rank correlation of the cells (Spearman) and the top 3 places.
+  [ref]     t30 = detector-based RTI (Yigitler et al. 2018, eqs. (12)-(15)) with equal link weights: compare with their
+            1/A weights; share of cells coloured with the ellipse widths of the papers (fig_heat_width).
   [blue]    the colours at empty times with the current T, and the level that would keep 95 % / 99 % of them blue.
-Outputs: t40_heat_check_numbers.txt, fig_heat_check.(png|pdf)
+Outputs: t40_heat_check_numbers.txt, fig_heat_check.(png|pdf), fig_heat_width.(png|pdf)
 Run: python t40_heat_check.py
 """
 import os
@@ -336,6 +338,36 @@ def sens(J):
     return [n for n, _ in base], rows
 
 
+# ------------------------------------------------------------------ the formula of detector-based RTI
+def refweight(J):
+    """t30 colour = detector-based RTI (Yigitler et al., arXiv:1604.03083, eqs. (12)-(15)) with the same weight for every
+    link. Their weight is 1/A (A = area of the link's ellipse): here A = number of cells the link passes. Compare the
+    two, and the share of cells that get a colour with the ellipse widths of the papers."""
+    G = grid(H.CELL)
+    W = weights(J["links"], G, H.LAMBDA, H.FLOOR_H)
+    A = W.sum(1).astype(float)
+    note(f"[ref] detector-based RTI weight 1/A: cells per link median {np.median(A):.0f} (min {A.min():.0f}, max {A.max():.0f})")
+    base, rows = [], []
+    for name, spans, days in P.bands():
+        rr, ok = H.band_rates(J, P.mask_of(J, spans, days))
+        h0 = heat(W, rr, ok, H.MIN_LINKS)
+        Wa = W * (1.0 / A)[:, None]
+        num = Wa.T @ np.nan_to_num(rr * ok); den = Wa.T @ ok.astype(float)
+        h1 = num / np.where(den > 0, den, np.nan)
+        h1[W.astype(float).T @ ok.astype(float) < H.MIN_LINKS] = np.nan
+        m = np.isfinite(h0) & np.isfinite(h1)
+        t0, t1 = tops(G, h0), tops(G, h1)
+        note(f"  {name}: Spearman equal vs 1/A {spearmanr(h0[m], h1[m])[0]:.3f}; top 3 equal {' / '.join(t0)}; 1/A {' / '.join(t1)}")
+    lam_w = WL / 2
+    for nm, lam_m in (("VRTI lambda 0.1 ft = 0.03 m", 0.03048), ("first Fresnel zone 0.16 m", lam_w),
+                      ("detector-based RTI 15.625 cm at 2.4425 GHz, scaled by wavelength to 920 MHz", 0.15625 / (299792458 / 2.4425e9) * WL),
+                      ("t30", H.LAMBDA * U)):
+        Wv = weights(J["links"], G, lam_m / U, H.FLOOR_H)
+        n = Wv.sum(0)
+        note(f"  width {nm} ({lam_m:.3f} m = {lam_m / U:.2f} units): cells passed by >= 3 links {np.mean(n >= 3):.1%}, by >= 1 link {np.mean(n >= 1):.1%}")
+    note("")
+
+
 # ------------------------------------------------------------------ blue level
 def blue(J):
     G = grid(H.CELL)
@@ -417,14 +449,59 @@ def figure(res, pc, sens_out):
     plt.close(fig)
 
 
+def fig_width(J):
+    """the cells that get a colour (passed by >= MIN_LINKS links) with the ellipse widths of the papers and of t30"""
+    import matplotlib.pyplot as plt
+    from matplotlib.colors import ListedColormap
+    M._font()
+    G = grid(H.CELL)
+    PX, PY = (-336, 286), (76, -114)
+    rows = [("VRTI の論文の値（λ＝0.1 ft＝0.03 m、2.4 GHz）", 0.03048),
+            ("第 1 フレネルゾーン（920 MHz、波長の半分＝0.16 m）", WL / 2),
+            ("検出器型 RTI の論文の値を波長で 920 MHz に直した値（0.42 m）", 0.15625 / (299792458 / 2.4425e9) * WL),
+            ("今の地図（t30、12 目盛り＝1.92 m）", H.LAMBDA * U)]
+    fig = plt.figure(figsize=(18, 11.5))
+    im = None
+    for r, (title, lam_m) in enumerate(rows):
+        W = weights(J["links"], G, lam_m / U, H.FLOOR_H)
+        n = W.sum(0).astype(float)
+        y0 = 0.70 - r * 0.215
+        fig.text(0.01, y0 + 0.19, f"{title}：色がつくマス {np.mean(n >= H.MIN_LINKS):.1%}", fontsize=13, va="bottom")
+        for i, f in enumerate((4, 3, 2)):
+            ax = fig.add_axes([0.01 + i * 0.33, y0, 0.32, 0.18])
+            M.draw_plan(ax, f, names=False, mute=True, fs=6)
+            ax.set_xlim(*PX); ax.set_ylim(*PY); ax.set_aspect("equal"); ax.axis("off")
+            ax.text(PX[0] + 2, PY[1] + 4, f"{f}F", fontsize=11, va="top")
+            v = np.where(n >= H.MIN_LINKS, n, np.nan)
+            im = ax.imshow(H.to_image(G, v, f), extent=H.extent(G), cmap="Purples", vmin=-8, vmax=30, alpha=0.85, zorder=6,
+                           interpolation="nearest")
+            u = np.where((n > 0) & (n < H.MIN_LINKS), 1.0, np.nan)
+            ax.imshow(H.to_image(G, u, f), extent=H.extent(G), cmap=ListedColormap(["#9a9a9a"]), alpha=0.6, zorder=6,
+                      interpolation="nearest")
+            M.draw_nodes_plan(ax, f, size=70, fs=6)
+    cx = fig.add_axes([0.35, 0.035, 0.3, 0.012])
+    cb = fig.colorbar(im, cax=cx, orientation="horizontal")
+    cb.ax.set_xlim(3, 30)            # the scale starts below 3 only so that 3-link cells are not white; show 3-30
+    cb.set_ticks([3, 5, 10, 15, 20, 25, 30])
+    cb.set_label("1 つのマスを通るリンクの数（灰色＝1〜2 本、白＝0 本：どちらも色をつけない）", fontsize=10)
+    fig.text(0.01, 0.985, "だ円の太さ λ を論文の値にすると、建物のどこに色がつくか（ノード 18 台、リンク 165 本）", fontsize=16, va="top")
+    fig.text(0.01, 0.955, "論文の実験はノードがもっと密（VRTI：34 台で約 72 m²）。ここは 18 台で 3 階分（1 階あたり約 1,500 m²）なので、"
+                          "細いだ円ではリンクの線のすぐそばにしか色がつかない。", fontsize=10.5, va="top", color="#444444")
+    for ext in ("png", "pdf"):
+        fig.savefig(os.path.join(M.HERE, f"fig_heat_width.{ext}"), dpi=150)
+    plt.close(fig)
+
+
 def main():
     J = H.judgement()
     scale_and_fresnel(J)
     res = cv(J, grid(H.CELL))
     pc = pairs_check(J, grid(H.CELL))
     s = sens(J)
+    refweight(J)
     blue(J)
     figure(res, pc, s)
+    fig_width(J)
     open(OUT, "w", encoding="utf-8").write("\n".join(LINES) + "\n")
 
 
