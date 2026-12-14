@@ -82,7 +82,7 @@ def fig_raw3days(t, X):
     ticks = [24 * k + h for k in range(3) for h in (0, 6, 12, 18)] + [72]
     ax.set_xticks(ticks)
     ax.set_xticklabels([f"{int(v % 24)}時" if v < 72 else "24時" for v in ticks], fontsize=8.5)
-    ax.set_ylabel("RSSI（dBm）　上ほど強い", fontsize=10)
+    ax.set_ylabel("受信信号強度（dBm）　上ほど強い", fontsize=10)
     ax.yaxis.grid(True, color=GRID, lw=0.6)
     ax.set_axisbelow(True)
     leg = ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.07), ncol=2, fontsize=9.2, handlelength=2.2,
