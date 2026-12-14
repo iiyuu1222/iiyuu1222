@@ -107,7 +107,12 @@ def draw_plan(ax, floor, names=True, name_kinds=("classroom", "lab", "room", "wc
             if " " in txt and w < 70:
                 txt = txt.replace(" ", "\n")
             col = tc if not mute else "#8a8a8a"
-            t = ax.text((r["x0"] + r["x1"]) / 2, (r["y0"] + r["y1"]) / 2, txt, ha="center", va="center", fontsize=size,
+            lx, ly = (r["x0"] + r["x1"]) / 2, (r["y0"] + r["y1"]) / 2
+            if r["kind"] == "wc":                              # toilets around an elevator: label in the free band above it
+                for e in shapes(floor, kinds=("ev",)):
+                    if r["x0"] <= e["x0"] and e["x1"] <= r["x1"] and r["y0"] <= e["y0"] and e["y1"] <= r["y1"]:
+                        ly = (r["y0"] + e["y0"]) / 2
+            t = ax.text(lx, ly, txt, ha="center", va="center", fontsize=size,
                         color=col, zorder=zorder + 0.3, linespacing=1.0)
             if r["kind"] in ("stairs", "ev"):
                 t.set_path_effects([pe.withStroke(linewidth=3.0, foreground=fill)])

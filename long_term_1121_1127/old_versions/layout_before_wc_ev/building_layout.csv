@@ -1,0 +1,61 @@
+id,floors,kind,name,x0,x1,y0,y1,note
+W_ST1,"2,3,4",stairs,階段,-330,-313,-109,-84,west end stairs
+W_R1,2,room,学科の部屋,-313,-284,-109,-79,
+W_R2,2,room,学科の部屋,-284,-255,-109,-79,
+W_R3,2,room,学科の部屋,-255,-224,-109,-79,
+W_R1L,"3,4",lab,研究室,-313,-284,-109,-79,
+W_R2L,"3,4",lab,研究室,-284,-255,-109,-79,
+W_R3L,"3,4",lab,研究室,-255,-224,-109,-79,
+W_CORR,"2,3,4",corridor,,-330,-224,-79,-59,west corridor
+W_ST2,"2,3,4",stairs,階段,-293,-244,-74,-64,stairs symbol in the west corridor (read from the map)
+W_WC,"2,3,4",wc,WC,-330,-313,-59,-26,
+W_R4,2,classroom,5284 演習室,-313,-254,-59,-26,
+W_R5,2,classroom,演習室,-254,-224,-59,-26,computer room
+W_R4L,"3,4",lab,研究室,-313,-254,-59,-26,
+W_R5L,"3,4",lab,研究室,-254,-224,-59,-26,
+W_HALL1,"2,3,4",corridor,,-224,-205,-109,-77,west hall
+W_HALL2,"2,3,4",corridor,,-224,-175,-77,-54,west hall (below the stairs is outdoors)
+W_EV,"2,3,4",ev,EV,-224,-208,-109,-97,west elevator
+W_ST3,"2,3,4",stairs,階段,-202,-175,-70,-54,west stairs next to nodes 6/18/17
+N_ROOM,2,room,ラウンジ,-205,-63,-109,-77,
+N_ROOML,"3,4",lab,研究室,-205,-63,-109,-77,
+N_CORR,"2,3,4",corridor,,-205,-57,-77,-70,
+C_ST1,"2,3,4",stairs,階段,-57,-43,-109,-98,stairs north of the central block
+R_X74,2,classroom,5274 教室,-175,-78,-70,-29,
+R_X74_3,3,classroom,5374 教室,-175,-78,-70,-29,
+R_X74_4,4,room,部屋（番号なし）,-175,-63,-70,-29,
+V_CORR1,"2,3",corridor,,-78,-57,-77,-29,
+V_CORR1_4,4,corridor,,-63,-57,-77,-29,
+M_CORR,"2,3,4",corridor,,-94,-57,-29,-7,small hall between 5274 and 5251 (west of it is outdoors)
+V_CORR2,"2,3,4",corridor,,-63,-45,-7,71,
+R_X51,2,classroom,5251 教室,-158,-63,-7,41,
+R_X51_3,3,classroom,5351 教室,-158,-63,-7,41,
+R_X51_4,4,classroom,5451 教室,-158,-63,-7,41,
+R_X42,2,classroom,5242 教室,-57,-2,-98,-64,
+R_X42_3,3,classroom,5342 教室,-57,-2,-98,-64,
+R_X42_4,4,room,大学院生室,-57,-2,-98,-64,
+C_CORR_N,"2,3,4",corridor,,-57,-43,-64,-34,
+R_X41,2,classroom,5241 教室,-43,-2,-64,-34,
+R_X41_3,3,classroom,5341 教室,-43,-2,-64,-34,
+R_X41_4,4,classroom,5441 教室,-43,-2,-64,-34,
+C_WC,"2,3,4",wc,WC,-57,-2,-34,-22,central toilets
+C_EV,"2,3,4",ev,EV,-37,-2,-22,-10,central elevator
+R_X61,2,classroom,5261・5262 演習室,-45,-2,8,71,
+R_X61_3,3,classroom,5361・5362,-45,-2,8,71,
+R_X61_4,4,classroom,5461,-45,-2,8,71,
+C_CORR,"2,3,4",corridor,,-63,120,-10,8,central corridor (nodes 8/11/15 at 0;0)
+CE_ST,"2,3,4",stairs,階段,25,54,-38,-10,stairs between the central and east blocks
+E_ST_N,"2,3,4",stairs,階段,96,133,-110,-97,north-east stairs next to nodes 4/10/14
+E_R_N,"2,3,4",lab,研究室,81,120,-97,-63,
+E_WC,"2,3,4",wc,WC,81,120,-63,-30,east toilets
+E_EV,"2,3,4",ev,EV,81,104,-30,-10,east elevator
+E_CORR_V,"2,3,4",corridor,,120,133,-110,55,east corridor (nodes 4/7 and their stacks)
+E_R_S,"2,3,4",lab,研究室,75,120,8,55,
+E_LAB_N1,"2,3,4",lab,研究室,133,179,-38,-6,
+E_LAB_N2,"2,3,4",lab,研究室,179,221,-38,-6,
+E_LAB_N3,"2,3,4",lab,研究室,221,265,-38,-6,
+E_CORR_H,"2,3,4",corridor,,133,280,-6,3,east wing corridor
+E_LAB_S1,"2,3,4",lab,研究室,133,179,3,35,
+E_LAB_S2,"2,3,4",lab,研究室,179,221,3,35,
+E_LAB_S3,"2,3,4",lab,研究室,221,265,3,35,
+E_ST_E,"2,3,4",stairs,階段,265,280,-24,-6,east end stairs

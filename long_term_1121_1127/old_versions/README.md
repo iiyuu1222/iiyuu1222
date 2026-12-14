@@ -27,6 +27,10 @@
 - `2_4steps/`：https://github.com/iiyuu1222/iiyuu1222/tree/ab60ed341a06f4c0c865a96033f9f421a4f08aac/long_term_1121_1127
 - 今の版を最初に入れたとき：https://github.com/iiyuu1222/iiyuu1222/tree/c4e5c15d71931d081feb4b8d75e34b48ee538098/long_term_1121_1127
 
+## 地図の形を直す前（`layout_before_wc_ev/`）
+
+2026-12-14 に `building_layout.csv` のトイレと EV を直した（中央と東の EV はトイレに囲まれた真ん中にある。東の北側の、それまでトイレとして描いていた部屋は教室）。直す前の `building_layout.csv` と、それで描いた `fig_map_plan`・`fig_map_3d` を `layout_before_wc_ev/` に残してある。くわしくは REPORT.md の 7-21。
+
 ## 次に描き直すとき
 
 先に今の図と動画をここへ写してから、新しい判定で走らせる。
