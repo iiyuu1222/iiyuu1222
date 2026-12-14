@@ -55,7 +55,7 @@ footer a{color:var(--cool)}
 <li><b>2.6 %</b><span>土日の昼（9:00〜18:40）</span></li>
 </ul>
 </div></header>
-<div class="wrap"><nav aria-label="このページの中"><a href="#howto">見方</a><a href="#day">1 日（11/24 火）</a><a href="#pair">土曜と火曜を並べる</a><a href="#week">1 週間</a><a href="#caveats">注意</a></nav></div>
+<div class="wrap"><nav aria-label="このページの中"><a href="#howto">見方</a><a href="#day">1 日（11/24 火）</a><a href="#pair">土曜と火曜を並べる</a><a href="#week">1 週間</a><a href="#lines">線で見る（立体）</a><a href="#comm">通信できない組</a><a href="#caveats">注意</a></nav></div>
 
 <main class="wrap">
 <section id="howto">
@@ -128,9 +128,65 @@ footer a{color:var(--cool)}
 </div>
 </section>
 
+<section id="lines">
+<h2>線で見る：反応したノードの組を、2〜4 階をななめ上から</h2>
+<p class="sub">上の 3 本とちがい、色のだ円ではなく「2 台のノードを結ぶ線」が太く濃くなる動画です。建物を 2 階〜4 階まで重ねて、ななめ上から見ています。同じ場所の上下の階のノード（たとえば 2F 西の階段前の 6 と 3F 西の階段前の 18）は縦に並ぶので、階をまたぐ反応は縦や斜めの線になります。</p>
+<ul class="howto">
+<li><b>太く濃い赤の線</b>その 2 台の組で「反応あり」の窓が多い（40 % 以上は同じ太さ・同じ赤）。値は前後の窓もならした 10 分間の割合で、2 方向（A→B と B→A）をまとめています。</li>
+<li><b>細く淡い黄〜橙の線</b>少し反応（2 % を超えて 40 % 未満）。</li>
+<li><b>青い細線</b>反応なし（2 % 以下）。<b>灰色の細線</b>はその時間にデータがない組。</li>
+<li><b>曲がった線</b>まっすぐ引くと途中で別のノードの上を通ってしまう 19 組は、見分けられるように少し曲げてあります（たとえば 2F 西の階段前 6 と 4F 教室 5451 の 16 は、3F の 18 と 13 の上を通るので曲げた）。</li>
+</ul>
+</section>
+
+<section id="lines-day">
+<h2>線で見る 1 日：火曜 11/24 の 7:00〜21:00</h2>
+<p class="sub">35 秒。動画の 1 秒 ＝ 24 分（上の 1 日の動画と同じ速さ）。線のある組は 91 組。</p>
+<div class="player">
+<div>
+<video id="v4" src="v4_lines_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v4" data-kind="day"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>1 限の途中（9:30）は 40 % 以上の組が 13 組。休み時間（10:37 から始まる 10 分）は 35 組に増え、2F〜4F の中央の廊下（8・11・15）を通る線と、西側の縦の線（2F 6 ↔ 3F 18 など）が太くなる。</li>
+<li>昼休み（12:45）は 31 組、3 限の途中（14:00）は 19 組。</li>
+<li>20:00 は 6 組で、東側（3F 東の階段前 22 と 2F 北東の廊下 4・4F 北東の廊下 14 など）に残る。研究室などに人が残っている時間。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="lines-week">
+<h2>線で見る 1 週間：11/21（土）〜27（金）</h2>
+<p class="sub">70 秒。動画の 10 秒 ＝ 1 日。1 コマ ＝ 6 分（上の 1 週間の動画と同じ速さ）。</p>
+<div class="player">
+<div>
+<video id="v5" src="v5_lines_week.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v5" data-kind="week"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>土日（最初の 20 秒）はほとんどの線が青い細線のまま。昼（9:00〜18:40）の 1 コマあたり、40 % 以上の組は平均 2.6〜3.2 組で、データのある組の 93〜94 % が青。</li>
+<li>月〜金は昼間だけ赤い線が増える（40 % 以上の組は平均 14〜19 組、多いコマで 32〜40 組）。夜（0:00〜6:00）は 1〜3 組に戻る。11/23（月）は祝日ですが授業がありました。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="comm">
+<h2>どのノードの間が通信できるか（通信できない組）</h2>
+<p class="sub">18 台から 2 台を選ぶ組は 153 組。1 週間の RSSI シートで、① 判定に使えるだけ受信できた組 91（2 方向とも 74、片方向だけ 17）、② 受信の記録はあるが少なく使っていない組 28、③ 1 回も受信の記録がない組 34（通信できない）。③ は遠い組が多く、水平の距離の中央値は 53 m（① は 21 m）。</p>
+<p><a href="../fig_lines3d_comm.png"><img src="../fig_lines3d_comm.png" alt="2〜4 階をななめ上から見た図 3 枚。① 使った 91 組を青の線、② 受信が少ない 28 組を橙の線、③ 1 回も受信がない 34 組を赤の点線で描いた" style="width:100%;height:auto;border:1px solid var(--line)"></a></p>
+<p class="sub">同じ描き方の静止画：<a href="still_lines_1124_1038.png">11/24 10:37 のコマ</a>・<a href="../fig_lines3d_moments.png">11/24 の 6 つの時刻</a></p>
+</section>
+
 <section id="caveats">
 <h2>注意：この色で言えること、言えないこと</h2>
 <ul class="note">
+<li>線の動画の線は「その 2 台の間の電波が揺れた」ことを表すだけで、人が線の上にいたとは限りません。人は線の近く（2 台を焦点とする細長いだ円の中）のどこかにいる、というところまでです。</li>
 <li>色は「その場所の上を通る電波が揺れた」割合で、人数でも、人がそこに立っていた証拠でもありません。電波の通り道は細長いので、色はだ円の形に広がります。</li>
 <li>真上・真下の階をまたぐリンク（13→9、16→13 など）は、ノードのすぐそば（半径 1 m ほど）しか通りません。教室の中の色は、おもに同じ階や斜めのリンクから来ています。</li>
 <li>建物の西の端など、近くにノードがない所は灰色（分からない）です。</li>
@@ -143,7 +199,7 @@ footer a{color:var(--cool)}
 </main>
 
 <footer><div class="wrap">
-<p>データ：5 号館 長期 RSSI 測定（36 秒ごと、2026/11/21〜27）。RSSI だけを使い、温度などの環境データは使っていません。作り方：<code>t37_judge_weekend.py</code>（4 つの手順の判定、T は土日の昼）→ <code>t30_heat.py</code>（場所の色）→ <code>t32_video.py</code>（動画）。このページの数字は <code>t36_video_numbers.txt</code>。</p>
+<p>データ：5 号館 長期 RSSI 測定（36 秒ごと、2026/11/21〜27）。RSSI だけを使い、温度などの環境データは使っていません。作り方：<code>t37_judge_weekend.py</code>（4 つの手順の判定、T は土日の昼）→ <code>t30_heat.py</code>（場所の色）→ <code>t32_video.py</code>（動画）、<code>t44_video_lines3d.py</code>（線の動画と通信できる組の図）。このページの数字は <code>t36_video_numbers.txt</code>。</p>
 <p>くわしい説明：<a href="https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1">どこに人がいるかを地図で見る — T を土日の昼だけでつくった判定</a>（前の版：<a href="https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk">T に授業日の夜も使った版</a>・<a href="https://claude.ai/artifact/UwsQRhwW4YabDGdhUWDmbZ">その動画</a>）</p>
 </div></footer>
 

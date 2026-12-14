@@ -51,6 +51,7 @@ python3 t40_heat_check.py 2>&1 | tee logs/t40_heat_check.log            # checks
 python3 t41_worked_example.py 2>&1 | tee logs/t41_worked_example.log    # worked example for the professor: one link, one window, one cell (fig_ex1_sd, fig_ex2_map)
 python3 t42_steps34_detail.py 2>&1 | tee logs/t42_steps34_detail.log    # steps 3-4 in detail: ellipse size vs paper widths, cells per floor, numerator/denominator, paper 1/A weights (fig_ex3..5)
 python3 t43_cells_concept.py 2>&1 | tee logs/t43_cells_concept.log      # what a cell is: neighbouring cells, link directions, a made-up example (fig_ex6_cells)
+python3 t44_video_lines3d.py 2>&1 | tee logs/t44_video_lines3d.log      # 3-D line videos (v4, v5), stills, which pairs can communicate (fig_lines3d_*; needs ffmpeg)
 python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)
