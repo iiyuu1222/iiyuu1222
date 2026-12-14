@@ -1,0 +1,25 @@
+[A] the cells of the real map
+  cell side 4 map units = 0.64 m, area 0.41 m2; cells per floor 3627, all floors 10881; only cells inside the building outline
+  example cell 3F (-114.0, 10.0): links through it 16
+    neighbour (-118.0, 10.0): links 16, shared with the example cell 16, different 0
+    neighbour (-110.0, 10.0): links 23, shared with the example cell 16, different 7
+    neighbour (-114.0, 6.0): links 16, shared with the example cell 16, different 0
+    neighbour (-114.0, 14.0): links 23, shared with the example cell 16, different 7
+    neighbour (-118.0, 6.0): links 16, shared with the example cell 16, different 0
+    neighbour (-110.0, 14.0): links 23, shared with the example cell 16, different 7
+    neighbour (-118.0, 14.0): links 21, shared with the example cell 16, different 5
+    neighbour (-110.0, 6.0): links 16, shared with the example cell 16, different 0
+  neighbours with exactly the same links: 4 of 8
+  3F cells with exactly the same set of links as the example cell: 11 (4.5 m2); x -134..-106, y 6..18 map units
+  at 11/24 10:38 the example cell has 0.600; 3F cells with the same value 23 (9.4 m2)
+  at 10:38 the 8 neighbours of the example cell have 0.600 .. 0.682
+  at 10:38 on 3F, pairs of side-by-side coloured cells 4723: exactly the same value 57%, differ by 5 points or less 83%, 90th percentile of the difference 0.075
+[B] directions of the links (horizontal plane)
+  links 165; nearly straight up or down (horizontal distance < 2 m) 28; of the other 137, within 20 degrees of east-west (the corridor) 59 (43%)
+[C] made-up example (not data): one person, 8 nodes on the walls of a 20 m x 12 m room
+  links 28; the person at (6.72, 4.16) m is inside the ellipse of 11 links (these react)
+  cells 589; links through a cell: median 9 (min 5, max 13); grey (< 3) 0
+  the person's cell: 11 / 11 = 1.000
+  cells with value >= 100%: 28 (11.5 m2); distance from the person up to 3.3 m
+  cells with value >= 80%: 135 (55.3 m2); distance from the person up to 5.9 m
+  cells with value >= 60%: 283 (115.9 m2); distance from the person up to 11.5 m
