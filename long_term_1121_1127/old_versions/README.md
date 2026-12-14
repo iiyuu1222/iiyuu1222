@@ -31,6 +31,10 @@
 
 2026-12-14 に `building_layout.csv` のトイレと EV を直した（中央と東の EV はトイレに囲まれた真ん中にある。東の北側の、それまでトイレとして描いていた部屋は研究室）。直す前の `building_layout.csv` と、それで描いた `fig_map_plan`・`fig_map_3d` を `layout_before_wc_ev/` に残してある。くわしくは REPORT.md の 7-21。
 
+## 西の棟と 4 階の吹き抜けを消す前（`layout_with_west_wing/`）
+
+2026-12-14 に、ノードのない西の棟（西のホールより西）と、4 階の 5374 の真上の吹き抜けを地図から消した。消す前（トイレと EV を直したあと）の `building_layout.csv` と `fig_map_plan`・`fig_map_3d` を `layout_with_west_wing/` に残してある。
+
 ## 次に描き直すとき
 
 先に今の図と動画をここへ写してから、新しい判定で走らせる。

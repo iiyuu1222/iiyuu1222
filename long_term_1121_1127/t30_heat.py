@@ -47,7 +47,7 @@ def judgement(refresh=False):
 
 
 def grid():
-    xs = np.arange(M.XLIM[0] + 40, M.XLIM[1], CELL) + CELL / 2     # the plan starts at x = -330
+    xs = np.arange(M.XLIM[0] + 40, M.XLIM[1], CELL) + CELL / 2     # the plan starts at x = -224 (west hall; the west wing was -330 before 2026-12-14)
     ys = np.arange(M.YLIM[0], M.YLIM[1], CELL) + CELL / 2
     GX, GY = np.meshgrid(xs, ys)
     cells = []

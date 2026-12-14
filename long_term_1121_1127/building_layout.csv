@@ -1,18 +1,4 @@
 id,floors,kind,name,x0,x1,y0,y1,note
-W_ST1,"2,3,4",stairs,階段,-330,-313,-109,-84,west end stairs
-W_R1,2,room,学科の部屋,-313,-284,-109,-79,
-W_R2,2,room,学科の部屋,-284,-255,-109,-79,
-W_R3,2,room,学科の部屋,-255,-224,-109,-79,
-W_R1L,"3,4",lab,研究室,-313,-284,-109,-79,
-W_R2L,"3,4",lab,研究室,-284,-255,-109,-79,
-W_R3L,"3,4",lab,研究室,-255,-224,-109,-79,
-W_CORR,"2,3,4",corridor,,-330,-224,-79,-59,west corridor
-W_ST2,"2,3,4",stairs,階段,-293,-244,-74,-64,stairs symbol in the west corridor (read from the map)
-W_WC,"2,3,4",wc,WC,-330,-313,-59,-26,
-W_R4,2,classroom,5284 演習室,-313,-254,-59,-26,
-W_R5,2,classroom,演習室,-254,-224,-59,-26,computer room
-W_R4L,"3,4",lab,研究室,-313,-254,-59,-26,
-W_R5L,"3,4",lab,研究室,-254,-224,-59,-26,
 W_HALL1,"2,3,4",corridor,,-224,-205,-109,-77,west hall
 W_HALL2,"2,3,4",corridor,,-224,-175,-77,-54,west hall (below the stairs is outdoors)
 W_EV,"2,3,4",ev,EV,-224,-208,-109,-97,west elevator
@@ -23,7 +9,6 @@ N_CORR,"2,3,4",corridor,,-205,-57,-77,-70,
 C_ST1,"2,3,4",stairs,階段,-57,-43,-109,-98,stairs north of the central block
 R_X74,2,classroom,5274 教室,-175,-78,-70,-29,
 R_X74_3,3,classroom,5374 教室,-175,-78,-70,-29,
-R_X74_4,4,room,部屋（番号なし）,-175,-63,-70,-29,
 V_CORR1,"2,3",corridor,,-78,-57,-77,-29,
 V_CORR1_4,4,corridor,,-63,-57,-77,-29,
 M_CORR,"2,3,4",corridor,,-94,-57,-29,-7,small hall between 5274 and 5251 (west of it is outdoors)

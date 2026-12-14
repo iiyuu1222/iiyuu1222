@@ -22,7 +22,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FLOORS = (2, 3, 4)
-XLIM = (-392, 288)
+XLIM = (-288, 288)          # was (-392, 288) with the west wing; -288 keeps the cell grid of t30 (x0 + 40 on a multiple of 4 from -352)
 YLIM = (-116, 76)
 
 STYLE = {  # kind: (fill, edge, text colour, label in the legend)
