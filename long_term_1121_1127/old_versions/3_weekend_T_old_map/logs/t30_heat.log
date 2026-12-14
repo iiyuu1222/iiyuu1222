@@ -1,0 +1,8 @@
+links 165, cells 10881, cells with >= 3 links 73.5%, median links per cell 6
+  2F: cells 3627, covered 69.4%
+  3F: cells 3627, covered 77.0%
+  4F: cells 3627, covered 74.0%
+
+real	0m2.436s
+user	0m2.567s
+sys	0m0.171s

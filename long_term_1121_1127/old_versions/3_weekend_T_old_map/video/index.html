@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5号館のどこが反応しているか（動画・T を土日の昼だけでつくった判定）</title>
+<meta name="claude:search" content="建物の 3 フロアの平面図の上に、電波の揺れから推定した「人が動いていそうな場所」を色で重ねた動画 3 本を見るページ。1 日の早送り、土曜と火曜の並べ比べ、1 週間の早送りがあり、ボタンで休み時間などの時刻へ飛べる。反応なしは青、反応ありは淡い黄から橙・赤のヒートマップ、平面図アニメーション、在室推定の可視化。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15130f);--ink:light-dark(#1b1a18,#f1ede6);--mute:light-dark(#5d5a55,#b9b3a9);--line:light-dark(#e4e0d9,#37322b);--hot:light-dark(#b4380c,#ff8a55);--cool:light-dark(#1d4e89,#8db8ee);--band:light-dark(#fbefe6,#2a1c14);--btn:light-dark(#f3f1ed,#25221d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header .wrap{padding-top:36px;padding-bottom:30px}
+h1{font-size:clamp(28px,4.4vw,46px);line-height:1.15;margin:0 0 12px;font-weight:700}
+.lead{font-size:17px;max-width:62em;margin:0 0 22px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 36px;margin:0;padding:0;list-style:none}
+.figs b{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:700}
+.figs li:first-child b{color:var(--hot)}
+.figs span{font-size:14px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0;font-size:15px}
+nav a{color:var(--cool)}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.3;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:15px}
+.howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px 28px;margin:0;padding:0;list-style:none}
+.howto li{border-left:4px solid var(--line);padding-left:12px}
+.howto li b{display:block}
+.player{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);gap:22px;align-items:start}
+@media(max-width:860px){.player{grid-template-columns:minmax(0,1fr)}}
+video{width:100%;height:auto;display:block;background:#ddd;border:1px solid var(--line)}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+button{font:inherit;font-size:15px;min-height:44px;padding:6px 12px;border:1px solid var(--line);background:var(--btn);color:var(--ink);border-radius:6px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--cool);outline-offset:2px}
+button.on{background:var(--hot);border-color:var(--hot);color:#fff}
+.lbl{width:100%;font-size:13px;color:var(--mute);margin-top:6px}
+aside h3{font-size:16px;margin:0 0 6px}
+aside ul{margin:0 0 14px;padding-left:1.2em}
+aside p{margin:0 0 10px;font-size:15px}
+.note li{margin-bottom:8px}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+footer a{color:var(--cool)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>授業のある日の休み時間、平均でいちばん濃くなるのは 2F 教室 5251 のまわり</h1>
+<p class="lead">5 号館 2F〜4F の 18 台の LoRa ノードの電波（RSSI）の揺れから、「人が動いていそうな場所」を平面図の上に色で描いた動画です。期間は 2026 年 11 月 21 日（土）〜27 日（金）。色は人数ではなく、その場所の上を通る電波の通り道のうち「反応あり」と判定されたものの割合です。判定の基準 T は、リンクごとに土日の昼（9:00〜18:40）の揺れだけからつくりました（授業日の夜は研究室などに人が残っているので使っていません）。</p>
+<ul class="figs">
+<li><b>32.9 %</b><span>授業日の休み時間に「反応あり」だった通り道の割合</span></li>
+<li><b>14.9 %</b><span>授業中</span></li>
+<li><b>2.6 %</b><span>土日の昼（9:00〜18:40）</span></li>
+</ul>
+</div></header>
+<div class="wrap"><nav aria-label="このページの中"><a href="#howto">見方</a><a href="#day">1 日（11/24 火）</a><a href="#pair">土曜と火曜を並べる</a><a href="#week">1 週間</a><a href="#lines">線で見る（立体）</a><a href="#classes">反応と授業（予定表）</a><a href="#comm">通信できない組</a><a href="#caveats">注意</a></nav></div>
+
+<main class="wrap">
+<section id="howto">
+<h2>見方</h2>
+<p class="sub">3 本とも同じ描き方です。</p>
+<ul class="howto">
+<li><b>青</b>反応なし（割合 2 % 以下）。人のいない土日の昼や夜の建物では、マスの真ん中が 1.3〜1.4 % で、7 割のマスが 2 % 以下です。残りもほとんどは 8 % 以下の淡い黄色です。</li>
+<li><b>黄→橙→赤</b>2 % を超えると色がつき、濃いほど、その場所の上を通る電波の通り道のうち「反応あり」の割合が高い（40 % 以上は同じ濃い赤）。</li>
+<li><b>灰色</b>通る通り道が 3 本未満で分からない所。廊下や部屋の線は描いてあります。</li>
+<li><b>○と番号</b>ノード（電波の送り手と受け手）。</li>
+<li><b>右側</b>時刻、時間割（1限・休み時間など）、反応が多い場所の上位 3 つ、建物全体の割合のグラフ（黒い縦線が今の時刻、薄茶の帯が授業の時間）。</li>
+</ul>
+</section>
+
+<section id="day">
+<h2>1 日：火曜 11/24 の 7:00〜21:00</h2>
+<p class="sub">35 秒。動画の 1 秒 ＝ 24 分。1 コマは 10 分間の窓（その時刻から始まる 10 分）。</p>
+<div class="player">
+<div>
+<video id="v1" src="v1_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v1" data-kind="day"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>7 時台はほぼ青。8 時台（1限の前）から教室 5251・5351・5451 の列に色がつく。</li>
+<li>10:40・15:00・16:50 の休み時間に 2F 5251、3F 5351、4F 5451 と中央の廊下が一気に赤くなる（建物全体で 37〜39 %）。</li>
+<li>昼休み（12:30〜13:20）がいちばん高い（13:07 から始まる窓で 42.0 %）。</li>
+<li>17 時台に下がるが、20 時台でも東側の廊下と EV のあたりに色が残る（研究室などに人が残っている時間。建物全体では 20 時台 4.0 %）。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="pair">
+<h2>土曜 11/21 と火曜 11/24 を同じ時刻で並べる</h2>
+<p class="sub">35 秒。左が授業なしの土曜、右が授業ありの火曜。下のグラフは灰色が土曜、橙が火曜。</p>
+<div class="player">
+<div>
+<video id="v2" src="v2_1121_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v2" data-kind="day"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>土曜は 1 日を通してほぼ青のまま（建物全体で 0〜8.6 %）。色がつくのは、おもに東の端の研究室のあたり。</li>
+<li>同じ時刻の火曜は、休み時間ごとに 37〜42 % まで上がる（10:40 は 36.7 %、15:00 は 39.0 %、16:50 は 36.8 %、昼休みは 42.0 %）。</li>
+<li>「揺れ」が人の動きから来ていることの、いちばん分かりやすい比べ方です。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="week">
+<h2>1 週間を早送り：11/21（土）〜27（金）</h2>
+<p class="sub">70 秒。動画の 10 秒 ＝ 1 日。1 コマ ＝ 6 分。</p>
+<div class="player">
+<div>
+<video id="v3" src="v3_week.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v3" data-kind="week"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>土日（最初の 20 秒）はほとんど青い。東の端の研究室のあたりだけ、ときどき淡い黄色〜橙になる。</li>
+<li>月〜金は毎日、昼間だけ色がつき、夜は青に戻る。11/23（月）は祝日ですが授業がありました。</li>
+<li>右下のグラフで、毎日 4〜5 本の山（休み時間・昼休み）が並ぶのが見えます。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="lines">
+<h2>線で見る：反応したノードの組を、2〜4 階をななめ上から</h2>
+<p class="sub">上の 3 本とちがい、色のだ円ではなく「2 台のノードを結ぶ線」が太く濃くなる動画です。建物を 2 階〜4 階まで重ねて、ななめ上から見ています。同じ場所の上下の階のノード（たとえば 2F 西の階段前の 6 と 3F 西の階段前の 18）は縦に並ぶので、階をまたぐ反応は縦や斜めの線になります。</p>
+<ul class="howto">
+<li><b>太く濃い赤の線</b>その 2 台の組で「反応あり」の窓が多い（40 % 以上は同じ太さ・同じ赤）。値は前後の窓もならした 10 分間の割合で、2 方向（A→B と B→A）をまとめています。</li>
+<li><b>細く淡い黄〜橙の線</b>少し反応（2 % を超えて 40 % 未満）。</li>
+<li><b>青い細線</b>反応なし（2 % 以下）。<b>灰色の細線</b>はその時間にデータがない組。</li>
+<li><b>曲がった線</b>まっすぐ引くと途中で別のノードの上を通ってしまう 19 組は、見分けられるように少し曲げてあります（たとえば 2F 西の階段前 6 と 4F 教室 5451 の 16 は、3F の 18 と 13 の上を通るので曲げた）。</li>
+</ul>
+</section>
+
+<section id="lines-day">
+<h2>線で見る 1 日：火曜 11/24 の 7:00〜21:00</h2>
+<p class="sub">35 秒。動画の 1 秒 ＝ 24 分（上の 1 日の動画と同じ速さ）。線のある組は 91 組。</p>
+<div class="player">
+<div>
+<video id="v4" src="v4_lines_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v4" data-kind="day"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>1 限の途中（9:30）は 40 % 以上の組が 13 組。休み時間（10:37 から始まる 10 分）は 35 組に増え、2F〜4F の中央の廊下（8・11・15）を通る線と、西側の縦の線（2F 6 ↔ 3F 18 など）が太くなる。</li>
+<li>昼休み（12:45）は 31 組、3 限の途中（14:00）は 19 組。</li>
+<li>20:00 は 6 組で、東側（3F 東の階段前 22 と 2F 北東の廊下 4・4F 北東の廊下 14 など）に残る。研究室などに人が残っている時間。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="lines-week">
+<h2>線で見る 1 週間：11/21（土）〜27（金）</h2>
+<p class="sub">70 秒。動画の 10 秒 ＝ 1 日。1 コマ ＝ 6 分（上の 1 週間の動画と同じ速さ）。</p>
+<div class="player">
+<div>
+<video id="v5" src="v5_lines_week.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v5" data-kind="week"></div>
+</div>
+<aside>
+<h3>見どころ</h3>
+<ul>
+<li>土日（最初の 20 秒）はほとんどの線が青い細線のまま。昼（9:00〜18:40）の 1 コマあたり、40 % 以上の組は平均 2.6〜3.2 組で、データのある組の 93〜94 % が青。</li>
+<li>月〜金は昼間だけ赤い線が増える（40 % 以上の組は平均 14〜19 組、多いコマで 32〜40 組）。夜（0:00〜6:00）は 1〜3 組に戻る。11/23（月）は祝日ですが授業がありました。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="classes">
+<h2>反応した組と、授業・予約が入っている部屋</h2>
+<p class="sub">線の動画と同じ形（今の地図）で、反応した 2 台の組だけを赤い線にし、その時間に施設予約システムで授業・予約が入っている部屋を黄色にしました。予約表は 2〜4 階の 13 部屋（研究室など予約システムにない部屋は入っていません）。</p>
+<ul class="howto">
+<li><b>赤い線</b>反応した組（その 10 分で「反応あり」が 20 % 以上。線が太いほど割合が高い）。</li>
+<li><b>灰色の細線</b>反応なし・少し（20 % 未満）、またはデータなし。</li>
+<li><b>黄色の部屋</b>その時刻に授業・ゼミ・会議・部活などの予約が入っている部屋。右側に部屋と使い方の一覧。</li>
+</ul>
+<div class="player">
+<div>
+<video id="v6" src="v6_class_lines_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v6" data-kind="day"></div>
+</div>
+<aside>
+<h3>1 日：火曜 11/24 の 7:00〜21:00（35 秒）</h3>
+<ul>
+<li>授業の時間は黄色の部屋が増え、休み時間に赤い線が一気に増える。</li>
+<li>北側の教室（5241・5341・5441 など）は黄色になっても、その上に赤い線は出にくい。上を通る電波が届いていないため。</li>
+</ul>
+</aside>
+</div>
+<div class="player" style="margin-top:22px">
+<div>
+<video id="v7" src="v6_class_lines_week.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v7" data-kind="week"></div>
+</div>
+<aside>
+<h3>1 週間：11/21（土）〜27（金）（70 秒）</h3>
+<ul>
+<li>土曜の午後は 5241 に授業、5341・5342 に部活の予約がある。</li>
+<li>月〜金は昼間だけ黄色の部屋と赤い線が増える。</li>
+</ul>
+</aside>
+</div>
+</section>
+
+<section id="comm">
+<h2>どのノードの間が通信できるか（通信できない組）</h2>
+<p class="sub">18 台から 2 台を選ぶ組は 153 組。1 週間の RSSI シートで、① 判定に使えるだけ受信できた組 91（2 方向とも 74、片方向だけ 17）、② 受信の記録はあるが少なく使っていない組 28、③ 1 回も受信の記録がない組 34（通信できない）。③ は遠い組が多く、水平の距離の中央値は 53 m（① は 21 m）。</p>
+<p><a href="../fig_lines3d_comm.png"><img src="../fig_lines3d_comm.png" alt="2〜4 階をななめ上から見た図 3 枚。① 使った 91 組を青の線、② 受信が少ない 28 組を橙の線、③ 1 回も受信がない 34 組を赤の点線で描いた" style="width:100%;height:auto;border:1px solid var(--line)"></a></p>
+<p class="sub">同じ描き方の静止画：<a href="still_lines_1124_1038.png">11/24 10:37 のコマ</a>・<a href="../fig_lines3d_moments.png">11/24 の 6 つの時刻</a></p>
+</section>
+
+<section id="caveats">
+<h2>注意：この色で言えること、言えないこと</h2>
+<ul class="note">
+<li>線の動画の線は「その 2 台の間の電波が揺れた」ことを表すだけで、人が線の上にいたとは限りません。人は線の近く（2 台を焦点とする細長いだ円の中）のどこかにいる、というところまでです。</li>
+<li>色は「その場所の上を通る電波が揺れた」割合で、人数でも、人がそこに立っていた証拠でもありません。電波の通り道は細長いので、色はだ円の形に広がります。</li>
+<li>真上・真下の階をまたぐリンク（13→9、16→13 など）は、ノードのすぐそば（半径 1 m ほど）しか通りません。教室の中の色は、おもに同じ階や斜めのリンクから来ています。</li>
+<li>建物の西の端など、近くにノードがない所は灰色（分からない）です。</li>
+<li>青は「電波が揺れなかった」という意味で、「だれもいない」とは限りません。座ってじっとしている人は電波をほとんど揺らしません。また誤判定が 1 本あるだけで、空いている時間でも淡い黄色が一瞬出ることがあります。</li>
+<li>右側の「反応が多い場所」はその瞬間の値です。通る線が少ない場所は、1〜2 本の線が反応しただけで大きく動きます。たとえば 4F 院生室・5441 は 11/24 の 10:25〜10:44 から始まる窓で 40〜67 % になり、上位 3 つの 1 番目に出ますが、その日の 9:00〜18:40 の平均は 0.8 % です。場所ごとの平均はドキュメントの図で見てください。</li>
+<li>「反応あり」は、10 分間の電波の揺れ（SD、dB）が、リンクごとに土日の昼の揺れから作った基準 T（dB）の 1.1 倍を超えた 10 分間です。手順は 4 つ（測る → 10 分の揺れを出す → T をつくる → 比べる）で、作り方はドキュメントで図を使って説明しています。</li>
+<li>前の版（T を土日の昼と授業日の夜 19:00〜20:30 からつくった版）より T が低いので、同じ揺れでも色がつきやすくなっています。割合の大きさは T の決め方で変わりますが、どこが・いつ濃くなるかはほとんど変わりません（ドキュメントの対照実験）。</li>
+</ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>データ：5 号館 長期 RSSI 測定（36 秒ごと、2026/11/21〜27）。RSSI だけを使い、温度などの環境データは使っていません。作り方：<code>t37_judge_weekend.py</code>（4 つの手順の判定、T は土日の昼）→ <code>t30_heat.py</code>（場所の色）→ <code>t32_video.py</code>（動画）、<code>t44_video_lines3d.py</code>（線の動画と通信できる組の図）、<code>t49_video_class_lines.py</code>（反応した組と授業・予約の動画）。このページの数字は <code>t36_video_numbers.txt</code>。</p>
+<p>くわしい説明：<a href="https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1">どこに人がいるかを地図で見る — T を土日の昼だけでつくった判定</a>（前の版：<a href="https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk">T に授業日の夜も使った版</a>・<a href="https://claude.ai/artifact/UwsQRhwW4YabDGdhUWDmbZ">その動画</a>）</p>
+</div></footer>
+
+<script>
+{
+  const DAY = [["8:30 1限前", 90], ["9:00 1限", 120], ["10:35 休み時間", 215], ["12:30 昼休み", 330], ["14:55 休み時間", 475], ["16:45 休み時間", 585], ["17:00 5限", 600], ["19:00 夜", 720]];
+  const WEEK = ["土 11/21", "日 11/22", "月 11/23", "火 11/24", "水 11/25", "木 11/26", "金 11/27"];
+  const SPEEDS = [0.5, 1, 2];
+  for (const box of document.querySelectorAll(".ctl")) {
+    const v = document.getElementById(box.dataset.v);
+    const jumps = box.dataset.kind === "day"
+      ? DAY.map(([t, m]) => [t, m / 24])
+      : WEEK.map((t, d) => [t, d * 10]).concat([["火 10:40 休み時間", 30 + 640 / 144]]);
+    const go = s => { v.currentTime = s; const p = v.play(); if (p) p.catch(() => {}); };
+    const lab1 = document.createElement("div"); lab1.className = "lbl"; lab1.textContent = "その時刻へ飛ぶ";
+    box.append(lab1);
+    for (const [t, s] of jumps) {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = t;
+      b.addEventListener("click", () => go(s)); box.append(b);
+    }
+    const lab2 = document.createElement("div"); lab2.className = "lbl"; lab2.textContent = "再生の速さ";
+    box.append(lab2);
+    const sp = SPEEDS.map(r => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = r + " 倍";
+      if (r === 1) b.className = "on";
+      b.addEventListener("click", () => { v.playbackRate = r; sp.forEach(x => x.classList.toggle("on", x === b)); });
+      box.append(b); return b;
+    });
+  }
+}
+</script>
+</body>
+</html>

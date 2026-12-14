@@ -1,0 +1,30 @@
+[curve] 2026-11-21 7:00-21:00 (mean of +-2 windows): min 0.0 %, max 8.6 % at 12:49:26
+[curve] 2026-11-24 7:00-21:00 (mean of +-2 windows): min 0.5 %, max 42.0 % at 13:07:26
+[curve] 11/24 break 10:40: peak 36.7 % at window 10:41:02 (windows starting 10:30-10:50)
+[curve] 11/24 break 15:00: peak 39.0 % at window 14:53:02 (windows starting 14:50-15:10)
+[curve] 11/24 break 16:50: peak 36.8 % at window 16:49:26 (windows starting 16:40-17:00)
+[curve] 11/24 break 昼休み: peak 42.0 % at window 13:07:26 (windows starting 12:20-13:20)
+[curve] 11/24 9:00-16:50 median 18.0 %
+[top3] 3F 教室 5351: in the top-3 list in 494 of 700 frames; frame max 65.3 % at 10:39:50; mean of the day 9:00-18:40 30.9 % (mean of its frames there 31.3 %)
+[top3] 2F 教室 5251: in the top-3 list in 461 of 700 frames; frame max 69.1 % at 10:39:50; mean of the day 9:00-18:40 37.8 % (mean of its frames there 37.9 %)
+[top3] 4F 教室 5451: in the top-3 list in 391 of 700 frames; frame max 63.9 % at 10:41:02; mean of the day 9:00-18:40 27.6 % (mean of its frames there 27.9 %)
+[top3] 3F 東の廊下・WC・EV: in the top-3 list in 110 of 700 frames; frame max 41.8 % at 13:07:26; mean of the day 9:00-18:40 16.3 % (mean of its frames there 16.5 %)
+[top3] 2F 部屋 5261・5262: in the top-3 list in 86 of 700 frames; frame max 48.2 % at 10:39:50; mean of the day 9:00-18:40 12.9 % (mean of its frames there 12.9 %)
+[top3] 4F 部屋 5461: in the top-3 list in 66 of 700 frames; frame max 52.3 % at 10:39:50; mean of the day 9:00-18:40 16.8 % (mean of its frames there 16.9 %)
+[top3] 4F 東の研究室: in the top-3 list in 65 of 700 frames; frame max 45.7 % at 13:06:14; mean of the day 9:00-18:40 17.9 % (mean of its frames there 18.2 %)
+[top3] 2F 西のホール・階段・EV: in the top-3 list in 62 of 700 frames; frame max 71.4 % at 13:11:02; mean of the day 9:00-18:40 11.8 % (mean of its frames there 11.8 %)
+[top3] 3F 部屋 5361・5362: in the top-3 list in 62 of 700 frames; frame max 51.6 % at 10:39:50; mean of the day 9:00-18:40 14.7 % (mean of its frames there 14.8 %)
+[top3] 4F 中央の廊下・WC・EV: in the top-3 list in 57 of 700 frames; frame max 67.1 % at 10:41:02; mean of the day 9:00-18:40 17.6 % (mean of its frames there 19.5 %)
+[top3] 4F 東の廊下・WC・EV: in the top-3 list in 46 of 700 frames; frame max 44.7 % at 13:14:38; mean of the day 9:00-18:40 15.9 % (mean of its frames there 16.1 %)
+[top3] 2F 東の廊下・WC・EV: in the top-3 list in 36 of 700 frames; frame max 37.9 % at 12:27:50; mean of the day 9:00-18:40 10.6 % (mean of its frames there 10.9 %)
+[top3] 2F 中央の廊下・WC・EV: in the top-3 list in 26 of 700 frames; frame max 52.8 % at 10:42:14; mean of the day 9:00-18:40 17.3 % (mean of its frames there 18.1 %)
+[top3] 2F 東の研究室: in the top-3 list in 16 of 700 frames; frame max 27.2 % at 12:29:02; mean of the day 9:00-18:40 7.7 % (mean of its frames there 8.2 %)
+[top3] 2F 中央〜東の廊下・階段: in the top-3 list in 13 of 700 frames; frame max 45.3 % at 10:33:50; mean of the day 9:00-18:40 10.0 % (mean of its frames there 10.0 %)
+[top3] 4F 部屋（番号なし）: in the top-3 list in 12 of 700 frames; frame max 50.8 % at 10:36:14; mean of the day 9:00-18:40 5.4 % (mean of its frames there 8.0 %)
+[top3] 3F 西のホール・階段・EV: in the top-3 list in 11 of 700 frames; frame max 24.5 % at 7:26:38; mean of the day 9:00-18:40 3.4 % (mean of its frames there 3.5 %)
+[top3] 4F 院生室・5441: in the top-3 list in 8 of 700 frames; frame max 66.7 % at 10:27:50; mean of the day 9:00-18:40 0.8 % (mean of its frames there 3.0 %)
+[top3] 3F 中央〜東の廊下・階段: in the top-3 list in 6 of 700 frames; frame max 41.4 % at 10:33:50; mean of the day 9:00-18:40 13.0 % (mean of its frames there 13.2 %)
+[top3] 3F 東の研究室: in the top-3 list in 4 of 700 frames; frame max 30.4 % at 14:53:02; mean of the day 9:00-18:40 10.9 % (mean of its frames there 11.3 %)
+[top3] largest frame max / day mean: 4F 院生室・5441 82x, 4F 部屋（番号なし） 9x, 3F 西のホール・階段・EV 7x, 2F 西のホール・階段・EV 6x
+[top3] 4F 院生室・5441: frames at >= half its max: 10:25:26 40%, 10:26:38 53%, 10:27:50 67%, 10:29:02 67%, 10:30:14 60%, 10:31:26 47%, 10:32:38 33%, 10:33:50 47%, 10:35:02 60%, 10:36:14 67%, 10:37:26 67%, 10:38:38 67%, 10:39:50 67%, 10:41:02 67%, 10:42:14 67%, 10:43:26 52%, 10:44:38 41%
+[still] frame window starts 10:37:26; building share 35.5 %; top-3 4F 院生室・5441 67%, 2F 教室 5251 66%, 4F 中央の廊下・WC・EV 65%
