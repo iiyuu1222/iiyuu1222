@@ -28,7 +28,7 @@ ROOMS = {2: [("5241", "R_X41"), ("5242", "R_X42"), ("5251", "R_X51"), ("5261", "
              ("5271", "N_ROOM"), ("5274", "R_X74")],
          3: [("5341", "R_X41_3"), ("5342", "R_X42_3"), ("5351", "R_X51_3"), ("5374", "R_X74_3")],
          4: [("5441", "R_X41_4"), ("5451", "R_X51_4")]}
-REACT = 0.20      # marked with a dot: 20 % or more of the windows of the period with reaction (weekend daytime: 2.7-2.8 % of pairs)
+REACT = 0.20      # only in the numbers (no longer drawn, 2026-12-14): 20 % or more of the windows of the period with reaction (weekend daytime: 2.7-2.8 % of pairs)
 
 
 def note(*a):
@@ -105,8 +105,6 @@ def figure(R, info):
                     if np.isfinite(z):
                         ax.text(j, i, f"{z * 100:.0f}", ha="center", va="center", fontsize=9.5,
                                 color="white" if z > 0.38 else "#222222")
-                        if z >= REACT:                   # reacted: a dot in the upper right corner of the cell
-                            ax.plot([j + 0.3], [i - 0.27], "o", ms=3.6, color="white" if z > 0.38 else "#111111", zorder=5)
                     if B.values[i, j] >= 0.5:
                         ax.add_patch(Rectangle((j - 0.45, i - 0.45), 0.9, 0.9, fill=False, ec="#111111", lw=2.0))
             ax.set_xticks(range(6))
@@ -126,9 +124,9 @@ def figure(R, info):
         fig.text(0.004, 0.915 - (row + 0.5) * (0.885 / 4), f"{f} 階", fontsize=17, va="center")
     fig.text(0.01, 0.99, "教室の予定と「反応あり」：予約システムにある 2〜4 階の 13 部屋、11/21〜27", fontsize=17, va="top")
     fig.text(0.01, 0.968, "数字＝その時限の 10 分の窓で、その部屋の上を通るリンク（ノードとノードの間の電波）が「反応あり」だった割合（%）。"
-             f"右上の点＝{REACT:.0%} 以上（反応した）。黒い枠＝授業・予約が入っていた時限（時限の半分以上）。", fontsize=11, va="top", color="#444444")
-    fig.text(0.01, 0.951, "閾値 T は今までと同じ（土日の昼 9:00〜18:40 の揺れ）。土日の昼の 1〜5 限で 20 % 以上になったのは、部屋と時限の組の "
-             f"{LINES_WE[0]}。5271 は地図の 2 階北側の長い部屋（地図では「ラウンジ」）とした。", fontsize=11, va="top", color="#444444")
+             "黒い枠＝授業・予約が入っていた時限（時限の半分以上）。", fontsize=11, va="top", color="#444444")
+    fig.text(0.01, 0.951, "閾値 T は今までと同じ（土日の昼 9:00〜18:40 の揺れ）。"
+             "5271 は地図の 2 階北側の長い部屋（地図では「ラウンジ」）とした。", fontsize=11, va="top", color="#444444")
     save(fig, "fig_sched_rooms_all")
 
 
