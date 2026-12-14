@@ -1,0 +1,70 @@
+[schedule] 208 bookings, rooms ['5241', '5242', '5251', '5261', '5262', '5271', '5274', '5341', '5342', '5351', '5374', '5441', '5451']; colours 水色 175, 濃い青 24, 橙 6, 黄 3; uses 授業 188, ゼミ・研究・実験 13, 部活・サークル 3, 会議 2, 試験 1, その他の予約 1
+[room] 5241 (R_X41): 88 cells, 5 links pass over it
+[room] 5242 (R_X42): 126 cells, 4 links pass over it
+[room] 5251 (R_X51): 288 cells, 27 links pass over it
+[room] 5261 (R_X61): 88 cells, 18 links pass over it
+[room] 5262 (R_X62): 88 cells, 5 links pass over it
+[room] 5274 (R_X74): 275 cells, 17 links pass over it
+[room] 5341 (R_X41_3): 88 cells, 9 links pass over it
+[room] 5342 (R_X42_3): 126 cells, 4 links pass over it
+[room] 5351 (R_X51_3): 288 cells, 49 links pass over it
+[room] 5374 (R_X74_3): 275 cells, 24 links pass over it
+[room] 5441 (R_X41_4): 88 cells, 8 links pass over it
+[room] 5451 (R_X51_4): 288 cells, 36 links pass over it
+[node 9 in 5251] class days 1-5限: booked 20 periods, mean 0.475; not booked 5, mean 0.140
+    3限: booked 11-24 0.594, 11-25 0.527, 11-26 0.462, 11-27 0.366 | not booked 11-23 0.184
+    4限: booked 11-23 0.429, 11-24 0.521, 11-25 0.452, 11-26 0.584 | not booked 11-27 0.322
+    5限: booked 11-26 0.475, 11-27 0.391 | not booked 11-23 0.162, 11-24 0.025, 11-25 0.005
+    weekend 1-5限 mean 0.009
+[node 13 in 5351] class days 1-5限: booked 20 periods, mean 0.266; not booked 5, mean 0.178
+    4限: booked 11-23 0.288, 11-24 0.274, 11-25 0.342, 11-26 0.295 | not booked 11-27 0.209
+    5限: booked 11-24 0.125 | not booked 11-23 0.149, 11-25 0.119, 11-26 0.235, 11-27 0.177
+    weekend 1-5限 mean 0.019
+[node 16 in 5451] class days 1-5限: booked 20 periods, mean 0.267; not booked 5, mean 0.185
+    4限: booked 11-23 0.199, 11-24 0.242, 11-26 0.362, 11-27 0.293 | not booked 11-25 0.416
+    5限: booked 11-27 0.179 | not booked 11-23 0.092, 11-24 0.019, 11-25 0.108, 11-26 0.288
+    weekend 1-5限 mean 0.008
+[map value] same room and period, booked vs not booked (class days 1-5限): 208 pairs, P(booked higher) = 0.502
+    5241: 30 pairs, P = 0.433
+    5242: 22 pairs, P = 0.545
+    5251: 14 pairs, P = 0.857
+    5261: 24 pairs, P = 0.458
+    5262: 28 pairs, P = 0.554
+    5274: 14 pairs, P = 0.429
+    5341: 12 pairs, P = 0.583
+    5342: 18 pairs, P = 0.500
+    5351: 8 pairs, P = 0.375
+    5374: 12 pairs, P = 0.417
+    5441: 18 pairs, P = 0.556
+    5451: 8 pairs, P = 0.125
+[map value] 5241: booked mean 0.012 (14), not booked 0.020 (11), whole week max of the period means 0.046
+[map value] 5242: booked mean 0.008 (18), not booked 0.011 (7), whole week max of the period means 0.046
+[map value] 5251: booked mean 0.309 (20), not booked 0.149 (5), whole week max of the period means 0.460
+[map value] 5261: booked mean 0.142 (10), not booked 0.139 (15), whole week max of the period means 0.236
+[map value] 5262: booked mean 0.054 (12), not booked 0.032 (13), whole week max of the period means 0.121
+[map value] 5274: booked mean 0.036 (21), not booked 0.038 (4), whole week max of the period means 0.079
+[map value] 5341: booked mean 0.014 (19), not booked 0.018 (6), whole week max of the period means 0.045
+[map value] 5342: booked mean 0.009 (20), not booked 0.008 (5), whole week max of the period means 0.046
+[map value] 5351: booked mean 0.273 (20), not booked 0.192 (5), whole week max of the period means 0.445
+[map value] 5374: booked mean 0.023 (21), not booked 0.027 (4), whole week max of the period means 0.058
+[map value] 5441: booked mean 0.028 (20), not booked 0.027 (5), whole week max of the period means 0.087
+[map value] 5451: booked mean 0.246 (20), not booked 0.181 (5), whole week max of the period means 0.443
+[saturday] T reproduced from the cache: True; reference windows 1902 -> 1386 without the Saturday windows overlapping 12:30-17:30
+[saturday] T without them / T: median 1.000; lower by > 10 %: 25 links, > 20 %: 13, higher by > 10 %: 14
+[saturday] most lowered: 10-3 1.21->0.59 dB; 3-10 1.05->0.60 dB; 12-3 3.08->1.81 dB; 11-15 0.99->0.62 dB; 18-7 0.97->0.63 dB; 8-7 0.97->0.63 dB; 8-9 1.22->0.80 dB; 3-12 2.90->2.02 dB; 15-8 2.12->1.50 dB; 14-3 0.86->0.61 dB
+[saturday] 2026-11-21 12:30-17:30 reaction share as judged (T without that day): 0.0402
+[saturday] 2026-11-22 12:30-17:30 reaction share as judged (T without that day): 0.0216
+[saturday] class days 9:00-18:40 reaction share: with T 0.1687, with T without Saturday afternoon 0.1832
+[saturday] class-day nights 20:30-6:00: with T 0.0166, without 0.0182
+[map value, same periods] 5241: 5 periods, booked 1.2 %, not booked 1.9 %
+[map value, same periods] 5242: 4 periods, booked 0.5 %, not booked 1.4 %
+[map value, same periods] 5251: 3 periods, booked 29.6 %, not booked 17.1 %
+[map value, same periods] 5261: 4 periods, booked 14.3 %, not booked 15.2 %
+[map value, same periods] 5262: 5 periods, booked 4.7 %, not booked 3.7 %
+[map value, same periods] 5274: 3 periods, booked 3.9 %, not booked 3.7 %
+[map value, same periods] 5341: 3 periods, booked 1.7 %, not booked 2.1 %
+[map value, same periods] 5342: 4 periods, booked 0.6 %, not booked 1.0 %
+[map value, same periods] 5351: 2 periods, booked 20.5 %, not booked 21.8 %
+[map value, same periods] 5374: 2 periods, booked 1.8 %, not booked 2.7 %
+[map value, same periods] 5441: 4 periods, booked 2.9 %, not booked 2.4 %
+[map value, same periods] 5451: 2 periods, booked 16.6 %, not booked 22.9 %
