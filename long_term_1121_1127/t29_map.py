@@ -128,11 +128,14 @@ def draw_nodes_plan(ax, floor, size=430, fs=11, face="white", edge="#1c1c1c", zo
             ax.text(d["x"], d["y"], str(n), ha="center", va="center", fontsize=fs, color="#111111", zorder=zorder + 0.1)
 
 
-def plan_axes(ax, floor, label=True, fs=13):
+def plan_axes(ax, floor, label=True, fs=13, label_x=None):
     ax.set_xlim(*XLIM); ax.set_ylim(YLIM[1], YLIM[0])
     ax.set_aspect("equal"); ax.axis("off")
     if label:
-        ax.text(XLIM[0] + 2, -20, f"{floor} 階", ha="left", va="center", fontsize=fs + 4, color="#222222")
+        if label_x is None:
+            ax.text(XLIM[0] + 2, -20, f"{floor} 階", ha="left", va="center", fontsize=fs + 4, color="#222222")
+        else:                                           # right-aligned just west of the building
+            ax.text(label_x, -20, f"{floor} 階", ha="right", va="center", fontsize=fs + 4, color="#222222")
 
 
 def north_arrow(ax, x=270, y=-100, s=14):
@@ -156,7 +159,7 @@ def proj(x, y, floor):
 
 
 def draw_3d(ax, names=True, fs=6.5, shafts=True, mute=False, node_size=210, node_fs=8.5, nodes=True, floor_labels=True,
-            floors=FLOORS):
+            floors=FLOORS, floor_fs=13, floor_at=None):
     import matplotlib.patches as mp
     import matplotlib.patheffects as pe
     for f in floors:
@@ -173,8 +176,12 @@ def draw_3d(ax, names=True, fs=6.5, shafts=True, mute=False, node_size=210, node
                 cu, cv = proj((r["x0"] + r["x1"]) / 2, (r["y0"] + r["y1"]) / 2, f)
                 ax.text(cu, cv, r["name"].split(" ")[0], ha="center", va="center", fontsize=fs, color=tc, zorder=3 + f)
         if floor_labels:
-            u, v = proj(XLIM[0] + 5, 40, f)
-            ax.text(u - 8, v, f"{f} 階", ha="right", va="center", fontsize=13, color="#222222")
+            if floor_at is None:
+                u, v = proj(XLIM[0] + 5, 40, f)
+                ax.text(u - 8, v, f"{f} 階", ha="right", va="center", fontsize=floor_fs, color="#222222")
+            else:                                       # (x, y) on the floor where the label ends, right-aligned
+                u, v = proj(floor_at[0], floor_at[1], f)
+                ax.text(u, v, f"{f} 階", ha="right", va="center", fontsize=floor_fs, color="#222222")
     if shafts:                                      # stairs and EV run through all floors
         for r in shapes(min(floors), kinds=("stairs", "ev")):
             if not set(floors) <= r["floors"]:
@@ -211,20 +218,14 @@ def fig_plan():
     import matplotlib.pyplot as plt
     from common import save
     _font()
-    fig = plt.figure(figsize=(15, 14.2))
-    for i, f in enumerate((4, 3, 2)):
-        ax = fig.add_axes([0.01, 0.655 - i * 0.30, 0.98, 0.29])
+    fig = plt.figure(figsize=(15, 12.6))
+    for i, f in enumerate((4, 3, 2)):                     # no title and no legend (2026-12-14); older versions in old_versions/
+        ax = fig.add_axes([0.01, 0.672 - i * 0.333, 0.98, 0.326])
         draw_plan(ax, f, fs=8)
         draw_nodes_plan(ax, f)
-        plan_axes(ax, f, fs=15)
+        plan_axes(ax, f, fs=22, label_x=-232)
         if i == 0:
             north_arrow(ax)
-    fig.legend(handles=legend_handles() + [plt.Line2D([], [], marker="o", ls="", markersize=13, markerfacecolor="white",
-                                                      markeredgecolor="#1c1c1c", label="ノード（番号）")],
-               loc="lower center", ncol=8, fontsize=10, frameon=False, bbox_to_anchor=(0.5, 0.0))
-    fig.text(0.01, 0.995, "5 号館 2〜4 階の地図とノードの位置（上から見た図）", fontsize=16, va="top")
-    fig.text(0.01, 0.975, "設置図から目で読み取った形です（実測ではありません）。building_layout.csv を書き換えると描き直せます。",
-             fontsize=10, va="top", color="#666666")
     save(fig, "fig_map_plan")
 
 
@@ -232,13 +233,14 @@ def fig_3d():
     import matplotlib.pyplot as plt
     from common import save
     _font()
-    fig = plt.figure(figsize=(14, 9.4))
-    ax = fig.add_axes([0.0, 0.06, 1.0, 0.86])
-    draw_3d(ax, names=True, fs=7.5, node_size=330, node_fs=10.5)
-    fig.legend(handles=legend_handles(), loc="lower center", ncol=7, fontsize=10, frameon=False, bbox_to_anchor=(0.5, 0.0))
-    fig.text(0.01, 0.99, "5 号館 2〜4 階を重ねた図（ななめ上から）", fontsize=16, va="top")
-    fig.text(0.01, 0.962, "階段とエレベーターは、上下の階を灰色の帯でつないでいます。ノードは各階 6 台で、同じ場所の上下に並んでいます"
-                          "（例：9・13・16 は教室 5251・5351・5451 の中）。", fontsize=10, va="top", color="#666666")
+    # no title and no legend (2026-12-14; older versions in old_versions/); the figure is cut to the building and the floor labels
+    u_lo, u_hi = -252, 302
+    v_lo, v_hi = proj(XLIM[0], YLIM[1], min(FLOORS))[1] - 8, proj(XLIM[1], YLIM[0], max(FLOORS))[1] + 10
+    h = 8.2
+    fig = plt.figure(figsize=(h * (u_hi - u_lo) / (v_hi - v_lo), h))
+    ax = fig.add_axes([0.0, 0.0, 1.0, 1.0])
+    draw_3d(ax, names=True, fs=7.5, node_size=330, node_fs=10.5, floor_fs=24, floor_at=(-182, 30))
+    ax.set_xlim(u_lo, u_hi); ax.set_ylim(v_lo, v_hi)
     save(fig, "fig_map_3d")
 
 
