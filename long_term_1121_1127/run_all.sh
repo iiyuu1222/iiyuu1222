@@ -55,6 +55,7 @@ python3 t44_video_lines3d.py 2>&1 | tee logs/t44_video_lines3d.log      # 3-D li
 python3 t45_schedule_check.py 2>&1 | tee logs/t45_schedule_check.log    # compare with the real room schedule (fig_sched_rooms, fig_sched_map)
 python3 t46_rooms_all.py 2>&1 | tee logs/t46_rooms_all.log            # all 13 booked rooms, per period (fig_sched_rooms_all)
 python3 t47_room_links_check.py 2>&1 | tee logs/t47_room_links_check.log  # which links pass over each booked room: ellipse vs straight line (fig_room_links_*F)
+python3 t48_unreached3d.py 2>&1 | tee logs/t48_unreached3d.log          # pairs whose radio did not get through, in 3-D (fig_lines3d_unreached)
 python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

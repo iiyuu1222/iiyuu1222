@@ -17,7 +17,7 @@
 | 全体のレポート（生データ、揺らぎ、学習、HMM、DBSCAN、閾値） | [docs/01_report.md](docs/01_report.md)（[PDF](docs/01_report.pdf)） |
 | 動画（11/24 の 1 日、11/21 と 11/24 の比較、1 週間） | [video/](video/)（`v1_1124.mp4`・`v2_1121_1124.mp4`・`v3_week.mp4`。`index.html` をブラウザで開くと説明つきで見られる） |
 | **線の動画（立体）**：反応したノードの組を、2 台を結ぶ線が太く濃くなる形で描いた動画。2〜4 階をななめ上から見て、同じ場所の上下の階のノードは縦に並ぶ（11/24 の 1 日と 1 週間） | [video/v4_lines_1124.mp4](video/v4_lines_1124.mp4)・[video/v5_lines_week.mp4](video/v5_lines_week.mp4)、静止画 [video/still_lines_1124_1038.png](video/still_lines_1124_1038.png)・[fig_lines3d_moments.png](fig_lines3d_moments.png)（11/24 の 6 つの時刻） |
-| **通信できる組・できない組**：18 台の 2 台の組 153 組を、① 使った 91 組、② 受信が少ない 28 組、③ 1 回も受信がない 34 組に分けて、同じ立体の図に描いた | [fig_lines3d_comm.png](fig_lines3d_comm.png)（組の一覧 `t44_pairs_comm.csv`） |
+| **通信できる組・できない組**：18 台の 2 台の組 153 組を、① 使った 91 組、② 受信が少ない 28 組、③ 1 回も受信がない 34 組に分けて、同じ立体の図に描いた | [fig_lines3d_comm.png](fig_lines3d_comm.png)（組の一覧 `t44_pairs_comm.csv`）、届かなかった組だけを今の地図に描いた [fig_lines3d_unreached.png](fig_lines3d_unreached.png) |
 | **本当の教室の予定と比べる**：施設予約の画面から写した 11/21〜27 の予定（13 部屋）と「反応あり」。5251 はよく合い、北側の教室は地図で見えない。土曜の昼に部活と授業が入っていた | [fig_sched_rooms.png](fig_sched_rooms.png)・[fig_sched_map.png](fig_sched_map.png)・13 部屋すべて [fig_sched_rooms_all.png](fig_sched_rooms_all.png)、上を通るリンクの確かめ [2F](fig_room_links_2F.png)・[3F](fig_room_links_3F.png)・[4F](fig_room_links_4F.png)、予定 `t45_room_schedule.csv`、REPORT.md の 7-22 |
 | 古い版の地図・動画（描き直す前のもの） | [old_versions/](old_versions/)（版ごとのフォルダと説明） |
 | 全部の数字・手順の記録（技術的なメモ） | [REPORT.md](REPORT.md) |
@@ -53,7 +53,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t47_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t48_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
