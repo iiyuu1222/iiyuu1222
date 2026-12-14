@@ -1,0 +1,11 @@
+[still] 2026-11-24 10:37: reacting pairs 39, booked rooms ['5241', '5242', '5251', '5271', '5274', '5341', '5342', '5351', '5374', '5441', '5451']
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/v6_class_lines_1124.mp4: 700 frames, reacting pairs per frame: median 18, max 49
+[day 11/24] 2026-11-24 9:00-18:40: frames with a booking 442 (reacting pairs mean 22.2), without 42 (mean 37.6)
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/v6_class_lines_week.mp4: 1680 frames, reacting pairs per frame: median 4, max 48
+[week] 2026-11-21 9:00-18:40: frames with a booking 50 (reacting pairs mean 5.5), without 47 (mean 2.9)
+[week] 2026-11-22 9:00-18:40: frames with a booking 0 (reacting pairs mean nan), without 97 (mean 4.0)
+[week] 2026-11-23 9:00-18:40: frames with a booking 85 (reacting pairs mean 17.6), without 12 (mean 28.9)
+[week] 2026-11-24 9:00-18:40: frames with a booking 88 (reacting pairs mean 22.1), without 9 (mean 37.6)
+[week] 2026-11-25 9:00-18:40: frames with a booking 95 (reacting pairs mean 20.9), without 2 (mean 35.0)
+[week] 2026-11-26 9:00-18:40: frames with a booking 85 (reacting pairs mean 21.1), without 12 (mean 32.7)
+[week] 2026-11-27 9:00-18:40: frames with a booking 92 (reacting pairs mean 18.4), without 5 (mean 25.6)

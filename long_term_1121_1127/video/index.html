@@ -55,7 +55,7 @@ footer a{color:var(--cool)}
 <li><b>2.6 %</b><span>土日の昼（9:00〜18:40）</span></li>
 </ul>
 </div></header>
-<div class="wrap"><nav aria-label="このページの中"><a href="#howto">見方</a><a href="#day">1 日（11/24 火）</a><a href="#pair">土曜と火曜を並べる</a><a href="#week">1 週間</a><a href="#lines">線で見る（立体）</a><a href="#comm">通信できない組</a><a href="#caveats">注意</a></nav></div>
+<div class="wrap"><nav aria-label="このページの中"><a href="#howto">見方</a><a href="#day">1 日（11/24 火）</a><a href="#pair">土曜と火曜を並べる</a><a href="#week">1 週間</a><a href="#lines">線で見る（立体）</a><a href="#classes">反応と授業（予定表）</a><a href="#comm">通信できない組</a><a href="#caveats">注意</a></nav></div>
 
 <main class="wrap">
 <section id="howto">
@@ -176,6 +176,42 @@ footer a{color:var(--cool)}
 </div>
 </section>
 
+<section id="classes">
+<h2>反応した組と、授業・予約が入っている部屋</h2>
+<p class="sub">線の動画と同じ形（今の地図）で、反応した 2 台の組だけを赤い線にし、その時間に施設予約システムで授業・予約が入っている部屋を黄色にしました。予約表は 2〜4 階の 13 部屋（研究室など予約システムにない部屋は入っていません）。</p>
+<ul class="howto">
+<li><b>赤い線</b>反応した組（その 10 分で「反応あり」が 20 % 以上。線が太いほど割合が高い）。</li>
+<li><b>灰色の細線</b>反応なし・少し（20 % 未満）、またはデータなし。</li>
+<li><b>黄色の部屋</b>その時刻に授業・ゼミ・会議・部活などの予約が入っている部屋。右側に部屋と使い方の一覧。</li>
+</ul>
+<div class="player">
+<div>
+<video id="v6" src="v6_class_lines_1124.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v6" data-kind="day"></div>
+</div>
+<aside>
+<h3>1 日：火曜 11/24 の 7:00〜21:00（35 秒）</h3>
+<ul>
+<li>授業の時間は黄色の部屋が増え、休み時間に赤い線が一気に増える。</li>
+<li>北側の教室（5241・5341・5441 など）は黄色になっても、その上に赤い線は出にくい。上を通る電波が届いていないため。</li>
+</ul>
+</aside>
+</div>
+<div class="player" style="margin-top:22px">
+<div>
+<video id="v7" src="v6_class_lines_week.mp4" controls playsinline muted preload="metadata"></video>
+<div class="ctl" data-v="v7" data-kind="week"></div>
+</div>
+<aside>
+<h3>1 週間：11/21（土）〜27（金）（70 秒）</h3>
+<ul>
+<li>土曜の午後は 5241 に授業、5341・5342 に部活の予約がある。</li>
+<li>月〜金は昼間だけ黄色の部屋と赤い線が増える。</li>
+</ul>
+</aside>
+</div>
+</section>
+
 <section id="comm">
 <h2>どのノードの間が通信できるか（通信できない組）</h2>
 <p class="sub">18 台から 2 台を選ぶ組は 153 組。1 週間の RSSI シートで、① 判定に使えるだけ受信できた組 91（2 方向とも 74、片方向だけ 17）、② 受信の記録はあるが少なく使っていない組 28、③ 1 回も受信の記録がない組 34（通信できない）。③ は遠い組が多く、水平の距離の中央値は 53 m（① は 21 m）。</p>
@@ -199,7 +235,7 @@ footer a{color:var(--cool)}
 </main>
 
 <footer><div class="wrap">
-<p>データ：5 号館 長期 RSSI 測定（36 秒ごと、2026/11/21〜27）。RSSI だけを使い、温度などの環境データは使っていません。作り方：<code>t37_judge_weekend.py</code>（4 つの手順の判定、T は土日の昼）→ <code>t30_heat.py</code>（場所の色）→ <code>t32_video.py</code>（動画）、<code>t44_video_lines3d.py</code>（線の動画と通信できる組の図）。このページの数字は <code>t36_video_numbers.txt</code>。</p>
+<p>データ：5 号館 長期 RSSI 測定（36 秒ごと、2026/11/21〜27）。RSSI だけを使い、温度などの環境データは使っていません。作り方：<code>t37_judge_weekend.py</code>（4 つの手順の判定、T は土日の昼）→ <code>t30_heat.py</code>（場所の色）→ <code>t32_video.py</code>（動画）、<code>t44_video_lines3d.py</code>（線の動画と通信できる組の図）、<code>t49_video_class_lines.py</code>（反応した組と授業・予約の動画）。このページの数字は <code>t36_video_numbers.txt</code>。</p>
 <p>くわしい説明：<a href="https://claude.ai/artifact/BkCTCF9DpGgbP9eu1vq5r1">どこに人がいるかを地図で見る — T を土日の昼だけでつくった判定</a>（前の版：<a href="https://claude.ai/artifact/6YanEBB6ELXeuAZ6kFXGZk">T に授業日の夜も使った版</a>・<a href="https://claude.ai/artifact/UwsQRhwW4YabDGdhUWDmbZ">その動画</a>）</p>
 </div></footer>
 
