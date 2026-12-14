@@ -28,6 +28,7 @@ ROOMS = {2: [("5241", "R_X41"), ("5242", "R_X42"), ("5251", "R_X51"), ("5261", "
              ("5271", "N_ROOM"), ("5274", "R_X74")],
          3: [("5341", "R_X41_3"), ("5342", "R_X42_3"), ("5351", "R_X51_3"), ("5374", "R_X74_3")],
          4: [("5441", "R_X41_4"), ("5451", "R_X51_4")]}
+NO_TRUTH = {"5271"}   # left out of the figure: イコバ is treated as having no ground truth (as labs), 2026-12-14
 REACT = 0.20      # only in the numbers (no longer drawn, 2026-12-14): 20 % or more of the windows of the period with reaction (weekend daytime: 2.7-2.8 % of pairs)
 
 
@@ -84,14 +85,14 @@ def figure(R, info):
     from common import save
     M._font()
     cm = H.heat_cmap(vmax=0.6)
-    slots = [(2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (3, 0), (3, 1), (3, 2), (3, 3), (4, 0), (4, 1)]
+    shown = {f: [(room, sid) for room, sid in rooms if room not in NO_TRUTH] for f, rooms in ROOMS.items()}
     pos = {}                                            # (row, col) on a 4 x 4 grid; 2F takes two rows
-    for k, (f, i) in enumerate(slots):
-        row = {2: 0, 3: 2, 4: 3}[f] + (i // 4 if f == 2 else 0)
-        pos[ROOMS[f][i][0]] = (row, i % 4)
-    fig = plt.figure(figsize=(18.5, 19.5))
-    gs = fig.add_gridspec(4, 4, left=0.105, right=0.995, top=0.915, bottom=0.03, wspace=0.12, hspace=0.32)
-    for f, rooms in ROOMS.items():
+    for f, rooms in shown.items():
+        for i, (room, sid) in enumerate(rooms):
+            pos[room] = ({2: 0, 3: 2, 4: 3}[f] + (i // 4 if f == 2 else 0), i % 4)
+    fig = plt.figure(figsize=(18.5, 18.6))
+    gs = fig.add_gridspec(4, 4, left=0.105, right=0.995, top=0.975, bottom=0.03, wspace=0.12, hspace=0.32)
+    for f, rooms in shown.items():
         for room, sid in rooms:
             r, c = pos[room]
             ax = fig.add_subplot(gs[r, c])
@@ -111,7 +112,7 @@ def figure(R, info):
             ax.set_xticklabels([f"{p}限" for p in S.PERIODS], fontsize=9)
             ax.set_yticks(range(len(S.DAYS)))
             if c == 0:
-                ax.set_yticklabels([f"{d[5:].replace('-', '/')}（{S.DAYNAME[d]}）" for d in S.DAYS], fontsize=9)
+                ax.set_yticklabels([f"{d[5:].replace('-', '/')}（{S.DAYNAME[d]}）" for d in S.DAYS], fontsize=9.5, color="#000000")
             else:
                 ax.set_yticklabels([])
             ax.tick_params(length=0)
@@ -121,12 +122,8 @@ def figure(R, info):
             label = "5271 多目的教室（イコバ）" if room == "5271" else room
             ax.set_title(f"{f}F {label}　上を通るリンク {len(info[room][0])} 本{inside}", fontsize=11, loc="left")
     for f, row in ((2, 0), (3, 2), (4, 3)):
-        fig.text(0.004, 0.915 - (row + 0.5) * (0.885 / 4), f"{f} 階", fontsize=17, va="center")
-    fig.text(0.01, 0.99, "教室の予定と「反応あり」：予約システムにある 2〜4 階の 13 部屋、11/21〜27", fontsize=17, va="top")
-    fig.text(0.01, 0.968, "数字＝その時限の 10 分の窓で、その部屋の上を通るリンク（ノードとノードの間の電波）が「反応あり」だった割合（%）。"
-             "黒い枠＝授業・予約が入っていた時限（時限の半分以上）。", fontsize=11, va="top", color="#444444")
-    fig.text(0.01, 0.951, "閾値 T は今までと同じ（土日の昼 9:00〜18:40 の揺れ）。"
-             "5271 は地図の 2 階北側の長い部屋（地図では「ラウンジ」）とした。", fontsize=11, va="top", color="#444444")
+        fig.text(0.004, 0.975 - (row + 0.5) * (0.945 / 4), f"{f} 階", fontsize=17, va="center")
+    # no title or captions above the panels (2026-12-14); the caption goes in the thesis
     save(fig, "fig_sched_rooms_all")
 
 
