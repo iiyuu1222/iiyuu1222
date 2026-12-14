@@ -5,6 +5,8 @@ Pairs and groups from t44_pairs_comm.csv (RSSI sheet, 1 week): used 91, weak 28 
 never 34 (not received once in either direction). Lines are straight, bowed only where a third node lies on them in the
 drawing (as in t44). The building is the map of t29 as it is now (building_layout.csv).
 
+The figure has only the pairs that did not get through (red = never, orange dashed = weak), no title and no legend.
+
 Output: fig_lines3d_unreached (.png/.pdf), t48_unreached_numbers.txt
 """
 import os
@@ -26,7 +28,6 @@ STY = {"used": dict(color="#9aa4b1", lw=0.7, ls="-", alpha=0.45, z=11),
 
 def main():
     import matplotlib.pyplot as plt
-    from matplotlib.lines import Line2D
     from common import save
     M._font()
     C = pd.read_csv(os.path.join(HERE, "t44_pairs_comm.csv"))
@@ -45,15 +46,15 @@ def main():
     v_hi = M.proj(M.XLIM[1], M.YLIM[0], 4)[1] + 14
     h = 11.0
     w = h * (u_hi - u_lo) / (v_hi - v_lo)
-    fig = plt.figure(figsize=(w, h + 1.6))
-    ax = fig.add_axes([0, 0.08, 1, h / (h + 1.6)])
+    fig = plt.figure(figsize=(w, h))                    # no title, no legend, no used pairs (2026-12-14)
+    ax = fig.add_axes([0, 0, 1, 1])
     n0 = len(ax.patches)
     M.draw_3d(ax, names=True, fs=7, mute=True, nodes=False, floor_labels=True, floor_fs=22, floor_at=(-182, 30))
     for ptc in ax.patches[n0:]:
         fc = ptc.get_facecolor()
         if fc[0] > 0.9:
             ptc.set_facecolor("#eef1f5"); ptc.set_edgecolor("#b9c1cb")
-    for g in ("used", "weak", "never"):
+    for g in ("weak", "never"):
         s = STY[g]
         for r in C[C.group == g].itertuples():
             p, _ = L4.path(int(r.a), int(r.b))
@@ -62,16 +63,6 @@ def main():
     M.draw_nodes_3d(ax, size=300, fs=10, zorder=30)
     ax.set_xlim(u_lo, u_hi); ax.set_ylim(v_lo, v_hi)
     ax.set_aspect("equal"); ax.axis("off")
-    n = C.group.value_counts()
-    fig.text(0.01, 0.995, f"電波が届かなかった組（18 台の 2 台の組 {len(C)} 組、1 週間の RSSI シート）", fontsize=17, va="top")
-    handles = [Line2D([], [], color=STY["never"]["color"], lw=2.4, label=f"1 回も届かなかった組 {n['never']}（どちら向きも受信なし）"),
-               Line2D([], [], color=STY["weak"]["color"], lw=2.2, ls=(0, (5, 2.5)), label=f"少しだけ届いた組 {n['weak']}（判定に使えない）"),
-               Line2D([], [], color=STY["used"]["color"], lw=1.2, label=f"届いた組 {n['used']}（判定に使った。比べるために薄く）")]
-    fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.01, 0.0), ncol=3, frameon=False, fontsize=11.5)
-    nev, wk, us = (C[C.group == g] for g in ("never", "weak", "used"))
-    fig.text(0.01, 0.958, f"届かなかった組は遠い組：水平の距離の中央値は、1 回も届かなかった組 {nev.dist_h.median():.0f} m、"
-             f"少しだけ届いた組 {wk.dist_h.median():.0f} m、届いた組 {us.dist_h.median():.0f} m。"
-             "同じ場所の上下の階のノードは縦に並ぶ。", fontsize=11, va="top", color="#444444")
     save(fig, "fig_lines3d_unreached")
     open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("\n".join(lines))
