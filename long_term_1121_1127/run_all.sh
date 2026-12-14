@@ -53,6 +53,7 @@ python3 t42_steps34_detail.py 2>&1 | tee logs/t42_steps34_detail.log    # steps 
 python3 t43_cells_concept.py 2>&1 | tee logs/t43_cells_concept.log      # what a cell is: neighbouring cells, link directions, a made-up example (fig_ex6_cells)
 python3 t44_video_lines3d.py 2>&1 | tee logs/t44_video_lines3d.log      # 3-D line videos (v4, v5), stills, which pairs can communicate (fig_lines3d_*; needs ffmpeg)
 python3 t45_schedule_check.py 2>&1 | tee logs/t45_schedule_check.log    # compare with the real room schedule (fig_sched_rooms, fig_sched_map)
+python3 t46_rooms_all.py 2>&1 | tee logs/t46_rooms_all.log            # all 13 booked rooms, per period (fig_sched_rooms_all)
 python3 t36_video_numbers.py 2>&1 | tee logs/t36_video_numbers.log      # numbers quoted about the videos
 python3 t19_report_figs.py                                          # Japanese figures for the Overleaf report (fig_r_*)
 bash report_overleaf/build_zip.sh                                   # zip for Overleaf (main.tex + figures)

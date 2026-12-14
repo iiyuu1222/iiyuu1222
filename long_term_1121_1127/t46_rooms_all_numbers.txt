@@ -1,0 +1,27 @@
+[room] 2F 5241 (R_X41): 88 cells, 5 links pass over it: 6-14, 8-6, 4-18, 18-4, 18-7
+[room] 2F 5242 (R_X42): 126 cells, 4 links pass over it: 6-14, 4-18, 18-4, 18-7
+[room] 2F 5251 (R_X51): 288 cells, 27 links pass over it: 6-9, 6-13, 9-6, 9-8, 9-13, 9-11, 9-17, 9-16, 9-15, 8-6, 8-9, 8-13, 8-16, 7-16, 18-7, 13-6, 13-9, 13-11, 13-22, 13-12, 11-9, 11-13, 22-13, 12-13, 17-9, 16-9, 15-9
+[room] 2F 5261 (R_X61): 88 cells, 18 links pass over it: 9-8, 9-11, 8-6, 8-9, 8-7, 8-13, 8-16, 8-15, 7-16, 18-7, 13-11, 13-22, 13-12, 11-9, 11-13, 22-13, 12-13, 15-8
+[room] 2F 5262 (R_X62): 88 cells, 5 links pass over it: 7-16, 13-22, 13-12, 22-13, 12-13
+[room] 2F 5271 (N_ROOM): 280 cells, 15 links pass over it: 6-9, 6-18, 6-13, 6-17, 6-16, 6-14, 9-6, 8-6, 4-18, 18-6, 18-4, 18-7, 13-6, 17-6, 16-6
+[room] 2F 5274 (R_X74): 275 cells, 17 links pass over it: 6-9, 6-13, 6-16, 6-14, 9-6, 9-17, 8-6, 4-18, 18-4, 18-7, 18-13, 13-6, 13-18, 11-17, 17-9, 17-11, 16-6
+[room] 3F 5341 (R_X41_3): 88 cells, 9 links pass over it: 6-14, 8-6, 4-18, 18-4, 18-7, 11-17, 17-11, 17-15, 15-17
+[room] 3F 5342 (R_X42_3): 126 cells, 4 links pass over it: 6-14, 4-18, 18-4, 18-7
+[room] 3F 5351 (R_X51_3): 288 cells, 49 links pass over it: 6-13, 6-16, 9-8, 9-13, 9-11, 9-17, 9-16, 9-15, 8-6, 8-9, 8-13, 8-16, 7-16, 18-7, 18-13, 18-16, 13-6, 13-9, 13-18, 13-11, 13-22, 13-12, 13-17, 13-16, 13-15, 11-9, 11-13, 11-17, 11-16, 22-13, 12-13, 17-9, 17-13, 17-11, 17-15, 16-6, 16-9, 16-18, 16-13, 16-11, 16-15, 16-24, 16-23, 15-9, 15-13, 15-17, 15-16, 24-16, 23-16
+[room] 3F 5374 (R_X74_3): 275 cells, 24 links pass over it: 6-9, 6-13, 6-16, 6-14, 9-6, 9-17, 8-6, 4-18, 18-4, 18-7, 18-13, 18-16, 13-6, 13-18, 13-17, 11-17, 17-9, 17-13, 17-11, 17-16, 17-15, 16-6, 16-18, 15-17
+[room] 4F 5441 (R_X41_4): 88 cells, 8 links pass over it: 6-14, 4-18, 18-4, 18-7, 11-17, 17-11, 17-15, 15-17
+[room] 4F 5451 (R_X51_4): 288 cells, 36 links pass over it: 6-16, 9-16, 9-15, 8-16, 7-16, 18-7, 18-16, 13-11, 13-22, 13-12, 13-17, 13-16, 13-15, 11-13, 11-17, 11-16, 22-13, 12-13, 17-13, 17-11, 17-16, 17-15, 16-6, 16-9, 16-18, 16-13, 16-11, 16-15, 16-24, 16-23, 15-9, 15-13, 15-17, 15-16, 24-16, 23-16
+[weekend 1-5限] room-periods with >= 20%: 0.000 (0 of 130)
+[class days 1-5限] 5241: booked 14 periods, mean 0.010, >= 20% in 0; not booked 11, mean 0.017, >= 20% in 0
+[class days 1-5限] 5242: booked 18 periods, mean 0.017, >= 20% in 0; not booked 7, mean 0.015, >= 20% in 0
+[class days 1-5限] 5251: booked 20 periods, mean 0.324, >= 20% in 19; not booked 5, mean 0.146, >= 20% in 1
+[class days 1-5限] 5261: booked 10 periods, mean 0.188, >= 20% in 5; not booked 15, mean 0.203, >= 20% in 8
+[class days 1-5限] 5262: booked 12 periods, mean 0.053, >= 20% in 0; not booked 13, mean 0.032, >= 20% in 0
+[class days 1-5限] 5271: booked 5 periods, mean 0.076, >= 20% in 0; not booked 20, mean 0.088, >= 20% in 1
+[class days 1-5限] 5274: booked 21 periods, mean 0.050, >= 20% in 0; not booked 4, mean 0.058, >= 20% in 0
+[class days 1-5限] 5341: booked 19 periods, mean 0.014, >= 20% in 0; not booked 6, mean 0.018, >= 20% in 0
+[class days 1-5限] 5342: booked 20 periods, mean 0.019, >= 20% in 0; not booked 5, mean 0.008, >= 20% in 0
+[class days 1-5限] 5351: booked 20 periods, mean 0.251, >= 20% in 17; not booked 5, mean 0.170, >= 20% in 2
+[class days 1-5限] 5374: booked 21 periods, mean 0.037, >= 20% in 0; not booked 4, mean 0.047, >= 20% in 0
+[class days 1-5限] 5441: booked 20 periods, mean 0.017, >= 20% in 0; not booked 5, mean 0.018, >= 20% in 0
+[class days 1-5限] 5451: booked 20 periods, mean 0.235, >= 20% in 16; not booked 5, mean 0.166, >= 20% in 2
