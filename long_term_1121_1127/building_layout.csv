@@ -47,7 +47,7 @@ C_CORR,"2,3,4",corridor,,-63,120,-10,8,central corridor (nodes 8/11/15 at 0;0)
 CE_ST,"2,3,4",stairs,階段,25,54,-38,-10,stairs between the central and east blocks
 E_ST_N,"2,3,4",stairs,階段,96,133,-110,-97,north-east stairs next to nodes 4/10/14
 E_R_N,"2,3,4",lab,研究室,81,120,-97,-63,
-E_CL_N,"2,3,4",classroom,教室,81,120,-63,-30,classroom (was drawn as toilets before 2026-12-14)
+E_LAB_N0,"2,3,4",lab,研究室,81,120,-63,-30,lab behind the east toilets (was drawn as toilets before 2026-12-14)
 E_WC,"2,3,4",wc,WC,81,120,-30,-10,east toilets around the elevator (2F photo 2026-12-14)
 E_EV,"2,3,4",ev,EV,89,112,-21,-10,east elevator: in the middle of the toilets, door to the corridor
 E_CORR_V,"2,3,4",corridor,,120,133,-110,55,east corridor (nodes 4/7 and their stacks)
