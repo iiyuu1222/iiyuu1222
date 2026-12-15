@@ -1,0 +1,75 @@
+[time] seconds per class day of each kind (7:00-22:00): class 28800, outside 12600, edge 7200, lunch 3000, break 2400
+[pair] 2F 8↔9（中央の廊下↔教室 5251）: rooms its ellipse covers ['5251', '5261', '5351']; episodes on class days 7:00-22:00: 200; single-window episodes 16.00 %; median length 17 windows
+[share] 8-9: windows centred in 授業時間（始め・終わりの 10 分を除く）: reaction 26.15 % of 7990
+[share] 8-9: windows centred in 授業の始め・終わりの 10 分: reaction 45.84 % of 2020
+[share] 8-9: windows centred in 休み時間（10 分）: reaction 70.15 % of 660
+[share] 8-9: windows centred in 昼休み: reaction 61.33 % of 830
+[share] 8-9: windows centred in 時間外（7〜9 時、20:30〜22 時）: reaction 11.46 % of 3500
+[share] 8-9: windows centred inside periods, 5251 授業: reaction 43.89 % of 6338
+[share] 8-9: windows centred inside periods, 5251 授業以外: reaction 11.98 % of 167
+[share] 8-9: windows centred inside periods, 5251 なし: reaction 6.08 % of 3505
+[share] 8-9: windows centred in class time (no edges), 5251 授業: reaction 38.78 % of 5062
+[share] 8-9: windows centred in class time (no edges), 5251 なし: reaction 3.79 % of 2795
+[pair]   授業時間（始め・終わりの 10 分を除く）: 114 episodes, 1.43 per hour
+[pair]   授業の始め・終わりの 10 分: 28 episodes, 1.40 per hour
+[pair]   休み時間（10 分）: 22 episodes, 3.30 per hour
+[pair]   昼休み: 15 episodes, 1.80 per hour
+[pair]   時間外（7〜9 時、20:30〜22 時）: 21 episodes, 0.60 per hour
+[pair]   inside periods, 5251 授業: 126 episodes in 63.3 h, 1.99 per hour
+[pair]   inside periods, 5251 授業以外: 3 episodes in 1.7 h, 1.80 per hour
+[pair]   inside periods, 5251 なし: 13 episodes in 35.0 h, 0.37 per hour
+[pair]   breaks with a class in 5251 just before or after: 20 episodes in 5.0 h, 4.00 per hour
+[pair]   breaks with a class in 5251 neither before nor after: 2 episodes in 1.7 h, 1.20 per hour
+[pair] 3F 11↔13（中央の廊下↔教室 5351）: rooms its ellipse covers ['5251', '5261', '5351', '5451']; episodes on class days 7:00-22:00: 222; single-window episodes 9.01 %; median length 17 windows
+[share] 11-13: windows centred in 授業時間（始め・終わりの 10 分を除く）: reaction 28.94 % of 7990
+[share] 11-13: windows centred in 授業の始め・終わりの 10 分: reaction 60.35 % of 2020
+[share] 11-13: windows centred in 休み時間（10 分）: reaction 83.64 % of 660
+[share] 11-13: windows centred in 昼休み: reaction 69.64 % of 830
+[share] 11-13: windows centred in 時間外（7〜9 時、20:30〜22 時）: reaction 17.40 % of 3500
+[share] 11-13: windows centred inside periods, 5351 授業: reaction 41.73 % of 6338
+[share] 11-13: windows centred inside periods, 5351 授業以外: reaction 13.17 % of 167
+[share] 11-13: windows centred inside periods, 5351 なし: reaction 24.65 % of 3505
+[share] 11-13: windows centred in class time (no edges), 5351 授業: reaction 33.58 % of 5062
+[share] 11-13: windows centred in class time (no edges), 5351 なし: reaction 21.72 % of 2795
+[pair]   授業時間（始め・終わりの 10 分を除く）: 128 episodes, 1.60 per hour
+[pair]   授業の始め・終わりの 10 分: 36 episodes, 1.80 per hour
+[pair]   休み時間（10 分）: 19 episodes, 2.85 per hour
+[pair]   昼休み: 19 episodes, 2.28 per hour
+[pair]   時間外（7〜9 時、20:30〜22 時）: 20 episodes, 0.57 per hour
+[pair]   inside periods, 5351 授業: 117 episodes in 63.3 h, 1.85 per hour
+[pair]   inside periods, 5351 授業以外: 0 episodes in 1.7 h, 0.00 per hour
+[pair]   inside periods, 5351 なし: 47 episodes in 35.0 h, 1.34 per hour
+[pair]   breaks with a class in 5351 just before or after: 15 episodes in 4.7 h, 3.21 per hour
+[pair]   breaks with a class in 5351 neither before nor after: 4 episodes in 2.0 h, 2.00 per hour
+[pair] 4F 15↔16（中央の廊下↔教室 5451）: rooms its ellipse covers ['5351', '5451']; episodes on class days 7:00-22:00: 186; single-window episodes 4.30 %; median length 17 windows
+[share] 15-16: windows centred in 授業時間（始め・終わりの 10 分を除く）: reaction 25.54 % of 7990
+[share] 15-16: windows centred in 授業の始め・終わりの 10 分: reaction 52.38 % of 2020
+[share] 15-16: windows centred in 休み時間（10 分）: reaction 69.55 % of 660
+[share] 15-16: windows centred in 昼休み: reaction 63.37 % of 830
+[share] 15-16: windows centred in 時間外（7〜9 時、20:30〜22 時）: reaction 14.63 % of 3500
+[share] 15-16: windows centred inside periods, 5451 授業: reaction 44.18 % of 5672
+[share] 15-16: windows centred inside periods, 5451 授業以外: reaction 20.09 % of 433
+[share] 15-16: windows centred inside periods, 5451 なし: reaction 12.96 % of 3905
+[share] 15-16: windows centred in class time (no edges), 5451 授業: reaction 36.20 % of 4528
+[share] 15-16: windows centred in class time (no edges), 5451 なし: reaction 11.21 % of 3112
+[pair]   授業時間（始め・終わりの 10 分を除く）: 96 episodes, 1.20 per hour
+[pair]   授業の始め・終わりの 10 分: 25 episodes, 1.25 per hour
+[pair]   休み時間（10 分）: 20 episodes, 3.00 per hour
+[pair]   昼休み: 19 episodes, 2.28 per hour
+[pair]   時間外（7〜9 時、20:30〜22 時）: 26 episodes, 0.74 per hour
+[pair]   inside periods, 5451 授業: 92 episodes in 56.7 h, 1.62 per hour
+[pair]   inside periods, 5451 授業以外: 3 episodes in 4.3 h, 0.69 per hour
+[pair]   inside periods, 5451 なし: 26 episodes in 39.0 h, 0.67 per hour
+[pair]   breaks with a class in 5451 just before or after: 15 episodes in 4.0 h, 3.75 per hour
+[pair]   breaks with a class in 5451 neither before nor after: 5 episodes in 2.7 h, 1.88 per hour
+[pair] 2F 3↔4（東端↔北東の廊下、研究室側）: rooms its ellipse covers []; episodes on class days 7:00-22:00: 122; single-window episodes 13.93 %; median length 10 windows
+[share] 3-4: windows centred in 授業時間（始め・終わりの 10 分を除く）: reaction 11.41 % of 7990
+[share] 3-4: windows centred in 授業の始め・終わりの 10 分: reaction 11.24 % of 2020
+[share] 3-4: windows centred in 休み時間（10 分）: reaction 10.30 % of 660
+[share] 3-4: windows centred in 昼休み: reaction 25.90 % of 830
+[share] 3-4: windows centred in 時間外（7〜9 時、20:30〜22 時）: reaction 1.20 % of 3500
+[pair]   授業時間（始め・終わりの 10 分を除く）: 77 episodes, 0.96 per hour
+[pair]   授業の始め・終わりの 10 分: 20 episodes, 1.00 per hour
+[pair]   休み時間（10 分）: 5 episodes, 0.75 per hour
+[pair]   昼休み: 16 episodes, 1.92 per hour
+[pair]   時間外（7〜9 時、20:30〜22 時）: 4 episodes, 0.11 per hour
