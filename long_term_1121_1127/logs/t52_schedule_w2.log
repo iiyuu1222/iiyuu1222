@@ -1,0 +1,30 @@
+t52: week-2 room schedule (11/28-12/04), 13 rooms on floors 2-4
+
+entries: week 1 208, week 2 229
+  week 1: 橙/授業 6, 水色/授業 175, 濃い青/その他の予約 1, 濃い青/ゼミ・研究・実験 13, 濃い青/会議 2, 濃い青/授業 4, 濃い青/試験 1, 濃い青/部活・サークル 3, 黄/授業 3
+  week 2: 橙/授業 6, 水色/授業 175, 濃い青/その他の予約 20, 濃い青/ゼミ・研究・実験 13, 濃い青/授業 6, 濃い青/部活・サークル 5, 点線（申請中）/ゼミ・研究・実験 1, 黄/授業 3
+overlapping entries in one room (week 2): 0 
+
+weekend daytime 9:00-18:40 (the time used for T): booked room-minutes of 13 x 580
+  2026-11-21: 800 min (10.6 %), rooms with a booking 3: 5241 5341 5342
+  2026-11-22: 0 min (0.0 %), rooms with a booking 0: 
+  2026-11-28: 3710 min (49.2 %), rooms with a booking 8: 5241 5242 5251 5261 5262 5274 5341 5342
+  2026-11-29: 7540 min (100.0 %), rooms with a booking 13: 5241 5242 5251 5261 5262 5271 5274 5341 5342 5351 5374 5441 5451
+
+weekday periods 1-5 booked (>= half the period), 13 rooms x 5 periods = 65 per day
+  2026-11-23 (Mon): 45
+  2026-11-24 (Tue): 54
+  2026-11-25 (Wed): 32
+  2026-11-26 (Thu): 39
+  2026-11-27 (Fri): 50
+  2026-11-30 (Mon): 44
+  2026-12-01 (Tue): 54
+  2026-12-02 (Wed): 36
+  2026-12-03 (Thu): 45
+  2026-12-04 (Fri): 45
+
+same weekday, same room, same period: week 1 vs week 2 (weekdays, 13 x 5 x 5 = 325)
+  same 305, different 20
+  booked only in week 1 (8): 11-30 5374 5限, 12-04 5251 5限, 12-04 5351 3限, 12-04 5441 3限, 12-04 5441 4限, 12-04 5451 3限, 12-04 5451 4限, 12-04 5451 5限
+  booked only in week 2 (12): 12-02 5341 1限, 12-02 5342 4限, 12-02 5342 5限, 12-02 5441 2限, 12-03 5241 2限, 12-03 5242 3限, 12-03 5242 4限, 12-03 5262 5限, 12-03 5341 1限, 12-03 5441 5限, 12-04 5241 3限, 12-04 5241 5限
+

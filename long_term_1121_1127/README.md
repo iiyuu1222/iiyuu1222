@@ -48,7 +48,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | 場所 | 中身 |
 | --- | --- |
 | `data/2026-11-21_to_2026-11-27_36s_5sheets.xlsx` | 元のデータ（36 秒ごと 16,800 行。RSSI・Temperature・Humidity・Pressure・TVOC の 5 シート） |
-| `data/2026-11-28_to_2026-12-04_36s_5sheets.xlsx` | 次の 1 週間（11/28〜12/4）の元のデータ（同じ形）。最初の確かめは `t51_week2_overview.py`・`t51_week2_numbers.txt`（REPORT.md の 7-29） |
+| `data/2026-11-28_to_2026-12-04_36s_5sheets.xlsx` | 次の 1 週間（11/28〜12/4）の元のデータ（同じ形）。最初の確かめは `t51_week2_overview.py`・`t51_week2_numbers.txt`（REPORT.md の 7-29）。この週の教室の予定は `t52_room_schedule_w2.csv`（土日も一日中予約が入っていた。7-30） |
 | `_cache_rssi.pkl` | RSSI シートを読んだ結果のキャッシュ（Excel を読むのは遅いので） |
 | `_cache_t26_judgement.npz` | 前の版（5 つの手順）の窓ごとの判定 |
 | `_cache_t34_judgement.npz` | 前の版（4 つの手順、T に授業日の夜も使った）の窓ごとの判定 |
@@ -56,7 +56,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t51_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t52_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
