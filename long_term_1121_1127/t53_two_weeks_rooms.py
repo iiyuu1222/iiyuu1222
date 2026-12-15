@@ -236,9 +236,42 @@ def figure(R, info, w):
     common.save(fig, f"fig_sched_rooms_all_{w}")
 
 
+def pairs(t, X, d):
+    """node pairs per week, groups as t44/t48: used (a direction usable; both / one), weak (received, not usable), never"""
+    import itertools
+    S = mlfeat.roll(X, L, MIN_VALID).std().clip(lower=FLOOR_DB)
+    C = pd.read_csv(os.path.join(HERE, "t44_pairs_comm.csv"))
+    nodes = sorted(set(C.a) | set(C.b))
+    G = {}
+    for w in WEEKS:
+        use = set(usable(S, d, t.hour, WEEKS[w]["days"]))
+        got = set(X.columns[X[np.isin(d, WEEKS[w]["days"])].notna().any()])
+        g = {}
+        for a, b in itertools.combinations(nodes, 2):
+            ab, ba = f"{a}-{b}", f"{b}-{a}"
+            if ab in use or ba in use:
+                g[(a, b)] = "both" if ab in use and ba in use else "one"
+            else:
+                g[(a, b)] = "weak" if ab in got or ba in got else "never"
+        G[w] = g
+        v = pd.Series(g).value_counts()
+        note(f"[pairs] {w}: used {v.get('both', 0) + v.get('one', 0)} (both directions {v.get('both', 0)}, one {v.get('one', 0)}), "
+             f"weak {v.get('weak', 0)}, never {v.get('never', 0)} of {len(g)}")
+    grp = lambda x: "used" if x in ("both", "one") else x
+    note(f"[pairs] week 1 groups equal to t44_pairs_comm.csv: {all(grp(G['w1'][(r.a, r.b)]) == r.group for r in C.itertuples())}")
+    same = sum(grp(G["w1"][k]) == grp(G["w2"][k]) for k in G["w1"])
+    note(f"[pairs] same group in both weeks: {same} of {len(G['w1'])}")
+    for a_, b_ in [("used", "weak"), ("used", "never"), ("weak", "used"), ("never", "used"), ("never", "weak"), ("weak", "never")]:
+        ks = [f"{k[0]}-{k[1]}" for k in G["w1"] if grp(G["w1"][k]) == a_ and grp(G["w2"][k]) == b_]
+        note(f"[pairs]   {a_} -> {b_} ({len(ks)}): " + ", ".join(ks))
+    ks = [f"{k[0]}-{k[1]}" for k in G["w1"] if G["w1"][k] == "one" and G["w2"][k] == "both"]
+    note(f"[pairs]   one direction -> both directions ({len(ks)}): " + ", ".join(ks))
+
+
 def main():
     t, X = load_two_weeks()
     J = judge(t, X)
+    pairs(t, X, J["d"])
     out = []
     for w in WEEKS:
         R, info = table(J, w)

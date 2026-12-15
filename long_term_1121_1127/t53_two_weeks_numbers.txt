@@ -6,6 +6,17 @@
 [T] 99th percentile of each weekend day alone / T(both), median over links: 11-21 0.953, 11-22 0.953, 11-28 0.956, 11-29 0.989; links whose largest day is: 11-21 47, 11-22 34, 11-28 40, 11-29 54
 [T] 99th percentile of the weekend-daytime SDs of w1 alone / T(both), median over links: 1.000
 [T] 99th percentile of the weekend-daytime SDs of w2 alone / T(both), median over links: 1.000
+[pairs] w1: used 91 (both directions 74, one 17), weak 28, never 34 of 153
+[pairs] w2: used 86 (both directions 76, one 10), weak 31, never 36 of 153
+[pairs] week 1 groups equal to t44_pairs_comm.csv: True
+[pairs] same group in both weeks: 140 of 153
+[pairs]   used -> weak (7): 6-14, 7-12, 7-16, 9-17, 11-17, 12-15, 15-17
+[pairs]   used -> never (0): 
+[pairs]   weak -> used (2): 8-22, 9-18
+[pairs]   never -> used (0): 
+[pairs]   never -> weak (1): 8-18
+[pairs]   weak -> never (3): 3-11, 3-22, 10-17
+[pairs]   one direction -> both directions (8): 6-8, 7-8, 7-14, 7-15, 8-12, 8-13, 8-16, 10-23
 [w1] links over each room: 5241 5, 5242 4, 5251 27, 5261 18, 5262 5, 5271 15, 5274 17, 5341 9, 5342 4, 5351 49, 5374 24, 5441 8, 5451 36
 [w1] weekend 1-5限: mean reaction share 0.006; room-periods >= 20%: 0 of 130; booked room-periods 6
 [w1]   2026-11-21: mean 0.003, booked 6 of 65
