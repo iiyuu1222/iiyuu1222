@@ -1,0 +1,41 @@
+[data] 33600 samples, 2026-11-21 00:00:14 .. 2026-12-04 23:59:38, step 36 s everywhere: True; links in either file 229
+[pairs] links 152, pairs 11476: reciprocal 68, same sender 618, same receiver 640, share node 1237, none 8913; pairs passing over a common room 1081
+[move] class days 9:00-18:40: samples where a link moved (|change| >= 3 dB): 7.44 %
+[move]   reciprocal: lift median 1.868, pairs with lift >= 3 and >= 20 joint moves 10 of 68
+[move]   same sender: lift median 1.180, pairs with lift >= 3 and >= 20 joint moves 20 of 618
+[move]   same receiver: lift median 1.322, pairs with lift >= 3 and >= 20 joint moves 12 of 640
+[move]   share node: lift median 1.124, pairs with lift >= 3 and >= 20 joint moves 14 of 1237
+[move]   none: lift median 1.017, pairs with lift >= 3 and >= 20 joint moves 12 of 8913
+[move] quiet Sunday 11/22 9:00-18:40: samples where a link moved (|change| >= 3 dB): 2.81 %
+[move]   reciprocal: lift median 1.086, pairs with lift >= 3 and >= 20 joint moves 1 of 68
+[move]   same sender: lift median 0.000, pairs with lift >= 3 and >= 20 joint moves 0 of 618
+[move]   same receiver: lift median 0.000, pairs with lift >= 3 and >= 20 joint moves 0 of 640
+[move]   share node: lift median 0.000, pairs with lift >= 3 and >= 20 joint moves 0 of 1237
+[move]   none: lift median 0.000, pairs with lift >= 3 and >= 20 joint moves 0 of 8913
+[move] class days, shared node of the pairs that moved together: なし (共通なし) 12, 24 (東の階段・EV 前) 10, 8 (中央の廊下（WC・EV 前）) 9, 7 (東の階段・EV 前) 8, 22 (東の階段・EV 前) 7, 15 (中央の廊下（WC・EV 前）) 7, 11 (中央の廊下（WC・EV 前）) 6, 4 (北東の廊下（研究室側）) 3, 10 (北東の廊下（研究室側）) 3, 18 (西の階段・EV 前（廊下）) 3, 6 (西の階段・EV 前（廊下）) 3, 23 (東端（研究室側）) 2, 14 (北東の廊下（研究室側）) 2, 9 (教室 5251・5351・5451 の中) 1, 16 (教室 5251・5351・5451 の中) 1, 17 (西の階段・EV 前（廊下）) 1
+[move] class days: pairs that moved together (lift >= 3, >= 20 joint moves) 68; of these over a common room 13.24 % (all pairs 9.42 %)
+[move] class days, top 15 pairs by lift (at least 20 joint moves): 8-7 & 18-7 (same receiver, lift 21.6, 354 times); 24-10 & 24-14 (same sender, lift 14.5, 33 times); 4-10 & 10-4 (reciprocal, lift 13.9, 59 times); 11-8 & 11-15 (same sender, lift 8.3, 30 times); 7-22 & 7-24 (same sender, lift 7.6, 71 times); 22-7 & 22-24 (same sender, lift 7.4, 81 times); 6-13 & 6-18 (same sender, lift 6.0, 22 times); 24-7 & 24-22 (same sender, lift 6.0, 57 times); 8-7 & 8-11 (same sender, lift 5.9, 32 times); 8-11 & 18-7 (none, lift 5.8, 33 times); 22-4 & 22-10 (same sender, lift 5.8, 193 times); 17-6 & 17-18 (same sender, lift 5.5, 27 times); 7-24 & 24-7 (reciprocal, lift 5.5, 52 times); 23-24 & 24-23 (reciprocal, lift 5.5, 172 times); 11-8 & 18-7 (none, lift 5.4, 27 times)
+[move] class days, top 10 pairs that share no node: 8-11 & 18-7 (lift 5.8, 33 times, common room False); 11-8 & 18-7 (lift 5.4, 27 times, common room False); 8-4 & 18-7 (lift 4.6, 43 times, common room False); 8-7 & 15-9 (lift 4.3, 47 times, common room False); 4-8 & 18-7 (lift 4.3, 80 times, common room False); 15-9 & 18-7 (lift 4.2, 48 times, common room True); 8-7 & 11-15 (lift 3.9, 46 times, common room False); 11-15 & 18-7 (lift 3.9, 47 times, common room False); 4-8 & 9-15 (lift 3.7, 38 times, common room False); 4-8 & 11-15 (lift 3.4, 45 times, common room False)
+[corr] pairs with at least 20 night hours of data (others left out of the breaks): 11287 of 11476
+[corr] hours: 336; usual (nights 1-5 h, 56 hours): mean correlation per pair median 0.000, SD per pair median 0.120 (about 1 / sqrt(100) = 0.1 for unrelated changes)
+[corr]   reciprocal: usual mean median 0.011, 10-90 % -0.023 to 0.036
+[corr]   same sender: usual mean median 0.001, 10-90 % -0.022 to 0.029
+[corr]   same receiver: usual mean median 0.006, 10-90 % -0.034 to 0.070
+[corr]   share node: usual mean median 0.001, 10-90 % -0.022 to 0.025
+[corr]   none: usual mean median -0.000, 10-90 % -0.023 to 0.023
+[corr] class days: share of pairs whose hour breaks, by hour: 0 0.30 %, 1 0.18 %, 2 0.13 %, 3 0.16 %, 4 0.14 %, 5 0.37 %, 6 0.43 %, 7 0.42 %, 8 0.54 %, 9 0.47 %, 10 0.56 %, 11 0.43 %, 12 0.42 %, 13 0.43 %, 14 0.45 %, 15 0.51 %, 16 0.47 %, 17 0.44 %, 18 0.45 %, 19 0.43 %, 20 0.46 %, 21 0.43 %, 22 0.46 %, 23 0.37 %
+[corr] weekend: share of pairs whose hour breaks, by hour: 0 0.33 %, 1 0.14 %, 2 0.15 %, 3 0.14 %, 4 0.12 %, 5 0.32 %, 6 0.42 %, 7 0.31 %, 8 0.35 %, 9 0.30 %, 10 0.41 %, 11 0.39 %, 12 0.35 %, 13 0.33 %, 14 0.32 %, 15 0.35 %, 16 0.42 %, 17 0.35 %, 18 0.37 %, 19 0.39 %, 20 0.37 %, 21 0.33 %, 22 0.32 %, 23 0.35 %
+[corr] 11/22: share of pairs whose hour breaks, by hour: 0 0.24 %, 1 0.18 %, 2 0.12 %, 3 0.11 %, 4 0.19 %, 5 0.37 %, 6 0.40 %, 7 0.27 %, 8 0.28 %, 9 0.29 %, 10 0.36 %, 11 0.42 %, 12 0.31 %, 13 0.32 %, 14 0.23 %, 15 0.38 %, 16 0.51 %, 17 0.42 %, 18 0.49 %, 19 0.45 %, 20 0.33 %, 21 0.29 %, 22 0.21 %, 23 0.30 %
+/home/user/iiyuu1222/long_term_1121_1127/t58_link_corr.py:140: RuntimeWarning: Mean of empty slice
+  frac = np.nanmean(np.where(valid[dayb], brk[dayb], np.nan), 0)
+[corr] class days 9-19 h: hours per pair 100; pairs with at least 50 hours of data 10578 (the lists below use only these)
+[corr] class days 9-19 h, hours broken per pair, reciprocal: median 1.07 %, mean 4.47 %
+[corr] class days 9-19 h, hours broken per pair, same sender: median 0.00 %, mean 0.87 %
+[corr] class days 9-19 h, hours broken per pair, same receiver: median 0.00 %, mean 0.51 %
+[corr] class days 9-19 h, hours broken per pair, share node: median 0.00 %, mean 0.55 %
+[corr] class days 9-19 h, hours broken per pair, none: median 0.00 %, mean 0.39 %
+[corr] class days 9-19 h, hours broken per pair, over a common room: mean 0.75 %
+[corr] class days 9-19 h, hours broken per pair, no common room: mean 0.43 %
+[corr] usual nights themselves (by construction about 0.1-0.5 %): 0.15 %
+[corr] pairs sharing no node, most often broken on class days 9-19 h: 7-10 & 24-11 (14.29 % of 56 h, common room False); 10-11 & 12-13 (11.00 % of 100 h, common room False); 8-16 & 12-11 (8.57 % of 70 h, common room False); 11-9 & 24-23 (7.14 % of 84 h, common room False); 8-16 & 23-24 (7.14 % of 70 h, common room False); 4-22 & 24-10 (7.00 % of 100 h, common room False); 13-17 & 24-16 (6.78 % of 59 h, common room True); 4-11 & 16-23 (6.78 % of 59 h, common room False); 22-11 & 23-4 (6.67 % of 60 h, common room False); 11-7 & 12-13 (6.25 % of 96 h, common room False)
+[corr] all pairs, most often broken on class days 9-19 h: 15-16 & 16-15 (reciprocal, 44.00 % of 100 h); 9-13 & 13-9 (reciprocal, 38.38 % of 99 h); 24-10 & 24-14 (same sender, 35.35 % of 99 h); 8-9 & 9-8 (reciprocal, 27.78 % of 90 h); 10-7 & 10-22 (same sender, 24.00 % of 100 h); 22-4 & 22-10 (same sender, 23.33 % of 90 h); 10-22 & 10-24 (same sender, 23.00 % of 100 h); 12-13 & 13-12 (reciprocal, 19.59 % of 97 h); 9-11 & 11-9 (reciprocal, 19.48 % of 77 h); 7-10 & 24-11 (none, 14.29 % of 56 h)
