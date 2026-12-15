@@ -119,7 +119,7 @@ def judge(t, X):
         m = np.isin(d, WEEKS[w]["days"][:2]) & (lo >= hm("09:00")) & (hi < hm("18:40"))
         note(f"[T] 99th percentile of the weekend-daytime SDs of {w} alone / T(both), median over links: "
              f"{np.nanmedian(np.nanpercentile(V[m], Q, axis=0) / T):.3f}")
-    return dict(d=d, sec=sec, links=np.asarray(links), lab=lab, T=T, use=use)
+    return dict(d=d, sec=sec, links=np.asarray(links), lab=lab, T=T, use=use, v=V.astype(np.float32), Tu=Tu)
 
 
 def schedule(name):

@@ -1,0 +1,26 @@
+[data] 33600 samples, 2026-11-21 00:00:14 .. 2026-12-04 23:59:38, step 36 s everywhere: True; links in either file 229
+[measured] nodes 18 (6 per floor on floors 2-4); one sample per link every 36 s; 33600 samples from 2026-11-21 00:00:14 to 2026-12-04 23:59:38 (14 days, 2,400 a day)
+[measured] directed links that appear in the sheet: 229 (week 1 212, week 2 226); a value is the received signal strength in dBm, integers only: True; range -102 to -48 dBm; no value = the packet was not received
+[reception] week 1: links received at least once 212; reception >= 99 % 86, >= 90 % 123, >= 50 % 162, < 10 % 29; mean over links 73.55 %
+[reception] week 2: links received at least once 226; reception >= 99 % 95, >= 90 % 136, >= 50 % 163, < 10 % 35; mean over links 71.90 %
+[links] usable in both weeks (t53 rule): 152; the statistics below are over these links
+[level] mean level per link: median -88.45 dBm, range -100.21 to -52.60; reception per link: median 99.10 %, min 66.37 %
+[level] both directions usable: 68 pairs; |level a->b - level b->a| median 0.67 dB, 90th percentile 3.01 dB
+[spread] quiet: SD of the values minus the median of the same hour, per link: median 0.580 dB, quartiles 0.448-0.836
+[spread] class: SD of the values minus the median of the same hour, per link: median 1.018 dB, quartiles 0.730-1.409
+[spread] night: SD of the values minus the median of the same hour, per link: median 0.549 dB, quartiles 0.453-0.718
+[spread] quiet SD against the level of the link: Pearson r -0.393
+[spread] links whose spread is larger in class daytime than in quiet daytime: 82.24 %; ratio class / quiet median 1.720
+[diff] quiet: |change from the previous sample| 0 dB 64.09 %, 1 dB 29.69 %, 2 dB 3.41 %, 3 dB 1.52 %, 4 dB 0.91 %, 5 dB 0.32 %, 6 dB 0.05 %, >= 7 dB 0.02 %; >= 3 dB 2.81 %
+[diff] class: |change from the previous sample| 0 dB 49.07 %, 1 dB 35.45 %, 2 dB 8.04 %, 3 dB 3.46 %, 4 dB 1.79 %, 5 dB 0.96 %, 6 dB 0.51 %, >= 7 dB 0.72 %; >= 3 dB 7.44 %
+[diff] night: |change from the previous sample| 0 dB 66.31 %, 1 dB 29.33 %, 2 dB 2.47 %, 3 dB 0.95 %, 4 dB 0.60 %, 5 dB 0.27 %, 6 dB 0.07 %, >= 7 dB 0.02 %; >= 3 dB 1.90 %
+[shape] quiet: skewness (values minus the hourly median) per link median -0.224 (negative = a tail of low values, i.e. drops); lag-1 autocorrelation (values minus their hourly median) median 0.252
+[shape] class: skewness (values minus the hourly median) per link median -0.430 (negative = a tail of low values, i.e. drops); lag-1 autocorrelation (values minus their hourly median) median 0.346
+[shape] night: skewness (values minus the hourly median) per link median -0.173 (negative = a tail of low values, i.e. drops); lag-1 autocorrelation (values minus their hourly median) median 0.293
+[shape] links whose skewness is lower (more drops) in class daytime than in quiet daytime: 55.26 %; autocorrelation higher in class daytime: 71.71 %
+[drift] daily median per link: range over the 14 days median 2.00 dB, 90th percentile 6.00 dB
+[drift] |median week 1 - median week 2| per link: median 0.00 dB, links that moved by >= 3 dB 11
+[missing] runs of missing samples on these links: 95529; 1 sample 72.45 %, 2-5 22.05 %, 6-16 4.24 %, 17 or more 1.26 % (a window of 17 samples needs 5 valid)
+[missing] quiet: share of missing samples 2.65 %
+[missing] class: share of missing samples 6.39 %
+[missing] night: share of missing samples 4.58 %
