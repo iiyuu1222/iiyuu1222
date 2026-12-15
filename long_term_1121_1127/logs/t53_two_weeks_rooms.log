@@ -1,0 +1,46 @@
+[data] 33600 samples, 2026-11-21 00:00:14 .. 2026-12-04 23:59:38, step 36 s everywhere: True; links in either file 229
+[links] usable week 1 165, week 2 162, both 152, either 175
+[check] week-1 usable links equal to t24/t37 (165): True (165)
+[T] reference windows per weekend day: 11-21 951, 11-22 951, 11-28 951, 11-29 951
+[T] T(both weekends) / T(t37, week-1 weekend only), 165 links: median 1.000, quartiles 0.974-1.177; higher by > 10 %: 33%, lower by > 10 %: 6%
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1593: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a,
+[T] 99th percentile of each weekend day alone / T(both), median over links: 11-21 0.953, 11-22 0.953, 11-28 0.956, 11-29 0.989; links whose largest day is: 11-21 47, 11-22 34, 11-28 40, 11-29 54
+[T] 99th percentile of the weekend-daytime SDs of w1 alone / T(both), median over links: 1.000
+[T] 99th percentile of the weekend-daytime SDs of w2 alone / T(both), median over links: 1.000
+[w1] links over each room: 5241 5, 5242 4, 5251 27, 5261 18, 5262 5, 5271 15, 5274 17, 5341 9, 5342 4, 5351 49, 5374 24, 5441 8, 5451 36
+[w1] weekend 1-5限: mean reaction share 0.006; room-periods >= 20%: 0 of 130; booked room-periods 6
+[w1]   2026-11-21: mean 0.003, booked 6 of 65
+[w1]   2026-11-22: mean 0.008, booked 0 of 65
+[w1] weekdays 1-5限, 12 rooms: なし 85 periods, mean 0.049, median 0.026; 授業 195 periods, mean 0.065, median 0.024; 授業以外 20 periods, mean 0.034, median 0.013
+[w1]   5241: なし 11 mean 0.017; 授業 11 mean 0.011; 授業以外 3 mean 0.005
+[w1]   5242: なし 7 mean 0.015; 授業 17 mean 0.016; 授業以外 1 mean 0.015
+[w1]   5251: なし 5 mean 0.075; 授業 19 mean 0.209; 授業以外 1 mean 0.179
+[w1]   5261: なし 15 mean 0.127; 授業 10 mean 0.117
+[w1]   5262: なし 13 mean 0.032; 授業 12 mean 0.054
+[w1]   5271: なし 20 mean 0.027; 授業 3 mean 0.009; 授業以外 2 mean 0.046
+[w1]   5274: なし 4 mean 0.018; 授業 21 mean 0.019
+[w1]   5341: なし 6 mean 0.016; 授業 16 mean 0.013; 授業以外 3 mean 0.009
+[w1]   5342: なし 5 mean 0.009; 授業 17 mean 0.021; 授業以外 3 mean 0.000
+[w1]   5351: なし 5 mean 0.084; 授業 19 mean 0.152; 授業以外 1 mean 0.078
+[w1]   5374: なし 4 mean 0.018; 授業 20 mean 0.015; 授業以外 1 mean 0.007
+[w1]   5441: なし 5 mean 0.016; 授業 16 mean 0.013; 授業以外 4 mean 0.021
+[w1]   5451: なし 5 mean 0.085; 授業 17 mean 0.124; 授業以外 3 mean 0.094
+[w2] links over each room: 5241 5, 5242 3, 5251 28, 5261 22, 5262 4, 5271 15, 5274 14, 5341 5, 5342 3, 5351 46, 5374 19, 5441 3, 5451 32
+[w2] weekend 1-5限: mean reaction share 0.010; room-periods >= 20%: 0 of 130; booked room-periods 96
+[w2]   2026-11-28: mean 0.006, booked 31 of 65
+[w2]   2026-11-29: mean 0.015, booked 65 of 65
+[w2] weekdays 1-5限, 12 rooms: なし 81 periods, mean 0.059, median 0.043; 授業 199 periods, mean 0.072, median 0.051; 授業以外 20 periods, mean 0.027, median 0.021
+[w2]   5241: なし 8 mean 0.048; 授業 13 mean 0.027; 授業以外 4 mean 0.014
+[w2]   5242: なし 5 mean 0.043; 授業 17 mean 0.033; 授業以外 3 mean 0.031
+[w2]   5251: なし 6 mean 0.064; 授業 19 mean 0.186
+[w2]   5261: なし 15 mean 0.113; 授業 10 mean 0.118
+[w2]   5262: なし 12 mean 0.075; 授業 12 mean 0.084; 授業以外 1 mean 0.065
+[w2]   5271: なし 20 mean 0.024; 授業 3 mean 0.015; 授業以外 2 mean 0.036
+[w2]   5274: なし 4 mean 0.010; 授業 21 mean 0.021
+[w2]   5341: なし 4 mean 0.058; 授業 18 mean 0.030; 授業以外 3 mean 0.009
+[w2]   5342: なし 3 mean 0.029; 授業 17 mean 0.035; 授業以外 5 mean 0.041
+[w2]   5351: なし 6 mean 0.042; 授業 19 mean 0.149
+[w2]   5374: なし 5 mean 0.008; 授業 20 mean 0.015
+[w2]   5441: なし 5 mean 0.032; 授業 16 mean 0.040; 授業以外 4 mean 0.022
+[w2]   5451: なし 8 mean 0.048; 授業 17 mean 0.142
