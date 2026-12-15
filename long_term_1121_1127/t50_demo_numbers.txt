@@ -1,0 +1,6 @@
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/lines_1124.mp4: 700 frames, 20 fps
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/class_lines_1124.mp4: 700 frames, 20 fps
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/heat3d_1124.mp4: 700 frames, 20 fps
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/lines_week.mp4: 1680 frames, 24 fps
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/class_lines_week.mp4: 1680 frames, 24 fps
+[video] /home/user/iiyuu1222/long_term_1121_1127/video/demo/heat3d_week.mp4: 1680 frames, 24 fps
