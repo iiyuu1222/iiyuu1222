@@ -1,0 +1,82 @@
+scope,week,time,status,share,windows
+12 rooms,w1,class,授業,0.0970,440020
+12 rooms,w1,class,授業以外,0.0616,35908
+12 rooms,w1,class,なし,0.0433,279012
+12 rooms,w1,edge,授業,0.1969,110735
+12 rooms,w1,edge,授業以外,0.1206,9008
+12 rooms,w1,edge,なし,0.0929,71532
+12 rooms,w1,break,授業の前後,0.3120,43251
+12 rooms,w1,break,前後に授業なし,0.2074,18672
+12 rooms,w1,lunch,,0.1920,77590
+12 rooms,w2,class,授業,0.1060,402542
+12 rooms,w2,class,授業以外,0.0252,11329
+12 rooms,w2,class,なし,0.0397,280445
+12 rooms,w2,edge,授業,0.2281,101480
+12 rooms,w2,edge,授業以外,0.0658,2963
+12 rooms,w2,edge,なし,0.0993,71673
+12 rooms,w2,break,授業の前後,0.3410,39434
+12 rooms,w2,break,前後に授業なし,0.1878,17767
+12 rooms,w2,lunch,,0.2315,72293
+12 rooms,both,class,授業,0.1013,842562
+12 rooms,both,class,授業以外,0.0528,47237
+12 rooms,both,class,なし,0.0415,559457
+12 rooms,both,edge,授業,0.2118,212215
+12 rooms,both,edge,授業以外,0.1070,11971
+12 rooms,both,edge,なし,0.0961,143205
+12 rooms,both,break,授業の前後,0.3259,82685
+12 rooms,both,break,前後に授業なし,0.1978,36439
+12 rooms,both,lunch,,0.2111,149883
+3 rooms with a node inside,w1,class,授業,0.1471,258282
+3 rooms with a node inside,w1,class,授業以外,0.0964,21651
+3 rooms with a node inside,w1,class,なし,0.0487,143084
+3 rooms with a node inside,w1,edge,授業,0.2758,65191
+3 rooms with a node inside,w1,edge,授業以外,0.1833,5211
+3 rooms with a node inside,w1,edge,なし,0.0878,36517
+3 rooms with a node inside,w1,break,授業の前後,0.4191,23584
+3 rooms with a node inside,w1,break,前後に授業なし,0.1912,11109
+3 rooms with a node inside,w1,lunch,,0.2434,43779
+3 rooms with a node inside,w2,class,授業,0.1477,252097
+3 rooms with a node inside,w2,class,授業以外,,0
+3 rooms with a node inside,w2,class,なし,0.0326,156578
+3 rooms with a node inside,w2,edge,授業,0.2935,63554
+3 rooms with a node inside,w2,edge,授業以外,,0
+3 rooms with a node inside,w2,edge,なし,0.0781,40129
+3 rooms with a node inside,w2,break,授業の前後,0.4332,23186
+3 rooms with a node inside,w2,break,前後に授業なし,0.1450,10592
+3 rooms with a node inside,w2,lunch,,0.2847,42501
+3 rooms with a node inside,both,class,授業,0.1474,510379
+3 rooms with a node inside,both,class,授業以外,0.0964,21651
+3 rooms with a node inside,both,class,なし,0.0403,299662
+3 rooms with a node inside,both,edge,授業,0.2845,128745
+3 rooms with a node inside,both,edge,授業以外,0.1833,5211
+3 rooms with a node inside,both,edge,なし,0.0827,76646
+3 rooms with a node inside,both,break,授業の前後,0.4261,46770
+3 rooms with a node inside,both,break,前後に授業なし,0.1687,21701
+3 rooms with a node inside,both,lunch,,0.2637,86280
+9 rooms without a node,w1,class,授業,0.0258,181738
+9 rooms without a node,w1,class,授業以外,0.0086,14257
+9 rooms without a node,w1,class,なし,0.0376,135928
+9 rooms without a node,w1,edge,授業,0.0840,45544
+9 rooms without a node,w1,edge,授業以外,0.0345,3797
+9 rooms without a node,w1,edge,なし,0.0982,35015
+9 rooms without a node,w1,break,授業の前後,0.1837,19667
+9 rooms without a node,w1,break,前後に授業なし,0.2313,7563
+9 rooms without a node,w1,lunch,,0.1253,33811
+9 rooms without a node,w2,class,授業,0.0361,150445
+9 rooms without a node,w2,class,授業以外,0.0252,11329
+9 rooms without a node,w2,class,なし,0.0485,123867
+9 rooms without a node,w2,edge,授業,0.1186,37926
+9 rooms without a node,w2,edge,授業以外,0.0658,2963
+9 rooms without a node,w2,edge,なし,0.1263,31544
+9 rooms without a node,w2,break,授業の前後,0.2094,16248
+9 rooms without a node,w2,break,前後に授業なし,0.2509,7175
+9 rooms without a node,w2,lunch,,0.1557,29792
+9 rooms without a node,both,class,授業,0.0305,332183
+9 rooms without a node,both,class,授業以外,0.0159,25586
+9 rooms without a node,both,class,なし,0.0428,259795
+9 rooms without a node,both,edge,授業,0.0997,83470
+9 rooms without a node,both,edge,授業以外,0.0482,6760
+9 rooms without a node,both,edge,なし,0.1115,66559
+9 rooms without a node,both,break,授業の前後,0.1953,35915
+9 rooms without a node,both,break,前後に授業なし,0.2408,14738
+9 rooms without a node,both,lunch,,0.1396,63603
