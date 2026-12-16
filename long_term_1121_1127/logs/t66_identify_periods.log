@@ -1,0 +1,28 @@
+/home/user/iiyuu1222/long_term_1121_1127/t66_identify_periods.py:69: RuntimeWarning: Mean of empty slice
+  return np.column_stack([np.nanmean(A[:, R[r]], 1) for r in rooms])
+[features] links 148, nodes 18, rooms with links ['5241', '5251', '5261', '5262', '5274', '5341', '5351', '5374', '5451']
+[setup] training: week-1 windows inside periods 1-6 of the class days (weekends not used); test: weeks 2 and 3; chance: weekday x period 3.33 %, top 3 10.00 %, weekday 20.00 %, period 16.67 %
+[30 classes] F0 lr: w2 weekday x period 3.33 %, top 3 30.00 %, weekday 16.67 %, period 43.33 %; w3 weekday x period 16.67 %, top 3 56.67 %, weekday 46.67 %, period 36.67 %
+[30 classes] F0 lda: w2 weekday x period 0.00 %, top 3 13.33 %, weekday 10.00 %, period 36.67 %; w3 weekday x period 13.33 %, top 3 26.67 %, weekday 40.00 %, period 33.33 %
+[30 classes] F1 lr: w2 weekday x period 6.67 %, top 3 16.67 %, weekday 16.67 %, period 43.33 %; w3 weekday x period 23.33 %, top 3 46.67 %, weekday 46.67 %, period 46.67 %
+[30 classes] F1 lda: w2 weekday x period 13.33 %, top 3 26.67 %, weekday 23.33 %, period 46.67 %; w3 weekday x period 26.67 %, top 3 53.33 %, weekday 46.67 %, period 50.00 %
+[30 classes] F2 lr: w2 weekday x period 3.33 %, top 3 23.33 %, weekday 6.67 %, period 40.00 %; w3 weekday x period 13.33 %, top 3 16.67 %, weekday 26.67 %, period 40.00 %
+[30 classes] F2 lda: w2 weekday x period 0.00 %, top 3 10.00 %, weekday 0.00 %, period 43.33 %; w3 weekday x period 6.67 %, top 3 20.00 %, weekday 10.00 %, period 23.33 %
+[30 classes] F3 lr: w2 weekday x period 10.00 %, top 3 10.00 %, weekday 16.67 %, period 33.33 %; w3 weekday x period 0.00 %, top 3 16.67 %, weekday 16.67 %, period 13.33 %
+[30 classes] F3 lda: w2 weekday x period 3.33 %, top 3 13.33 %, weekday 13.33 %, period 26.67 %; w3 weekday x period 6.67 %, top 3 10.00 %, weekday 20.00 %, period 20.00 %
+[30 classes] F4 lr: w2 weekday x period 10.00 %, top 3 23.33 %, weekday 20.00 %, period 50.00 %; w3 weekday x period 6.67 %, top 3 30.00 %, weekday 23.33 %, period 30.00 %
+[30 classes] F4 lda: w2 weekday x period 3.33 %, top 3 13.33 %, weekday 10.00 %, period 36.67 %; w3 weekday x period 6.67 %, top 3 13.33 %, weekday 16.67 %, period 20.00 %
+[30 classes] F5 lr: w2 weekday x period 3.33 %, top 3 23.33 %, weekday 13.33 %, period 33.33 %; w3 weekday x period 13.33 %, top 3 20.00 %, weekday 30.00 %, period 36.67 %
+[30 classes] F5 lda: w2 weekday x period 3.33 %, top 3 16.67 %, weekday 20.00 %, period 26.67 %; w3 weekday x period 10.00 %, top 3 20.00 %, weekday 23.33 %, period 40.00 %
+[30 classes] F6 lr: w2 weekday x period 10.00 %, top 3 30.00 %, weekday 16.67 %, period 46.67 %; w3 weekday x period 13.33 %, top 3 30.00 %, weekday 33.33 %, period 30.00 %
+[30 classes] F6 lda: w2 weekday x period 10.00 %, top 3 13.33 %, weekday 26.67 %, period 43.33 %; w3 weekday x period 6.67 %, top 3 20.00 %, weekday 16.67 %, period 20.00 %
+[6 classes, period] F4 lr: w2 53.33 %; w3 26.67 %
+[6 classes, period] F4 lda: w2 56.67 %; w3 26.67 %
+[5 classes, weekday] F4 lr: w2 6.67 %; w3 33.33 %
+[5 classes, weekday] F4 lda: w2 20.00 %; w3 33.33 %
+[bound] use of the 12 rooms sensed perfectly, w2: weekday x period right 55.95 % (ties shared)
+[bound] use of the 12 rooms sensed perfectly, w3: weekday x period right 62.53 % (ties shared)
+[bound] use of the 3 rooms sensed perfectly, w2: weekday x period right 19.80 % (ties shared)
+[bound] use of the 3 rooms sensed perfectly, w3: weekday x period right 15.99 % (ties shared)
+[weeks 1+2 -> week 3] F0 lda: weekday x period 8 of 30 (26.67 %), top 3 46.67 %
+[weeks 1+2 -> week 3] F1 lda: weekday x period 5 of 30 (16.67 %), top 3 53.33 %

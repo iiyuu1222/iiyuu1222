@@ -21,6 +21,7 @@
 | **本当の教室の予定と比べる**：施設予約の画面から写した 11/21〜27 の予定（13 部屋）と「反応あり」。5251 はよく合い、北側の教室は地図で見えない。土曜の昼に部活と授業が入っていた | [fig_sched_rooms.png](fig_sched_rooms.png)・[fig_sched_map.png](fig_sched_map.png)・13 部屋すべて [fig_sched_rooms_all.png](fig_sched_rooms_all.png)、上を通るリンクの確かめ [2F](fig_room_links_2F.png)・[3F](fig_room_links_3F.png)・[4F](fig_room_links_4F.png)、予定 `t45_room_schedule.csv`、REPORT.md の 7-22 |
 | **2 週間で 13 部屋の時限ごとの図**：T は両方の土日の昼から。週ごとに 1 枚。実線の枠＝授業、点線＝授業以外の予約 | [第 1 週](fig_sched_rooms_all_w1.png)・[第 2 週](fig_sched_rooms_all_w2.png)、REPORT.md の 7-31 |
 | **部屋ごとに使っているノード**（12 部屋、週ごとのリンク） | [fig_room_nodes.png](fig_room_nodes.png)・立体 [fig_room_nodes3d.png](fig_room_nodes3d.png)、一覧 `t62_room_nodes.csv`、REPORT.md の 7-35 |
+| **平日の時限を当てる：特徴のくらべ**（ノードごとの SD/T が良い。予約が完全に分かった場合の上限も） | [fig_identify_periods.png](fig_identify_periods.png)、REPORT.md の 7-39 |
 | **第 1 週で学習して第 2・3 週を特定する**（何曜日の何限か、土日か平日か） | [fig_identify_weeks.png](fig_identify_weeks.png)、REPORT.md の 7-38 |
 | **週をまたぐ学習とクラスタ**（第 1 週で学習して第 2・3 週でテスト、同じクラスタに入るか） | [fig_ml_weeks.png](fig_ml_weeks.png)・[fig_cluster_weeks.png](fig_cluster_weeks.png)、REPORT.md の 7-37 |
 | **3 週間の測定値による検証**（2 週間版に第 3 週を加えて作り直した。方針→生の値→標準偏差→リンクごと→週をずらす→リンク間の相関→部屋の利用） | [docs/10_three_weeks_analysis.pdf](docs/10_three_weeks_analysis.pdf)、図 `fig_raw3w_*`・`fig_sd_check`・`fig_link_focus`・`fig_week_shift`・`fig_link_corr`・`fig_room_use`、13 部屋の図 `fig_sched_rooms_all_w1`〜`_w3`、REPORT.md の 7-36 |
@@ -63,7 +64,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t65_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t66_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
