@@ -207,6 +207,9 @@ def figure(R, info, w):
             Z = g.pivot(index="day", columns="period", values="reaction_share").loc[days]
             K = g.pivot(index="day", columns="period", values="kind").loc[days]
             ax.imshow(Z.values, cmap=cm, vmin=0, vmax=0.6, aspect="auto")
+            if not np.isfinite(Z.values.astype(float)).any():       # no usable link over the room in this week
+                ax.text(2.5, 3, "この週は上を通る\n使えるリンクがない", ha="center", va="center", fontsize=12, color="#555555",
+                        bbox=dict(fc="white", ec="none", alpha=0.85))
             for i in range(len(days)):
                 for j in range(6):
                     z = Z.values[i, j]

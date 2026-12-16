@@ -1,0 +1,22 @@
+[data] 33600 samples, 2026-11-21 00:00:14 .. 2026-12-04 23:59:38, step 36 s everywhere: True; links in either file 229
+[check] rolling IQR and SD equal a direct computation on 200 random windows: True
+[groups] windows per link: quiet 951, night 5376, class 7540, break 980
+/home/user/iiyuu1222/long_term_1121_1127/t55_sd_check.py:152: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho = stats.spearmanr(fin, cnt[G["quiet"], j][np.isfinite(q)]).statistic if len(fin) > 20 and fin.std() > 0 else np.nan
+[SD] AUC class vs quiet: median 0.712, links >= 0.7 52.63 %; break vs quiet 0.835; break vs class 0.611; night vs quiet 0.429 (|AUC-0.5| > 0.1 in 59.87 %); ties in quiet median 12.17 %; Spearman with the valid count median 0.032
+[MSD] AUC class vs quiet: median 0.690, links >= 0.7 48.03 %; break vs quiet 0.807; break vs class 0.596; night vs quiet 0.444 (|AUC-0.5| > 0.1 in 61.18 %); ties in quiet median 15.62 %; Spearman with the valid count median 0.025
+[RANGE] AUC class vs quiet: median 0.675, links >= 0.7 46.71 %; break vs quiet 0.794; break vs class 0.592; night vs quiet 0.419 (|AUC-0.5| > 0.1 in 55.92 %); ties in quiet median 56.73 %; Spearman with the valid count median 0.020
+[IQR] AUC class vs quiet: median 0.604, links >= 0.7 25.66 %; break vs quiet 0.655; break vs class 0.558; night vs quiet 0.480 (|AUC-0.5| > 0.1 in 41.45 %); ties in quiet median 66.61 %; Spearman with the valid count median 0.009
+[LEVEL] AUC class vs quiet: median 0.638, links >= 0.7 34.21 %; break vs quiet 0.693; break vs class 0.544; night vs quiet 0.471 (|AUC-0.5| > 0.1 in 57.24 %); ties in quiet median 14.46 %; Spearman with the valid count median -0.018
+[LOSS] AUC class vs quiet: median 0.529, links >= 0.7 10.53 %; break vs quiet 0.552; break vs class 0.520; night vs quiet 0.511 (|AUC-0.5| > 0.1 in 13.16 %); ties in quiet median 91.69 %; Spearman with the valid count median -1.000
+[alike] Spearman SD vs MSD on the class and quiet windows, median over links 0.863
+[alike] Spearman SD vs RANGE on the class and quiet windows, median over links 0.874
+[alike] Spearman SD vs IQR on the class and quiet windows, median over links 0.588
+[alike] Spearman SD vs LEVEL on the class and quiet windows, median over links 0.361
+[alike] Spearman SD vs LOSS on the class and quiet windows, median over links 0.026
+[SD] quiet windows at the floor 0.3 dB: 21.82 %
+[SD] median SD of the quiet windows against the level of the link: Pearson r -0.405; median SD of the quiet windows over links: median 0.485 dB, range 0.300-1.846 (a threshold per link is needed)
+[SD] reaction windows in class: 102513; fall to T or below without their single farthest sample: 36917 (36.01 %)
+[SD] reaction windows in break: 35205; fall to T or below without their single farthest sample: 8490 (24.12 %)
+[SD] reaction windows in night: 4423; fall to T or below without their single farthest sample: 1836 (41.51 %)
+[SD] reaction windows in quiet: 1119; fall to T or below without their single farthest sample: 935 (83.56 %)

@@ -1,14 +1,14 @@
 """
 t62: for each room of the 13-room figures (fig_sched_rooms_all_w1 / _w2; 5271 left out as there), ALL the pairs of nodes
 whose ellipse (t30) covers at least one cell of the room ("被っている"), and which of them were used.
-A pair is used in a week when one of its directions was usable in that week (t53 rule); the ellipse is the same for both
-directions. Pairs that cover the room but were not used are split by why: received in neither week at all (届かない) or
-received a little but not enough for the judgement (少ない).
-(The first version, with the used pairs only, is in old_versions/room_nodes_used_only/.)
+Three weeks (three_weeks.py). A pair is used in a week when one of its directions was usable in that week (t23 rule
+inside the week); the ellipse is the same for both directions. Pairs that cover the room but were not used are split by
+why: received in no week at all (届かない) or received a little but not enough for the judgement (少ない).
+(Earlier versions: used pairs only, old_versions/room_nodes_used_only/; two weeks, old_versions/two_weeks_analysis/.)
 
 Drawing (plan of the room's floor, fig_room_nodes; 3-D map of floors 2-4 seen obliquely as t44/t48, fig_room_nodes3d):
-the room in yellow; lines: red solid = used in both weeks, blue dashed = week 1 only, orange dashed = week 2 only,
-grey = covers the room but not used (dotted = never received). Nodes: red = in a used pair, dark grey = only in pairs
+the room in yellow; lines: red solid = used in all three weeks, orange solid = used in two weeks, blue dashed = used in
+one week, grey = covers the room but not used (dotted = never received). Nodes: red = in a used pair, dark grey = only in pairs
 that were not used, white = no pair over the room. On the plan, nodes of other floors are tags "3F 13", moved a little
 up (higher floor) or down (lower floor) from their place, with a thin line to the real place (as t47).
 
@@ -20,20 +20,21 @@ import os
 import numpy as np
 import pandas as pd
 
-import two_weeks as W
+import three_weeks as W
 import t29_map as M
 from t46_rooms_all import ROOMS, NO_TRUTH
 from t47_room_links_check import shape, where, FLOOR_TAG, FLOOR_EDGE
 
 N = W.Notes(os.path.join(W.HERE, "t62_room_nodes_numbers.txt"))
-STY = {"both": dict(color="#b91c1c", ls="-", lw=2.0, label="使った（両方の週）", z=12),
-       "w1": dict(color="#2a6fb0", ls=(0, (4, 2.5)), lw=1.8, label="使った（第 1 週だけ）", z=11),
-       "w2": dict(color="#d0632b", ls=(0, (4, 2.5)), lw=1.8, label="使った（第 2 週だけ）", z=11),
+STY = {"all": dict(color="#b91c1c", ls="-", lw=2.0, label="使った（3 週とも）", z=12),
+       "two": dict(color="#e8871e", ls="-", lw=1.8, label="使った（2 週）", z=11),
+       "one": dict(color="#2a6fb0", ls=(0, (4, 2.5)), lw=1.8, label="使った（1 週だけ）", z=11),
        "weak": dict(color="#8b949e", ls="-", lw=1.0, label="使っていない（受信が少ない）", z=9),
        "never": dict(color="#8b949e", ls=(0, (1, 1.8)), lw=1.1, label="使っていない（1 回も届かない）", z=8)}
-ORDER = ["never", "weak", "w1", "w2", "both"]
-USED = ("both", "w1", "w2")
+ORDER = ["never", "weak", "one", "two", "all"]
+USED = ("all", "two", "one")
 C_USED, C_UNUSED = "#b91c1c", "#6b7280"
+WEEKS_USED = {}
 
 
 def room_pairs(J, X):
@@ -45,8 +46,8 @@ def room_pairs(J, X):
     used = {}
     for i, lk in enumerate(links):
         k = W.pair_key(lk)
-        for w, use in (("w1", J["use_w1"]), ("w2", J["use_w2"])):
-            if use[i]:
+        for w in W.WEEKS:
+            if J[f"use_{w}"][i]:
                 used.setdefault(k, set()).add(w)
     got = {}
     for a, b in pairs:
@@ -57,7 +58,8 @@ def room_pairs(J, X):
         for i in idx:
             k = pairs[i]
             if k in used:
-                P[k] = "both" if used[k] == {"w1", "w2"} else next(iter(used[k]))
+                P[k] = {3: "all", 2: "two", 1: "one"}[len(used[k])]
+                WEEKS_USED[k] = ",".join(w[1] for w in sorted(used[k]))
             else:
                 P[k] = "weak" if got[k] else "never"
         out[room] = P
@@ -157,7 +159,7 @@ def legend(fig, RP, fs, ms):
     from matplotlib.lines import Line2D
     present = {v for P in RP.values() for v in P.values()}
     h = [Line2D([], [], color=STY[w]["color"], ls=STY[w]["ls"], lw=STY[w]["lw"] + 0.6, label=STY[w]["label"])
-         for w in ("both", "w1", "w2", "weak", "never") if w in present]
+         for w in ("all", "two", "one", "weak", "never") if w in present]
     h += [Line2D([], [], marker="o", ls="", ms=ms, mfc=C_USED, mec="#1c1c1c", label="使ったノード"),
           Line2D([], [], marker="o", ls="", ms=ms, mfc=C_UNUSED, mec="#1c1c1c", label="被っているが使っていないノード"),
           Line2D([], [], marker="s", ls="", ms=ms, mfc="#ffd54a", mec="#a16207", label="その部屋")]
@@ -177,14 +179,15 @@ def main():
         P = RP[room]
         u, c = node_sets(P)
         cnt = {s: sum(v == s for v in P.values()) for s in ORDER}
-        N(f"[room] {f}F {room}: pairs over the room {len(P)}; used {cnt['both'] + cnt['w1'] + cnt['w2']} (both weeks {cnt['both']}, "
-          f"week 1 only {cnt['w1']}, week 2 only {cnt['w2']}); not used {cnt['weak'] + cnt['never']} (received a little {cnt['weak']}, "
+        N(f"[room] {f}F {room}: pairs over the room {len(P)}; used {cnt['all'] + cnt['two'] + cnt['one']} (all three weeks {cnt['all']}, "
+          f"two weeks {cnt['two']}, one week {cnt['one']}); not used {cnt['weak'] + cnt['never']} (received a little {cnt['weak']}, "
           f"never {cnt['never']}); nodes used {sorted(u)}, nodes only in unused pairs {sorted(c)}")
         N("        " + ", ".join(f"{a}-{b} {s}" for (a, b), s in sorted(P.items(), key=lambda kv: (ORDER[::-1].index(kv[1]), kv[0]))))
         for (a, b), s in sorted(P.items()):
             rows.append(dict(floor=f, room=room, node_a=a, node_b=b, floor_a=M.NODES[a]["floor"], floor_b=M.NODES[b]["floor"],
-                             used=s in USED, status={"both": "used weeks 1,2", "w1": "used week 1", "w2": "used week 2",
-                                                     "weak": "not used: received a little", "never": "not used: never received"}[s]))
+                             used=s in USED, weeks_used=WEEKS_USED.get((a, b), ""),
+                             status={"all": "used in all three weeks", "two": "used in two weeks", "one": "used in one week",
+                                     "weak": "not used: received a little", "never": "not used: never received"}[s]))
     fig, axes = plt.subplots(4, 3, figsize=(19.5, 12.8))
     for ax, (f, room, sid) in zip(axes.flat, order):
         panel(ax, f, room, sid, RP[room])
