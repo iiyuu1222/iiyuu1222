@@ -1,0 +1,19 @@
+[cluster] w1, rooms with a node inside: in the active cluster class 85.45 % of 55, no booking 20.00 % of 30
+[cluster] w2, rooms with a node inside: in the active cluster class 89.09 % of 55, no booking 8.57 % of 35
+[cluster] w3, rooms with a node inside: in the active cluster class 87.50 % of 56, no booking 21.88 % of 32
+[cluster]   all weeks, rooms with a node inside, period 1: active 100.00 %
+[cluster]   all weeks, rooms with a node inside, period 2: active 77.78 %
+[cluster]   all weeks, rooms with a node inside, period 3: active 80.00 %
+[cluster]   all weeks, rooms with a node inside, period 4: active 88.89 %
+[cluster]   all weeks, rooms with a node inside, period 5: active 24.44 %
+[cluster]   all weeks, rooms with a node inside, period 6: active 0.00 %
+[period] F1, no reduction, LDA, two training weeks (three tests pooled, 90 periods): period right 58.89 %, within one period 88.89 %
+[period]   true 1限: right 66.67 %; answered as 1限 10, 2限 3, 4限 1, 5限 1
+[period]   true 2限: right 53.33 %; answered as 1限 2, 2限 8, 3限 1, 4限 2, 5限 2
+[period]   true 3限: right 40.00 %; answered as 2限 2, 3限 6, 4限 6, 5限 1
+[period]   true 4限: right 53.33 %; answered as 2限 1, 3限 5, 4限 8, 5限 1
+[period]   true 5限: right 66.67 %; answered as 1限 1, 2限 1, 4限 2, 5限 10, 6限 1
+[period]   true 6限: right 73.33 %; answered as 5限 4, 6限 11
+[period]   test w1: period right 70.00 %
+[period]   test w2: period right 60.00 %
+[period]   test w3: period right 46.67 %

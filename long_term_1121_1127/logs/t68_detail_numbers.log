@@ -1,0 +1,323 @@
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: Mean of empty slice
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+/home/user/iiyuu1222/long_term_1121_1127/t64_ml_weeks.py:88: RuntimeWarning: All-NaN slice encountered
+  r_med=np.nanmedian(np.nanmean(rr, 1)), r_max=np.nanmean(np.nanmax(rr, 1)),
+[C1] k-means (k = 2) fitted on week 1 (268 room-periods), weeks 2-3 assigned to the nearest centre
+[C1] w1: share in the active cluster by booking: 授業 36.81 % of 144, 授業以外 41.67 % of 12, なし 11.71 % of 111, 一部 0.00 % of 1
+[C1] w2: share in the active cluster by booking: 授業 36.49 % of 148, 授業以外 0.00 % of 10, なし 10.09 % of 109, 一部 0.00 % of 1
+[C1] w3: share in the active cluster by booking: 授業 43.06 % of 144, 授業以外 18.75 % of 16, なし 16.67 % of 108, 一部 0.00 % of 2
+[C1] agreement with class / no booking, all weeks: adjusted Rand 0.032
+[C1] share in the active cluster by room (all weeks): 5241 0.00 %, 5251 64.44 %, 5261 44.44 %, 5262 13.33 %, 5274 0.00 %, 5341 0.00 %, 5351 63.33 %, 5374 0.00 %, 5451 57.78 %
+[C1] w2: same cluster as the same room, weekday and period of week 1: 90.23 % of 266; chance 61.92 % (97.5 % of shuffles 66.17 %); shuffled inside each room: mean 77.57 %, 97.5 % 81.20 %
+[C1]   w2, booking 授業 in w2: same cluster 93.88 % of 147
+[C1]   w2, booking なし in w2: same cluster 84.40 % of 109
+[C1] w3: same cluster as the same room, weekday and period of week 1: 88.06 % of 268; chance 58.95 % (97.5 % of shuffles 64.18 %); shuffled inside each room: mean 75.30 %, 97.5 % 79.10 %
+[C1]   w3, booking 授業 in w3: same cluster 89.51 % of 143
+[C1]   w3, booking なし in w3: same cluster 85.98 % of 107
+[C1] all three weeks in the same cluster: 83.08 % of 266
+[cluster] w1, rooms with a node inside: in the active cluster class 85.45 % of 55, no booking 20.00 % of 30
+[cluster] w2, rooms with a node inside: in the active cluster class 89.09 % of 55, no booking 8.57 % of 35
+[cluster] w3, rooms with a node inside: in the active cluster class 87.50 % of 56, no booking 21.88 % of 32
+[cluster]   all weeks, rooms with a node inside, period 1: active 100.00 %
+[cluster]   all weeks, rooms with a node inside, period 2: active 77.78 %
+[cluster]   all weeks, rooms with a node inside, period 3: active 80.00 %
+[cluster]   all weeks, rooms with a node inside, period 4: active 88.89 %
+[cluster]   all weeks, rooms with a node inside, period 5: active 24.44 %
+[cluster]   all weeks, rooms with a node inside, period 6: active 0.00 %
+/home/user/iiyuu1222/long_term_1121_1127/t66_identify_periods.py:69: RuntimeWarning: Mean of empty slice
+  return np.column_stack([np.nanmean(A[:, R[r]], 1) for r in rooms])
+[features] links 148, nodes 18, rooms with links ['5241', '5251', '5261', '5262', '5274', '5341', '5351', '5374', '5451']
+[period] F1, no reduction, LDA, two training weeks (three tests pooled, 90 periods): period right 58.89 %, within one period 88.89 %
+[period]   true 1限: right 66.67 %; answered as 1限 10, 2限 3, 4限 1, 5限 1
+[period]   true 2限: right 53.33 %; answered as 1限 2, 2限 8, 3限 1, 4限 2, 5限 2
+[period]   true 3限: right 40.00 %; answered as 2限 2, 3限 6, 4限 6, 5限 1
+[period]   true 4限: right 53.33 %; answered as 2限 1, 3限 5, 4限 8, 5限 1
+[period]   true 5限: right 66.67 %; answered as 1限 1, 2限 1, 4限 2, 5限 10, 6限 1
+[period]   true 6限: right 73.33 %; answered as 5限 4, 6限 11
+[period]   test w1: period right 70.00 %
+[period]   test w2: period right 60.00 %
+[period]   test w3: period right 46.67 %
