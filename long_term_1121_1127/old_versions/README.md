@@ -54,3 +54,4 @@
 ```bash
 bash keep_old_version.sh 3_weekend_T
 ```
+- `room_nodes_used_only/`：部屋ごとに使っているノードの図（t62、2026-12-16）の最初の版。使った組だけを描いていた。今の版は被っている組をすべて描き、使ったものを色で分ける。

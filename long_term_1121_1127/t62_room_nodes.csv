@@ -1,129 +1,501 @@
-floor,room,node_a,node_b,floor_a,floor_b,weeks
-2,5241,4,18,2,3,"1,2"
-2,5241,6,8,2,2,"1,2"
-2,5241,6,14,2,4,1
-2,5241,7,18,2,3,"1,2"
-2,5242,4,18,2,3,"1,2"
-2,5242,6,14,2,4,1
-2,5242,7,18,2,3,"1,2"
-2,5251,6,8,2,2,"1,2"
-2,5251,6,9,2,2,"1,2"
-2,5251,6,13,2,3,"1,2"
-2,5251,7,16,2,4,1
-2,5251,7,18,2,3,"1,2"
-2,5251,8,9,2,2,"1,2"
-2,5251,8,13,2,3,"1,2"
-2,5251,8,16,2,4,"1,2"
-2,5251,9,11,2,3,"1,2"
-2,5251,9,13,2,3,"1,2"
-2,5251,9,15,2,4,"1,2"
-2,5251,9,16,2,4,"1,2"
-2,5251,9,17,2,4,1
-2,5251,9,18,2,3,2
-2,5251,11,13,3,3,"1,2"
-2,5251,12,13,3,3,"1,2"
-2,5251,13,22,3,3,"1,2"
-2,5261,6,8,2,2,"1,2"
-2,5261,7,8,2,2,"1,2"
-2,5261,7,16,2,4,1
-2,5261,7,18,2,3,"1,2"
-2,5261,8,9,2,2,"1,2"
-2,5261,8,13,2,3,"1,2"
-2,5261,8,15,2,4,"1,2"
-2,5261,8,16,2,4,"1,2"
-2,5261,8,22,2,3,2
-2,5261,9,11,2,3,"1,2"
-2,5261,11,13,3,3,"1,2"
-2,5261,12,13,3,3,"1,2"
-2,5261,13,22,3,3,"1,2"
-2,5262,7,16,2,4,1
-2,5262,12,13,3,3,"1,2"
-2,5262,13,22,3,3,"1,2"
-2,5274,4,18,2,3,"1,2"
-2,5274,6,8,2,2,"1,2"
-2,5274,6,9,2,2,"1,2"
-2,5274,6,13,2,3,"1,2"
-2,5274,6,14,2,4,1
-2,5274,6,16,2,4,"1,2"
-2,5274,7,18,2,3,"1,2"
-2,5274,9,17,2,4,1
-2,5274,9,18,2,3,2
-2,5274,11,17,3,4,1
-2,5274,13,18,3,3,"1,2"
-3,5341,4,18,2,3,"1,2"
-3,5341,6,8,2,2,"1,2"
-3,5341,6,14,2,4,1
-3,5341,7,18,2,3,"1,2"
-3,5341,11,17,3,4,1
-3,5341,15,17,4,4,1
-3,5342,4,18,2,3,"1,2"
-3,5342,6,14,2,4,1
-3,5342,7,18,2,3,"1,2"
-3,5351,6,8,2,2,"1,2"
-3,5351,6,13,2,3,"1,2"
-3,5351,6,16,2,4,"1,2"
-3,5351,7,16,2,4,1
-3,5351,7,18,2,3,"1,2"
-3,5351,8,9,2,2,"1,2"
-3,5351,8,13,2,3,"1,2"
-3,5351,8,16,2,4,"1,2"
-3,5351,9,11,2,3,"1,2"
-3,5351,9,13,2,3,"1,2"
-3,5351,9,15,2,4,"1,2"
-3,5351,9,16,2,4,"1,2"
-3,5351,9,17,2,4,1
-3,5351,9,18,2,3,2
-3,5351,11,13,3,3,"1,2"
-3,5351,11,16,3,4,"1,2"
-3,5351,11,17,3,4,1
-3,5351,12,13,3,3,"1,2"
-3,5351,13,15,3,4,"1,2"
-3,5351,13,16,3,4,"1,2"
-3,5351,13,17,3,4,"1,2"
-3,5351,13,18,3,3,"1,2"
-3,5351,13,22,3,3,"1,2"
-3,5351,15,16,4,4,"1,2"
-3,5351,15,17,4,4,1
-3,5351,16,18,4,3,"1,2"
-3,5351,16,23,4,4,"1,2"
-3,5351,16,24,4,4,"1,2"
-3,5374,4,18,2,3,"1,2"
-3,5374,6,8,2,2,"1,2"
-3,5374,6,9,2,2,"1,2"
-3,5374,6,13,2,3,"1,2"
-3,5374,6,14,2,4,1
-3,5374,6,16,2,4,"1,2"
-3,5374,7,18,2,3,"1,2"
-3,5374,9,17,2,4,1
-3,5374,9,18,2,3,2
-3,5374,11,17,3,4,1
-3,5374,13,17,3,4,"1,2"
-3,5374,13,18,3,3,"1,2"
-3,5374,15,17,4,4,1
-3,5374,16,17,4,4,"1,2"
-3,5374,16,18,4,3,"1,2"
-4,5441,4,18,2,3,"1,2"
-4,5441,6,14,2,4,1
-4,5441,7,18,2,3,"1,2"
-4,5441,11,17,3,4,1
-4,5441,15,17,4,4,1
-4,5451,6,16,2,4,"1,2"
-4,5451,7,16,2,4,1
-4,5451,7,18,2,3,"1,2"
-4,5451,8,16,2,4,"1,2"
-4,5451,9,15,2,4,"1,2"
-4,5451,9,16,2,4,"1,2"
-4,5451,11,13,3,3,"1,2"
-4,5451,11,16,3,4,"1,2"
-4,5451,11,17,3,4,1
-4,5451,12,13,3,3,"1,2"
-4,5451,13,15,3,4,"1,2"
-4,5451,13,16,3,4,"1,2"
-4,5451,13,17,3,4,"1,2"
-4,5451,13,22,3,3,"1,2"
-4,5451,15,16,4,4,"1,2"
-4,5451,15,17,4,4,1
-4,5451,16,17,4,4,"1,2"
-4,5451,16,18,4,3,"1,2"
-4,5451,16,23,4,4,"1,2"
-4,5451,16,24,4,4,"1,2"
+floor,room,node_a,node_b,floor_a,floor_b,used,status
+2,5241,3,6,2,2,False,not used: never received
+2,5241,3,9,2,2,False,not used: never received
+2,5241,3,13,2,3,False,not used: never received
+2,5241,3,17,2,4,False,not used: never received
+2,5241,3,18,2,3,False,not used: received a little
+2,5241,4,6,2,2,False,not used: received a little
+2,5241,4,9,2,2,False,not used: never received
+2,5241,4,13,2,3,False,not used: never received
+2,5241,4,16,2,4,False,not used: never received
+2,5241,4,17,2,4,False,not used: never received
+2,5241,4,18,2,3,True,"used weeks 1,2"
+2,5241,6,7,2,2,False,not used: never received
+2,5241,6,8,2,2,True,"used weeks 1,2"
+2,5241,6,10,2,3,False,not used: received a little
+2,5241,6,11,2,3,False,not used: received a little
+2,5241,6,12,2,3,False,not used: never received
+2,5241,6,14,2,4,True,used week 1
+2,5241,6,22,2,3,False,not used: never received
+2,5241,6,23,2,4,False,not used: never received
+2,5241,6,24,2,4,False,not used: never received
+2,5241,7,17,2,4,False,not used: never received
+2,5241,7,18,2,3,True,"used weeks 1,2"
+2,5241,8,17,2,4,False,not used: never received
+2,5241,8,18,2,3,False,not used: received a little
+2,5241,9,10,2,3,False,not used: never received
+2,5241,9,14,2,4,False,not used: never received
+2,5241,10,13,3,3,False,not used: received a little
+2,5241,10,16,3,4,False,not used: never received
+2,5241,10,17,3,4,False,not used: received a little
+2,5241,10,18,3,3,False,not used: never received
+2,5241,11,18,3,3,False,not used: received a little
+2,5241,12,17,3,4,False,not used: never received
+2,5241,12,18,3,3,False,not used: never received
+2,5241,13,14,3,4,False,not used: never received
+2,5241,14,18,4,3,False,not used: received a little
+2,5241,17,22,4,3,False,not used: never received
+2,5241,17,23,4,4,False,not used: never received
+2,5241,18,22,3,3,False,not used: never received
+2,5241,18,23,3,4,False,not used: never received
+2,5241,18,24,3,4,False,not used: never received
+2,5242,3,6,2,2,False,not used: never received
+2,5242,3,17,2,4,False,not used: never received
+2,5242,3,18,2,3,False,not used: received a little
+2,5242,4,6,2,2,False,not used: received a little
+2,5242,4,9,2,2,False,not used: never received
+2,5242,4,13,2,3,False,not used: never received
+2,5242,4,16,2,4,False,not used: never received
+2,5242,4,17,2,4,False,not used: never received
+2,5242,4,18,2,3,True,"used weeks 1,2"
+2,5242,6,7,2,2,False,not used: never received
+2,5242,6,10,2,3,False,not used: received a little
+2,5242,6,12,2,3,False,not used: never received
+2,5242,6,14,2,4,True,used week 1
+2,5242,6,22,2,3,False,not used: never received
+2,5242,6,23,2,4,False,not used: never received
+2,5242,6,24,2,4,False,not used: never received
+2,5242,7,18,2,3,True,"used weeks 1,2"
+2,5242,9,10,2,3,False,not used: never received
+2,5242,9,14,2,4,False,not used: never received
+2,5242,10,13,3,3,False,not used: received a little
+2,5242,10,17,3,4,False,not used: received a little
+2,5242,10,18,3,3,False,not used: never received
+2,5242,12,17,3,4,False,not used: never received
+2,5242,12,18,3,3,False,not used: never received
+2,5242,14,18,4,3,False,not used: received a little
+2,5242,18,22,3,3,False,not used: never received
+2,5242,18,23,3,4,False,not used: never received
+2,5251,3,9,2,2,False,not used: never received
+2,5251,3,13,2,3,False,not used: never received
+2,5251,3,16,2,4,False,not used: never received
+2,5251,4,9,2,2,False,not used: never received
+2,5251,4,13,2,3,False,not used: never received
+2,5251,4,16,2,4,False,not used: never received
+2,5251,6,7,2,2,False,not used: never received
+2,5251,6,8,2,2,True,"used weeks 1,2"
+2,5251,6,9,2,2,True,"used weeks 1,2"
+2,5251,6,11,2,3,False,not used: received a little
+2,5251,6,12,2,3,False,not used: never received
+2,5251,6,13,2,3,True,"used weeks 1,2"
+2,5251,6,22,2,3,False,not used: never received
+2,5251,6,24,2,4,False,not used: never received
+2,5251,7,9,2,2,False,not used: received a little
+2,5251,7,13,2,3,False,not used: received a little
+2,5251,7,16,2,4,True,used week 1
+2,5251,7,17,2,4,False,not used: never received
+2,5251,7,18,2,3,True,"used weeks 1,2"
+2,5251,8,9,2,2,True,"used weeks 1,2"
+2,5251,8,13,2,3,True,"used weeks 1,2"
+2,5251,8,16,2,4,True,"used weeks 1,2"
+2,5251,8,17,2,4,False,not used: never received
+2,5251,8,18,2,3,False,not used: received a little
+2,5251,9,10,2,3,False,not used: never received
+2,5251,9,11,2,3,True,"used weeks 1,2"
+2,5251,9,12,2,3,False,not used: never received
+2,5251,9,13,2,3,True,"used weeks 1,2"
+2,5251,9,14,2,4,False,not used: never received
+2,5251,9,15,2,4,True,"used weeks 1,2"
+2,5251,9,16,2,4,True,"used weeks 1,2"
+2,5251,9,17,2,4,True,used week 1
+2,5251,9,18,2,3,True,used week 2
+2,5251,9,22,2,3,False,not used: never received
+2,5251,9,23,2,4,False,not used: never received
+2,5251,9,24,2,4,False,not used: received a little
+2,5251,10,13,3,3,False,not used: received a little
+2,5251,11,13,3,3,True,"used weeks 1,2"
+2,5251,11,18,3,3,False,not used: received a little
+2,5251,12,13,3,3,True,"used weeks 1,2"
+2,5251,13,14,3,4,False,not used: never received
+2,5251,13,22,3,3,True,"used weeks 1,2"
+2,5251,13,23,3,4,False,not used: received a little
+2,5251,13,24,3,4,False,not used: received a little
+2,5251,18,22,3,3,False,not used: never received
+2,5251,18,24,3,4,False,not used: never received
+2,5261,3,9,2,2,False,not used: never received
+2,5261,3,13,2,3,False,not used: never received
+2,5261,3,16,2,4,False,not used: never received
+2,5261,4,9,2,2,False,not used: never received
+2,5261,4,13,2,3,False,not used: never received
+2,5261,4,16,2,4,False,not used: never received
+2,5261,6,7,2,2,False,not used: never received
+2,5261,6,8,2,2,True,"used weeks 1,2"
+2,5261,6,22,2,3,False,not used: never received
+2,5261,6,24,2,4,False,not used: never received
+2,5261,7,8,2,2,True,"used weeks 1,2"
+2,5261,7,9,2,2,False,not used: received a little
+2,5261,7,13,2,3,False,not used: received a little
+2,5261,7,16,2,4,True,used week 1
+2,5261,7,17,2,4,False,not used: never received
+2,5261,7,18,2,3,True,"used weeks 1,2"
+2,5261,8,9,2,2,True,"used weeks 1,2"
+2,5261,8,13,2,3,True,"used weeks 1,2"
+2,5261,8,15,2,4,True,"used weeks 1,2"
+2,5261,8,16,2,4,True,"used weeks 1,2"
+2,5261,8,17,2,4,False,not used: never received
+2,5261,8,18,2,3,False,not used: received a little
+2,5261,8,22,2,3,True,used week 2
+2,5261,8,24,2,4,False,not used: received a little
+2,5261,9,10,2,3,False,not used: never received
+2,5261,9,11,2,3,True,"used weeks 1,2"
+2,5261,9,12,2,3,False,not used: never received
+2,5261,9,14,2,4,False,not used: never received
+2,5261,9,22,2,3,False,not used: never received
+2,5261,9,23,2,4,False,not used: never received
+2,5261,9,24,2,4,False,not used: received a little
+2,5261,10,13,3,3,False,not used: received a little
+2,5261,11,13,3,3,True,"used weeks 1,2"
+2,5261,12,13,3,3,True,"used weeks 1,2"
+2,5261,12,16,3,4,False,not used: received a little
+2,5261,13,14,3,4,False,not used: never received
+2,5261,13,22,3,3,True,"used weeks 1,2"
+2,5261,13,23,3,4,False,not used: received a little
+2,5261,13,24,3,4,False,not used: received a little
+2,5261,16,22,4,3,False,not used: received a little
+2,5261,17,22,4,3,False,not used: never received
+2,5261,18,22,3,3,False,not used: never received
+2,5262,3,9,2,2,False,not used: never received
+2,5262,3,13,2,3,False,not used: never received
+2,5262,3,16,2,4,False,not used: never received
+2,5262,7,9,2,2,False,not used: received a little
+2,5262,7,13,2,3,False,not used: received a little
+2,5262,7,16,2,4,True,used week 1
+2,5262,9,12,2,3,False,not used: never received
+2,5262,9,22,2,3,False,not used: never received
+2,5262,9,23,2,4,False,not used: never received
+2,5262,9,24,2,4,False,not used: received a little
+2,5262,12,13,3,3,True,"used weeks 1,2"
+2,5262,12,16,3,4,False,not used: received a little
+2,5262,13,22,3,3,True,"used weeks 1,2"
+2,5262,13,23,3,4,False,not used: received a little
+2,5262,13,24,3,4,False,not used: received a little
+2,5262,16,22,4,3,False,not used: received a little
+2,5274,3,6,2,2,False,not used: never received
+2,5274,3,17,2,4,False,not used: never received
+2,5274,3,18,2,3,False,not used: received a little
+2,5274,4,6,2,2,False,not used: received a little
+2,5274,4,9,2,2,False,not used: never received
+2,5274,4,13,2,3,False,not used: never received
+2,5274,4,17,2,4,False,not used: never received
+2,5274,4,18,2,3,True,"used weeks 1,2"
+2,5274,6,7,2,2,False,not used: never received
+2,5274,6,8,2,2,True,"used weeks 1,2"
+2,5274,6,9,2,2,True,"used weeks 1,2"
+2,5274,6,10,2,3,False,not used: received a little
+2,5274,6,11,2,3,False,not used: received a little
+2,5274,6,12,2,3,False,not used: never received
+2,5274,6,13,2,3,True,"used weeks 1,2"
+2,5274,6,14,2,4,True,used week 1
+2,5274,6,15,2,4,False,not used: received a little
+2,5274,6,16,2,4,True,"used weeks 1,2"
+2,5274,6,22,2,3,False,not used: never received
+2,5274,6,23,2,4,False,not used: never received
+2,5274,6,24,2,4,False,not used: never received
+2,5274,7,17,2,4,False,not used: never received
+2,5274,7,18,2,3,True,"used weeks 1,2"
+2,5274,8,17,2,4,False,not used: never received
+2,5274,8,18,2,3,False,not used: received a little
+2,5274,9,10,2,3,False,not used: never received
+2,5274,9,14,2,4,False,not used: never received
+2,5274,9,17,2,4,True,used week 1
+2,5274,9,18,2,3,True,used week 2
+2,5274,10,13,3,3,False,not used: received a little
+2,5274,10,18,3,3,False,not used: never received
+2,5274,11,17,3,4,True,used week 1
+2,5274,11,18,3,3,False,not used: received a little
+2,5274,12,17,3,4,False,not used: never received
+2,5274,12,18,3,3,False,not used: never received
+2,5274,13,18,3,3,True,"used weeks 1,2"
+2,5274,14,18,4,3,False,not used: received a little
+2,5274,15,18,4,3,False,not used: received a little
+2,5274,17,22,4,3,False,not used: never received
+2,5274,18,22,3,3,False,not used: never received
+2,5274,18,23,3,4,False,not used: never received
+2,5274,18,24,3,4,False,not used: never received
+3,5341,3,6,2,2,False,not used: never received
+3,5341,3,13,2,3,False,not used: never received
+3,5341,3,16,2,4,False,not used: never received
+3,5341,3,17,2,4,False,not used: never received
+3,5341,3,18,2,3,False,not used: received a little
+3,5341,4,6,2,2,False,not used: received a little
+3,5341,4,9,2,2,False,not used: never received
+3,5341,4,13,2,3,False,not used: never received
+3,5341,4,16,2,4,False,not used: never received
+3,5341,4,17,2,4,False,not used: never received
+3,5341,4,18,2,3,True,"used weeks 1,2"
+3,5341,6,7,2,2,False,not used: never received
+3,5341,6,8,2,2,True,"used weeks 1,2"
+3,5341,6,10,2,3,False,not used: received a little
+3,5341,6,11,2,3,False,not used: received a little
+3,5341,6,12,2,3,False,not used: never received
+3,5341,6,14,2,4,True,used week 1
+3,5341,6,15,2,4,False,not used: received a little
+3,5341,6,22,2,3,False,not used: never received
+3,5341,6,23,2,4,False,not used: never received
+3,5341,6,24,2,4,False,not used: never received
+3,5341,7,17,2,4,False,not used: never received
+3,5341,7,18,2,3,True,"used weeks 1,2"
+3,5341,8,17,2,4,False,not used: never received
+3,5341,8,18,2,3,False,not used: received a little
+3,5341,9,10,2,3,False,not used: never received
+3,5341,9,14,2,4,False,not used: never received
+3,5341,10,13,3,3,False,not used: received a little
+3,5341,10,16,3,4,False,not used: never received
+3,5341,10,17,3,4,False,not used: received a little
+3,5341,10,18,3,3,False,not used: never received
+3,5341,11,17,3,4,True,used week 1
+3,5341,11,18,3,3,False,not used: received a little
+3,5341,12,17,3,4,False,not used: never received
+3,5341,12,18,3,3,False,not used: never received
+3,5341,13,14,3,4,False,not used: never received
+3,5341,14,16,4,4,False,not used: received a little
+3,5341,14,17,4,4,False,not used: received a little
+3,5341,14,18,4,3,False,not used: received a little
+3,5341,15,17,4,4,True,used week 1
+3,5341,15,18,4,3,False,not used: received a little
+3,5341,17,22,4,3,False,not used: never received
+3,5341,17,23,4,4,False,not used: never received
+3,5341,17,24,4,4,False,not used: never received
+3,5341,18,22,3,3,False,not used: never received
+3,5341,18,23,3,4,False,not used: never received
+3,5341,18,24,3,4,False,not used: never received
+3,5342,3,6,2,2,False,not used: never received
+3,5342,3,17,2,4,False,not used: never received
+3,5342,3,18,2,3,False,not used: received a little
+3,5342,4,6,2,2,False,not used: received a little
+3,5342,4,9,2,2,False,not used: never received
+3,5342,4,13,2,3,False,not used: never received
+3,5342,4,16,2,4,False,not used: never received
+3,5342,4,17,2,4,False,not used: never received
+3,5342,4,18,2,3,True,"used weeks 1,2"
+3,5342,6,10,2,3,False,not used: received a little
+3,5342,6,12,2,3,False,not used: never received
+3,5342,6,14,2,4,True,used week 1
+3,5342,6,22,2,3,False,not used: never received
+3,5342,6,23,2,4,False,not used: never received
+3,5342,6,24,2,4,False,not used: never received
+3,5342,7,17,2,4,False,not used: never received
+3,5342,7,18,2,3,True,"used weeks 1,2"
+3,5342,9,10,2,3,False,not used: never received
+3,5342,9,14,2,4,False,not used: never received
+3,5342,10,13,3,3,False,not used: received a little
+3,5342,10,16,3,4,False,not used: never received
+3,5342,10,17,3,4,False,not used: received a little
+3,5342,10,18,3,3,False,not used: never received
+3,5342,12,17,3,4,False,not used: never received
+3,5342,12,18,3,3,False,not used: never received
+3,5342,13,14,3,4,False,not used: never received
+3,5342,14,16,4,4,False,not used: received a little
+3,5342,14,17,4,4,False,not used: received a little
+3,5342,14,18,4,3,False,not used: received a little
+3,5342,17,22,4,3,False,not used: never received
+3,5342,17,23,4,4,False,not used: never received
+3,5342,17,24,4,4,False,not used: never received
+3,5342,18,22,3,3,False,not used: never received
+3,5342,18,23,3,4,False,not used: never received
+3,5342,18,24,3,4,False,not used: never received
+3,5351,3,9,2,2,False,not used: never received
+3,5351,3,13,2,3,False,not used: never received
+3,5351,3,16,2,4,False,not used: never received
+3,5351,4,9,2,2,False,not used: never received
+3,5351,4,13,2,3,False,not used: never received
+3,5351,4,16,2,4,False,not used: never received
+3,5351,6,7,2,2,False,not used: never received
+3,5351,6,8,2,2,True,"used weeks 1,2"
+3,5351,6,11,2,3,False,not used: received a little
+3,5351,6,13,2,3,True,"used weeks 1,2"
+3,5351,6,15,2,4,False,not used: received a little
+3,5351,6,16,2,4,True,"used weeks 1,2"
+3,5351,6,22,2,3,False,not used: never received
+3,5351,6,24,2,4,False,not used: never received
+3,5351,7,9,2,2,False,not used: received a little
+3,5351,7,13,2,3,False,not used: received a little
+3,5351,7,16,2,4,True,used week 1
+3,5351,7,17,2,4,False,not used: never received
+3,5351,7,18,2,3,True,"used weeks 1,2"
+3,5351,8,9,2,2,True,"used weeks 1,2"
+3,5351,8,13,2,3,True,"used weeks 1,2"
+3,5351,8,16,2,4,True,"used weeks 1,2"
+3,5351,8,17,2,4,False,not used: never received
+3,5351,8,18,2,3,False,not used: received a little
+3,5351,9,10,2,3,False,not used: never received
+3,5351,9,11,2,3,True,"used weeks 1,2"
+3,5351,9,12,2,3,False,not used: never received
+3,5351,9,13,2,3,True,"used weeks 1,2"
+3,5351,9,14,2,4,False,not used: never received
+3,5351,9,15,2,4,True,"used weeks 1,2"
+3,5351,9,16,2,4,True,"used weeks 1,2"
+3,5351,9,17,2,4,True,used week 1
+3,5351,9,18,2,3,True,used week 2
+3,5351,9,22,2,3,False,not used: never received
+3,5351,9,23,2,4,False,not used: never received
+3,5351,9,24,2,4,False,not used: received a little
+3,5351,10,13,3,3,False,not used: received a little
+3,5351,10,16,3,4,False,not used: never received
+3,5351,11,13,3,3,True,"used weeks 1,2"
+3,5351,11,16,3,4,True,"used weeks 1,2"
+3,5351,11,17,3,4,True,used week 1
+3,5351,11,18,3,3,False,not used: received a little
+3,5351,12,13,3,3,True,"used weeks 1,2"
+3,5351,12,16,3,4,False,not used: received a little
+3,5351,12,18,3,3,False,not used: never received
+3,5351,13,14,3,4,False,not used: never received
+3,5351,13,15,3,4,True,"used weeks 1,2"
+3,5351,13,16,3,4,True,"used weeks 1,2"
+3,5351,13,17,3,4,True,"used weeks 1,2"
+3,5351,13,18,3,3,True,"used weeks 1,2"
+3,5351,13,22,3,3,True,"used weeks 1,2"
+3,5351,13,23,3,4,False,not used: received a little
+3,5351,13,24,3,4,False,not used: received a little
+3,5351,14,16,4,4,False,not used: received a little
+3,5351,15,16,4,4,True,"used weeks 1,2"
+3,5351,15,17,4,4,True,used week 1
+3,5351,15,18,4,3,False,not used: received a little
+3,5351,16,18,4,3,True,"used weeks 1,2"
+3,5351,16,22,4,3,False,not used: received a little
+3,5351,16,23,4,4,True,"used weeks 1,2"
+3,5351,16,24,4,4,True,"used weeks 1,2"
+3,5351,17,22,4,3,False,not used: never received
+3,5351,17,24,4,4,False,not used: never received
+3,5351,18,22,3,3,False,not used: never received
+3,5351,18,23,3,4,False,not used: never received
+3,5351,18,24,3,4,False,not used: never received
+3,5374,3,6,2,2,False,not used: never received
+3,5374,3,17,2,4,False,not used: never received
+3,5374,3,18,2,3,False,not used: received a little
+3,5374,4,6,2,2,False,not used: received a little
+3,5374,4,9,2,2,False,not used: never received
+3,5374,4,13,2,3,False,not used: never received
+3,5374,4,16,2,4,False,not used: never received
+3,5374,4,17,2,4,False,not used: never received
+3,5374,4,18,2,3,True,"used weeks 1,2"
+3,5374,6,7,2,2,False,not used: never received
+3,5374,6,8,2,2,True,"used weeks 1,2"
+3,5374,6,9,2,2,True,"used weeks 1,2"
+3,5374,6,10,2,3,False,not used: received a little
+3,5374,6,11,2,3,False,not used: received a little
+3,5374,6,12,2,3,False,not used: never received
+3,5374,6,13,2,3,True,"used weeks 1,2"
+3,5374,6,14,2,4,True,used week 1
+3,5374,6,15,2,4,False,not used: received a little
+3,5374,6,16,2,4,True,"used weeks 1,2"
+3,5374,6,22,2,3,False,not used: never received
+3,5374,6,23,2,4,False,not used: never received
+3,5374,6,24,2,4,False,not used: never received
+3,5374,7,17,2,4,False,not used: never received
+3,5374,7,18,2,3,True,"used weeks 1,2"
+3,5374,8,17,2,4,False,not used: never received
+3,5374,8,18,2,3,False,not used: received a little
+3,5374,9,10,2,3,False,not used: never received
+3,5374,9,14,2,4,False,not used: never received
+3,5374,9,17,2,4,True,used week 1
+3,5374,9,18,2,3,True,used week 2
+3,5374,10,13,3,3,False,not used: received a little
+3,5374,10,16,3,4,False,not used: never received
+3,5374,10,17,3,4,False,not used: received a little
+3,5374,10,18,3,3,False,not used: never received
+3,5374,11,17,3,4,True,used week 1
+3,5374,11,18,3,3,False,not used: received a little
+3,5374,12,17,3,4,False,not used: never received
+3,5374,12,18,3,3,False,not used: never received
+3,5374,13,14,3,4,False,not used: never received
+3,5374,13,17,3,4,True,"used weeks 1,2"
+3,5374,13,18,3,3,True,"used weeks 1,2"
+3,5374,14,16,4,4,False,not used: received a little
+3,5374,14,17,4,4,False,not used: received a little
+3,5374,14,18,4,3,False,not used: received a little
+3,5374,15,17,4,4,True,used week 1
+3,5374,15,18,4,3,False,not used: received a little
+3,5374,16,17,4,4,True,"used weeks 1,2"
+3,5374,16,18,4,3,True,"used weeks 1,2"
+3,5374,17,22,4,3,False,not used: never received
+3,5374,17,23,4,4,False,not used: never received
+3,5374,17,24,4,4,False,not used: never received
+3,5374,18,22,3,3,False,not used: never received
+3,5374,18,23,3,4,False,not used: never received
+3,5374,18,24,3,4,False,not used: never received
+4,5441,3,6,2,2,False,not used: never received
+4,5441,3,16,2,4,False,not used: never received
+4,5441,3,17,2,4,False,not used: never received
+4,5441,3,18,2,3,False,not used: received a little
+4,5441,4,13,2,3,False,not used: never received
+4,5441,4,16,2,4,False,not used: never received
+4,5441,4,17,2,4,False,not used: never received
+4,5441,4,18,2,3,True,"used weeks 1,2"
+4,5441,6,10,2,3,False,not used: received a little
+4,5441,6,12,2,3,False,not used: never received
+4,5441,6,14,2,4,True,used week 1
+4,5441,6,15,2,4,False,not used: received a little
+4,5441,6,22,2,3,False,not used: never received
+4,5441,6,23,2,4,False,not used: never received
+4,5441,6,24,2,4,False,not used: never received
+4,5441,7,17,2,4,False,not used: never received
+4,5441,7,18,2,3,True,"used weeks 1,2"
+4,5441,9,10,2,3,False,not used: never received
+4,5441,9,14,2,4,False,not used: never received
+4,5441,10,13,3,3,False,not used: received a little
+4,5441,10,16,3,4,False,not used: never received
+4,5441,10,17,3,4,False,not used: received a little
+4,5441,10,18,3,3,False,not used: never received
+4,5441,11,17,3,4,True,used week 1
+4,5441,11,18,3,3,False,not used: received a little
+4,5441,12,17,3,4,False,not used: never received
+4,5441,12,18,3,3,False,not used: never received
+4,5441,13,14,3,4,False,not used: never received
+4,5441,14,16,4,4,False,not used: received a little
+4,5441,14,17,4,4,False,not used: received a little
+4,5441,14,18,4,3,False,not used: received a little
+4,5441,15,17,4,4,True,used week 1
+4,5441,15,18,4,3,False,not used: received a little
+4,5441,17,22,4,3,False,not used: never received
+4,5441,17,23,4,4,False,not used: never received
+4,5441,17,24,4,4,False,not used: never received
+4,5441,18,22,3,3,False,not used: never received
+4,5441,18,23,3,4,False,not used: never received
+4,5441,18,24,3,4,False,not used: never received
+4,5451,3,13,2,3,False,not used: never received
+4,5451,3,16,2,4,False,not used: never received
+4,5451,4,13,2,3,False,not used: never received
+4,5451,4,16,2,4,False,not used: never received
+4,5451,6,15,2,4,False,not used: received a little
+4,5451,6,16,2,4,True,"used weeks 1,2"
+4,5451,6,24,2,4,False,not used: never received
+4,5451,7,13,2,3,False,not used: received a little
+4,5451,7,16,2,4,True,used week 1
+4,5451,7,17,2,4,False,not used: never received
+4,5451,7,18,2,3,True,"used weeks 1,2"
+4,5451,8,16,2,4,True,"used weeks 1,2"
+4,5451,9,14,2,4,False,not used: never received
+4,5451,9,15,2,4,True,"used weeks 1,2"
+4,5451,9,16,2,4,True,"used weeks 1,2"
+4,5451,9,23,2,4,False,not used: never received
+4,5451,9,24,2,4,False,not used: received a little
+4,5451,10,13,3,3,False,not used: received a little
+4,5451,10,16,3,4,False,not used: never received
+4,5451,11,13,3,3,True,"used weeks 1,2"
+4,5451,11,16,3,4,True,"used weeks 1,2"
+4,5451,11,17,3,4,True,used week 1
+4,5451,11,18,3,3,False,not used: received a little
+4,5451,12,13,3,3,True,"used weeks 1,2"
+4,5451,12,16,3,4,False,not used: received a little
+4,5451,12,17,3,4,False,not used: never received
+4,5451,13,14,3,4,False,not used: never received
+4,5451,13,15,3,4,True,"used weeks 1,2"
+4,5451,13,16,3,4,True,"used weeks 1,2"
+4,5451,13,17,3,4,True,"used weeks 1,2"
+4,5451,13,22,3,3,True,"used weeks 1,2"
+4,5451,13,23,3,4,False,not used: received a little
+4,5451,13,24,3,4,False,not used: received a little
+4,5451,14,16,4,4,False,not used: received a little
+4,5451,15,16,4,4,True,"used weeks 1,2"
+4,5451,15,17,4,4,True,used week 1
+4,5451,15,18,4,3,False,not used: received a little
+4,5451,16,17,4,4,True,"used weeks 1,2"
+4,5451,16,18,4,3,True,"used weeks 1,2"
+4,5451,16,22,4,3,False,not used: received a little
+4,5451,16,23,4,4,True,"used weeks 1,2"
+4,5451,16,24,4,4,True,"used weeks 1,2"
+4,5451,17,22,4,3,False,not used: never received
+4,5451,17,24,4,4,False,not used: never received
+4,5451,18,22,3,3,False,not used: never received
+4,5451,18,24,3,4,False,not used: never received
