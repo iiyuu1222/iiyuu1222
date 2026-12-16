@@ -1,0 +1,34 @@
+t61: week-3 room schedule (12/05-12/11) and later days, 13 rooms on floors 2-4
+
+week 3: entries 211: 橙/授業 6, 水色/授業 173, 濃い青/その他の予約 5, 濃い青/ゼミ・研究・実験 11, 濃い青/授業 5, 濃い青/部活・サークル 7, 点線（申請中）/ゼミ・研究・実験 1, 黄/授業 3
+  overlapping entries in one room: 0 
+later days: entries 230: 橙/授業 8, 水色/授業 178, 濃い青/その他の予約 3, 濃い青/ゼミ・研究・実験 15, 濃い青/会議 3, 濃い青/授業 6, 濃い青/試験 3, 濃い青/部活・サークル 10, 黄/授業 4
+  overlapping entries in one room: 0 
+
+weekend daytime 9:00-18:40: booked room-minutes of 13 x 580
+  2026-12-05: 700 min (9.28 %), rooms with a booking 3: 5241 5341 5342
+  2026-12-06: 0 min (0.00 %), rooms with a booking 0: 
+  2026-12-12: 1780 min (23.61 %), rooms with a booking 6: 5241 5251 5341 5342 5351 5374
+  2026-12-13: 660 min (8.75 %), rooms with a booking 3: 5241 5242 5251
+  2026-12-19: 1060 min (14.06 %), rooms with a booking 4: 5241 5341 5342 5441
+  2026-12-20: 480 min (6.37 %), rooms with a booking 2: 5241 5242
+  2026-12-26: 0 min (0.00 %), rooms with a booking 0: 
+
+weekday periods 1-5 booked (>= half the period), 13 rooms x 5 periods = 65 per day
+  2026-12-07 (Mon): 42
+  2026-12-08 (Tue): 57
+  2026-12-09 (Wed): 42
+  2026-12-10 (Thu): 45
+  2026-12-11 (Fri): 50
+  2026-12-14 (Mon): 47
+  2026-12-18 (Fri): 45
+  2026-12-21 (Mon): 46
+  2026-12-22 (Tue): 54
+  2026-12-23 (Wed): 34
+  2026-12-24 (Thu): 0
+  2026-12-25 (Fri): 2
+
+same weekday, room and period, week 1 vs week 3 (325): same 291, different 34
+  12-07 5341 3限 (only week 1), 12-07 5341 4限 (only week 1), 12-07 5341 5限 (only week 1), 12-08 5271 3限 (only week 3), 12-08 5271 4限 (only week 3), 12-08 5271 5限 (only week 3), 12-09 5241 5限 (only week 3), 12-09 5251 5限 (only week 3), 12-09 5261 4限 (only week 3), 12-09 5261 5限 (only week 3), 12-09 5262 5限 (only week 3), 12-09 5271 1限 (only week 3), 12-09 5271 2限 (only week 3), 12-09 5271 3限 (only week 3), 12-09 5342 4限 (only week 3), 12-09 5441 4限 (only week 3), 12-10 5241 5限 (only week 1), 12-10 5271 1限 (only week 3), 12-10 5271 2限 (only week 3), 12-10 5271 3限 (only week 3), 12-10 5271 4限 (only week 3), 12-10 5271 5限 (only week 3), 12-10 5341 1限 (only week 3), 12-10 5351 5限 (only week 3), 12-11 5241 5限 (only week 3), 12-11 5251 5限 (only week 1), 12-11 5271 1限 (only week 3), 12-11 5271 3限 (only week 3), 12-11 5271 4限 (only week 3), 12-11 5271 5限 (only week 3), 12-11 5351 3限 (only week 1), 12-11 5451 3限 (only week 1), 12-11 5451 4限 (only week 1), 12-11 5451 5限 (only week 1)
+same weekday, room and period, week 2 vs week 3 (325): same 287, different 38
+  12-07 5341 3限 (only week 2), 12-07 5341 4限 (only week 2), 12-07 5341 5限 (only week 2), 12-07 5374 5限 (only week 3), 12-08 5271 3限 (only week 3), 12-08 5271 4限 (only week 3), 12-08 5271 5限 (only week 3), 12-09 5241 5限 (only week 3), 12-09 5251 5限 (only week 3), 12-09 5261 4限 (only week 3), 12-09 5261 5限 (only week 3), 12-09 5262 5限 (only week 3), 12-09 5271 1限 (only week 3), 12-09 5271 2限 (only week 3), 12-09 5271 3限 (only week 3), 12-09 5341 1限 (only week 2), 12-09 5342 5限 (only week 2), 12-09 5441 2限 (only week 2), 12-09 5441 4限 (only week 3), 12-10 5241 2限 (only week 2), 12-10 5241 5限 (only week 2), 12-10 5242 3限 (only week 2), 12-10 5242 4限 (only week 2), 12-10 5262 5限 (only week 2), 12-10 5271 1限 (only week 3), 12-10 5271 2限 (only week 3), 12-10 5271 3限 (only week 3), 12-10 5271 4限 (only week 3), 12-10 5271 5限 (only week 3), 12-10 5351 5限 (only week 3), 12-10 5441 5限 (only week 2), 12-11 5241 3限 (only week 2), 12-11 5271 1限 (only week 3), 12-11 5271 3限 (only week 3), 12-11 5271 4限 (only week 3), 12-11 5271 5限 (only week 3), 12-11 5441 3限 (only week 3), 12-11 5441 4限 (only week 3)
