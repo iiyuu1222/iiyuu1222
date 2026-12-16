@@ -1,0 +1,35 @@
+[data] links usable in all three weeks 148; training = week 1 only (11/21-11/27); test = weeks 2 and 3
+[day] 11/28（土）: most alike day of week 1 by correlation 11/23（月） (0.147), by difference 11/22（日） (0.0534); among all 7 days of week 1: 11/23（月） / 11/22（日）
+[day] 11/29（日）: most alike day of week 1 by correlation 11/26（木） (0.106), by difference 11/22（日） (0.0834); among all 7 days of week 1: 11/26（木） / 11/22（日）
+[day] 11/30（月）: most alike day of week 1 by correlation 11/26（木） (0.612), by difference 11/23（月） (0.1507); among all 7 days of week 1: 11/26（木） / 11/23（月）
+[day] 12/01（火）: most alike day of week 1 by correlation 11/25（水） (0.665), by difference 11/25（水） (0.1604); among all 7 days of week 1: 11/25（水） / 11/25（水）
+[day] 12/02（水）: most alike day of week 1 by correlation 11/25（水） (0.721), by difference 11/27（金） (0.1415); among all 7 days of week 1: 11/25（水） / 11/27（金）
+[day] 12/03（木）: most alike day of week 1 by correlation 11/27（金） (0.613), by difference 11/27（金） (0.1518); among all 7 days of week 1: 11/27（金） / 11/27（金）
+[day] 12/04（金）: most alike day of week 1 by correlation 11/27（金） (0.578), by difference 11/27（金） (0.1462); among all 7 days of week 1: 11/27（金） / 11/27（金）
+[day] 12/05（土）: most alike day of week 1 by correlation 11/21（土） (-0.009), by difference 11/22（日） (0.1172); among all 7 days of week 1: 11/21（土） / 11/22（日）
+[day] 12/06（日）: most alike day of week 1 by correlation 11/26（木） (-0.008), by difference 11/22（日） (0.0850); among all 7 days of week 1: 11/26（木） / 11/22（日）
+[day] 12/07（月）: most alike day of week 1 by correlation 11/23（月） (0.562), by difference 11/23（月） (0.1564); among all 7 days of week 1: 11/23（月） / 11/23（月）
+[day] 12/08（火）: most alike day of week 1 by correlation 11/24（火） (0.638), by difference 11/24（火） (0.1668); among all 7 days of week 1: 11/24（火） / 11/24（火）
+[day] 12/09（水）: most alike day of week 1 by correlation 11/25（水） (0.688), by difference 11/25（水） (0.1579); among all 7 days of week 1: 11/25（水） / 11/25（水）
+[day] 12/10（木）: most alike day of week 1 by correlation 11/25（水） (0.507), by difference 11/23（月） (0.1718); among all 7 days of week 1: 11/25（水） / 11/23（月）
+[day] 12/11（金）: most alike day of week 1 by correlation 11/27（金） (0.643), by difference 11/27（金） (0.1368); among all 7 days of week 1: 11/27（金） / 11/27（金）
+[day] weekday of the class days of weeks 2-3 right by correlation: 6 of 10 (60.00 %; chance 20.00 %); week 2 2 of 5, week 3 4 of 5
+[day] weekday of the class days of weeks 2-3 right by difference: 6 of 10 (60.00 %; chance 20.00 %); week 2 2 of 5, week 3 4 of 5
+[day] weekend or weekday right (7 days of week 1 as the reference): by correlation 11 of 14, by difference 14 of 14
+[model] training windows of week 1: 4525 in 30 classes (weekday x period)
+[nn] nearest slot of week 1, w2: weekday x period right 3 of 30 (10.00 %, chance 3.33 %); in the top 3 13.33 % (chance 10.00 %); weekday right 23.33 % (chance 20.00 %); period right 26.67 % (chance 16.67 %)
+[nn] nearest slot of week 1, w3: weekday x period right 4 of 30 (13.33 %, chance 3.33 %); in the top 3 30.00 % (chance 10.00 %); weekday right 33.33 % (chance 20.00 %); period right 30.00 % (chance 16.67 %)
+[nn]   period 1: weekday x period right 10.00 %, weekday right 30.00 %, period right 10.00 %
+[nn]   period 2: weekday x period right 30.00 %, weekday right 40.00 %, period right 50.00 %
+[nn]   period 3: weekday x period right 10.00 %, weekday right 20.00 %, period right 30.00 %
+[nn]   period 4: weekday x period right 10.00 %, weekday right 30.00 %, period right 20.00 %
+[nn]   period 5: weekday x period right 0.00 %, weekday right 30.00 %, period right 20.00 %
+[nn]   period 6: weekday x period right 10.00 %, weekday right 20.00 %, period right 40.00 %
+[lr] logistic regression on the windows of week 1, w2: weekday x period right 1 of 30 (3.33 %, chance 3.33 %); in the top 3 30.00 % (chance 10.00 %); weekday right 16.67 % (chance 20.00 %); period right 43.33 % (chance 16.67 %)
+[lr] logistic regression on the windows of week 1, w3: weekday x period right 5 of 30 (16.67 %, chance 3.33 %); in the top 3 56.67 % (chance 10.00 %); weekday right 46.67 % (chance 20.00 %); period right 36.67 % (chance 16.67 %)
+[lr]   period 1: weekday x period right 0.00 %, weekday right 10.00 %, period right 60.00 %
+[lr]   period 2: weekday x period right 20.00 %, weekday right 50.00 %, period right 30.00 %
+[lr]   period 3: weekday x period right 30.00 %, weekday right 50.00 %, period right 50.00 %
+[lr]   period 4: weekday x period right 0.00 %, weekday right 30.00 %, period right 10.00 %
+[lr]   period 5: weekday x period right 0.00 %, weekday right 30.00 %, period right 10.00 %
+[lr]   period 6: weekday x period right 10.00 %, weekday right 20.00 %, period right 80.00 %
