@@ -1,0 +1,14 @@
+[setup] 30 classes (weekday x period); chance: exact 3.33 %, top 3 10.00 %, period 16.67 %, weekday 20.00 %
+[w1 -> w2] F0: no reduction + LDA exact 0.00 %; best of the table 20.00 % (anova 5 lda); median of the table 6.67 %
+[w1 -> w3] F0: no reduction + LDA exact 13.33 %; best of the table 26.67 % (anova 10 lr); median of the table 13.33 %
+[w1 -> w2] F1: no reduction + LDA exact 13.33 %; best of the table 30.00 % (anova 10 lda); median of the table 13.33 %
+[w1 -> w3] F1: no reduction + LDA exact 26.67 %; best of the table 26.67 % (none 0 lda); median of the table 20.00 %
+[w1+w2 -> w3] F0: chosen on the training weeks anova 5 lda (between the training weeks 18.33 %); test exact 6.67 %, top 3 30.00 %, period 36.67 %, weekday 20.00 %; no reduction + LDA exact 26.67 %
+[w1+w3 -> w2] F0: chosen on the training weeks pca 20 lr (between the training weeks 23.33 %); test exact 16.67 %, top 3 33.33 %, period 76.67 %, weekday 26.67 %; no reduction + LDA exact 16.67 %
+[w2+w3 -> w1] F0: chosen on the training weeks pca 10 lda (between the training weeks 21.67 %); test exact 13.33 %, top 3 40.00 %, period 50.00 %, weekday 30.00 %; no reduction + LDA exact 16.67 %
+[w1+w2 -> w3] F1: chosen on the training weeks anova 10 lda (between the training weeks 23.33 %); test exact 13.33 %, top 3 53.33 %, period 53.33 %, weekday 16.67 %; no reduction + LDA exact 16.67 %
+[w1+w3 -> w2] F1: chosen on the training weeks none 0 lr (between the training weeks 25.00 %); test exact 10.00 %, top 3 26.67 %, period 56.67 %, weekday 23.33 %; no reduction + LDA exact 10.00 %
+[w2+w3 -> w1] F1: chosen on the training weeks pca 10 lr (between the training weeks 18.33 %); test exact 16.67 %, top 3 43.33 %, period 70.00 %, weekday 26.67 %; no reduction + LDA exact 30.00 %
+[two training weeks] F0: mean over the three tests exact 12.22 % (no reduction 20.00 %), top 3 34.44 %, period 54.44 %, weekday 25.56 %
+[two training weeks] F1: mean over the three tests exact 13.33 % (no reduction 18.89 %), top 3 41.11 %, period 60.00 %, weekday 22.22 %
+[one training week] no reduction + LDA, mean of weeks 2 and 3: F0 6.67 %, F1 20.00 %
