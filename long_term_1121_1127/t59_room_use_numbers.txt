@@ -1,22 +1,25 @@
-[12 rooms] w1: class/授業 9.70 %, class/授業以外 6.16 %, class/なし 4.33 %, edge/授業 19.69 %, edge/授業以外 12.06 %, edge/なし 9.29 %, break/class before or after 31.20 %, break/no class before or after 20.74 %, lunch 19.20 %
-[12 rooms] w2: class/授業 10.60 %, class/授業以外 2.52 %, class/なし 3.97 %, edge/授業 22.81 %, edge/授業以外 6.58 %, edge/なし 9.93 %, break/class before or after 34.10 %, break/no class before or after 18.78 %, lunch 23.15 %
-[12 rooms] both: class/授業 10.13 %, class/授業以外 5.28 %, class/なし 4.15 %, edge/授業 21.18 %, edge/授業以外 10.70 %, edge/なし 9.61 %, break/class before or after 32.59 %, break/no class before or after 19.78 %, lunch 21.11 %
-[3 rooms with a node inside] w1: class/授業 14.71 %, class/授業以外 9.64 %, class/なし 4.87 %, edge/授業 27.58 %, edge/授業以外 18.33 %, edge/なし 8.78 %, break/class before or after 41.91 %, break/no class before or after 19.12 %, lunch 24.34 %
-[3 rooms with a node inside] w2: class/授業 14.77 %, class/授業以外 -, class/なし 3.26 %, edge/授業 29.35 %, edge/授業以外 -, edge/なし 7.81 %, break/class before or after 43.32 %, break/no class before or after 14.50 %, lunch 28.47 %
-[3 rooms with a node inside] both: class/授業 14.74 %, class/授業以外 9.64 %, class/なし 4.03 %, edge/授業 28.45 %, edge/授業以外 18.33 %, edge/なし 8.27 %, break/class before or after 42.61 %, break/no class before or after 16.87 %, lunch 26.37 %
-[9 rooms without a node] w1: class/授業 2.58 %, class/授業以外 0.86 %, class/なし 3.76 %, edge/授業 8.40 %, edge/授業以外 3.45 %, edge/なし 9.82 %, break/class before or after 18.37 %, break/no class before or after 23.13 %, lunch 12.53 %
-[9 rooms without a node] w2: class/授業 3.61 %, class/授業以外 2.52 %, class/なし 4.85 %, edge/授業 11.86 %, edge/授業以外 6.58 %, edge/なし 12.63 %, break/class before or after 20.94 %, break/no class before or after 25.09 %, lunch 15.57 %
-[9 rooms without a node] both: class/授業 3.05 %, class/授業以外 1.59 %, class/なし 4.28 %, edge/授業 9.97 %, edge/授業以外 4.82 %, edge/なし 11.15 %, break/class before or after 19.53 %, break/no class before or after 24.08 %, lunch 13.96 %
-[room] 5241: class time, 授業 1.28 %, 授業以外 1.83 %, なし 1.64 %; breaks with a class before or after 14.66 %, without 16.88 %
-[room] 5242: class time, 授業 1.74 %, 授業以外 1.86 %, なし 1.61 %; breaks with a class before or after 22.22 %, without 13.42 %
-[room] 5251: class time, 授業 18.88 %, 授業以外 17.97 %, なし 4.08 %; breaks with a class before or after 46.78 %, without 15.89 %
-[room] 5261: class time, 授業 10.58 %, 授業以外 -, なし 8.77 %; breaks with a class before or after 49.11 %, without 42.51 %
-[room] 5262: class time, 授業 6.33 %, 授業以外 2.82 %, なし 4.60 %; breaks with a class before or after 23.28 %, without 20.19 %
-[room] 5274: class time, 授業 1.70 %, 授業以外 -, なし 0.87 %; breaks with a class before or after 11.33 %, without 4.77 %
-[room] 5341: class time, 授業 1.40 %, 授業以外 0.62 %, なし 1.43 %; breaks with a class before or after 16.05 %, without 9.88 %
-[room] 5342: class time, 授業 1.95 %, 授業以外 2.07 %, なし 1.03 %; breaks with a class before or after 21.47 %, without 15.41 %
-[room] 5351: class time, 授業 14.09 %, 授業以外 6.67 %, なし 3.85 %; breaks with a class before or after 40.25 %, without 16.70 %
-[room] 5374: class time, 授業 1.36 %, 授業以外 0.72 %, なし 0.77 %; breaks with a class before or after 9.50 %, without 1.60 %
-[room] 5441: class time, 授業 1.43 %, 授業以外 1.94 %, なし 1.01 %; breaks with a class before or after 18.60 %, without 11.49 %
-[room] 5451: class time, 授業 12.08 %, 授業以外 8.91 %, なし 4.22 %; breaks with a class before or after 42.28 %, without 17.51 %
-[time] node rooms, class-time windows by status (window x link counts): 授業 510379, 授業以外 21651, なし 299662
+[12 rooms] w1: class/授業 10.01 %, class/授業以外 6.51 %, class/なし 4.43 %, edge/授業 20.35 %, edge/授業以外 13.01 %, edge/なし 9.40 %, break/class before or after 31.78 %, break/no class before or after 21.22 %, lunch 19.99 %
+[12 rooms] w2: class/授業 10.78 %, class/授業以外 1.71 %, class/なし 3.35 %, edge/授業 23.15 %, edge/授業以外 5.43 %, edge/なし 9.41 %, break/class before or after 34.44 %, break/no class before or after 18.13 %, lunch 23.51 %
+[12 rooms] w3: class/授業 11.79 %, class/授業以外 6.56 %, class/なし 5.21 %, edge/授業 21.87 %, edge/授業以外 10.65 %, edge/なし 10.34 %, break/class before or after 33.48 %, break/no class before or after 18.63 %, lunch 23.79 %
+[12 rooms] all: class/授業 10.84 %, class/授業以外 5.75 %, class/なし 4.31 %, edge/授業 21.75 %, edge/授業以外 10.96 %, edge/なし 9.70 %, break/class before or after 33.19 %, break/no class before or after 19.36 %, lunch 22.38 %
+[3 rooms with a node inside] w1: class/授業 15.29 %, class/授業以外 10.19 %, class/なし 5.24 %, edge/授業 28.69 %, edge/授業以外 19.79 %, edge/なし 9.32 %, break/class before or after 42.85 %, break/no class before or after 20.01 %, lunch 25.49 %
+[3 rooms with a node inside] w2: class/授業 15.35 %, class/授業以外 -, class/なし 2.93 %, edge/授業 30.26 %, edge/授業以外 -, edge/なし 7.69 %, break/class before or after 43.93 %, break/no class before or after 14.59 %, lunch 29.47 %
+[3 rooms with a node inside] w3: class/授業 15.09 %, class/授業以外 9.14 %, class/なし 5.02 %, edge/授業 27.50 %, edge/授業以外 9.98 %, edge/なし 10.06 %, break/class before or after 40.75 %, break/no class before or after 17.59 %, lunch 29.04 %
+[3 rooms with a node inside] all: class/授業 15.24 %, class/授業以外 9.94 %, class/なし 4.37 %, edge/授業 28.78 %, edge/授業以外 16.58 %, edge/なし 9.00 %, break/class before or after 42.46 %, break/no class before or after 17.44 %, lunch 28.00 %
+[9 rooms without a node] w1: class/授業 2.50 %, class/授業以外 0.93 %, class/なし 3.57 %, edge/授業 8.40 %, edge/授業以外 3.71 %, edge/なし 9.49 %, break/class before or after 18.50 %, break/no class before or after 23.01 %, lunch 12.87 %
+[9 rooms without a node] w2: class/授業 3.14 %, class/授業以外 1.71 %, class/なし 3.88 %, edge/授業 11.25 %, edge/授業以外 5.43 %, edge/なし 11.60 %, break/class before or after 20.90 %, break/no class before or after 23.36 %, lunch 15.01 %
+[9 rooms without a node] w3: class/授業 5.28 %, class/授業以外 5.48 %, class/なし 5.48 %, edge/授業 10.77 %, edge/授業以外 11.08 %, edge/なし 10.74 %, break/class before or after 21.13 %, break/no class before or after 20.28 %, lunch 15.09 %
+[9 rooms without a node] all: class/授業 3.52 %, class/授業以外 2.88 %, class/なし 4.24 %, edge/授業 10.01 %, edge/授業以外 6.89 %, edge/なし 10.57 %, break/class before or after 20.04 %, break/no class before or after 22.26 %, lunch 14.24 %
+[room] 5241: class time, 授業 1.09 %, 授業以外 0.67 %, なし 1.25 %; breaks with a class before or after 14.45 %, without 14.76 %
+[room] 5242: class time, 授業 1.45 %, 授業以外 1.10 %, なし 1.11 %; breaks with a class before or after 22.22 %, without 13.42 %
+[room] 5251: class time, 授業 18.78 %, 授業以外 17.91 %, なし 4.30 %; breaks with a class before or after 45.94 %, without 18.64 %
+[room] 5261: class time, 授業 10.33 %, 授業以外 10.67 %, なし 8.34 %; breaks with a class before or after 48.91 %, without 39.08 %
+[room] 5262: class time, 授業 5.54 %, 授業以外 6.11 %, なし 4.11 %; breaks with a class before or after 22.08 %, without 14.69 %
+[room] 5274: class time, 授業 2.59 %, 授業以外 -, なし 0.96 %; breaks with a class before or after 12.66 %, without 3.73 %
+[room] 5341: class time, 授業 1.33 %, 授業以外 0.77 %, なし 1.17 %; breaks with a class before or after 14.40 %, without 8.08 %
+[room] 5342: class time, 授業 1.65 %, 授業以外 2.07 %, なし 0.21 %; breaks with a class before or after 21.47 %, without 15.41 %
+[room] 5351: class time, 授業 14.60 %, 授業以外 8.22 %, なし 4.08 %; breaks with a class before or after 40.65 %, without 16.80 %
+[room] 5374: class time, 授業 1.97 %, 授業以外 2.22 %, なし 1.02 %; breaks with a class before or after 10.10 %, without 1.87 %
+[room] 5441: class time, 授業 1.35 %, 授業以外 1.87 %, なし 0.97 %; breaks with a class before or after 16.02 %, without 9.01 %
+[room] 5451: class time, 授業 12.99 %, 授業以外 9.61 %, なし 4.78 %; breaks with a class before or after 41.85 %, without 17.56 %
+[time] node rooms, class-time windows by status (window x link counts): 授業 783334, 授業以外 28290, なし 457206

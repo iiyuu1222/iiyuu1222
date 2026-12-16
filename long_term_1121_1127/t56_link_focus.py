@@ -1,12 +1,13 @@
 """
-t56: a few links looked at one by one, against the use of the rooms (both weeks, judgement of t53). RSSI sheet only.
+t56: a few links looked at one by one, against the use of the rooms (three weeks 11/21-12/11, judgement of three_weeks.py).
+RSSI sheet only. The two-week version is in old_versions/two_weeks_analysis/.
 
 Links chosen (an arbitrary choice; the reasons are the interpretation of the author):
   8-9   2F  central corridor (8) <-> inside classroom 5251 (9)
   11-13 3F  central corridor (11) <-> inside classroom 5351 (13)
   15-16 4F  central corridor (15) <-> inside classroom 5451 (16)
         one end is inside a classroom that is in the reservation system, the other end is in the corridor in front of the
-        WC/EV on the same floor; the three floors have the same layout; both directions were usable in both weeks.
+        WC/EV on the same floor; the three floors have the same layout; both directions were usable in all three weeks.
   3-4   2F  east end (3) <-> north-east corridor (4), next to the laboratories (not in the reservation system), as a
         contrast: a link with no booked room on its way.
 A window of a pair "reacts" when at least one direction is judged reaction (SD > 1.1 T).
@@ -29,7 +30,7 @@ import os
 import numpy as np
 import pandas as pd
 
-import two_weeks as W
+import three_weeks as W
 from common import save
 
 N = W.Notes(os.path.join(W.HERE, "t56_link_numbers.txt"))
@@ -176,12 +177,12 @@ def figure(J, S, reacts):
     from matplotlib.patches import Rectangle
     import t29_map as M
     M._font()
-    fig, axes = plt.subplots(2, 2, figsize=(17, 11.5), sharex=True)
+    fig, axes = plt.subplots(2, 2, figsize=(17, 15.5), sharex=True)
     d, s = J["d"], J["sec"]
     for ax, (ab, ba, room, name) in zip(axes.flat, PAIRS):
         react = reacts[ab]
         for r, day in enumerate(W.CLASS_DAYS):
-            y = r + (1 if r >= 5 else 0) * 0.6
+            y = r + (r // 5) * 0.6
             if room:
                 b = S[(S.date == day) & (S.room == room)]
                 for x in b.itertuples():
@@ -194,9 +195,9 @@ def figure(J, S, reacts):
         for a, b in W.PERIODS.values():
             for v in (W.hm(a), W.hm(b)):
                 ax.axvline(v / 3600, color="#bbbbbb", lw=0.5, zorder=1)
-        ax.set_yticks([r + (1 if r >= 5 else 0) * 0.6 for r in range(10)])
+        ax.set_yticks([r + (r // 5) * 0.6 for r in range(len(W.CLASS_DAYS))])
         ax.set_yticklabels([W.label_day(x) for x in W.CLASS_DAYS], fontsize=9)
-        ax.set_ylim(10.1, -0.6)
+        ax.set_ylim(len(W.CLASS_DAYS) + 0.7, -0.6)
         ax.set_xlim(7, 22)
         ax.set_xticks(range(7, 23))
         ax.set_title(name, fontsize=12, loc="left")

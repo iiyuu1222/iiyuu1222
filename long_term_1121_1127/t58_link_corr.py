@@ -1,15 +1,16 @@
 """
-t58: how links change together. RSSI sheet only, both weeks, the 152 links usable in both weeks.
+t58: how links change together. RSSI sheet only, three weeks (11/21-12/11), the 148 links usable in all three weeks
+(three_weeks.py). The two-week version is in old_versions/two_weeks_analysis/.
 
 The absolute level of a link says little about the state (it differs from link to link), so only the CHANGE is used:
   change  = value - value of the previous sample (36 s before); none if either sample is missing.
 1. Links that moved at the same time
-   A link "moves" at a sample when |change| >= 3 dB (2.81 % of the samples on the quiet Sunday 11/22, 7.44 % on class
+   A link "moves" at a sample when |change| >= 3 dB (3.30 % of the samples on the quiet Sundays 11/22 and 12/06, 7.72 % on class
    days; t54). For each pair of links, on class days 9:00-18:40: the number of samples where both moved, and the lift
    = P(both) / (P(one) x P(other)) (1 = as often as by chance).
 2. Is the correlation of the changes usually stable, and where does it break?
    For each pair, the Pearson correlation of the changes inside each hour (100 samples, at least 60 with both).
-   Usual = the 56 night hours 1:00-5:00 of the 14 days. An hour "breaks" for a pair when its correlation is above
+   Usual = the 84 night hours 1:00-5:00 of the 21 days. An hour "breaks" for a pair when its correlation is above
    usual mean + 3 x usual SD (SD floored at 0.05).
 Kinds of pairs: both directions of one pair of nodes, same sender, same receiver, sharing another node, nothing shared.
 Also: whether the two links pass over a common room (ellipse of t30, 13 rooms of the reservation screens).
@@ -21,7 +22,7 @@ import os
 import numpy as np
 import pandas as pd
 
-import two_weeks as W
+import three_weeks as W
 from common import save
 
 N = W.Notes(os.path.join(W.HERE, "t58_link_corr_numbers.txt"))
@@ -52,7 +53,7 @@ def kind(a, b):
 def main():
     t, X = W.data()
     J = W.judgement()
-    links = list(J["links"][J["both"]])
+    links = list(J["links"][J["all"]])
     n = len(links)
     D = X[links].diff()
     Dv = D.values
@@ -70,7 +71,7 @@ def main():
 
     # 1. moving together
     day = (sec >= W.hm("09:00")) & (sec < W.hm("18:40"))
-    for name, m in (("class days 9:00-18:40", np.isin(d, W.CLASS_DAYS) & day), ("quiet Sunday 11/22 9:00-18:40", (d == "2026-11-22") & day)):
+    for name, m in (("class days 9:00-18:40", np.isin(d, W.CLASS_DAYS) & day), ("quiet Sundays 11/22, 12/06 9:00-18:40", np.isin(d, W.QUIET_DAYS) & day)):
         A = np.abs(Dv[m]) >= MOVE
         ok = np.isfinite(Dv[m])
         both_ok = ok.astype(int).T @ ok.astype(int)
@@ -133,7 +134,7 @@ def main():
     cls = np.isin(bday, W.CLASS_DAYS)
     we = np.isin(bday, W.WEEKEND)
     prof = {}
-    for name, m in (("class days", cls), ("weekend", we), ("11/22", bday == "2026-11-22")):
+    for name, m in (("class days", cls), ("weekend", we), ("quiet Sundays", np.isin(bday, W.QUIET_DAYS))):
         prof[name] = np.array([np.nanmean(share[m & (bh == h)]) for h in range(24)])
         N(f"[corr] {name}: share of pairs whose hour breaks, by hour: " + ", ".join(f"{h} {pct(v)}" for h, v in enumerate(prof[name])))
     dayb = cls & (bh >= 9) & (bh < 19)
@@ -175,7 +176,7 @@ def figure(mu, K, prof, frac, common, shared, places):
     ax[0].set_xticklabels([KIND_JA[k] for k in KINDS], fontsize=9)
     ax[0].set_ylabel("ふだん（夜 1〜5 時）の変化の相関の平均")
     h = np.arange(24)
-    for name, c, lab in (("class days", "#d0632b", "授業日（10 日）"), ("weekend", "#2a6fb0", "土日（4 日）")):
+    for name, c, lab in (("class days", "#d0632b", "授業日（15 日）"), ("weekend", "#2a6fb0", "土日（6 日）")):
         ax[1].plot(h, prof[name] * 100, "-o", color=c, ms=4, lw=1.6, label=lab)
     for a, b in W.PERIODS.values():
         ax[1].axvspan(W.hm(a) / 3600, W.hm(b) / 3600, color="#eeeae2", lw=0, zorder=0)

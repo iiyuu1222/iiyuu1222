@@ -1,6 +1,6 @@
 """
-t55: is the standard deviation (SD) of a window a suitable indicator? RSSI sheet only, both weeks, the 152 links usable in
-both weeks (t53 rule).
+t55: is the standard deviation (SD) of a window a suitable indicator? RSSI sheet only, three weeks (11/21-12/11), the 148
+links usable in all three weeks (three_weeks.py). The two-week version is in old_versions/two_weeks_analysis/.
 
 Every indicator is computed on the same windows as the judgement: 17 samples (about 10 min), moved by one sample, stamped
 at the first sample, at least 5 valid values.
@@ -10,9 +10,9 @@ at the first sample, at least 5 valid values.
   IQR     75th - 25th percentile
   LEVEL   |window mean - median of the previous hour (100 samples, at least 30)|  (a change of level, not of spread)
   LOSS    share of the 17 samples that were not received
-Window groups (class days = the 10 weekdays):
-  quiet   11/22 (Sun) 9:00-18:40, windows wholly inside (no booking at all in the 13 rooms that day)
-  night   1:00-5:00 of all 14 days, windows wholly inside
+Window groups (class days = the 15 weekdays):
+  quiet   11/22 and 12/06 (Sundays) 9:00-18:40, windows wholly inside (no booking at all in the 13 rooms those days)
+  night   1:00-5:00 of all 21 days, windows wholly inside
   class   class days, windows wholly inside periods 1-5
   break   class days, windows that overlap a 10-min break (10:40-10:50, 15:00-15:10, 16:50-17:00)
 Checks per link and indicator:
@@ -33,7 +33,7 @@ import pandas as pd
 from numpy.lib.stride_tricks import sliding_window_view
 from scipy import stats
 
-import two_weeks as W
+import three_weeks as W
 import mlfeat
 from common import save
 
@@ -89,7 +89,7 @@ def groups(J):
     brk = np.zeros(len(d), bool)
     for a, b in (("10:40", "10:50"), ("15:00", "15:10"), ("16:50", "17:00")):
         brk |= (s < W.hm(b)) & (s + W.WIN > W.hm(a))
-    return {"quiet": (d == "2026-11-22") & inside("09:00", "18:40"),
+    return {"quiet": np.isin(d, W.QUIET_DAYS) & inside("09:00", "18:40"),
             "night": inside("01:00", "05:00"),
             "class": cls & np.any([inside(a, b) for p, (a, b) in W.PERIODS.items() if p <= 5], axis=0),
             "break": cls & brk}
@@ -136,7 +136,7 @@ def _single(y, lab, T, G):
 def main():
     t, X = W.data()
     J = W.judgement()
-    links = list(J["links"][J["both"]])
+    links = list(J["links"][J["all"]])
     Y = X[links]
     out, cnt = indicators(Y)
     check_quantile(Y, out)

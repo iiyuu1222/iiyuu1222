@@ -1,6 +1,7 @@
 """
 t59: the use of the rooms against the judgement, splitting classes from other bookings and the time in class from the
-breaks. RSSI sheet only, both weeks, judgement of t53 (links usable in that week).
+breaks. RSSI sheet only, three weeks (11/21-12/11), judgement of three_weeks.py (links usable in that week). The two-week
+version is in old_versions/two_weeks_analysis/.
 
 For each of the 12 rooms (13 of the reservation screens without 5271, as t46) and each window of the class days, the
 window is placed by its centre c (start + 288 s):
@@ -20,7 +21,7 @@ import os
 import numpy as np
 import pandas as pd
 
-import two_weeks as W
+import three_weeks as W
 from common import save
 
 N = W.Notes(os.path.join(W.HERE, "t59_room_use_numbers.txt"))
@@ -66,7 +67,8 @@ def main():
     kind = kind_of(c)
     rows = []
     for room in ROOMS:
-        for wk, days, use in (("w1", W.W1[2:], J["use_w1"]), ("w2", W.W2[2:], J["use_w2"])):
+        for wk, days in W.WEEKS.items():
+            days, use = days[2:], J[f"use_{wk}"]
             cols = [i for i in R[room] if use[i]]
             q = J["lab"][:, cols]
             re, ok = (q == 2).sum(1), (q >= 0).sum(1)
@@ -91,8 +93,8 @@ def main():
 
     out = []
     for scope, X in (("12 rooms", A), ("3 rooms with a node inside", A[A.node_room]), ("9 rooms without a node", A[~A.node_room])):
-        for wk in ("w1", "w2", "both"):
-            Y = X if wk == "both" else X[X.week == wk]
+        for wk in ("w1", "w2", "w3", "all"):
+            Y = X if wk == "all" else X[X.week == wk]
             line = []
             for k in ("class", "edge"):
                 for st in ("授業", "授業以外", "なし"):
@@ -111,7 +113,7 @@ def main():
             N(f"[{scope}] {wk}: " + ", ".join(line))
     O = pd.DataFrame(out)
     O.to_csv(os.path.join(W.HERE, "t59_room_use.csv"), index=False, float_format="%.4f")
-    # per room (both weeks), class time only
+    # per room (all three weeks), class time only
     for room in ROOMS:
         X = A[(A.room == room) & (A.kind == "class")]
         N(f"[room] {room}: class time, 授業 {pct(share(X[X.status == '授業']))}, 授業以外 {pct(share(X[X.status == '授業以外']))}, "
@@ -129,7 +131,7 @@ def figure(O):
     import matplotlib.pyplot as plt
     import t29_map as M
     M._font()
-    fig, ax = plt.subplots(1, 2, figsize=(16, 5.6), gridspec_kw=dict(width_ratios=[1.35, 1]))
+    fig, ax = plt.subplots(1, 2, figsize=(19, 6), gridspec_kw=dict(width_ratios=[1.35, 1]))
     groups = [("class", "授業"), ("class", "授業以外"), ("class", "なし"), ("edge", "授業"), ("edge", "なし"),
               ("break", "授業の前後"), ("break", "前後に授業なし"), ("lunch", "")]
     names = ["授業中\n授業", "授業中\n授業以外", "授業中\n予約なし", "始め・終わり\n10 分 授業", "始め・終わり\n10 分 予約なし",
@@ -137,16 +139,16 @@ def figure(O):
     x = np.arange(len(groups))
     for a_, scope, title in ((ax[0], "3 rooms with a node inside", "中にノードがある 3 部屋（5251・5351・5451）"),
                              (ax[1], "9 rooms without a node", "ほかの 9 部屋")):
-        w = 0.38
-        for i, (wk, col, lab) in enumerate((("w1", "#2a6fb0", "第 1 週"), ("w2", "#d0632b", "第 2 週"))):
+        w = 0.27
+        for i, (wk, col, lab) in enumerate((("w1", "#2a6fb0", "第 1 週"), ("w2", "#d0632b", "第 2 週"), ("w3", "#3f8f4f", "第 3 週"))):
             v = []
             for t_, st in groups:
                 r = O[(O.scope == scope) & (O.week == wk) & (O.time == t_) & (O.status == st)]
                 v.append(r.share.iloc[0] * 100 if len(r) and np.isfinite(r.share.iloc[0]) else np.nan)
-            a_.bar(x + (i - 0.5) * w, v, w, color=col, label=lab)
-            for xi, vi in zip(x + (i - 0.5) * w, v):
+            a_.bar(x + (i - 1) * w, v, w, color=col, label=lab)
+            for xi, vi in zip(x + (i - 1) * w, v):
                 if np.isfinite(vi):
-                    a_.text(xi, vi + 0.4, f"{vi:.1f}", ha="center", fontsize=7.5)
+                    a_.text(xi, vi + 0.4, f"{vi:.1f}", ha="center", fontsize=6.5)
         a_.set_xticks(x)
         a_.set_xticklabels(names, fontsize=8.5)
         a_.set_ylabel("「反応あり」の割合（%）")

@@ -1,17 +1,19 @@
 """
-t54: the raw measurements of the two weeks (11/21-12/04) and their statistical properties. RSSI sheet only.
+t54: the raw measurements of the three weeks (11/21-12/11) and their statistical properties. RSSI sheet only.
+(The two-week version wrote fig_raw2w_*; kept, also in old_versions/two_weeks_analysis/.)
 
 What is described
   - what was measured: nodes, directed links, sampling, values, missing samples (reception);
-  - the raw 36-s values of four links chosen in t56 (8->9, 13->11, 15->16, 3->4) on a quiet Sunday and two Tuesdays;
-  - statistics of the links usable in both weeks (t53 rule, 152 links), compared between
-      quiet daytime : Sunday 11/22, 9:00-18:40 (no booking at all in the 13 rooms; the other weekend days had bookings)
-      class daytime : the 10 class days, 9:00-18:40
-      nights        : 1:00-5:00 of all 14 days
+  - the raw 36-s values of four links chosen in t56 (8->9, 13->11, 15->16, 3->4) on a quiet Sunday and three Tuesdays;
+  - statistics of the links usable in all three weeks (t23 rule in each week, 148 links), compared between
+      quiet daytime : Sundays 11/22 and 12/06, 9:00-18:40 (no booking at all in the 13 rooms; the other weekend days had
+                      bookings)
+      class daytime : the 15 class days, 9:00-18:40
+      nights        : 1:00-5:00 of all 21 days
     level, spread, successive differences, skewness, lag-1 autocorrelation, day-to-day drift, missing runs.
 Percentages are written with two decimals.
 
-Output fig_raw2w_series, fig_raw2w_stats (.png/.pdf), t54_raw_numbers.txt
+Output fig_raw3w_series, fig_raw3w_stats (.png/.pdf), t54_raw_numbers.txt
 """
 import os
 
@@ -19,14 +21,14 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-import two_weeks as W
+import three_weeks as W
 from common import save
 
 N = W.Notes(os.path.join(W.HERE, "t54_raw_numbers.txt"))
 SHOW = ["8-9", "13-11", "15-16", "3-4"]
 SHOW_NAME = {"8-9": "8→9（2 階：中央の廊下→教室 5251）", "13-11": "13→11（3 階：教室 5351→中央の廊下）",
              "15-16": "15→16（4 階：中央の廊下→教室 5451）", "3-4": "3→4（2 階：東端→北東の廊下、研究室側）"}
-SHOW_DAYS = ["2026-11-22", "2026-11-24", "2026-12-01"]
+SHOW_DAYS = ["2026-11-22", "2026-11-24", "2026-12-01", "2026-12-08"]
 C_QUIET, C_CLASS = "#2a6fb0", "#d0632b"
 
 
@@ -38,27 +40,27 @@ def masks(t):
     d = np.asarray(t.strftime("%Y-%m-%d"))
     s = np.asarray(t.hour * 3600 + t.minute * 60 + t.second)
     day = (s >= W.hm("09:00")) & (s < W.hm("18:40"))
-    return d, s, {"quiet": (d == "2026-11-22") & day, "class": np.isin(d, W.CLASS_DAYS) & day,
+    return d, s, {"quiet": np.isin(d, W.QUIET_DAYS) & day, "class": np.isin(d, W.CLASS_DAYS) & day,
                   "night": (s >= W.hm("01:00")) & (s < W.hm("05:00"))}
 
 
 def describe(t, X, J):
     d, s, M = masks(t)
     N("[measured] nodes 18 (6 per floor on floors 2-4); one sample per link every 36 s; "
-      f"{len(t)} samples from {t[0]} to {t[-1]} (14 days, 2,400 a day)")
+      f"{len(t)} samples from {t[0]} to {t[-1]} (21 days, 2,400 a day)")
     v = X.values
     fin = np.isfinite(v)
     N(f"[measured] directed links that appear in the sheet: {X.shape[1]} (week 1 {int(np.isfinite(v[np.isin(d, W.W1)]).any(0).sum())}, "
-      f"week 2 {int(np.isfinite(v[np.isin(d, W.W2)]).any(0).sum())}); a value is the received signal strength in dBm, "
+      f"week 2 {int(np.isfinite(v[np.isin(d, W.W2)]).any(0).sum())}, week 3 {int(np.isfinite(v[np.isin(d, W.W3)]).any(0).sum())}); a value is the received signal strength in dBm, "
       f"integers only: {bool(np.all(np.mod(v[fin], 1) == 0))}; range {np.nanmin(v):.0f} to {np.nanmax(v):.0f} dBm; "
       "no value = the packet was not received")
-    for wk, days in (("week 1", W.W1), ("week 2", W.W2)):
+    for wk, days in (("week 1", W.W1), ("week 2", W.W2), ("week 3", W.W3)):
         r = fin[np.isin(d, days)].mean(0)
         r = r[r > 0]
         N(f"[reception] {wk}: links received at least once {len(r)}; reception >= 99 % {int((r >= .99).sum())}, >= 90 % {int((r >= .9).sum())}, "
           f">= 50 % {int((r >= .5).sum())}, < 10 % {int((r < .1).sum())}; mean over links {pct(r.mean())}")
-    use = J["links"][J["both"]]
-    N(f"[links] usable in both weeks (t53 rule): {len(use)}; the statistics below are over these links")
+    use = J["links"][J["all"]]
+    N(f"[links] usable in all three weeks (t23 rule in each week): {len(use)}; the statistics below are over these links")
     Y = X[use]
     y = Y.values
     lev = np.nanmean(y, 0)
@@ -117,10 +119,11 @@ def describe(t, X, J):
     # drift
     med = pd.DataFrame(y).groupby(d).median()
     rng = (med.max() - med.min()).values
-    N(f"[drift] daily median per link: range over the 14 days median {np.median(rng):.2f} dB, 90th percentile {np.percentile(rng, 90):.2f} dB")
-    m1, m2 = np.nanmedian(y[np.isin(d, W.W1)], 0), np.nanmedian(y[np.isin(d, W.W2)], 0)
-    N(f"[drift] |median week 1 - median week 2| per link: median {np.median(np.abs(m1 - m2)):.2f} dB, "
-      f"links that moved by >= 3 dB {int((np.abs(m1 - m2) >= 3).sum())}")
+    N(f"[drift] daily median per link: range over the 21 days median {np.median(rng):.2f} dB, 90th percentile {np.percentile(rng, 90):.2f} dB")
+    mw = {w: np.nanmedian(y[np.isin(d, days)], 0) for w, days in W.WEEKS.items()}
+    for a, b in (("w1", "w2"), ("w2", "w3"), ("w1", "w3")):
+        N(f"[drift] |median {a} - median {b}| per link: median {np.median(np.abs(mw[a] - mw[b])):.2f} dB, "
+          f"links that moved by >= 3 dB {int((np.abs(mw[a] - mw[b]) >= 3).sum())}")
     # missing runs
     miss = ~np.isfinite(y)
     runs = []
@@ -142,7 +145,7 @@ def fig_series(t, X):
     M._font()
     d = np.asarray(t.strftime("%Y-%m-%d"))
     hrs = t.hour + t.minute / 60 + t.second / 3600
-    fig, axes = plt.subplots(len(SHOW), len(SHOW_DAYS), figsize=(15, 10.5), sharex=True)
+    fig, axes = plt.subplots(len(SHOW), len(SHOW_DAYS), figsize=(19.5, 10.5), sharex=True)
     for i, lk in enumerate(SHOW):
         x = X[lk].values
         lo, hi = np.nanpercentile(x, 0.2), np.nanpercentile(x, 99.8)
@@ -170,7 +173,7 @@ def fig_series(t, X):
             if i == len(SHOW) - 1:
                 ax.set_xlabel("時刻（時）", fontsize=10)
     fig.tight_layout(h_pad=2.2)
-    save(fig, "fig_raw2w_series")
+    save(fig, "fig_raw3w_series")
 
 
 def fig_stats(R):
@@ -181,8 +184,8 @@ def fig_stats(R):
     # (a) successive differences
     x = np.arange(8)
     w = 0.38
-    ax[0].bar(x - w / 2, R["D"]["quiet"] * 100, w, color=C_QUIET, label="予約のない日曜の昼（11/22）")
-    ax[0].bar(x + w / 2, R["D"]["class"] * 100, w, color=C_CLASS, label="授業日の昼（10 日）")
+    ax[0].bar(x - w / 2, R["D"]["quiet"] * 100, w, color=C_QUIET, label="予約のない日曜の昼（11/22・12/6）")
+    ax[0].bar(x + w / 2, R["D"]["class"] * 100, w, color=C_CLASS, label="授業日の昼（15 日）")
     ax[0].set_yscale("log")
     ax[0].set_yticks([0.01, 0.1, 1, 10, 100])
     ax[0].set_yticklabels(["0.01", "0.1", "1", "10", "100"])
@@ -211,7 +214,7 @@ def fig_stats(R):
     for a, s in zip(ax, "abc"):
         a.text(-0.12, 1.04, f"({s})", transform=a.transAxes, fontsize=12)
     fig.tight_layout()
-    save(fig, "fig_raw2w_stats")
+    save(fig, "fig_raw3w_stats")
 
 
 def main():
