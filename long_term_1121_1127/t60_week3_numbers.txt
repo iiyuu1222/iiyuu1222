@@ -1,0 +1,33 @@
+[join] step from the end of week 2 (2026-12-04 23:59:38) to the start of week 3 (2026-12-05 00:00:14): 36 s
+[week 1] rows 16800, 2026-11-21 00:00:14 -> 2026-11-27 23:59:38, every step 36 s; directed links in the sheet 212 of 306; reception >= 99 % 86, >= 90 % 123, >= 50 % 162, < 10 % 29, < 1 % 17; empty rows 0
+[week 1] mean reception per day: 11/21 Sat 75.76 %, 11/22 Sun 76.56 %, 11/23 Mon 73.62 %, 11/24 Tue 72.76 %, 11/25 Wed 72.03 %, 11/26 Thu 72.00 %, 11/27 Fri 72.14 %
+[week 2] rows 16800, 2026-11-28 00:00:14 -> 2026-12-04 23:59:38, every step 36 s; directed links in the sheet 226 of 306; reception >= 99 % 95, >= 90 % 136, >= 50 % 163, < 10 % 35, < 1 % 22; empty rows 0
+[week 2] mean reception per day: 11/28 Sat 73.13 %, 11/29 Sun 72.63 %, 11/30 Mon 72.08 %, 12/01 Tue 71.77 %, 12/02 Wed 70.81 %, 12/03 Thu 70.61 %, 12/04 Fri 72.26 %
+[week 3] rows 16800, 2026-12-05 00:00:14 -> 2026-12-11 23:59:38, every step 36 s; directed links in the sheet 230 of 306; reception >= 99 % 104, >= 90 % 139, >= 50 % 164, < 10 % 42, < 1 % 28; empty rows 0
+[week 3] mean reception per day: 12/05 Sat 72.45 %, 12/06 Sun 72.31 %, 12/07 Mon 71.41 %, 12/08 Tue 69.94 %, 12/09 Wed 69.89 %, 12/10 Thu 70.55 %, 12/11 Fri 69.87 %
+[links] only in week 3, not in week 2 (7): 3-6 0.10 %, 3-11 0.05 %, 11-3 0.20 %, 22-3 0.15 %, 22-9 0.03 %, 24-3 0.07 %, 24-9 0.01 %
+[links] in week 2, not in week 3 (3): 8-18 0.01 %, 18-7 85.49 %, 24-13 0.01 %
+[links] in weeks 2 and 3 223: reception change median +0.01 points; down > 20 points 7, up > 20 points 12
+[links] down most: 14-8 52.09->5.41 %, 4-18 88.64->45.08 %, 18-4 96.44->58.01 %, 15-22 91.43->58.26 %, 17-9 31.86->3.90 %, 7-23 35.62->11.15 %, 22-8 68.62->47.83 %, 8-22 32.62->17.30 %, 10-8 16.83->2.06 %, 22-15 95.70->80.96 %
+[links] up most: 15-17 49.67->93.67 %, 9-24 11.77->55.72 %, 14-12 15.49->59.24 %, 8-24 23.43->65.49 %, 17-15 66.70->96.25 %, 9-18 16.61->45.73 %, 24-16 66.31->94.49 %, 8-16 45.15->72.39 %, 7-9 8.47->34.92 %, 9-7 15.14->39.35 %
+[links] in all three weeks 207; reception >= 90 % in every week 109
+[nodes] node: as receiver, links in the sheet (of them >= 50 %) week 1 / week 2 / week 3; as sender, the same
+   3: receiver 7 (6) / 7 (6) / 10 (6); sender 10 (7) / 9 (7) / 11 (7)
+   4: receiver 13 (11) / 13 (12) / 13 (12); sender 13 (12) / 13 (12) / 13 (11)
+   6: receiver 11 (6) / 11 (6) / 12 (6); sender 9 (6) / 11 (6) / 11 (6)
+   7: receiver 12 (9) / 14 (10) / 13 (8); sender 12 (8) / 13 (8) / 13 (9)
+   8: receiver 4 (4) / 16 (10) / 16 (8); sender 15 (10) / 16 (9) / 15 (11)
+   9: receiver 9 (7) / 9 (7) / 11 (7); sender 10 (6) / 10 (6) / 10 (7)
+  10: receiver 12 (9) / 13 (10) / 13 (10); sender 13 (10) / 13 (10) / 13 (10)
+  11: receiver 17 (13) / 16 (12) / 17 (12); sender 16 (14) / 16 (13) / 17 (13)
+  12: receiver 12 (9) / 12 (8) / 12 (9); sender 12 (11) / 13 (10) / 13 (10)
+  13: receiver 13 (10) / 13 (10) / 12 (11); sender 13 (9) / 14 (11) / 14 (10)
+  14: receiver 15 (12) / 15 (11) / 15 (11); sender 12 (9) / 13 (9) / 13 (9)
+  15: receiver 17 (15) / 17 (14) / 17 (14); sender 16 (13) / 17 (13) / 17 (14)
+  16: receiver 14 (11) / 14 (9) / 14 (10); sender 10 (8) / 13 (8) / 13 (8)
+  17: receiver 8 (5) / 7 (3) / 7 (4); sender 8 (7) / 8 (5) / 8 (5)
+  18: receiver 9 (5) / 10 (5) / 9 (4); sender 10 (6) / 11 (7) / 10 (6)
+  22: receiver 12 (9) / 12 (9) / 12 (9); sender 11 (10) / 12 (11) / 14 (10)
+  23: receiver 13 (10) / 13 (10) / 13 (10); sender 11 (7) / 12 (9) / 12 (9)
+  24: receiver 14 (11) / 14 (11) / 14 (13); sender 11 (9) / 12 (9) / 13 (9)
+[usable] links usable by the t23 rule: week 1 165, week 2 162, week 3 166; in all three weeks 148; usable in weeks 1 and 2 but not in week 3: 4-18, 17-16, 18-4, 18-7; usable only in week 3: 7-13, 8-24, 9-7, 9-18, 13-7
