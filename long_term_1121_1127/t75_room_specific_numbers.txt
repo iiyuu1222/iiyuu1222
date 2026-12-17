@@ -1,0 +1,18 @@
+rooms with a node inside: within-period AUC of the room's model against own bookings 0.804 (n 9), same floor bookings 0.465 (n 27), other floor bookings 0.527 (n 72)
+rooms with a node inside: moments where only the room or only another same floor room has a class: the room's score is higher when the room itself has it in 93.83 % of the pairs (room pairs 27, mean over room pairs 95.28 %)
+rooms with a node inside: moments where only the room or only another other floor room has a class: the room's score is higher when the room itself has it in 94.85 % of the pairs (room pairs 66, mean over room pairs 89.15 %)
+other rooms: within-period AUC of the room's model against own bookings 0.708 (n 27), same floor bookings 0.575 (n 105), other floor bookings 0.589 (n 192)
+other rooms: moments where only the room or only another same floor room has a class: the room's score is higher when the room itself has it in 76.23 % of the pairs (room pairs 81, mean over room pairs 73.74 %)
+other rooms: moments where only the room or only another other floor room has a class: the room's score is higher when the room itself has it in 69.91 % of the pairs (room pairs 170, mean over room pairs 64.94 %)
+  5241: own 0.790, same floor 0.582, other floor 0.564; only-one-has-class on the same floor: own higher 61.74 %
+  5242: own 0.612, same floor 0.569, other floor 0.409; only-one-has-class on the same floor: own higher 58.02 %
+  5251 (node inside): own 0.815, same floor 0.506, other floor 0.508; only-one-has-class on the same floor: own higher 91.93 %
+  5261: own 0.860, same floor 0.565, other floor 0.579; only-one-has-class on the same floor: own higher 91.62 %
+  5262: own 0.737, same floor 0.595, other floor 0.522; only-one-has-class on the same floor: own higher 88.20 %
+  5274: own 0.738, same floor 0.578, other floor 0.633; only-one-has-class on the same floor: own higher 71.43 %
+  5341: own 0.794, same floor 0.571, other floor 0.668; only-one-has-class on the same floor: own higher 87.64 %
+  5342: own 0.541, same floor 0.566, other floor 0.657; only-one-has-class on the same floor: own higher 44.12 %
+  5351 (node inside): own 0.931, same floor 0.439, other floor 0.545; only-one-has-class on the same floor: own higher 100.00 %
+  5374: own 0.711, same floor 0.503, other floor 0.589; only-one-has-class on the same floor: own higher 76.47 %
+  5441: own 0.590, same floor 0.767, other floor 0.612; only-one-has-class on the same floor: own higher 80.00 %
+  5451 (node inside): own 0.667, same floor 0.343, other floor 0.523; only-one-has-class on the same floor: own higher 100.00 %
