@@ -1,0 +1,37 @@
+when,scheme,group,n,radio,usual,recall,precision
+10,two weeks,node rooms,263,0.8631,0.9049,0.9518,0.8495
+10,two weeks,other rooms,740,0.7878,0.7730,0.8443,0.7973
+10,two weeks,all 12 rooms,1003,0.8076,0.8076,0.8746,0.8126
+10,one week,node rooms,178,0.8202,0.8933,0.9910,0.7801
+10,one week,other rooms,489,0.7648,0.7791,0.7993,0.7965
+10,one week,all 12 rooms,667,0.7796,0.8096,0.8532,0.7911
+20,two weeks,node rooms,263,0.8669,0.9049,0.9337,0.8659
+20,two weeks,other rooms,740,0.7838,0.7730,0.8538,0.7870
+20,two weeks,all 12 rooms,1003,0.8056,0.8076,0.8763,0.8091
+20,one week,node rooms,178,0.8034,0.8933,0.9820,0.7676
+20,one week,other rooms,489,0.7648,0.7791,0.8169,0.7864
+20,one week,all 12 rooms,667,0.7751,0.8096,0.8633,0.7803
+30,two weeks,node rooms,263,0.8821,0.9049,0.9458,0.8771
+30,two weeks,other rooms,740,0.8000,0.7730,0.8750,0.7961
+30,two weeks,all 12 rooms,1003,0.8215,0.8076,0.8949,0.8186
+30,one week,node rooms,178,0.8202,0.8933,0.9820,0.7842
+30,one week,other rooms,489,0.7751,0.7791,0.7923,0.8152
+30,one week,all 12 rooms,667,0.7871,0.8096,0.8456,0.8048
+50,two weeks,node rooms,263,0.9011,0.9049,0.9639,0.8889
+50,two weeks,other rooms,740,0.8014,0.7730,0.8726,0.7991
+50,two weeks,all 12 rooms,1003,0.8275,0.8076,0.8983,0.8243
+50,one week,node rooms,178,0.8146,0.8933,0.9820,0.7786
+50,one week,other rooms,489,0.7710,0.7791,0.7993,0.8050
+50,one week,all 12 rooms,667,0.7826,0.8096,0.8506,0.7962
+100,two weeks,node rooms,263,0.9163,0.9049,0.9759,0.9000
+100,two weeks,other rooms,740,0.7932,0.7730,0.8632,0.7939
+100,two weeks,all 12 rooms,1003,0.8255,0.8076,0.8949,0.8237
+100,one week,node rooms,178,0.8539,0.8933,0.9730,0.8244
+100,one week,other rooms,489,0.7730,0.7791,0.8028,0.8057
+100,one week,all 12 rooms,667,0.7946,0.8096,0.8506,0.8116
+t72,two weeks,node rooms,263,0.9240,0.9049,0.9699,0.9148
+t72,two weeks,other rooms,740,0.8027,0.7730,0.8656,0.8048
+t72,two weeks,all 12 rooms,1003,0.8345,0.8076,0.8949,0.8354
+t72,one week,node rooms,178,0.8371,0.8933,0.9550,0.8154
+t72,one week,other rooms,489,0.7710,0.7791,0.8239,0.7905
+t72,one week,all 12 rooms,667,0.7886,0.8096,0.8608,0.7981

@@ -1,0 +1,36 @@
+[two weeks] node rooms (263 room-periods) at 10 min after the start: radio right 86.31 % (class found 95.18 %, 'class' answers right 84.95 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at 10 min after the start: radio right 78.78 % (class found 84.43 %, 'class' answers right 79.73 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at 10 min after the start: radio right 80.76 % (class found 87.46 %, 'class' answers right 81.26 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at 10 min after the start: radio right 82.02 % (class found 99.10 %, 'class' answers right 78.01 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at 10 min after the start: radio right 76.48 % (class found 79.93 %, 'class' answers right 79.65 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at 10 min after the start: radio right 77.96 % (class found 85.32 %, 'class' answers right 79.11 %); usual (no radio) 80.96 %
+[two weeks] node rooms (263 room-periods) at 20 min after the start: radio right 86.69 % (class found 93.37 %, 'class' answers right 86.59 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at 20 min after the start: radio right 78.38 % (class found 85.38 %, 'class' answers right 78.70 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at 20 min after the start: radio right 80.56 % (class found 87.63 %, 'class' answers right 80.91 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at 20 min after the start: radio right 80.34 % (class found 98.20 %, 'class' answers right 76.76 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at 20 min after the start: radio right 76.48 % (class found 81.69 %, 'class' answers right 78.64 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at 20 min after the start: radio right 77.51 % (class found 86.33 %, 'class' answers right 78.03 %); usual (no radio) 80.96 %
+[two weeks] node rooms (263 room-periods) at 30 min after the start: radio right 88.21 % (class found 94.58 %, 'class' answers right 87.71 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at 30 min after the start: radio right 80.00 % (class found 87.50 %, 'class' answers right 79.61 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at 30 min after the start: radio right 82.15 % (class found 89.49 %, 'class' answers right 81.86 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at 30 min after the start: radio right 82.02 % (class found 98.20 %, 'class' answers right 78.42 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at 30 min after the start: radio right 77.51 % (class found 79.23 %, 'class' answers right 81.52 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at 30 min after the start: radio right 78.71 % (class found 84.56 %, 'class' answers right 80.48 %); usual (no radio) 80.96 %
+[two weeks] node rooms (263 room-periods) at 50 min after the start: radio right 90.11 % (class found 96.39 %, 'class' answers right 88.89 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at 50 min after the start: radio right 80.14 % (class found 87.26 %, 'class' answers right 79.91 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at 50 min after the start: radio right 82.75 % (class found 89.83 %, 'class' answers right 82.43 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at 50 min after the start: radio right 81.46 % (class found 98.20 %, 'class' answers right 77.86 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at 50 min after the start: radio right 77.10 % (class found 79.93 %, 'class' answers right 80.50 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at 50 min after the start: radio right 78.26 % (class found 85.06 %, 'class' answers right 79.62 %); usual (no radio) 80.96 %
+[two weeks] node rooms (263 room-periods) at 100 min after the start: radio right 91.63 % (class found 97.59 %, 'class' answers right 90.00 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at 100 min after the start: radio right 79.32 % (class found 86.32 %, 'class' answers right 79.39 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at 100 min after the start: radio right 82.55 % (class found 89.49 %, 'class' answers right 82.37 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at 100 min after the start: radio right 85.39 % (class found 97.30 %, 'class' answers right 82.44 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at 100 min after the start: radio right 77.30 % (class found 80.28 %, 'class' answers right 80.57 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at 100 min after the start: radio right 79.46 % (class found 85.06 %, 'class' answers right 81.16 %); usual (no radio) 80.96 %
+[two weeks] node rooms (263 room-periods) at whole period + both breaks (t72): radio right 92.40 % (class found 96.99 %, 'class' answers right 91.48 %); usual (no radio) 90.49 %
+[two weeks] other rooms (740 room-periods) at whole period + both breaks (t72): radio right 80.27 % (class found 86.56 %, 'class' answers right 80.48 %); usual (no radio) 77.30 %
+[two weeks] all 12 rooms (1003 room-periods) at whole period + both breaks (t72): radio right 83.45 % (class found 89.49 %, 'class' answers right 83.54 %); usual (no radio) 80.76 %
+[one week] node rooms (178 room-periods) at whole period + both breaks (t72): radio right 83.71 % (class found 95.50 %, 'class' answers right 81.54 %); usual (no radio) 89.33 %
+[one week] other rooms (489 room-periods) at whole period + both breaks (t72): radio right 77.10 % (class found 82.39 %, 'class' answers right 79.05 %); usual (no radio) 77.91 %
+[one week] all 12 rooms (667 room-periods) at whole period + both breaks (t72): radio right 78.86 % (class found 86.08 %, 'class' answers right 79.81 %); usual (no radio) 80.96 %
