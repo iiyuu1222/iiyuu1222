@@ -150,6 +150,7 @@ def main():
             g = x.groupby(["target", "model"]).right.mean().unstack(0)
             N(f"[P] {fs}, {scheme}, mean: " + "; ".join(f"{m} period {pct(g.loc[m, 'period'])}, slot {pct(g.loc[m, 'slot'])}" for m in MODELS))
     C = task_c()
+    C.to_csv(os.path.join(W.HERE, "t69_five_models_auc.csv"), index=False, float_format="%.4f")
     figure(P, C)
     N.save()
 
@@ -161,18 +162,21 @@ def figure(P, C):
     fig, ax = plt.subplots(1, 3, figsize=(21, 6), gridspec_kw=dict(width_ratios=[1.25, 1.25, 1]))
     x = np.arange(len(MODELS))
     for a_, target, title, ch in ((ax[0], "period", "何限か（6択）", 1 / 6), (ax[1], "slot", "曜日・時限まで（30択）", 1 / 30)):
-        for k, (tests, col, lab) in enumerate(((["w1"], "#9aa4b1", "第1週で学習（2つのテストの平均）"),
-                                               (["w1+w2", "w1+w3", "w2+w3"], "#d0632b", "2週で学習（3つのテストの平均）"))):
-            v = [P[(P.features == "F1") & P.train.isin(tests) & (P.target == target) & (P.model == m)].right.mean() * 100 for m in MODELS]
-            a_.bar(x + (k - 0.5) * 0.38, v, 0.38, color=col, label=lab)
-            for xi, vi in zip(x + (k - 0.5) * 0.38, v):
-                a_.text(xi, vi + 1, f"{vi:.0f}", ha="center", fontsize=9)
+        wb = 0.2
+        for k, (fs, tests, col, lab) in enumerate((("F1", ["w1"], "#f2b48f", "ノードごと・第1週で学習"),
+                                                   ("F1", ["w1+w2", "w1+w3", "w2+w3"], "#d0632b", "ノードごと・2週で学習"),
+                                                   ("F0", ["w1"], "#a8c5e2", "148リンク・第1週で学習"),
+                                                   ("F0", ["w1+w2", "w1+w3", "w2+w3"], "#2a6fb0", "148リンク・2週で学習"))):
+            v = [P[(P.features == fs) & P.train.isin(tests) & (P.target == target) & (P.model == m)].right.mean() * 100 for m in MODELS]
+            a_.bar(x + (k - 1.5) * wb, v, wb, color=col, label=lab)
+            for xi, vi in zip(x + (k - 1.5) * wb, v):
+                a_.text(xi, vi + 0.8, f"{vi:.0f}", ha="center", fontsize=7.5)
         a_.axhline(ch * 100, color="#111111", lw=1.3, ls="--", label="偶然")
         a_.set_xticks(x); a_.set_xticklabels([NAME[m] for m in MODELS], fontsize=9.5)
-        a_.set_ylim(0, 100 if target == "period" else 50)
+        a_.set_ylim(0, 100 if target == "period" else 45)
         a_.set_ylabel("当たった割合（%）")
-        a_.set_title(f"{title}　ノードごとの SD/T（18）", fontsize=12, loc="left")
-        a_.legend(frameon=False, fontsize=9, loc="upper right")
+        a_.set_title(f"{title}　テストの平均", fontsize=12, loc="left")
+        a_.legend(frameon=False, fontsize=8.5, loc="upper left", ncol=3)
     for k, (te, col) in enumerate((("w2", "#d0632b"), ("w3", "#3f8f4f"))):
         v = [C[(C.model == m) & (C.test == te)].auc_node.iloc[0] for m in MODELS]
         ax[2].bar(x + (k - 0.5) * 0.38, v, 0.38, color=col, label=f"{'第2週' if te == 'w2' else '第3週'}でテスト")
@@ -194,4 +198,9 @@ def figure(P, C):
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "--figure":            # redraw from the saved tables only
+        figure(pd.read_csv(os.path.join(W.HERE, "t69_five_models_table.csv")),
+               pd.read_csv(os.path.join(W.HERE, "t69_five_models_auc.csv")))
+    else:
+        main()
