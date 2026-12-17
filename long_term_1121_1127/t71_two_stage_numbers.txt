@@ -1,0 +1,9 @@
+[two weeks] two steps: weekday x period 16.67 %, top 3 36.67 %, weekday 32.22 %, period 50.00 %; best possible from the true 12-room bookings 70.83 %
+[two weeks]   w1+w2 -> w3: weekday x period 13.33 %, top 3 33.33 %, weekday 26.67 %, period 53.33 %
+[two weeks]   w1+w3 -> w2: weekday x period 20.00 %, top 3 43.33 %, weekday 40.00 %, period 46.67 %
+[two weeks]   w2+w3 -> w1: weekday x period 16.67 %, top 3 33.33 %, weekday 30.00 %, period 50.00 %
+[one week] two steps: weekday x period 10.00 %, top 3 31.67 %, weekday 25.00 %, period 41.67 %; best possible from the true 12-room bookings 67.42 %
+[one week]   w1 -> w2: weekday x period 10.00 %, top 3 36.67 %, weekday 26.67 %, period 40.00 %
+[one week]   w1 -> w3: weekday x period 10.00 %, top 3 26.67 %, weekday 23.33 %, period 43.33 %
+[two weeks] direct way (t69, random forest, 148 links): weekday x period 18.89 %, weekday 31.11 %, period 58.89 %
+[one week] direct way (t69, random forest, 148 links): weekday x period 6.67 %, weekday 23.34 %, period 38.33 %
