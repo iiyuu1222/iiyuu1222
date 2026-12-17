@@ -1,0 +1,31 @@
+scheme,group,method,n,n_class,accuracy,recall,precision,n_unusual,accuracy_unusual
+two weeks,node rooms,none,263,166,0.3688,0.0000,0.0000,25,0.7200
+two weeks,node rooms,usual,263,166,0.9049,0.9578,0.8983,25,0.0000
+two weeks,node rooms,radio,263,166,0.9240,0.9699,0.9148,25,0.4000
+two weeks,node rooms,radio+period,263,166,0.9202,0.9458,0.9290,25,0.3600
+two weeks,node rooms,timetable,263,166,0.9886,0.9940,0.9880,25,0.9600
+two weeks,other rooms,none,740,424,0.4270,0.0000,0.0000,168,0.8155
+two weeks,other rooms,usual,740,424,0.7730,0.9269,0.7415,168,0.0000
+two weeks,other rooms,radio,740,424,0.8027,0.8656,0.8048,168,0.4167
+two weeks,other rooms,radio+period,740,424,0.7959,0.8797,0.7886,168,0.3512
+two weeks,other rooms,timetable,740,424,0.9716,0.9835,0.9675,168,0.9107
+two weeks,all 12 rooms,none,1003,590,0.4118,0.0000,0.0000,193,0.8031
+two weeks,all 12 rooms,usual,1003,590,0.8076,0.9356,0.7808,193,0.0000
+two weeks,all 12 rooms,radio,1003,590,0.8345,0.8949,0.8354,193,0.4145
+two weeks,all 12 rooms,radio+period,1003,590,0.8285,0.8983,0.8255,193,0.3523
+two weeks,all 12 rooms,timetable,1003,590,0.9761,0.9864,0.9732,193,0.9171
+one week,node rooms,none,178,111,0.3764,0.0000,0.0000,19,0.7368
+one week,node rooms,usual,178,111,0.8933,0.9550,0.8833,19,0.0000
+one week,node rooms,radio,178,111,0.8371,0.9550,0.8154,19,0.0526
+one week,node rooms,radio+period,178,111,0.8596,0.9369,0.8525,19,0.0526
+one week,node rooms,timetable,178,111,0.9944,0.9910,1.0000,19,0.9474
+one week,other rooms,none,489,284,0.4192,0.0000,0.0000,108,0.7778
+one week,other rooms,usual,489,284,0.7791,0.9155,0.7558,108,0.0000
+one week,other rooms,radio,489,284,0.7710,0.8239,0.7905,108,0.3796
+one week,other rooms,radio+period,489,284,0.7076,0.7042,0.7722,108,0.3704
+one week,other rooms,timetable,489,284,0.9714,0.9683,0.9821,108,0.9167
+one week,all 12 rooms,none,667,395,0.4078,0.0000,0.0000,127,0.7717
+one week,all 12 rooms,usual,667,395,0.8096,0.9266,0.7888,127,0.0000
+one week,all 12 rooms,radio,667,395,0.7886,0.8608,0.7981,127,0.3307
+one week,all 12 rooms,radio+period,667,395,0.7481,0.7696,0.7979,127,0.3228
+one week,all 12 rooms,timetable,667,395,0.9775,0.9747,0.9872,127,0.9213

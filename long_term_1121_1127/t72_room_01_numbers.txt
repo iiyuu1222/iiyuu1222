@@ -1,0 +1,42 @@
+[two weeks] node rooms (263 room-periods, 166 with class): none: right 36.88 %, class found 0.00 %, 'class' answers right 0.00 %; on the 25 periods unlike the room's usual: right 72.00 %
+[two weeks] node rooms (263 room-periods, 166 with class): usual: right 90.49 %, class found 95.78 %, 'class' answers right 89.83 %; on the 25 periods unlike the room's usual: right 0.00 %
+[two weeks] node rooms (263 room-periods, 166 with class): radio: right 92.40 %, class found 96.99 %, 'class' answers right 91.48 %; on the 25 periods unlike the room's usual: right 40.00 %
+[two weeks] node rooms (263 room-periods, 166 with class): radio+period: right 92.02 %, class found 94.58 %, 'class' answers right 92.90 %; on the 25 periods unlike the room's usual: right 36.00 %
+[two weeks] node rooms (263 room-periods, 166 with class): timetable: right 98.86 %, class found 99.40 %, 'class' answers right 98.80 %; on the 25 periods unlike the room's usual: right 96.00 %
+[two weeks] other rooms (740 room-periods, 424 with class): none: right 42.70 %, class found 0.00 %, 'class' answers right 0.00 %; on the 168 periods unlike the room's usual: right 81.55 %
+[two weeks] other rooms (740 room-periods, 424 with class): usual: right 77.30 %, class found 92.69 %, 'class' answers right 74.15 %; on the 168 periods unlike the room's usual: right 0.00 %
+[two weeks] other rooms (740 room-periods, 424 with class): radio: right 80.27 %, class found 86.56 %, 'class' answers right 80.48 %; on the 168 periods unlike the room's usual: right 41.67 %
+[two weeks] other rooms (740 room-periods, 424 with class): radio+period: right 79.59 %, class found 87.97 %, 'class' answers right 78.86 %; on the 168 periods unlike the room's usual: right 35.12 %
+[two weeks] other rooms (740 room-periods, 424 with class): timetable: right 97.16 %, class found 98.35 %, 'class' answers right 96.75 %; on the 168 periods unlike the room's usual: right 91.07 %
+[two weeks] all 12 rooms (1003 room-periods, 590 with class): none: right 41.18 %, class found 0.00 %, 'class' answers right 0.00 %; on the 193 periods unlike the room's usual: right 80.31 %
+[two weeks] all 12 rooms (1003 room-periods, 590 with class): usual: right 80.76 %, class found 93.56 %, 'class' answers right 78.08 %; on the 193 periods unlike the room's usual: right 0.00 %
+[two weeks] all 12 rooms (1003 room-periods, 590 with class): radio: right 83.45 %, class found 89.49 %, 'class' answers right 83.54 %; on the 193 periods unlike the room's usual: right 41.45 %
+[two weeks] all 12 rooms (1003 room-periods, 590 with class): radio+period: right 82.85 %, class found 89.83 %, 'class' answers right 82.55 %; on the 193 periods unlike the room's usual: right 35.23 %
+[two weeks] all 12 rooms (1003 room-periods, 590 with class): timetable: right 97.61 %, class found 98.64 %, 'class' answers right 97.32 %; on the 193 periods unlike the room's usual: right 91.71 %
+[one week] node rooms (178 room-periods, 111 with class): none: right 37.64 %, class found 0.00 %, 'class' answers right 0.00 %; on the 19 periods unlike the room's usual: right 73.68 %
+[one week] node rooms (178 room-periods, 111 with class): usual: right 89.33 %, class found 95.50 %, 'class' answers right 88.33 %; on the 19 periods unlike the room's usual: right 0.00 %
+[one week] node rooms (178 room-periods, 111 with class): radio: right 83.71 %, class found 95.50 %, 'class' answers right 81.54 %; on the 19 periods unlike the room's usual: right 5.26 %
+[one week] node rooms (178 room-periods, 111 with class): radio+period: right 85.96 %, class found 93.69 %, 'class' answers right 85.25 %; on the 19 periods unlike the room's usual: right 5.26 %
+[one week] node rooms (178 room-periods, 111 with class): timetable: right 99.44 %, class found 99.10 %, 'class' answers right 100.00 %; on the 19 periods unlike the room's usual: right 94.74 %
+[one week] other rooms (489 room-periods, 284 with class): none: right 41.92 %, class found 0.00 %, 'class' answers right 0.00 %; on the 108 periods unlike the room's usual: right 77.78 %
+[one week] other rooms (489 room-periods, 284 with class): usual: right 77.91 %, class found 91.55 %, 'class' answers right 75.58 %; on the 108 periods unlike the room's usual: right 0.00 %
+[one week] other rooms (489 room-periods, 284 with class): radio: right 77.10 %, class found 82.39 %, 'class' answers right 79.05 %; on the 108 periods unlike the room's usual: right 37.96 %
+[one week] other rooms (489 room-periods, 284 with class): radio+period: right 70.76 %, class found 70.42 %, 'class' answers right 77.22 %; on the 108 periods unlike the room's usual: right 37.04 %
+[one week] other rooms (489 room-periods, 284 with class): timetable: right 97.14 %, class found 96.83 %, 'class' answers right 98.21 %; on the 108 periods unlike the room's usual: right 91.67 %
+[one week] all 12 rooms (667 room-periods, 395 with class): none: right 40.78 %, class found 0.00 %, 'class' answers right 0.00 %; on the 127 periods unlike the room's usual: right 77.17 %
+[one week] all 12 rooms (667 room-periods, 395 with class): usual: right 80.96 %, class found 92.66 %, 'class' answers right 78.88 %; on the 127 periods unlike the room's usual: right 0.00 %
+[one week] all 12 rooms (667 room-periods, 395 with class): radio: right 78.86 %, class found 86.08 %, 'class' answers right 79.81 %; on the 127 periods unlike the room's usual: right 33.07 %
+[one week] all 12 rooms (667 room-periods, 395 with class): radio+period: right 74.81 %, class found 76.96 %, 'class' answers right 79.79 %; on the 127 periods unlike the room's usual: right 32.28 %
+[one week] all 12 rooms (667 room-periods, 395 with class): timetable: right 97.75 %, class found 97.47 %, 'class' answers right 98.72 %; on the 127 periods unlike the room's usual: right 92.13 %
+[two weeks]   5241: none 53.95 %, usual 60.53 %, radio 68.42 %, radio+period 61.84 %, timetable 93.42 % (76 room-periods, 35 with class)
+[two weeks]   5242: none 38.55 %, usual 78.31 %, radio 74.70 %, radio+period 75.90 %, timetable 100.00 % (83 room-periods, 51 with class)
+[two weeks]   5251: none 34.83 %, usual 88.76 %, radio 89.89 %, radio+period 89.89 %, timetable 96.63 % (89 room-periods, 58 with class)
+[two weeks]   5261: none 65.91 %, usual 73.86 %, radio 86.36 %, radio+period 84.09 %, timetable 100.00 % (88 room-periods, 30 with class)
+[two weeks]   5262: none 58.14 %, usual 67.44 %, radio 75.58 %, radio+period 74.42 %, timetable 100.00 % (86 room-periods, 36 with class)
+[two weeks]   5274: none 30.00 %, usual 86.67 %, radio 85.56 %, radio+period 84.44 %, timetable 100.00 % (90 room-periods, 63 with class)
+[two weeks]   5341: none 38.46 %, usual 76.92 %, radio 79.49 %, radio+period 80.77 %, timetable 91.03 % (78 room-periods, 48 with class)
+[two weeks]   5342: none 32.91 %, usual 84.81 %, radio 82.28 %, radio+period 84.81 %, timetable 96.20 % (79 room-periods, 53 with class)
+[two weeks]   5351: none 34.48 %, usual 90.80 %, radio 91.95 %, radio+period 91.95 %, timetable 100.00 % (87 room-periods, 57 with class)
+[two weeks]   5374: none 31.03 %, usual 85.06 %, radio 86.21 %, radio+period 88.51 %, timetable 100.00 % (87 room-periods, 60 with class)
+[two weeks]   5441: none 34.25 %, usual 80.82 %, radio 82.19 %, radio+period 79.45 %, timetable 91.78 % (73 room-periods, 48 with class)
+[two weeks]   5451: none 41.38 %, usual 91.95 %, radio 95.40 %, radio+period 94.25 %, timetable 100.00 % (87 room-periods, 51 with class)
