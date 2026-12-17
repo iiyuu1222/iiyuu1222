@@ -1,0 +1,81 @@
+periods 90, raw array (90, 148, 200) (29600 values a period), not received 5.78 %
+  w1+w2 -> w3: mlp done
+  w1+w2 -> w3: cnn done
+  w1+w2 -> w3: gru done
+w1+w2 -> w3 done
+  w1+w3 -> w2: mlp done
+  w1+w3 -> w2: cnn done
+  w1+w3 -> w2: gru done
+w1+w3 -> w2 done
+  w2+w3 -> w1: mlp done
+  w2+w3 -> w1: cnn done
+  w2+w3 -> w1: gru done
+w2+w3 -> w1 done
+  w1 -> w2: mlp done
+  w1 -> w2: cnn done
+  w1 -> w2: gru done
+w1 -> w2 done
+  w1 -> w3: mlp done
+  w1 -> w3: cnn done
+  w1 -> w3: gru done
+w1 -> w3 done
+[two weeks] node rooms: usual: raw: right 90.49 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 90.49 %, within-period AUC 0.500, pair 50.00 %
+[two weeks] node rooms: logistic: raw: right 85.55 %, within-period AUC 0.733, pair 73.24 % | 444 values (t77): right 92.40 %, within-period AUC 0.804, pair 84.51 %
+[two weeks] node rooms: tree: raw: right 70.72 %, within-period AUC 0.565, pair 50.00 % | 444 values (t77): right 82.89 %, within-period AUC 0.670, pair 81.69 %
+[two weeks] node rooms: rf: raw: right 84.03 %, within-period AUC 0.803, pair 73.24 % | 444 values (t77): right 92.02 %, within-period AUC 0.831, pair 90.14 %
+[two weeks] node rooms: xgb: raw: right 82.13 %, within-period AUC 0.705, pair 42.25 % | 444 values (t77): right 91.63 %, within-period AUC 0.771, pair 88.73 %
+[two weeks] node rooms: lgbm: raw: right 81.37 %, within-period AUC 0.652, pair 38.03 % | 444 values (t77): right 90.87 %, within-period AUC 0.835, pair 88.73 %
+[two weeks] node rooms: svm: raw: right 63.12 %, within-period AUC 0.561, pair 63.38 % | 444 values (t77): right 87.83 %, within-period AUC 0.803, pair 84.51 %
+[two weeks] node rooms: mlp: raw: right 83.65 %, within-period AUC 0.644, pair 63.38 % | 444 values (t77): right 92.78 %, within-period AUC 0.835, pair 85.91 %
+[two weeks] node rooms: cnn: raw: right 77.57 %, within-period AUC 0.524, pair 45.07 % | 444 values (t77): right 88.21 %, within-period AUC 0.634, pair 69.02 %
+[two weeks] node rooms: gru: raw: right 76.05 %, within-period AUC 0.579, pair 47.89 % | 444 values (t77): right 89.35 %, within-period AUC 0.729, pair 81.69 %
+[two weeks] other rooms: usual: raw: right 77.30 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 77.30 %, within-period AUC 0.500, pair 50.00 %
+[two weeks] other rooms: logistic: raw: right 67.16 %, within-period AUC 0.608, pair 66.67 % | 444 values (t77): right 80.27 %, within-period AUC 0.708, pair 77.78 %
+[two weeks] other rooms: tree: raw: right 60.81 %, within-period AUC 0.521, pair 55.56 % | 444 values (t77): right 67.84 %, within-period AUC 0.539, pair 56.84 %
+[two weeks] other rooms: rf: raw: right 67.84 %, within-period AUC 0.581, pair 53.85 % | 444 values (t77): right 78.11 %, within-period AUC 0.696, pair 75.21 %
+[two weeks] other rooms: xgb: raw: right 67.97 %, within-period AUC 0.548, pair 60.68 % | 444 values (t77): right 77.97 %, within-period AUC 0.663, pair 66.67 %
+[two weeks] other rooms: lgbm: raw: right 67.16 %, within-period AUC 0.585, pair 62.39 % | 444 values (t77): right 77.30 %, within-period AUC 0.642, pair 59.83 %
+[two weeks] other rooms: svm: raw: right 62.57 %, within-period AUC 0.526, pair 47.86 % | 444 values (t77): right 76.89 %, within-period AUC 0.636, pair 68.38 %
+[two weeks] other rooms: mlp: raw: right 69.19 %, within-period AUC 0.644, pair 63.25 % | 444 values (t77): right 80.14 %, within-period AUC 0.702, pair 80.34 %
+[two weeks] other rooms: cnn: raw: right 67.84 %, within-period AUC 0.629, pair 66.67 % | 444 values (t77): right 74.86 %, within-period AUC 0.619, pair 66.67 %
+[two weeks] other rooms: gru: raw: right 63.51 %, within-period AUC 0.615, pair 63.25 % | 444 values (t77): right 74.73 %, within-period AUC 0.580, pair 58.97 %
+[two weeks] all 12 rooms: usual: raw: right 80.76 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 80.76 %, within-period AUC 0.500, pair 50.00 %
+[two weeks] all 12 rooms: logistic: raw: right 71.98 %, within-period AUC 0.639, pair 69.15 % | 444 values (t77): right 83.45 %, within-period AUC 0.732, pair 80.32 %
+[two weeks] all 12 rooms: tree: raw: right 63.41 %, within-period AUC 0.532, pair 53.46 % | 444 values (t77): right 71.78 %, within-period AUC 0.572, pair 66.22 %
+[two weeks] all 12 rooms: rf: raw: right 72.08 %, within-period AUC 0.637, pair 61.17 % | 444 values (t77): right 81.75 %, within-period AUC 0.730, pair 80.85 %
+[two weeks] all 12 rooms: xgb: raw: right 71.68 %, within-period AUC 0.587, pair 53.72 % | 444 values (t77): right 81.56 %, within-period AUC 0.690, pair 75.00 %
+[two weeks] all 12 rooms: lgbm: raw: right 70.89 %, within-period AUC 0.601, pair 53.19 % | 444 values (t77): right 80.86 %, within-period AUC 0.690, pair 70.74 %
+[two weeks] all 12 rooms: svm: raw: right 62.71 %, within-period AUC 0.535, pair 53.72 % | 444 values (t77): right 79.76 %, within-period AUC 0.678, pair 74.47 %
+[two weeks] all 12 rooms: mlp: raw: right 72.98 %, within-period AUC 0.644, pair 63.30 % | 444 values (t77): right 83.45 %, within-period AUC 0.735, pair 82.45 %
+[two weeks] all 12 rooms: cnn: raw: right 70.39 %, within-period AUC 0.603, pair 58.51 % | 444 values (t77): right 78.36 %, within-period AUC 0.622, pair 67.55 %
+[two weeks] all 12 rooms: gru: raw: right 66.80 %, within-period AUC 0.606, pair 57.45 % | 444 values (t77): right 78.56 %, within-period AUC 0.617, pair 67.55 %
+[one week] node rooms: usual: raw: right 89.33 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 89.33 %, within-period AUC 0.500, pair 50.00 %
+[one week] node rooms: logistic: raw: right 69.10 %, within-period AUC 0.639, pair 48.08 % | 444 values (t77): right 83.71 %, within-period AUC 0.838, pair 73.08 %
+[one week] node rooms: tree: raw: right 66.85 %, within-period AUC 0.577, pair 63.46 % | 444 values (t77): right 79.21 %, within-period AUC 0.706, pair 75.96 %
+[one week] node rooms: rf: raw: right 73.03 %, within-period AUC 0.747, pair 44.23 % | 444 values (t77): right 87.64 %, within-period AUC 0.906, pair 90.38 %
+[one week] node rooms: xgb: raw: right 76.97 %, within-period AUC 0.639, pair 46.15 % | 444 values (t77): right 88.20 %, within-period AUC 0.942, pair 96.15 %
+[one week] node rooms: lgbm: raw: right 78.09 %, within-period AUC 0.683, pair 55.77 % | 444 values (t77): right 89.33 %, within-period AUC 0.928, pair 90.38 %
+[one week] node rooms: svm: raw: right 62.36 %, within-period AUC 0.582, pair 42.31 % | 444 values (t77): right 85.96 %, within-period AUC 0.682, pair 69.23 %
+[one week] node rooms: mlp: raw: right 70.79 %, within-period AUC 0.692, pair 59.62 % | 444 values (t77): right 85.39 %, within-period AUC 0.795, pair 67.31 %
+[one week] node rooms: cnn: raw: right 74.16 %, within-period AUC 0.687, pair 53.85 % | 444 values (t77): right 87.08 %, within-period AUC 0.533, pair 55.77 %
+[one week] node rooms: gru: raw: right 75.84 %, within-period AUC 0.682, pair 46.15 % | 444 values (t77): right 87.64 %, within-period AUC 0.617, pair 71.15 %
+[one week] other rooms: usual: raw: right 77.91 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 77.91 %, within-period AUC 0.500, pair 50.00 %
+[one week] other rooms: logistic: raw: right 68.71 %, within-period AUC 0.605, pair 66.25 % | 444 values (t77): right 77.10 %, within-period AUC 0.566, pair 63.75 %
+[one week] other rooms: tree: raw: right 55.42 %, within-period AUC 0.438, pair 46.88 % | 444 values (t77): right 61.15 %, within-period AUC 0.548, pair 56.88 %
+[one week] other rooms: rf: raw: right 64.42 %, within-period AUC 0.598, pair 60.00 % | 444 values (t77): right 76.28 %, within-period AUC 0.619, pair 66.25 %
+[one week] other rooms: xgb: raw: right 65.24 %, within-period AUC 0.477, pair 38.75 % | 444 values (t77): right 67.89 %, within-period AUC 0.605, pair 66.25 %
+[one week] other rooms: lgbm: raw: right 61.15 %, within-period AUC 0.436, pair 31.25 % | 444 values (t77): right 72.80 %, within-period AUC 0.589, pair 50.00 %
+[one week] other rooms: svm: raw: right 63.60 %, within-period AUC 0.506, pair 53.75 % | 444 values (t77): right 66.05 %, within-period AUC 0.543, pair 60.00 %
+[one week] other rooms: mlp: raw: right 68.92 %, within-period AUC 0.621, pair 65.00 % | 444 values (t77): right 76.48 %, within-period AUC 0.592, pair 65.00 %
+[one week] other rooms: cnn: raw: right 68.92 %, within-period AUC 0.635, pair 62.50 % | 444 values (t77): right 75.46 %, within-period AUC 0.575, pair 65.00 %
+[one week] other rooms: gru: raw: right 61.15 %, within-period AUC 0.621, pair 61.25 % | 444 values (t77): right 72.60 %, within-period AUC 0.554, pair 58.75 %
+[one week] all 12 rooms: usual: raw: right 80.96 %, within-period AUC 0.500, pair 50.00 % | 444 values (t77): right 80.96 %, within-period AUC 0.500, pair 50.00 %
+[one week] all 12 rooms: logistic: raw: right 68.82 %, within-period AUC 0.614, pair 59.09 % | 444 values (t77): right 78.86 %, within-period AUC 0.634, pair 67.42 %
+[one week] all 12 rooms: tree: raw: right 58.47 %, within-period AUC 0.472, pair 53.41 % | 444 values (t77): right 65.97 %, within-period AUC 0.588, pair 64.39 %
+[one week] all 12 rooms: rf: raw: right 66.72 %, within-period AUC 0.635, pair 53.79 % | 444 values (t77): right 79.31 %, within-period AUC 0.691, pair 75.76 %
+[one week] all 12 rooms: xgb: raw: right 68.37 %, within-period AUC 0.517, pair 41.67 % | 444 values (t77): right 73.31 %, within-period AUC 0.689, pair 78.03 %
+[one week] all 12 rooms: lgbm: raw: right 65.67 %, within-period AUC 0.498, pair 40.91 % | 444 values (t77): right 77.21 %, within-period AUC 0.674, pair 65.91 %
+[one week] all 12 rooms: svm: raw: right 63.27 %, within-period AUC 0.525, pair 49.24 % | 444 values (t77): right 71.36 %, within-period AUC 0.578, pair 63.64 %
+[one week] all 12 rooms: mlp: raw: right 69.42 %, within-period AUC 0.639, pair 62.88 % | 444 values (t77): right 78.86 %, within-period AUC 0.643, pair 65.91 %
+[one week] all 12 rooms: cnn: raw: right 70.31 %, within-period AUC 0.648, pair 59.09 % | 444 values (t77): right 78.56 %, within-period AUC 0.564, pair 61.36 %
+[one week] all 12 rooms: gru: raw: right 65.07 %, within-period AUC 0.636, pair 55.30 % | 444 values (t77): right 76.61 %, within-period AUC 0.570, pair 63.64 %
