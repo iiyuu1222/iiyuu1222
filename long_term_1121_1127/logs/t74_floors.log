@@ -1,0 +1,26 @@
+148 links: 50 on one floor 2F 12, 3F 20, 4F 18; 98 between floors
+[30 min, two weeks] node rooms: room floor 76.43 %, same floor 84.41 %, between floors 87.45 %, all 88.21 %; no radio 90.49 %
+[30 min, two weeks] other rooms: room floor 71.35 %, same floor 76.62 %, between floors 77.16 %, all 80.00 %; no radio 77.30 %
+[30 min, two weeks] all 12 rooms: room floor 72.68 %, same floor 78.66 %, between floors 79.86 %, all 82.15 %; no radio 80.76 %
+[30 min, one week] node rooms: room floor 71.91 %, same floor 81.46 %, between floors 82.58 %, all 82.02 %; no radio 89.33 %
+[30 min, one week] other rooms: room floor 74.03 %, same floor 74.85 %, between floors 73.82 %, all 77.51 %; no radio 77.91 %
+[30 min, one week] all 12 rooms: room floor 73.46 %, same floor 76.61 %, between floors 76.16 %, all 78.71 %; no radio 80.96 %
+[whole period, two weeks] node rooms: room floor 87.45 %, same floor 89.73 %, between floors 91.63 %, all 92.40 %; no radio 90.49 %
+[whole period, two weeks] other rooms: room floor 76.08 %, same floor 77.16 %, between floors 79.19 %, all 80.27 %; no radio 77.30 %
+[whole period, two weeks] all 12 rooms: room floor 79.06 %, same floor 80.46 %, between floors 82.45 %, all 83.45 %; no radio 80.76 %
+[whole period, one week] node rooms: room floor 82.58 %, same floor 85.39 %, between floors 84.83 %, all 83.71 %; no radio 89.33 %
+[whole period, one week] other rooms: room floor 73.82 %, same floor 76.48 %, between floors 76.48 %, all 77.10 %; no radio 77.91 %
+[whole period, one week] all 12 rooms: room floor 76.16 %, same floor 78.86 %, between floors 78.71 %, all 78.86 %; no radio 80.96 %
+[30 min, two weeks]   5241: room floor 51.32 % (12 links), same floor 60.53 % (50 links), between floors 64.47 % (98 links), all 60.53 % (148 links); no radio 60.53 %
+[30 min, two weeks]   5242: room floor 72.29 % (12 links), same floor 73.49 % (50 links), between floors 72.29 % (98 links), all 75.90 % (148 links); no radio 78.31 %
+[30 min, two weeks]   5251: room floor 80.90 % (12 links), same floor 82.02 % (50 links), between floors 93.26 % (98 links), all 88.76 % (148 links); no radio 88.76 %
+[30 min, two weeks]   5261: room floor 73.86 % (12 links), same floor 77.27 % (50 links), between floors 85.23 % (98 links), all 85.23 % (148 links); no radio 73.86 %
+[30 min, two weeks]   5262: room floor 79.07 % (12 links), same floor 79.07 % (50 links), between floors 70.93 % (98 links), all 80.23 % (148 links); no radio 67.44 %
+[30 min, two weeks]   5274: room floor 84.44 % (12 links), same floor 86.67 % (50 links), between floors 81.11 % (98 links), all 85.56 % (148 links); no radio 86.67 %
+[30 min, two weeks]   5341: room floor 58.97 % (20 links), same floor 78.21 % (50 links), between floors 82.05 % (98 links), all 85.90 % (148 links); no radio 76.92 %
+[30 min, two weeks]   5342: room floor 69.62 % (20 links), same floor 75.95 % (50 links), between floors 79.75 % (98 links), all 82.28 % (148 links); no radio 84.81 %
+[30 min, two weeks]   5351: room floor 74.71 % (20 links), same floor 88.51 % (50 links), between floors 85.06 % (98 links), all 88.51 % (148 links); no radio 90.80 %
+[30 min, two weeks]   5374: room floor 80.46 % (20 links), same floor 83.91 % (50 links), between floors 81.61 % (98 links), all 83.91 % (148 links); no radio 85.06 %
+[30 min, two weeks]   5441: room floor 67.12 % (18 links), same floor 71.23 % (50 links), between floors 75.34 % (98 links), all 78.08 % (148 links); no radio 80.82 %
+[30 min, two weeks]   5451: room floor 73.56 % (18 links), same floor 82.76 % (50 links), between floors 83.91 % (98 links), all 87.36 % (148 links); no radio 91.95 %
+t70 best 5 single values of every room and test: 158 of 300 (52.67 %) are links between floors (links between floors are 66.22 % of the 148)

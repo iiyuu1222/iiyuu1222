@@ -1,0 +1,481 @@
+set,n_links,train,test,room,n,right,usual,when
+room floor,12,w1+w2,w3,5241,24,10,14,30 min
+room floor,12,w1+w3,w2,5241,25,13,16,30 min
+room floor,12,w2+w3,w1,5241,27,16,16,30 min
+room floor,12,w1,w2,5241,25,17,16,30 min
+room floor,12,w1,w3,5241,24,16,15,30 min
+same floor,50,w1+w2,w3,5241,24,17,14,30 min
+same floor,50,w1+w3,w2,5241,25,13,16,30 min
+same floor,50,w2+w3,w1,5241,27,16,16,30 min
+same floor,50,w1,w2,5241,25,14,16,30 min
+same floor,50,w1,w3,5241,24,15,15,30 min
+between floors,98,w1+w2,w3,5241,24,16,14,30 min
+between floors,98,w1+w3,w2,5241,25,18,16,30 min
+between floors,98,w2+w3,w1,5241,27,15,16,30 min
+between floors,98,w1,w2,5241,25,15,16,30 min
+between floors,98,w1,w3,5241,24,15,15,30 min
+all,148,w1+w2,w3,5241,24,16,14,30 min
+all,148,w1+w3,w2,5241,25,16,16,30 min
+all,148,w2+w3,w1,5241,27,14,16,30 min
+all,148,w1,w2,5241,25,16,16,30 min
+all,148,w1,w3,5241,24,15,15,30 min
+room floor,12,w1+w2,w3,5242,29,20,22,30 min
+room floor,12,w1+w3,w2,5242,27,19,22,30 min
+room floor,12,w2+w3,w1,5242,27,21,21,30 min
+room floor,12,w1,w2,5242,27,20,22,30 min
+room floor,12,w1,w3,5242,29,21,22,30 min
+same floor,50,w1+w2,w3,5242,29,22,22,30 min
+same floor,50,w1+w3,w2,5242,27,19,22,30 min
+same floor,50,w2+w3,w1,5242,27,20,21,30 min
+same floor,50,w1,w2,5242,27,21,22,30 min
+same floor,50,w1,w3,5242,29,21,22,30 min
+between floors,98,w1+w2,w3,5242,29,20,22,30 min
+between floors,98,w1+w3,w2,5242,27,21,22,30 min
+between floors,98,w2+w3,w1,5242,27,19,21,30 min
+between floors,98,w1,w2,5242,27,23,22,30 min
+between floors,98,w1,w3,5242,29,22,22,30 min
+all,148,w1+w2,w3,5242,29,20,22,30 min
+all,148,w1+w3,w2,5242,27,21,22,30 min
+all,148,w2+w3,w1,5242,27,22,21,30 min
+all,148,w1,w2,5242,27,23,22,30 min
+all,148,w1,w3,5242,29,21,22,30 min
+room floor,12,w1+w2,w3,5251,30,24,26,30 min
+room floor,12,w1+w3,w2,5251,30,26,27,30 min
+room floor,12,w2+w3,w1,5251,29,22,26,30 min
+room floor,12,w1,w2,5251,30,25,27,30 min
+room floor,12,w1,w3,5251,30,21,26,30 min
+same floor,50,w1+w2,w3,5251,30,23,26,30 min
+same floor,50,w1+w3,w2,5251,30,24,27,30 min
+same floor,50,w2+w3,w1,5251,29,26,26,30 min
+same floor,50,w1,w2,5251,30,24,27,30 min
+same floor,50,w1,w3,5251,30,24,26,30 min
+between floors,98,w1+w2,w3,5251,30,29,26,30 min
+between floors,98,w1+w3,w2,5251,30,27,27,30 min
+between floors,98,w2+w3,w1,5251,29,27,26,30 min
+between floors,98,w1,w2,5251,30,26,27,30 min
+between floors,98,w1,w3,5251,30,29,26,30 min
+all,148,w1+w2,w3,5251,30,27,26,30 min
+all,148,w1+w3,w2,5251,30,26,27,30 min
+all,148,w2+w3,w1,5251,29,26,26,30 min
+all,148,w1,w2,5251,30,25,27,30 min
+all,148,w1,w3,5251,30,25,26,30 min
+room floor,12,w1+w2,w3,5261,28,18,21,30 min
+room floor,12,w1+w3,w2,5261,30,27,22,30 min
+room floor,12,w2+w3,w1,5261,30,20,22,30 min
+room floor,12,w1,w2,5261,30,27,22,30 min
+room floor,12,w1,w3,5261,28,19,21,30 min
+same floor,50,w1+w2,w3,5261,28,22,21,30 min
+same floor,50,w1+w3,w2,5261,30,26,22,30 min
+same floor,50,w2+w3,w1,5261,30,20,22,30 min
+same floor,50,w1,w2,5261,30,24,22,30 min
+same floor,50,w1,w3,5261,28,25,21,30 min
+between floors,98,w1+w2,w3,5261,28,23,21,30 min
+between floors,98,w1+w3,w2,5261,30,25,22,30 min
+between floors,98,w2+w3,w1,5261,30,27,22,30 min
+between floors,98,w1,w2,5261,30,26,22,30 min
+between floors,98,w1,w3,5261,28,22,21,30 min
+all,148,w1+w2,w3,5261,28,24,21,30 min
+all,148,w1+w3,w2,5261,30,28,22,30 min
+all,148,w2+w3,w1,5261,30,23,22,30 min
+all,148,w1,w2,5261,30,25,22,30 min
+all,148,w1,w3,5261,28,22,21,30 min
+room floor,12,w1+w2,w3,5262,28,20,19,30 min
+room floor,12,w1+w3,w2,5262,28,25,19,30 min
+room floor,12,w2+w3,w1,5262,30,23,20,30 min
+room floor,12,w1,w2,5262,28,23,19,30 min
+room floor,12,w1,w3,5262,28,21,19,30 min
+same floor,50,w1+w2,w3,5262,28,23,19,30 min
+same floor,50,w1+w3,w2,5262,28,23,19,30 min
+same floor,50,w2+w3,w1,5262,30,22,20,30 min
+same floor,50,w1,w2,5262,28,20,19,30 min
+same floor,50,w1,w3,5262,28,23,19,30 min
+between floors,98,w1+w2,w3,5262,28,20,19,30 min
+between floors,98,w1+w3,w2,5262,28,19,19,30 min
+between floors,98,w2+w3,w1,5262,30,22,20,30 min
+between floors,98,w1,w2,5262,28,18,19,30 min
+between floors,98,w1,w3,5262,28,18,19,30 min
+all,148,w1+w2,w3,5262,28,24,19,30 min
+all,148,w1+w3,w2,5262,28,23,19,30 min
+all,148,w2+w3,w1,5262,30,22,20,30 min
+all,148,w1,w2,5262,28,23,19,30 min
+all,148,w1,w3,5262,28,23,19,30 min
+room floor,12,w1+w2,w3,5274,30,24,26,30 min
+room floor,12,w1+w3,w2,5274,30,27,26,30 min
+room floor,12,w2+w3,w1,5274,30,25,26,30 min
+room floor,12,w1,w2,5274,30,27,26,30 min
+room floor,12,w1,w3,5274,30,24,26,30 min
+same floor,50,w1+w2,w3,5274,30,27,26,30 min
+same floor,50,w1+w3,w2,5274,30,29,26,30 min
+same floor,50,w2+w3,w1,5274,30,22,26,30 min
+same floor,50,w1,w2,5274,30,26,26,30 min
+same floor,50,w1,w3,5274,30,25,26,30 min
+between floors,98,w1+w2,w3,5274,30,25,26,30 min
+between floors,98,w1+w3,w2,5274,30,24,26,30 min
+between floors,98,w2+w3,w1,5274,30,24,26,30 min
+between floors,98,w1,w2,5274,30,25,26,30 min
+between floors,98,w1,w3,5274,30,23,26,30 min
+all,148,w1+w2,w3,5274,30,26,26,30 min
+all,148,w1+w3,w2,5274,30,27,26,30 min
+all,148,w2+w3,w1,5274,30,24,26,30 min
+all,148,w1,w2,5274,30,28,26,30 min
+all,148,w1,w3,5274,30,26,26,30 min
+room floor,20,w1+w2,w3,5341,26,15,19,30 min
+room floor,20,w1+w3,w2,5341,26,14,21,30 min
+room floor,20,w2+w3,w1,5341,26,17,20,30 min
+room floor,20,w1,w2,5341,26,16,21,30 min
+room floor,20,w1,w3,5341,26,18,19,30 min
+same floor,50,w1+w2,w3,5341,26,19,19,30 min
+same floor,50,w1+w3,w2,5341,26,19,21,30 min
+same floor,50,w2+w3,w1,5341,26,23,20,30 min
+same floor,50,w1,w2,5341,26,21,21,30 min
+same floor,50,w1,w3,5341,26,19,19,30 min
+between floors,98,w1+w2,w3,5341,26,21,19,30 min
+between floors,98,w1+w3,w2,5341,26,20,21,30 min
+between floors,98,w2+w3,w1,5341,26,23,20,30 min
+between floors,98,w1,w2,5341,26,20,21,30 min
+between floors,98,w1,w3,5341,26,18,19,30 min
+all,148,w1+w2,w3,5341,26,21,19,30 min
+all,148,w1+w3,w2,5341,26,23,21,30 min
+all,148,w2+w3,w1,5341,26,23,20,30 min
+all,148,w1,w2,5341,26,20,21,30 min
+all,148,w1,w3,5341,26,19,19,30 min
+room floor,20,w1+w2,w3,5342,28,20,24,30 min
+room floor,20,w1+w3,w2,5342,24,18,21,30 min
+room floor,20,w2+w3,w1,5342,27,17,22,30 min
+room floor,20,w1,w2,5342,24,17,21,30 min
+room floor,20,w1,w3,5342,28,20,24,30 min
+same floor,50,w1+w2,w3,5342,28,23,24,30 min
+same floor,50,w1+w3,w2,5342,24,15,21,30 min
+same floor,50,w2+w3,w1,5342,27,22,22,30 min
+same floor,50,w1,w2,5342,24,15,21,30 min
+same floor,50,w1,w3,5342,28,20,24,30 min
+between floors,98,w1+w2,w3,5342,28,23,24,30 min
+between floors,98,w1+w3,w2,5342,24,19,21,30 min
+between floors,98,w2+w3,w1,5342,27,21,22,30 min
+between floors,98,w1,w2,5342,24,18,21,30 min
+between floors,98,w1,w3,5342,28,21,24,30 min
+all,148,w1+w2,w3,5342,28,23,24,30 min
+all,148,w1+w3,w2,5342,24,20,21,30 min
+all,148,w2+w3,w1,5342,27,22,22,30 min
+all,148,w1,w2,5342,24,19,21,30 min
+all,148,w1,w3,5342,28,20,24,30 min
+room floor,20,w1+w2,w3,5351,28,19,25,30 min
+room floor,20,w1+w3,w2,5351,30,24,27,30 min
+room floor,20,w2+w3,w1,5351,29,22,27,30 min
+room floor,20,w1,w2,5351,30,22,27,30 min
+room floor,20,w1,w3,5351,28,21,25,30 min
+same floor,50,w1+w2,w3,5351,28,27,25,30 min
+same floor,50,w1+w3,w2,5351,30,26,27,30 min
+same floor,50,w2+w3,w1,5351,29,24,27,30 min
+same floor,50,w1,w2,5351,30,25,27,30 min
+same floor,50,w1,w3,5351,28,24,25,30 min
+between floors,98,w1+w2,w3,5351,28,24,25,30 min
+between floors,98,w1+w3,w2,5351,30,27,27,30 min
+between floors,98,w2+w3,w1,5351,29,23,27,30 min
+between floors,98,w1,w2,5351,30,25,27,30 min
+between floors,98,w1,w3,5351,28,24,25,30 min
+all,148,w1+w2,w3,5351,28,25,25,30 min
+all,148,w1+w3,w2,5351,30,27,27,30 min
+all,148,w2+w3,w1,5351,29,25,27,30 min
+all,148,w1,w2,5351,30,24,27,30 min
+all,148,w1,w3,5351,28,25,25,30 min
+room floor,20,w1+w2,w3,5374,28,24,24,30 min
+room floor,20,w1+w3,w2,5374,30,24,25,30 min
+room floor,20,w2+w3,w1,5374,29,22,25,30 min
+room floor,20,w1,w2,5374,30,22,25,30 min
+room floor,20,w1,w3,5374,28,21,24,30 min
+same floor,50,w1+w2,w3,5374,28,25,24,30 min
+same floor,50,w1+w3,w2,5374,30,23,25,30 min
+same floor,50,w2+w3,w1,5374,29,25,25,30 min
+same floor,50,w1,w2,5374,30,22,25,30 min
+same floor,50,w1,w3,5374,28,25,24,30 min
+between floors,98,w1+w2,w3,5374,28,23,24,30 min
+between floors,98,w1+w3,w2,5374,30,25,25,30 min
+between floors,98,w2+w3,w1,5374,29,23,25,30 min
+between floors,98,w1,w2,5374,30,22,25,30 min
+between floors,98,w1,w3,5374,28,22,24,30 min
+all,148,w1+w2,w3,5374,28,26,24,30 min
+all,148,w1+w3,w2,5374,30,23,25,30 min
+all,148,w2+w3,w1,5374,29,24,25,30 min
+all,148,w1,w2,5374,30,22,25,30 min
+all,148,w1,w3,5374,28,23,24,30 min
+room floor,18,w1+w2,w3,5441,24,18,20,30 min
+room floor,18,w1+w3,w2,5441,24,14,19,30 min
+room floor,18,w2+w3,w1,5441,25,17,20,30 min
+room floor,18,w1,w2,5441,24,16,19,30 min
+room floor,18,w1,w3,5441,24,17,20,30 min
+same floor,50,w1+w2,w3,5441,24,18,20,30 min
+same floor,50,w1+w3,w2,5441,24,15,19,30 min
+same floor,50,w2+w3,w1,5441,25,19,20,30 min
+same floor,50,w1,w2,5441,24,12,19,30 min
+same floor,50,w1,w3,5441,24,18,20,30 min
+between floors,98,w1+w2,w3,5441,24,19,20,30 min
+between floors,98,w1+w3,w2,5441,24,16,19,30 min
+between floors,98,w2+w3,w1,5441,25,20,20,30 min
+between floors,98,w1,w2,5441,24,16,19,30 min
+between floors,98,w1,w3,5441,24,17,20,30 min
+all,148,w1+w2,w3,5441,24,18,20,30 min
+all,148,w1+w3,w2,5441,24,19,19,30 min
+all,148,w2+w3,w1,5441,25,20,20,30 min
+all,148,w1,w2,5441,24,17,19,30 min
+all,148,w1,w3,5441,24,17,20,30 min
+room floor,18,w1+w2,w3,5451,30,23,27,30 min
+room floor,18,w1+w3,w2,5451,30,22,27,30 min
+room floor,18,w2+w3,w1,5451,27,19,26,30 min
+room floor,18,w1,w2,5451,30,20,27,30 min
+room floor,18,w1,w3,5451,30,19,27,30 min
+same floor,50,w1+w2,w3,5451,30,24,27,30 min
+same floor,50,w1+w3,w2,5451,30,26,27,30 min
+same floor,50,w2+w3,w1,5451,27,22,26,30 min
+same floor,50,w1,w2,5451,30,25,27,30 min
+same floor,50,w1,w3,5451,30,23,27,30 min
+between floors,98,w1+w2,w3,5451,30,23,27,30 min
+between floors,98,w1+w3,w2,5451,30,27,27,30 min
+between floors,98,w2+w3,w1,5451,27,23,26,30 min
+between floors,98,w1,w2,5451,30,20,27,30 min
+between floors,98,w1,w3,5451,30,23,27,30 min
+all,148,w1+w2,w3,5451,30,24,27,30 min
+all,148,w1+w3,w2,5451,30,29,27,30 min
+all,148,w2+w3,w1,5451,27,23,26,30 min
+all,148,w1,w2,5451,30,24,27,30 min
+all,148,w1,w3,5451,30,23,27,30 min
+room floor,12,w1+w2,w3,5241,24,15,14,whole period
+room floor,12,w1+w3,w2,5241,25,15,16,whole period
+room floor,12,w2+w3,w1,5241,27,17,16,whole period
+room floor,12,w1,w2,5241,25,17,16,whole period
+room floor,12,w1,w3,5241,24,13,15,whole period
+same floor,50,w1+w2,w3,5241,24,17,14,whole period
+same floor,50,w1+w3,w2,5241,25,15,16,whole period
+same floor,50,w2+w3,w1,5241,27,21,16,whole period
+same floor,50,w1,w2,5241,25,14,16,whole period
+same floor,50,w1,w3,5241,24,16,15,whole period
+between floors,98,w1+w2,w3,5241,24,16,14,whole period
+between floors,98,w1+w3,w2,5241,25,19,16,whole period
+between floors,98,w2+w3,w1,5241,27,18,16,whole period
+between floors,98,w1,w2,5241,25,17,16,whole period
+between floors,98,w1,w3,5241,24,15,15,whole period
+all,148,w1+w2,w3,5241,24,15,14,whole period
+all,148,w1+w3,w2,5241,25,18,16,whole period
+all,148,w2+w3,w1,5241,27,19,16,whole period
+all,148,w1,w2,5241,25,15,16,whole period
+all,148,w1,w3,5241,24,16,15,whole period
+room floor,12,w1+w2,w3,5242,29,22,22,whole period
+room floor,12,w1+w3,w2,5242,27,23,22,whole period
+room floor,12,w2+w3,w1,5242,27,21,21,whole period
+room floor,12,w1,w2,5242,27,23,22,whole period
+room floor,12,w1,w3,5242,29,21,22,whole period
+same floor,50,w1+w2,w3,5242,29,22,22,whole period
+same floor,50,w1+w3,w2,5242,27,22,22,whole period
+same floor,50,w2+w3,w1,5242,27,20,21,whole period
+same floor,50,w1,w2,5242,27,22,22,whole period
+same floor,50,w1,w3,5242,29,21,22,whole period
+between floors,98,w1+w2,w3,5242,29,21,22,whole period
+between floors,98,w1+w3,w2,5242,27,22,22,whole period
+between floors,98,w2+w3,w1,5242,27,20,21,whole period
+between floors,98,w1,w2,5242,27,22,22,whole period
+between floors,98,w1,w3,5242,29,21,22,whole period
+all,148,w1+w2,w3,5242,29,20,22,whole period
+all,148,w1+w3,w2,5242,27,24,22,whole period
+all,148,w2+w3,w1,5242,27,18,21,whole period
+all,148,w1,w2,5242,27,23,22,whole period
+all,148,w1,w3,5242,29,20,22,whole period
+room floor,12,w1+w2,w3,5251,30,25,26,whole period
+room floor,12,w1+w3,w2,5251,30,27,27,whole period
+room floor,12,w2+w3,w1,5251,29,24,26,whole period
+room floor,12,w1,w2,5251,30,23,27,whole period
+room floor,12,w1,w3,5251,30,23,26,whole period
+same floor,50,w1+w2,w3,5251,30,24,26,whole period
+same floor,50,w1+w3,w2,5251,30,27,27,whole period
+same floor,50,w2+w3,w1,5251,29,26,26,whole period
+same floor,50,w1,w2,5251,30,25,27,whole period
+same floor,50,w1,w3,5251,30,26,26,whole period
+between floors,98,w1+w2,w3,5251,30,26,26,whole period
+between floors,98,w1+w3,w2,5251,30,27,27,whole period
+between floors,98,w2+w3,w1,5251,29,28,26,whole period
+between floors,98,w1,w2,5251,30,27,27,whole period
+between floors,98,w1,w3,5251,30,26,26,whole period
+all,148,w1+w2,w3,5251,30,25,26,whole period
+all,148,w1+w3,w2,5251,30,27,27,whole period
+all,148,w2+w3,w1,5251,29,28,26,whole period
+all,148,w1,w2,5251,30,26,27,whole period
+all,148,w1,w3,5251,30,27,26,whole period
+room floor,12,w1+w2,w3,5261,28,21,21,whole period
+room floor,12,w1+w3,w2,5261,30,26,22,whole period
+room floor,12,w2+w3,w1,5261,30,20,22,whole period
+room floor,12,w1,w2,5261,30,26,22,whole period
+room floor,12,w1,w3,5261,28,20,21,whole period
+same floor,50,w1+w2,w3,5261,28,22,21,whole period
+same floor,50,w1+w3,w2,5261,30,25,22,whole period
+same floor,50,w2+w3,w1,5261,30,22,22,whole period
+same floor,50,w1,w2,5261,30,25,22,whole period
+same floor,50,w1,w3,5261,28,24,21,whole period
+between floors,98,w1+w2,w3,5261,28,23,21,whole period
+between floors,98,w1+w3,w2,5261,30,23,22,whole period
+between floors,98,w2+w3,w1,5261,30,26,22,whole period
+between floors,98,w1,w2,5261,30,23,22,whole period
+between floors,98,w1,w3,5261,28,23,21,whole period
+all,148,w1+w2,w3,5261,28,24,21,whole period
+all,148,w1+w3,w2,5261,30,27,22,whole period
+all,148,w2+w3,w1,5261,30,25,22,whole period
+all,148,w1,w2,5261,30,23,22,whole period
+all,148,w1,w3,5261,28,25,21,whole period
+room floor,12,w1+w2,w3,5262,28,21,19,whole period
+room floor,12,w1+w3,w2,5262,28,22,19,whole period
+room floor,12,w2+w3,w1,5262,30,20,20,whole period
+room floor,12,w1,w2,5262,28,23,19,whole period
+room floor,12,w1,w3,5262,28,18,19,whole period
+same floor,50,w1+w2,w3,5262,28,19,19,whole period
+same floor,50,w1+w3,w2,5262,28,19,19,whole period
+same floor,50,w2+w3,w1,5262,30,20,20,whole period
+same floor,50,w1,w2,5262,28,19,19,whole period
+same floor,50,w1,w3,5262,28,19,19,whole period
+between floors,98,w1+w2,w3,5262,28,19,19,whole period
+between floors,98,w1+w3,w2,5262,28,17,19,whole period
+between floors,98,w2+w3,w1,5262,30,23,20,whole period
+between floors,98,w1,w2,5262,28,18,19,whole period
+between floors,98,w1,w3,5262,28,20,19,whole period
+all,148,w1+w2,w3,5262,28,20,19,whole period
+all,148,w1+w3,w2,5262,28,22,19,whole period
+all,148,w2+w3,w1,5262,30,23,20,whole period
+all,148,w1,w2,5262,28,17,19,whole period
+all,148,w1,w3,5262,28,19,19,whole period
+room floor,12,w1+w2,w3,5274,30,26,26,whole period
+room floor,12,w1+w3,w2,5274,30,26,26,whole period
+room floor,12,w2+w3,w1,5274,30,25,26,whole period
+room floor,12,w1,w2,5274,30,23,26,whole period
+room floor,12,w1,w3,5274,30,25,26,whole period
+same floor,50,w1+w2,w3,5274,30,26,26,whole period
+same floor,50,w1+w3,w2,5274,30,28,26,whole period
+same floor,50,w2+w3,w1,5274,30,23,26,whole period
+same floor,50,w1,w2,5274,30,29,26,whole period
+same floor,50,w1,w3,5274,30,26,26,whole period
+between floors,98,w1+w2,w3,5274,30,25,26,whole period
+between floors,98,w1+w3,w2,5274,30,27,26,whole period
+between floors,98,w2+w3,w1,5274,30,26,26,whole period
+between floors,98,w1,w2,5274,30,25,26,whole period
+between floors,98,w1,w3,5274,30,25,26,whole period
+all,148,w1+w2,w3,5274,30,25,26,whole period
+all,148,w1+w3,w2,5274,30,28,26,whole period
+all,148,w2+w3,w1,5274,30,24,26,whole period
+all,148,w1,w2,5274,30,26,26,whole period
+all,148,w1,w3,5274,30,26,26,whole period
+room floor,20,w1+w2,w3,5341,26,18,19,whole period
+room floor,20,w1+w3,w2,5341,26,18,21,whole period
+room floor,20,w2+w3,w1,5341,26,21,20,whole period
+room floor,20,w1,w2,5341,26,18,21,whole period
+room floor,20,w1,w3,5341,26,19,19,whole period
+same floor,50,w1+w2,w3,5341,26,18,19,whole period
+same floor,50,w1+w3,w2,5341,26,20,21,whole period
+same floor,50,w2+w3,w1,5341,26,22,20,whole period
+same floor,50,w1,w2,5341,26,22,21,whole period
+same floor,50,w1,w3,5341,26,18,19,whole period
+between floors,98,w1+w2,w3,5341,26,19,19,whole period
+between floors,98,w1+w3,w2,5341,26,22,21,whole period
+between floors,98,w2+w3,w1,5341,26,22,20,whole period
+between floors,98,w1,w2,5341,26,20,21,whole period
+between floors,98,w1,w3,5341,26,19,19,whole period
+all,148,w1+w2,w3,5341,26,17,19,whole period
+all,148,w1+w3,w2,5341,26,22,21,whole period
+all,148,w2+w3,w1,5341,26,23,20,whole period
+all,148,w1,w2,5341,26,20,21,whole period
+all,148,w1,w3,5341,26,19,19,whole period
+room floor,20,w1+w2,w3,5342,28,23,24,whole period
+room floor,20,w1+w3,w2,5342,24,18,21,whole period
+room floor,20,w2+w3,w1,5342,27,22,22,whole period
+room floor,20,w1,w2,5342,24,18,21,whole period
+room floor,20,w1,w3,5342,28,22,24,whole period
+same floor,50,w1+w2,w3,5342,28,24,24,whole period
+same floor,50,w1+w3,w2,5342,24,15,21,whole period
+same floor,50,w2+w3,w1,5342,27,22,22,whole period
+same floor,50,w1,w2,5342,24,16,21,whole period
+same floor,50,w1,w3,5342,28,23,24,whole period
+between floors,98,w1+w2,w3,5342,28,25,24,whole period
+between floors,98,w1+w3,w2,5342,24,19,21,whole period
+between floors,98,w2+w3,w1,5342,27,20,22,whole period
+between floors,98,w1,w2,5342,24,18,21,whole period
+between floors,98,w1,w3,5342,28,22,24,whole period
+all,148,w1+w2,w3,5342,28,25,24,whole period
+all,148,w1+w3,w2,5342,24,20,21,whole period
+all,148,w2+w3,w1,5342,27,20,22,whole period
+all,148,w1,w2,5342,24,17,21,whole period
+all,148,w1,w3,5342,28,24,24,whole period
+room floor,20,w1+w2,w3,5351,28,26,25,whole period
+room floor,20,w1+w3,w2,5351,30,27,27,whole period
+room floor,20,w2+w3,w1,5351,29,25,27,whole period
+room floor,20,w1,w2,5351,30,25,27,whole period
+room floor,20,w1,w3,5351,28,25,25,whole period
+same floor,50,w1+w2,w3,5351,28,24,25,whole period
+same floor,50,w1+w3,w2,5351,30,28,27,whole period
+same floor,50,w2+w3,w1,5351,29,26,27,whole period
+same floor,50,w1,w2,5351,30,24,27,whole period
+same floor,50,w1,w3,5351,28,24,25,whole period
+between floors,98,w1+w2,w3,5351,28,26,25,whole period
+between floors,98,w1+w3,w2,5351,30,28,27,whole period
+between floors,98,w2+w3,w1,5351,29,27,27,whole period
+between floors,98,w1,w2,5351,30,26,27,whole period
+between floors,98,w1,w3,5351,28,25,25,whole period
+all,148,w1+w2,w3,5351,28,26,25,whole period
+all,148,w1+w3,w2,5351,30,28,27,whole period
+all,148,w2+w3,w1,5351,29,26,27,whole period
+all,148,w1,w2,5351,30,24,27,whole period
+all,148,w1,w3,5351,28,24,25,whole period
+room floor,20,w1+w2,w3,5374,28,25,24,whole period
+room floor,20,w1+w3,w2,5374,30,24,25,whole period
+room floor,20,w2+w3,w1,5374,29,22,25,whole period
+room floor,20,w1,w2,5374,30,22,25,whole period
+room floor,20,w1,w3,5374,28,23,24,whole period
+same floor,50,w1+w2,w3,5374,28,25,24,whole period
+same floor,50,w1+w3,w2,5374,30,25,25,whole period
+same floor,50,w2+w3,w1,5374,29,25,25,whole period
+same floor,50,w1,w2,5374,30,24,25,whole period
+same floor,50,w1,w3,5374,28,23,24,whole period
+between floors,98,w1+w2,w3,5374,28,26,24,whole period
+between floors,98,w1+w3,w2,5374,30,27,25,whole period
+between floors,98,w2+w3,w1,5374,29,23,25,whole period
+between floors,98,w1,w2,5374,30,22,25,whole period
+between floors,98,w1,w3,5374,28,25,24,whole period
+all,148,w1+w2,w3,5374,28,25,24,whole period
+all,148,w1+w3,w2,5374,30,26,25,whole period
+all,148,w2+w3,w1,5374,29,24,25,whole period
+all,148,w1,w2,5374,30,23,25,whole period
+all,148,w1,w3,5374,28,25,24,whole period
+room floor,18,w1+w2,w3,5441,24,18,20,whole period
+room floor,18,w1+w3,w2,5441,24,16,19,whole period
+room floor,18,w2+w3,w1,5441,25,18,20,whole period
+room floor,18,w1,w2,5441,24,11,19,whole period
+room floor,18,w1,w3,5441,24,19,20,whole period
+same floor,50,w1+w2,w3,5441,24,20,20,whole period
+same floor,50,w1+w3,w2,5441,24,15,19,whole period
+same floor,50,w2+w3,w1,5441,25,19,20,whole period
+same floor,50,w1,w2,5441,24,15,19,whole period
+same floor,50,w1,w3,5441,24,18,20,whole period
+between floors,98,w1+w2,w3,5441,24,19,20,whole period
+between floors,98,w1+w3,w2,5441,24,18,19,whole period
+between floors,98,w2+w3,w1,5441,25,21,20,whole period
+between floors,98,w1,w2,5441,24,18,19,whole period
+between floors,98,w1,w3,5441,24,21,20,whole period
+all,148,w1+w2,w3,5441,24,20,20,whole period
+all,148,w1+w3,w2,5441,24,19,19,whole period
+all,148,w2+w3,w1,5441,25,21,20,whole period
+all,148,w1,w2,5441,24,19,19,whole period
+all,148,w1,w3,5441,24,20,20,whole period
+room floor,18,w1+w2,w3,5451,30,26,27,whole period
+room floor,18,w1+w3,w2,5451,30,26,27,whole period
+room floor,18,w2+w3,w1,5451,27,24,26,whole period
+room floor,18,w1,w2,5451,30,26,27,whole period
+room floor,18,w1,w3,5451,30,25,27,whole period
+same floor,50,w1+w2,w3,5451,30,26,27,whole period
+same floor,50,w1+w3,w2,5451,30,29,27,whole period
+same floor,50,w2+w3,w1,5451,27,26,26,whole period
+same floor,50,w1,w2,5451,30,28,27,whole period
+same floor,50,w1,w3,5451,30,25,27,whole period
+between floors,98,w1+w2,w3,5451,30,26,27,whole period
+between floors,98,w1+w3,w2,5451,30,28,27,whole period
+between floors,98,w2+w3,w1,5451,27,25,26,whole period
+between floors,98,w1,w2,5451,30,24,27,whole period
+between floors,98,w1,w3,5451,30,23,27,whole period
+all,148,w1+w2,w3,5451,30,27,27,whole period
+all,148,w1+w3,w2,5451,30,30,27,whole period
+all,148,w2+w3,w1,5451,27,26,26,whole period
+all,148,w1,w2,5451,30,25,27,whole period
+all,148,w1,w3,5451,30,23,27,whole period
