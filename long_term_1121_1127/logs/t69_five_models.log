@@ -9,3 +9,14 @@
 [P] F0 w1 -> w3: tree period 43.33 %, slot 6.67 %; rf period 60.00 %, slot 6.67 %; xgb period 63.33 %, slot 3.33 %; lgbm period 63.33 %, slot 6.67 %; svm period 46.67 %, slot 23.33 %; lda period 56.67 %, slot 10.00 %
 [P] F0 w1+w2 -> w3: tree period 56.67 %, slot 10.00 %; rf period 73.33 %, slot 20.00 %; xgb period 66.67 %, slot 13.33 %; lgbm period 63.33 %, slot 13.33 %; svm period 46.67 %, slot 20.00 %; lda period 53.33 %, slot 20.00 %
 [P] F0 w1+w3 -> w2: tree period 53.33 %, slot 10.00 %; rf period 70.00 %, slot 16.67 %; xgb period 63.33 %, slot 26.67 %; lgbm period 66.67 %, slot 16.67 %; svm period 70.00 %, slot 16.67 %; lda period 60.00 %, slot 16.67 %
+[P] F0 w2+w3 -> w1: tree period 53.33 %, slot 6.67 %; rf period 66.67 %, slot 20.00 %; xgb period 73.33 %, slot 16.67 %; lgbm period 66.67 %, slot 10.00 %; svm period 80.00 %, slot 20.00 %; lda period 76.67 %, slot 20.00 %
+[P] F1, one week (w1 -> w2, w3), mean: tree period 58.33 %, slot 18.33 %; rf period 56.67 %, slot 21.67 %; xgb period 58.33 %, slot 15.00 %; lgbm period 61.67 %, slot 16.67 %; svm period 55.00 %, slot 21.67 %; lda period 51.67 %, slot 23.33 %
+[P] F1, two weeks (three tests), mean: tree period 54.44 %, slot 24.44 %; rf period 58.89 %, slot 25.56 %; xgb period 54.44 %, slot 22.22 %; lgbm period 54.44 %, slot 23.33 %; svm period 56.67 %, slot 20.00 %; lda period 56.67 %, slot 20.00 %
+[P] F0, one week (w1 -> w2, w3), mean: tree period 48.33 %, slot 3.33 %; rf period 60.00 %, slot 6.67 %; xgb period 61.67 %, slot 3.33 %; lgbm period 58.33 %, slot 5.00 %; svm period 53.33 %, slot 15.00 %; lda period 60.00 %, slot 5.00 %
+[P] F0, two weeks (three tests), mean: tree period 54.44 %, slot 8.89 %; rf period 70.00 %, slot 18.89 %; xgb period 67.78 %, slot 18.89 %; lgbm period 65.56 %, slot 13.33 %; svm period 65.56 %, slot 18.89 %; lda period 63.33 %, slot 18.89 %
+[C] tree: train w1, AUC rooms with a node inside week 2 0.844, week 3 0.825; all rooms 0.654, 0.612
+[C] rf: train w1, AUC rooms with a node inside week 2 0.939, week 3 0.903; all rooms 0.682, 0.697
+[C] xgb: train w1, AUC rooms with a node inside week 2 0.925, week 3 0.859; all rooms 0.679, 0.682
+[C] lgbm: train w1, AUC rooms with a node inside week 2 0.935, week 3 0.857; all rooms 0.673, 0.699
+[C] svm: train w1, AUC rooms with a node inside week 2 0.943, week 3 0.935; all rooms 0.731, 0.665
+[C] lda: train w1, AUC rooms with a node inside week 2 0.910, week 3 0.902; all rooms 0.708, 0.680
