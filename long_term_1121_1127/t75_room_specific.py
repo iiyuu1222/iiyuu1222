@@ -11,7 +11,9 @@ no-booking periods of the same period number, so the time of day cannot help). T
   same floor   A's score vs the bookings of the other rooms on A's floor
   other floor  A's score vs the bookings of the rooms on other floors
 and the sharpest test: only the periods where A and B differ (one has a class, the other has no booking at all),
-how often A's score is higher when A has the class than when B has it (a 2 x 2 comparison of the same moment).
+how often A's score is higher when A has the class than when B has it, comparing only periods with the same period
+number (1-6) so that the time of day cannot help (fixed 2026-12-17: the first version compared any periods, where
+the time of day alone scores 71-85 %).
 Training -> test: 1+2 -> 3, 1+3 -> 2, 2+3 -> 1.
 
 Output fig_room_specific (.png/.pdf), t75_room_specific_numbers.txt, t75_room_specific.csv
@@ -62,14 +64,22 @@ def main():
                 if a == b:
                     continue
                 ya = Y[a][tem]
-                # same moments where exactly one of A, B has a class and the other has no booking at all
-                only_a = (ya == 1) & (yb == 0)
-                only_b = (yb == 1) & (ya == 0)
-                sa, sb = score[a][only_a], score[a][only_b]
-                if len(sa) and len(sb):
-                    cmp = sa[:, None] - sb[None, :]
-                    pairs.append(dict(test=test, model=a, other=b, same_floor=a[1] == b[1], n_a=len(sa), n_b=len(sb),
-                                      share=((cmp > 0).sum() + 0.5 * (cmp == 0).sum()) / cmp.size))
+                # periods where exactly one of A, B has a class and the other has no booking at all, compared only
+                # with periods of the same period number (otherwise the time of day alone scores well above 50 %)
+                num = den = 0.0
+                na = nb = 0
+                for pp in range(1, 7):
+                    mp = per[tem] == pp
+                    sa = score[a][mp & (ya == 1) & (yb == 0)]
+                    sb = score[a][mp & (yb == 1) & (ya == 0)]
+                    if len(sa) and len(sb):
+                        cmp = sa[:, None] - sb[None, :]
+                        num += (cmp > 0).sum() + 0.5 * (cmp == 0).sum()
+                        den += cmp.size
+                        na += len(sa); nb += len(sb)
+                if den:
+                    pairs.append(dict(test=test, model=a, other=b, same_floor=a[1] == b[1], n_a=na, n_b=nb, n_pairs=den,
+                                      share=num / den))
     R = pd.DataFrame(rows)
     Pp = pd.DataFrame(pairs)
     R.to_csv(os.path.join(W.HERE, "t75_room_specific.csv"), index=False, float_format="%.4f")
@@ -82,8 +92,8 @@ def main():
         y = Pp[Pp.model.isin(rooms)]
         for sf, lab in ((True, "same floor"), (False, "other floor")):
             z = y[y.same_floor == sf]
-            wt = (z.share * z.n_a * z.n_b).sum() / (z.n_a * z.n_b).sum()
-            N(f"{grp}: moments where only the room or only another {lab} room has a class: the room's score is higher when "
+            wt = (z.share * z.n_pairs).sum() / z.n_pairs.sum()
+            N(f"{grp}: same period number, only the room or only another {lab} room has a class: the room's score is higher when "
               f"the room itself has it in {pct(wt)} of the pairs (room pairs {len(z)}, mean over room pairs {pct(z.share.mean())})")
     for a in ROOMS:
         x = R[R.model == a]
@@ -91,7 +101,7 @@ def main():
         sf = x[x.kind == "same floor"].within_auc.mean()
         of = x[x.kind == "other floor"].within_auc.mean()
         z = Pp[(Pp.model == a) & Pp.same_floor]
-        wt = (z.share * z.n_a * z.n_b).sum() / max(1, (z.n_a * z.n_b).sum())
+        wt = (z.share * z.n_pairs).sum() / max(1, z.n_pairs.sum())
         N(f"  {a}{' (node inside)' if a in NODE_ROOMS else ''}: own {own:.3f}, same floor {sf:.3f}, other floor {of:.3f}; "
           f"only-one-has-class on the same floor: own higher {pct(wt)}")
     figure(R, Pp)

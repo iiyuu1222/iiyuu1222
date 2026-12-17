@@ -1,0 +1,17 @@
+[1] all 235 columns: values are whole dBm (1 dB steps), -102 to -48 dBm, median -89; share of received values at -100 dBm or weaker 2.31 %
+[1] 148 links: link medians -100 to -53 dBm (quartiles -91, -76); links with median -95 dBm or weaker 16
+[2] missing share (148 links): all 4.43 %; weekday daytime 5.82 %, weekend daytime 2.73 %, nights 4.04 %
+[2] links where weekday daytime loses more than weekend daytime: 112 of 148; weak links (median <= -95 dBm, 16): weekday daytime 12.17 %, weekend daytime 8.01 %; other links: 5.04 %, 2.10 %
+[3] 199 directed links with >= 5 % of samples received: mean RSSI = -50.9 -16.1 log10(distance) -3.9 x floors (R2 0.623); i.e. each floor between the nodes costs 3.9 dB, ten times the distance costs 16.1 dB
+[3]   0 floor(s) apart: 62 links, mean RSSI -86.9 dBm, received 85.33 %
+[3]   1 floor(s) apart: 93 links, mean RSSI -84.0 dBm, received 78.96 %
+[3]   2 floor(s) apart: 44 links, mean RSSI -88.6 dBm, received 76.99 %
+[3]   node pairs 0 floor(s) apart that hear each other (either way): 33 of 45
+[3]   node pairs 1 floor(s) apart that hear each other (either way): 49 of 72
+[3]   node pairs 2 floor(s) apart that hear each other (either way): 26 of 36
+[4] 67 pairs usable both ways: |A->B minus B->A| median 1.0 dB (>= 3 dB in 10); weekday daytime: when either way reacts, both react together 21.11 % (if independent 5.57 %); correlation of the 10-min SD of the two ways 0.055 (median)
+[5] weekday daytime median minus weekend daytime median, 148 links: lower on weekdays 42, higher 28, same 78; median +0.0 dB, range -4 to +2 dB
+[5] 5251 (node 9 inside), its 12 links: class period minus no-booking period (both against the same morning): median -0.91 dB, lower in class 10 of 12
+[5] 5351 (node 13 inside), its 19 links: class period minus no-booking period (both against the same morning): median -0.33 dB, lower in class 13 of 19
+[5] 5451 (node 16 inside), its 17 links: class period minus no-booking period (both against the same morning): median -0.36 dB, lower in class 12 of 17
+[6] nightly (2:00-5:00) median over 21 nights, 148 links: range median 4.0 dB, >= 3 dB in 111 links, >= 5 dB in 53; last 3 nights minus first 3 nights median +0.0 dB (|change| >= 2 dB in 43 links)

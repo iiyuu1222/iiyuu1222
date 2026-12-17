@@ -1,0 +1,3 @@
+periods 90, sequence array (90, 296, 200), missing share 0.0416
+  w1+w2 -> w3: mlp done
+  w1+w2 -> w3: cnn done

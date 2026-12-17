@@ -54,15 +54,18 @@ def lr_prob(A, y, B):
     return m.predict_proba(B)[:, 1]
 
 
-def pair_share(score, ya, others, Y, tem):
+def pair_share(score, ya, others, Y, tem, per_te):
+    """periods where only this room or only another room has a class, compared within the same period number"""
     num = den = 0.0
     for b in others:
         yb = Y[b][tem]
-        sa, sb = score[(ya == 1) & (yb == 0)], score[(yb == 1) & (ya == 0)]
-        if len(sa) and len(sb):
-            cmp = sa[:, None] - sb[None, :]
-            num += (cmp > 0).sum() + 0.5 * (cmp == 0).sum()
-            den += cmp.size
+        for pp in range(1, 7):
+            mp = per_te == pp
+            sa, sb = score[mp & (ya == 1) & (yb == 0)], score[mp & (yb == 1) & (ya == 0)]
+            if len(sa) and len(sb):
+                cmp = sa[:, None] - sb[None, :]
+                num += (cmp > 0).sum() + 0.5 * (cmp == 0).sum()
+                den += cmp.size
     return num / den if den else np.nan, den
 
 
@@ -99,7 +102,7 @@ def main():
             same_floor = [b for b in ROOMS if b != room and b[1] == room[1]]
             for key, sc in scores.items():
                 w = T70.within(yt, sc[te_ok], per[tem][te_ok])
-                ps, npairs = pair_share(sc, y[tem], same_floor, Y, tem)
+                ps, npairs = pair_share(sc, y[tem], same_floor, Y, tem, per[tem])
                 rows.append(dict(test=test, room=room, method=key, within_auc=w, pair_share=ps, pair_n=npairs))
     R = pd.DataFrame(rows)
     R.to_csv(os.path.join(W.HERE, "t76_flow_or_timetable.csv"), index=False, float_format="%.4f")

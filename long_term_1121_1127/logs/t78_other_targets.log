@@ -1,0 +1,12 @@
+[A] weekday: periods class 590, other booking 72, none 413; mean probability class 0.826, other 0.497, none 0.289; share answered 'in use' (>= 0.5): class 89.49 %, other 56.94 %, none 25.18 %
+[A] weekend: periods class 4, other booking 116, none 306; mean probability class 0.062, other 0.029, none 0.027; share answered 'in use' (>= 0.5): class 0.00 %, other 0.00 %, none 0.33 %
+[A] weekday class vs other booking: AUC same room, test and period 0.712 (163 pairs); same room and test, any period 0.809 (1109 pairs)
+[A] weekday other booking vs none: AUC same room, test and period 0.509 (108 pairs); same room and test, any period 0.622 (753 pairs)
+[A] weekday class vs none: AUC same room, test and period 0.743 (553 pairs); same room and test, any period 0.906 (6419 pairs)
+[A] weekend other booking vs none: AUC same room, test and period 0.773 (44 pairs); same room and test, any period 0.711 (322 pairs)
+[A] rooms with a node inside: weekday class vs other 0.923, weekday other vs none 0.636, weekend other vs none 1.000
+[A] other rooms: weekday class vs other 0.693, weekday other vs none 0.495, weekend other vs none 0.688
+[B] 12 rooms: mean 6.56 rooms in use (range 0-12); mean absolute error: no radio 1.680, ridge 1.706 (difference from the usual caught: correlation 0.255; exact count right 16.67 %), lgbm 1.542 (difference from the usual caught: correlation 0.394; exact count right 24.44 %), no radio exact 27.78 %
+[B] 2F: mean 3.03 rooms in use (range 0-6); mean absolute error: no radio 1.118, ridge 1.094 (difference from the usual caught: correlation 0.296; exact count right 21.11 %), lgbm 1.012 (difference from the usual caught: correlation 0.351; exact count right 32.22 %), no radio exact 25.56 %
+[B] 3F: mean 2.42 rooms in use (range 0-4); mean absolute error: no radio 0.684, ridge 0.730 (difference from the usual caught: correlation 0.216; exact count right 43.33 %), lgbm 0.692 (difference from the usual caught: correlation 0.163; exact count right 48.89 %), no radio exact 45.56 %
+[B] 4F: mean 1.10 rooms in use (range 0-2); mean absolute error: no radio 0.458, ridge 0.453 (difference from the usual caught: correlation 0.241; exact count right 66.67 %), lgbm 0.448 (difference from the usual caught: correlation 0.160; exact count right 60.00 %), no radio exact 61.11 %

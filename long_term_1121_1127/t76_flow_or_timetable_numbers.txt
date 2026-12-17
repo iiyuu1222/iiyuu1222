@@ -1,9 +1,9 @@
 links without a classroom node at either end: 106 of 148
-rooms without a node, two weeks: timetable, 3 node rooms: within-period AUC 0.520 (3 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 41.95 %
-rooms without a node, two weeks: timetable, 11 rooms: within-period AUC 0.865 (25 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 68.57 %
-rooms without a node, two weeks: radio, all links: within-period AUC 0.708 (17 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 76.23 %
-rooms without a node, two weeks: radio, no classroom node: within-period AUC 0.646 (11 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 73.06 %
-rooms without a node, two weeks: radio, breaks only: within-period AUC 0.604 (7 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 60.79 %
+rooms without a node, two weeks: timetable, 3 node rooms: within-period AUC 0.520 (3 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 44.44 %
+rooms without a node, two weeks: timetable, 11 rooms: within-period AUC 0.865 (25 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 73.50 %
+rooms without a node, two weeks: radio, all links: within-period AUC 0.708 (17 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 77.78 %
+rooms without a node, two weeks: radio, no classroom node: within-period AUC 0.646 (11 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 70.94 %
+rooms without a node, two weeks: radio, breaks only: within-period AUC 0.604 (7 of 27 room-tests >= 0.7); only this room or only another room on its floor has a class: this room scored higher in 56.41 %
   5241: timetable, 3 node rooms 0.581, timetable, 11 rooms 0.925, radio, all links 0.790, radio, no classroom node 0.672, radio, breaks only 0.586
   5242: timetable, 3 node rooms 0.383, timetable, 11 rooms 0.762, radio, all links 0.612, radio, no classroom node 0.507, radio, breaks only 0.394
   5261: timetable, 3 node rooms 0.711, timetable, 11 rooms 0.986, radio, all links 0.860, radio, no classroom node 0.781, radio, breaks only 0.645
