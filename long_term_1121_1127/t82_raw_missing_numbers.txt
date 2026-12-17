@@ -1,0 +1,35 @@
+periods 90, input (90, 148, 183) (10 min before the start to the end of the period); missing 5.68 %; after filling with the previous value still missing 0.00 %
+missing runs on the 148 links: 133026 runs; one sample (36 s) 72.35 %, <= 5 samples (3 min) 94.69 %, > 100 samples (1 h) 0.09 %
+  w1+w2 -> w3: -105 done
+  w1+w2 -> w3: previous done
+  w1+w2 -> w3: none done
+  w1+w3 -> w2: -105 done
+  w1+w3 -> w2: previous done
+  w1+w3 -> w2: none done
+  w2+w3 -> w1: -105 done
+  w2+w3 -> w1: previous done
+  w2+w3 -> w1: none done
+  w1 -> w2: -105 done
+  w1 -> w2: previous done
+  w1 -> w2: none done
+  w1 -> w3: -105 done
+  w1 -> w3: previous done
+  w1 -> w3: none done
+[two weeks] all 12 rooms: fill -105: usual 80.76 % AUC 0.500, logistic 72.78 % AUC 0.645, tree 61.71 % AUC 0.515, rf 71.49 % AUC 0.641, xgb 70.99 % AUC 0.599, lgbm 71.39 % AUC 0.610, svm 62.81 % AUC 0.557, mlp 73.88 % AUC 0.658, cnn 71.09 % AUC 0.624, gru 67.00 % AUC 0.593
+[two weeks] all 12 rooms: fill previous: usual 80.76 % AUC 0.500, logistic 73.78 % AUC 0.674, tree 62.01 % AUC 0.547, rf 71.98 % AUC 0.651, xgb 72.38 % AUC 0.638, lgbm 70.79 % AUC 0.636, svm 67.10 % AUC 0.513, mlp 74.48 % AUC 0.643, cnn 70.39 % AUC 0.577, gru 71.19 % AUC 0.626
+[two weeks] all 12 rooms: fill none: usual 80.76 % AUC 0.500, tree 59.82 % AUC 0.496, rf 72.18 % AUC 0.628, xgb 70.19 % AUC 0.557, lgbm 71.09 % AUC 0.599
+[two weeks] node rooms: fill -105: usual 90.49 % AUC 0.500, logistic 84.79 % AUC 0.743, tree 69.96 % AUC 0.507, rf 81.37 % AUC 0.779, xgb 79.09 % AUC 0.687, lgbm 78.71 % AUC 0.612, svm 63.12 % AUC 0.611, mlp 83.65 % AUC 0.682, cnn 77.57 % AUC 0.490, gru 76.43 % AUC 0.579
+[two weeks] node rooms: fill previous: usual 90.49 % AUC 0.500, logistic 81.75 % AUC 0.663, tree 69.20 % AUC 0.574, rf 82.89 % AUC 0.801, xgb 81.37 % AUC 0.743, lgbm 80.61 % AUC 0.715, svm 73.38 % AUC 0.475, mlp 82.13 % AUC 0.606, cnn 77.19 % AUC 0.448, gru 80.23 % AUC 0.596
+[two weeks] node rooms: fill none: usual 90.49 % AUC 0.500, tree 69.58 % AUC 0.494, rf 82.51 % AUC 0.814, xgb 79.09 % AUC 0.641, lgbm 78.71 % AUC 0.650
+[two weeks] other rooms: fill -105: usual 77.30 % AUC 0.500, logistic 68.51 % AUC 0.612, tree 58.78 % AUC 0.518, rf 67.97 % AUC 0.595, xgb 68.11 % AUC 0.569, lgbm 68.78 % AUC 0.610, svm 62.70 % AUC 0.540, mlp 70.41 % AUC 0.650, cnn 68.78 % AUC 0.668, gru 63.65 % AUC 0.598
+[two weeks] other rooms: fill previous: usual 77.30 % AUC 0.500, logistic 70.95 % AUC 0.677, tree 59.46 % AUC 0.537, rf 68.11 % AUC 0.601, xgb 69.19 % AUC 0.603, lgbm 67.30 % AUC 0.609, svm 64.86 % AUC 0.526, mlp 71.76 % AUC 0.656, cnn 67.97 % AUC 0.621, gru 67.97 % AUC 0.636
+[two weeks] other rooms: fill none: usual 77.30 % AUC 0.500, tree 56.35 % AUC 0.496, rf 68.51 % AUC 0.566, xgb 67.03 % AUC 0.530, lgbm 68.38 % AUC 0.581
+[one week] all 12 rooms: fill -105: usual 80.96 % AUC 0.500, logistic 68.82 % AUC 0.618, tree 58.02 % AUC 0.465, rf 66.42 % AUC 0.639, xgb 69.12 % AUC 0.586, lgbm 64.02 % AUC 0.478, svm 63.27 % AUC 0.551, mlp 68.37 % AUC 0.650, cnn 69.12 % AUC 0.630, gru 67.32 % AUC 0.626
+[one week] all 12 rooms: fill previous: usual 80.96 % AUC 0.500, logistic 71.66 % AUC 0.599, tree 59.52 % AUC 0.484, rf 66.72 % AUC 0.647, xgb 69.87 % AUC 0.614, lgbm 62.67 % AUC 0.462, svm 63.42 % AUC 0.497, mlp 69.87 % AUC 0.635, cnn 68.22 % AUC 0.639, gru 67.17 % AUC 0.641
+[one week] all 12 rooms: fill none: usual 80.96 % AUC 0.500, tree 56.82 % AUC 0.485, rf 66.57 % AUC 0.615, xgb 67.62 % AUC 0.563, lgbm 63.57 % AUC 0.498
+[one week] node rooms: fill -105: usual 89.33 % AUC 0.500, logistic 69.10 % AUC 0.622, tree 69.10 % AUC 0.519, rf 71.35 % AUC 0.764, xgb 82.58 % AUC 0.774, lgbm 73.60 % AUC 0.522, svm 62.36 % AUC 0.637, mlp 71.91 % AUC 0.740, cnn 73.03 % AUC 0.672, gru 74.72 % AUC 0.665
+[one week] node rooms: fill previous: usual 89.33 % AUC 0.500, logistic 70.79 % AUC 0.532, tree 66.85 % AUC 0.536, rf 73.03 % AUC 0.799, xgb 78.65 % AUC 0.783, lgbm 75.28 % AUC 0.587, svm 62.36 % AUC 0.572, mlp 70.79 % AUC 0.623, cnn 68.54 % AUC 0.520, gru 72.47 % AUC 0.548
+[one week] node rooms: fill none: usual 89.33 % AUC 0.500, tree 65.17 % AUC 0.566, rf 71.35 % AUC 0.694, xgb 78.09 % AUC 0.716, lgbm 73.60 % AUC 0.434
+[one week] other rooms: fill -105: usual 77.91 % AUC 0.500, logistic 68.71 % AUC 0.617, tree 53.99 % AUC 0.447, rf 64.62 % AUC 0.597, xgb 64.21 % AUC 0.523, lgbm 60.53 % AUC 0.463, svm 63.60 % AUC 0.522, mlp 67.08 % AUC 0.620, cnn 67.69 % AUC 0.616, gru 64.62 % AUC 0.613
+[one week] other rooms: fill previous: usual 77.91 % AUC 0.500, logistic 71.98 % AUC 0.621, tree 56.85 % AUC 0.466, rf 64.42 % AUC 0.596, xgb 66.67 % AUC 0.558, lgbm 58.08 % AUC 0.420, svm 63.80 % AUC 0.472, mlp 69.53 % AUC 0.639, cnn 68.10 % AUC 0.678, gru 65.24 % AUC 0.673
+[one week] other rooms: fill none: usual 77.91 % AUC 0.500, tree 53.78 % AUC 0.458, rf 64.83 % AUC 0.588, xgb 63.80 % AUC 0.511, lgbm 59.92 % AUC 0.519
