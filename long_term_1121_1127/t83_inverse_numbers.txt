@@ -1,0 +1,29 @@
+w1+w2 -> w3: tau 10 (held-out log-likelihood 1: -992, 3: -541, 10: -400, 30: -421, 100: -448)
+w1+w3 -> w2: tau 10 (held-out log-likelihood 1: -1134, 3: -608, 10: -415, 30: -425, 100: -448)
+w2+w3 -> w1: tau 10 (held-out log-likelihood 1: -953, 3: -561, 10: -397, 30: -415, 100: -444)
+w1 -> w2: tau 30 (held-out log-likelihood 1: -752, 3: -464, 10: -256, 30: -227, 100: -229)
+w1 -> w3: tau 30 (held-out log-likelihood 1: -752, 3: -464, 10: -256, 30: -227, 100: -229)
+[two weeks] all 12 rooms: usual: right 80.76 %, within-period AUC 0.500, periods with every scored room right 23.33 %
+[two weeks] all 12 rooms: direct: right 81.36 %, within-period AUC 0.674, periods with every scored room right 26.67 %
+[two weeks] all 12 rooms: inverse flat: right 70.59 %, within-period AUC 0.721, periods with every scored room right 4.44 %
+[two weeks] all 12 rooms: inverse prior: right 83.05 %, within-period AUC 0.719, periods with every scored room right 30.00 %
+[two weeks] node rooms: usual: right 90.49 %, within-period AUC 0.500, periods with every scored room right 80.00 %
+[two weeks] node rooms: direct: right 92.78 %, within-period AUC 0.845, periods with every scored room right 83.33 %
+[two weeks] node rooms: inverse flat: right 80.99 %, within-period AUC 0.871, periods with every scored room right 57.78 %
+[two weeks] node rooms: inverse prior: right 93.54 %, within-period AUC 0.871, periods with every scored room right 84.44 %
+[two weeks] other rooms: usual: right 77.30 %, within-period AUC 0.500, periods with every scored room right 23.33 %
+[two weeks] other rooms: direct: right 77.30 %, within-period AUC 0.616, periods with every scored room right 26.67 %
+[two weeks] other rooms: inverse flat: right 66.89 %, within-period AUC 0.671, periods with every scored room right 6.67 %
+[two weeks] other rooms: inverse prior: right 79.32 %, within-period AUC 0.669, periods with every scored room right 32.22 %
+[one week] all 12 rooms: usual: right 80.96 %, within-period AUC 0.500, periods with every scored room right 23.33 %
+[one week] all 12 rooms: direct: right 78.26 %, within-period AUC 0.656, periods with every scored room right 18.33 %
+[one week] all 12 rooms: inverse flat: right 74.21 %, within-period AUC 0.685, periods with every scored room right 8.33 %
+[one week] all 12 rooms: inverse prior: right 81.71 %, within-period AUC 0.683, periods with every scored room right 18.33 %
+[one week] node rooms: usual: right 89.33 %, within-period AUC 0.500, periods with every scored room right 78.33 %
+[one week] node rooms: direct: right 85.96 %, within-period AUC 0.890, periods with every scored room right 76.67 %
+[one week] node rooms: inverse flat: right 84.27 %, within-period AUC 0.840, periods with every scored room right 68.33 %
+[one week] node rooms: inverse prior: right 89.33 %, within-period AUC 0.840, periods with every scored room right 78.33 %
+[one week] other rooms: usual: right 77.91 %, within-period AUC 0.500, periods with every scored room right 23.33 %
+[one week] other rooms: direct: right 75.46 %, within-period AUC 0.578, periods with every scored room right 21.67 %
+[one week] other rooms: inverse flat: right 70.55 %, within-period AUC 0.634, periods with every scored room right 11.67 %
+[one week] other rooms: inverse prior: right 78.94 %, within-period AUC 0.631, periods with every scored room right 21.67 %

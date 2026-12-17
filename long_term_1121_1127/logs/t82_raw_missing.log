@@ -1,2 +1,7 @@
 periods 90, input (90, 148, 183) (10 min before the start to the end of the period); missing 5.68 %; after filling with the previous value still missing 0.00 %
 missing runs on the 148 links: 133026 runs; one sample (36 s) 72.35 %, <= 5 samples (3 min) 94.69 %, > 100 samples (1 h) 0.09 %
+  w1+w2 -> w3: -105 done
+  w1+w2 -> w3: previous done
+  w1+w2 -> w3: none done
+  w1+w3 -> w2: -105 done
+  w1+w3 -> w2: previous done

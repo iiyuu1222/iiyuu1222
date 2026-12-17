@@ -1,0 +1,31 @@
+links (columns with >= 5 % of samples received): 199 of 235
+pairs: 19701; with a correlation on weekday days (level): 19202
+[level] weekday day: median 0.016, mean 0.022, |r| >= 0.3 4.05 %, r >= 0.5 0.65 %
+[level] weekend day: median 0.015, mean 0.015, |r| >= 0.3 24.43 %, r >= 0.5 4.17 %
+[level] night: median 0.016, mean 0.018, |r| >= 0.3 17.17 %, r >= 0.5 1.97 %
+[level]   reciprocal (91 pairs): weekday day 0.499, weekend day 0.452, night 0.495; weekday minus night +0.004
+[level]   same sender (1049 pairs): weekday day 0.028, weekend day 0.029, night 0.027; weekday minus night +0.001
+[level]   same receiver (1067 pairs): weekday day 0.089, weekend day 0.066, night 0.096; weekday minus night -0.009
+[level]   share node (2107 pairs): weekday day 0.014, weekend day 0.008, night 0.015; weekday minus night -0.001
+[level]   none (15387 pairs): weekday day 0.015, weekend day 0.008, night 0.009; weekday minus night +0.006
+[level] pairs that move together most more on weekday days than at night: 15-14&24-15 (share node, 0.24 vs -0.50), 15-14&15-24 (same sender, 0.23 vs -0.51), 9-17&15-17 (same receiver, 0.52 vs -0.18), 9-17&11-17 (same receiver, 0.71 vs 0.03), 6-9&10-7 (none, 0.14 vs -0.53), 6-8&15-24 (none, 0.05 vs -0.60), 6-8&24-15 (none, 0.06 vs -0.59), 11-17&18-6 (none, 0.29 vs -0.34), 14-15&24-15 (same receiver, 0.22 vs -0.41), 12-8&14-11 (none, 0.09 vs -0.54)
+[change] weekday day: median 0.001, mean 0.002, |r| >= 0.3 0.04 %, r >= 0.5 0.01 %
+[change] weekend day: median 0.000, mean 0.001, |r| >= 0.3 0.06 %, r >= 0.5 0.01 %
+[change] night: median 0.000, mean 0.001, |r| >= 0.3 0.05 %, r >= 0.5 0.01 %
+[change]   reciprocal (91 pairs): weekday day 0.079, weekend day 0.036, night 0.022; weekday minus night +0.058
+[change]   same sender (1049 pairs): weekday day 0.002, weekend day 0.002, night 0.000; weekday minus night +0.003
+[change]   same receiver (1067 pairs): weekday day 0.015, weekend day 0.005, night 0.012; weekday minus night +0.003
+[change]   share node (2107 pairs): weekday day 0.002, weekend day 0.001, night 0.000; weekday minus night +0.001
+[change]   none (15387 pairs): weekday day 0.000, weekend day 0.000, night 0.000; weekday minus night +0.000
+[change] pairs that move together most more on weekday days than at night: 22-4&22-10 (same sender, 0.43 vs 0.04), 3-23&23-3 (reciprocal, 0.45 vs 0.11), 8-9&9-8 (reciprocal, 0.34 vs -0.00), 15-16&16-15 (reciprocal, 0.37 vs 0.04), 9-13&13-9 (reciprocal, 0.29 vs 0.01), 7-8&8-7 (reciprocal, 0.29 vs 0.01), 10-11&11-10 (reciprocal, 0.29 vs 0.03), 12-13&13-12 (reciprocal, 0.29 vs 0.04), 10-22&10-24 (same sender, 0.25 vs 0.02), 24-10&24-14 (same sender, 0.24 vs 0.01)
+[sd] weekday day: median 0.052, mean 0.072, |r| >= 0.3 5.23 %, r >= 0.5 0.63 %
+[sd] weekend day: median 0.011, mean 0.016, |r| >= 0.3 7.84 %, r >= 0.5 1.23 %
+[sd] night: median 0.008, mean 0.016, |r| >= 0.3 6.12 %, r >= 0.5 1.23 %
+[sd]   reciprocal (91 pairs): weekday day 0.313, weekend day 0.178, night 0.119; weekday minus night +0.194
+[sd]   same sender (1049 pairs): weekday day 0.106, weekend day 0.034, night 0.017; weekday minus night +0.090
+[sd]   same receiver (1067 pairs): weekday day 0.190, weekend day 0.170, night 0.132; weekday minus night +0.059
+[sd]   share node (2107 pairs): weekday day 0.103, weekend day 0.032, night 0.022; weekday minus night +0.083
+[sd]   none (15387 pairs): weekday day 0.055, weekend day 0.001, night 0.006; weekday minus night +0.050
+[sd] pairs that move together most more on weekday days than at night: 9-18&24-4 (none, 0.49 vs -0.60), 9-18&18-4 (share node, 0.50 vs -0.53), 9-18&15-22 (none, 0.48 vs -0.53), 7-4&9-18 (none, 0.42 vs -0.53), 9-18&23-4 (none, 0.42 vs -0.51), 9-18&13-22 (none, 0.36 vs -0.53), 9-18&15-4 (none, 0.35 vs -0.54), 9-18&12-4 (none, 0.41 vs -0.48), 3-8&15-24 (none, 0.25 vs -0.62), 4-6&22-24 (none, 0.42 vs -0.43)
+[change] pairs sharing no node: correlation of 'weekday minus night' with the distance between the link middles -0.011; near (< 60 map units) +0.001, far (>= 150) -0.000
+[sd] pairs sharing no node: correlation of 'weekday minus night' with the distance between the link middles -0.054; near (< 60 map units) +0.071, far (>= 150) +0.046
