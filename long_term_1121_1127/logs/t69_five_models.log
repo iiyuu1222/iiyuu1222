@@ -1,0 +1,2 @@
+[features] links 148, nodes 18, rooms with links ['5241', '5251', '5261', '5262', '5274', '5341', '5351', '5374', '5451']
+[setup] weekdays only; a period gets the class with the largest mean probability over its windows; chance: period 16.67 %, weekday x period 3.33 %
