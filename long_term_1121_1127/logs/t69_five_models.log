@@ -5,3 +5,4 @@
 [P] F1 w1+w2 -> w3: tree period 43.33 %, slot 20.00 %; rf period 53.33 %, slot 30.00 %; xgb period 50.00 %, slot 30.00 %; lgbm period 50.00 %, slot 30.00 %; svm period 50.00 %, slot 23.33 %; lda period 50.00 %, slot 23.33 %
 [P] F1 w1+w3 -> w2: tree period 60.00 %, slot 16.67 %; rf period 63.33 %, slot 20.00 %; xgb period 66.67 %, slot 13.33 %; lgbm period 63.33 %, slot 16.67 %; svm period 66.67 %, slot 16.67 %; lda period 63.33 %, slot 10.00 %
 [P] F1 w2+w3 -> w1: tree period 60.00 %, slot 36.67 %; rf period 60.00 %, slot 26.67 %; xgb period 46.67 %, slot 23.33 %; lgbm period 50.00 %, slot 23.33 %; svm period 53.33 %, slot 20.00 %; lda period 56.67 %, slot 26.67 %
+[P] F0 w1 -> w2: tree period 53.33 %, slot 0.00 %; rf period 60.00 %, slot 6.67 %; xgb period 60.00 %, slot 3.33 %; lgbm period 53.33 %, slot 3.33 %; svm period 60.00 %, slot 6.67 %; lda period 63.33 %, slot 0.00 %
