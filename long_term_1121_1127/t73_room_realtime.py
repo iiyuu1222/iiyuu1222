@@ -11,7 +11,8 @@ The rest is as t72: per room L2 logistic regression (C = 0.05, balanced), 1 if p
 periods with other bookings left out, two weeks to train (3 tests) and one week (2 tests), nothing tuned on the test.
 Also "t72" (whole period + both breaks) and "usual" (no radio, as t72) for comparison.
 
-Output fig_room_realtime (.png/.pdf), t73_room_realtime_numbers.txt, t73_room_realtime_scores.csv
+Output fig_room_realtime (.png/.pdf), t73_room_realtime_numbers.txt, t73_room_realtime_scores.csv,
+t73_room_realtime_rooms.csv (per room), t73_room_realtime_answers.csv (every answer)
 """
 import os
 import warnings
@@ -97,6 +98,24 @@ def main():
                                 precision=((z.radio == 1) & (z.truth == 1)).sum() / max(1, (z.radio == 1).sum())))
     R = pd.DataFrame(out)
     R.to_csv(os.path.join(W.HERE, "t73_room_realtime_scores.csv"), index=False, float_format="%.4f")
+    AA = pd.concat([A.assign(when=str(k)) for k, A in answers.items()], ignore_index=True)
+    AA.to_csv(os.path.join(W.HERE, "t73_room_realtime_answers.csv"), index=False)
+    rr = []
+    for sch in ("two weeks", "one week"):
+        x = AA[AA.train.str.contains(r"\+")] if sch == "two weeks" else AA[~AA.train.str.contains(r"\+")]
+        for room in ROOMS:
+            z = x[x.room == room]
+            r = dict(scheme=sch, room=room, node=room in NODE_ROOMS, n=int((z.when == "t72").sum()),
+                     n_class=int(z[z.when == "t72"].truth.sum()), usual=(z[z.when == "t72"].usual == z[z.when == "t72"].truth).mean())
+            for k in [str(m) for m in MINUTES] + ["t72"]:
+                w = z[z.when == k]
+                r[f"radio_{k}"] = (w.radio == w.truth).mean()
+            rr.append(r)
+    RR = pd.DataFrame(rr)
+    RR.to_csv(os.path.join(W.HERE, "t73_room_realtime_rooms.csv"), index=False, float_format="%.4f")
+    for r in RR.itertuples():
+        N(f"[{r.scheme}]   {r.room}{' (node inside)' if r.node else ''}: {r.n} periods, {r.n_class} with class; usual {pct(r.usual)}; "
+          + ", ".join(f"radio at {m} min {pct(getattr(r, f'radio_{m}'))}" for m in MINUTES) + f", radio t72 {pct(r.radio_t72)}")
     for r in R.itertuples():
         when = "whole period + both breaks (t72)" if r.when == "t72" else f"{r.when} min after the start"
         N(f"[{r.scheme}] {r.group} ({r.n} room-periods) at {when}: radio right {pct(r.radio)} "
