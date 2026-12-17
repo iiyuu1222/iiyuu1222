@@ -19,63 +19,63 @@ w1 -> w2 done
   w1 -> w3: cnn done
   w1 -> w3: gru done
 w1 -> w3 done
-[two weeks] node rooms: usual: 0/1 right 90.49 %, within-period AUC 0.500, same-moment same-floor pair test 85.51 %
-[two weeks] node rooms: logistic: 0/1 right 92.40 %, within-period AUC 0.804, same-moment same-floor pair test 93.83 %
-[two weeks] node rooms: tree: 0/1 right 82.89 %, within-period AUC 0.670, same-moment same-floor pair test 82.99 %
-[two weeks] node rooms: rf: 0/1 right 92.02 %, within-period AUC 0.831, same-moment same-floor pair test 94.39 %
-[two weeks] node rooms: xgb: 0/1 right 91.63 %, within-period AUC 0.771, same-moment same-floor pair test 89.91 %
-[two weeks] node rooms: lgbm: 0/1 right 90.87 %, within-period AUC 0.835, same-moment same-floor pair test 88.41 %
-[two weeks] node rooms: svm: 0/1 right 87.83 %, within-period AUC 0.803, same-moment same-floor pair test 91.96 %
-[two weeks] node rooms: mlp: 0/1 right 92.78 %, within-period AUC 0.835, same-moment same-floor pair test 92.52 %
-[two weeks] node rooms: cnn: 0/1 right 88.21 %, within-period AUC 0.634, same-moment same-floor pair test 88.79 %
-[two weeks] node rooms: gru: 0/1 right 89.35 %, within-period AUC 0.729, same-moment same-floor pair test 92.52 %
-[two weeks] other rooms: usual: 0/1 right 77.30 %, within-period AUC 0.500, same-moment same-floor pair test 71.08 %
-[two weeks] other rooms: logistic: 0/1 right 80.27 %, within-period AUC 0.708, same-moment same-floor pair test 76.23 %
-[two weeks] other rooms: tree: 0/1 right 67.84 %, within-period AUC 0.539, same-moment same-floor pair test 56.52 %
-[two weeks] other rooms: rf: 0/1 right 78.11 %, within-period AUC 0.696, same-moment same-floor pair test 68.95 %
-[two weeks] other rooms: xgb: 0/1 right 77.97 %, within-period AUC 0.663, same-moment same-floor pair test 67.80 %
-[two weeks] other rooms: lgbm: 0/1 right 77.30 %, within-period AUC 0.642, same-moment same-floor pair test 66.81 %
-[two weeks] other rooms: svm: 0/1 right 76.89 %, within-period AUC 0.636, same-moment same-floor pair test 68.78 %
-[two weeks] other rooms: mlp: 0/1 right 80.14 %, within-period AUC 0.702, same-moment same-floor pair test 75.79 %
-[two weeks] other rooms: cnn: 0/1 right 74.86 %, within-period AUC 0.619, same-moment same-floor pair test 63.53 %
-[two weeks] other rooms: gru: 0/1 right 74.73 %, within-period AUC 0.580, same-moment same-floor pair test 60.79 %
-[two weeks] all 12 rooms: usual: 0/1 right 80.76 %, within-period AUC 0.500, same-moment same-floor pair test 76.42 %
-[two weeks] all 12 rooms: logistic: 0/1 right 83.45 %, within-period AUC 0.732, same-moment same-floor pair test 82.73 %
-[two weeks] all 12 rooms: tree: 0/1 right 71.78 %, within-period AUC 0.572, same-moment same-floor pair test 66.30 %
-[two weeks] all 12 rooms: rf: 0/1 right 81.75 %, within-period AUC 0.730, same-moment same-floor pair test 78.35 %
-[two weeks] all 12 rooms: xgb: 0/1 right 81.56 %, within-period AUC 0.690, same-moment same-floor pair test 75.97 %
-[two weeks] all 12 rooms: lgbm: 0/1 right 80.86 %, within-period AUC 0.690, same-moment same-floor pair test 74.79 %
-[two weeks] all 12 rooms: svm: 0/1 right 79.76 %, within-period AUC 0.678, same-moment same-floor pair test 77.35 %
-[two weeks] all 12 rooms: mlp: 0/1 right 83.45 %, within-period AUC 0.735, same-moment same-floor pair test 81.98 %
-[two weeks] all 12 rooms: cnn: 0/1 right 78.36 %, within-period AUC 0.622, same-moment same-floor pair test 72.86 %
-[two weeks] all 12 rooms: gru: 0/1 right 78.56 %, within-period AUC 0.617, same-moment same-floor pair test 72.51 %
-[one week] node rooms: usual: 0/1 right 89.33 %, within-period AUC 0.500, same-moment same-floor pair test 84.22 %
-[one week] node rooms: logistic: 0/1 right 83.71 %, within-period AUC 0.838, same-moment same-floor pair test 88.33 %
-[one week] node rooms: tree: 0/1 right 79.21 %, within-period AUC 0.706, same-moment same-floor pair test 81.56 %
-[one week] node rooms: rf: 0/1 right 87.64 %, within-period AUC 0.906, same-moment same-floor pair test 91.11 %
-[one week] node rooms: xgb: 0/1 right 88.20 %, within-period AUC 0.942, same-moment same-floor pair test 89.39 %
-[one week] node rooms: lgbm: 0/1 right 89.33 %, within-period AUC 0.928, same-moment same-floor pair test 89.66 %
-[one week] node rooms: svm: 0/1 right 85.96 %, within-period AUC 0.682, same-moment same-floor pair test 85.94 %
-[one week] node rooms: mlp: 0/1 right 85.39 %, within-period AUC 0.795, same-moment same-floor pair test 86.74 %
-[one week] node rooms: cnn: 0/1 right 87.08 %, within-period AUC 0.533, same-moment same-floor pair test 86.21 %
-[one week] node rooms: gru: 0/1 right 87.64 %, within-period AUC 0.617, same-moment same-floor pair test 88.06 %
-[one week] other rooms: usual: 0/1 right 77.91 %, within-period AUC 0.500, same-moment same-floor pair test 70.23 %
-[one week] other rooms: logistic: 0/1 right 77.10 %, within-period AUC 0.566, same-moment same-floor pair test 70.96 %
-[one week] other rooms: tree: 0/1 right 61.15 %, within-period AUC 0.548, same-moment same-floor pair test 60.20 %
-[one week] other rooms: rf: 0/1 right 76.28 %, within-period AUC 0.619, same-moment same-floor pair test 69.74 %
-[one week] other rooms: xgb: 0/1 right 67.89 %, within-period AUC 0.605, same-moment same-floor pair test 69.66 %
-[one week] other rooms: lgbm: 0/1 right 72.80 %, within-period AUC 0.589, same-moment same-floor pair test 61.99 %
-[one week] other rooms: svm: 0/1 right 66.05 %, within-period AUC 0.543, same-moment same-floor pair test 66.23 %
-[one week] other rooms: mlp: 0/1 right 76.48 %, within-period AUC 0.592, same-moment same-floor pair test 71.29 %
-[one week] other rooms: cnn: 0/1 right 75.46 %, within-period AUC 0.575, same-moment same-floor pair test 70.47 %
-[one week] other rooms: gru: 0/1 right 72.60 %, within-period AUC 0.554, same-moment same-floor pair test 66.88 %
-[one week] all 12 rooms: usual: 0/1 right 80.96 %, within-period AUC 0.500, same-moment same-floor pair test 75.56 %
-[one week] all 12 rooms: logistic: 0/1 right 78.86 %, within-period AUC 0.634, same-moment same-floor pair test 77.58 %
-[one week] all 12 rooms: tree: 0/1 right 65.97 %, within-period AUC 0.588, same-moment same-floor pair test 68.33 %
-[one week] all 12 rooms: rf: 0/1 right 79.31 %, within-period AUC 0.691, same-moment same-floor pair test 77.88 %
-[one week] all 12 rooms: xgb: 0/1 right 73.31 %, within-period AUC 0.689, same-moment same-floor pair test 77.17 %
-[one week] all 12 rooms: lgbm: 0/1 right 77.21 %, within-period AUC 0.674, same-moment same-floor pair test 72.53 %
-[one week] all 12 rooms: svm: 0/1 right 71.36 %, within-period AUC 0.578, same-moment same-floor pair test 73.74 %
-[one week] all 12 rooms: mlp: 0/1 right 78.86 %, within-period AUC 0.643, same-moment same-floor pair test 77.17 %
-[one week] all 12 rooms: cnn: 0/1 right 78.56 %, within-period AUC 0.564, same-moment same-floor pair test 76.46 %
-[one week] all 12 rooms: gru: 0/1 right 76.61 %, within-period AUC 0.570, same-moment same-floor pair test 74.95 %
+[two weeks] node rooms: usual: 0/1 right 90.49 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[two weeks] node rooms: logistic: 0/1 right 92.40 %, within-period AUC 0.804, same-period same-floor pair test 84.51 %
+[two weeks] node rooms: tree: 0/1 right 82.89 %, within-period AUC 0.670, same-period same-floor pair test 81.69 %
+[two weeks] node rooms: rf: 0/1 right 92.02 %, within-period AUC 0.831, same-period same-floor pair test 90.14 %
+[two weeks] node rooms: xgb: 0/1 right 91.63 %, within-period AUC 0.771, same-period same-floor pair test 88.73 %
+[two weeks] node rooms: lgbm: 0/1 right 90.87 %, within-period AUC 0.835, same-period same-floor pair test 88.73 %
+[two weeks] node rooms: svm: 0/1 right 87.83 %, within-period AUC 0.803, same-period same-floor pair test 84.51 %
+[two weeks] node rooms: mlp: 0/1 right 92.78 %, within-period AUC 0.835, same-period same-floor pair test 85.91 %
+[two weeks] node rooms: cnn: 0/1 right 88.21 %, within-period AUC 0.634, same-period same-floor pair test 69.02 %
+[two weeks] node rooms: gru: 0/1 right 89.35 %, within-period AUC 0.729, same-period same-floor pair test 81.69 %
+[two weeks] other rooms: usual: 0/1 right 77.30 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[two weeks] other rooms: logistic: 0/1 right 80.27 %, within-period AUC 0.708, same-period same-floor pair test 77.78 %
+[two weeks] other rooms: tree: 0/1 right 67.84 %, within-period AUC 0.539, same-period same-floor pair test 56.84 %
+[two weeks] other rooms: rf: 0/1 right 78.11 %, within-period AUC 0.696, same-period same-floor pair test 75.21 %
+[two weeks] other rooms: xgb: 0/1 right 77.97 %, within-period AUC 0.663, same-period same-floor pair test 66.67 %
+[two weeks] other rooms: lgbm: 0/1 right 77.30 %, within-period AUC 0.642, same-period same-floor pair test 59.83 %
+[two weeks] other rooms: svm: 0/1 right 76.89 %, within-period AUC 0.636, same-period same-floor pair test 68.38 %
+[two weeks] other rooms: mlp: 0/1 right 80.14 %, within-period AUC 0.702, same-period same-floor pair test 80.34 %
+[two weeks] other rooms: cnn: 0/1 right 74.86 %, within-period AUC 0.619, same-period same-floor pair test 66.67 %
+[two weeks] other rooms: gru: 0/1 right 74.73 %, within-period AUC 0.580, same-period same-floor pair test 58.97 %
+[two weeks] all 12 rooms: usual: 0/1 right 80.76 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[two weeks] all 12 rooms: logistic: 0/1 right 83.45 %, within-period AUC 0.732, same-period same-floor pair test 80.32 %
+[two weeks] all 12 rooms: tree: 0/1 right 71.78 %, within-period AUC 0.572, same-period same-floor pair test 66.22 %
+[two weeks] all 12 rooms: rf: 0/1 right 81.75 %, within-period AUC 0.730, same-period same-floor pair test 80.85 %
+[two weeks] all 12 rooms: xgb: 0/1 right 81.56 %, within-period AUC 0.690, same-period same-floor pair test 75.00 %
+[two weeks] all 12 rooms: lgbm: 0/1 right 80.86 %, within-period AUC 0.690, same-period same-floor pair test 70.74 %
+[two weeks] all 12 rooms: svm: 0/1 right 79.76 %, within-period AUC 0.678, same-period same-floor pair test 74.47 %
+[two weeks] all 12 rooms: mlp: 0/1 right 83.45 %, within-period AUC 0.735, same-period same-floor pair test 82.45 %
+[two weeks] all 12 rooms: cnn: 0/1 right 78.36 %, within-period AUC 0.622, same-period same-floor pair test 67.55 %
+[two weeks] all 12 rooms: gru: 0/1 right 78.56 %, within-period AUC 0.617, same-period same-floor pair test 67.55 %
+[one week] node rooms: usual: 0/1 right 89.33 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[one week] node rooms: logistic: 0/1 right 83.71 %, within-period AUC 0.838, same-period same-floor pair test 73.08 %
+[one week] node rooms: tree: 0/1 right 79.21 %, within-period AUC 0.706, same-period same-floor pair test 75.96 %
+[one week] node rooms: rf: 0/1 right 87.64 %, within-period AUC 0.906, same-period same-floor pair test 90.38 %
+[one week] node rooms: xgb: 0/1 right 88.20 %, within-period AUC 0.942, same-period same-floor pair test 96.15 %
+[one week] node rooms: lgbm: 0/1 right 89.33 %, within-period AUC 0.928, same-period same-floor pair test 90.38 %
+[one week] node rooms: svm: 0/1 right 85.96 %, within-period AUC 0.682, same-period same-floor pair test 69.23 %
+[one week] node rooms: mlp: 0/1 right 85.39 %, within-period AUC 0.795, same-period same-floor pair test 67.31 %
+[one week] node rooms: cnn: 0/1 right 87.08 %, within-period AUC 0.533, same-period same-floor pair test 55.77 %
+[one week] node rooms: gru: 0/1 right 87.64 %, within-period AUC 0.617, same-period same-floor pair test 71.15 %
+[one week] other rooms: usual: 0/1 right 77.91 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[one week] other rooms: logistic: 0/1 right 77.10 %, within-period AUC 0.566, same-period same-floor pair test 63.75 %
+[one week] other rooms: tree: 0/1 right 61.15 %, within-period AUC 0.548, same-period same-floor pair test 56.88 %
+[one week] other rooms: rf: 0/1 right 76.28 %, within-period AUC 0.619, same-period same-floor pair test 66.25 %
+[one week] other rooms: xgb: 0/1 right 67.89 %, within-period AUC 0.605, same-period same-floor pair test 66.25 %
+[one week] other rooms: lgbm: 0/1 right 72.80 %, within-period AUC 0.589, same-period same-floor pair test 50.00 %
+[one week] other rooms: svm: 0/1 right 66.05 %, within-period AUC 0.543, same-period same-floor pair test 60.00 %
+[one week] other rooms: mlp: 0/1 right 76.48 %, within-period AUC 0.592, same-period same-floor pair test 65.00 %
+[one week] other rooms: cnn: 0/1 right 75.46 %, within-period AUC 0.575, same-period same-floor pair test 65.00 %
+[one week] other rooms: gru: 0/1 right 72.60 %, within-period AUC 0.554, same-period same-floor pair test 58.75 %
+[one week] all 12 rooms: usual: 0/1 right 80.96 %, within-period AUC 0.500, same-period same-floor pair test 50.00 %
+[one week] all 12 rooms: logistic: 0/1 right 78.86 %, within-period AUC 0.634, same-period same-floor pair test 67.42 %
+[one week] all 12 rooms: tree: 0/1 right 65.97 %, within-period AUC 0.588, same-period same-floor pair test 64.39 %
+[one week] all 12 rooms: rf: 0/1 right 79.31 %, within-period AUC 0.691, same-period same-floor pair test 75.76 %
+[one week] all 12 rooms: xgb: 0/1 right 73.31 %, within-period AUC 0.689, same-period same-floor pair test 78.03 %
+[one week] all 12 rooms: lgbm: 0/1 right 77.21 %, within-period AUC 0.674, same-period same-floor pair test 65.91 %
+[one week] all 12 rooms: svm: 0/1 right 71.36 %, within-period AUC 0.578, same-period same-floor pair test 63.64 %
+[one week] all 12 rooms: mlp: 0/1 right 78.86 %, within-period AUC 0.643, same-period same-floor pair test 65.91 %
+[one week] all 12 rooms: cnn: 0/1 right 78.56 %, within-period AUC 0.564, same-period same-floor pair test 61.36 %
+[one week] all 12 rooms: gru: 0/1 right 76.61 %, within-period AUC 0.570, same-period same-floor pair test 63.64 %

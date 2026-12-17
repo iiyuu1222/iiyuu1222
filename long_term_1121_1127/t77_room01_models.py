@@ -278,7 +278,7 @@ def summary(R):
             for k in [k for k in MODELS if k in set(x.model)]:
                 a = agg(x[m & (x.model == k)])
                 N(f"[{sch}] {grp}: {k}: 0/1 right {pct(a['accuracy'])}, within-period AUC {a['within_auc']:.3f}, "
-                  f"same-moment same-floor pair test {pct(a['pair'])}")
+                  f"same-period same-floor pair test {pct(a['pair'])}")
 
 
 def figure(R=None):
@@ -295,7 +295,7 @@ def figure(R=None):
            "svm": "#8e3b8e", "mlp": "#f2b48a", "cnn": "#d0632b", "gru": "#8a3a12"}
     for a_, (metric, title, lo, hi) in zip(ax, (("accuracy", "0/1 の正解率（%）", 0.6, 1.0),
                                                 ("within_auc", "同じ時限どうしの AUC（時間帯の助けなし）", 0.3, 1.0),
-                                                ("pair", "同じ時刻に同じ階のどの部屋かを見分けた割合（%）", 0.3, 1.0))):
+                                                ("pair", "同じ時限で、同じ階のどの部屋かを見分けた割合（%）", 0.3, 1.0))):
         xs = np.arange(len(groups))
         wb = 0.8 / len(models)
         for j, k in enumerate(models):
@@ -327,5 +327,13 @@ if __name__ == "__main__":
     import sys
     if "--figure" in sys.argv:
         figure()
+    elif "--summary" in sys.argv:
+        R = pd.read_csv(os.path.join(W.HERE, "t77_room01_models.csv"), dtype={"room": str})
+        head = [l for l in open(N.path, encoding="utf-8").read().splitlines() if not l.startswith("[")]
+        for l in head:
+            N(l)
+        summary(R)
+        figure(R)
+        N.save()
     else:
         main()
