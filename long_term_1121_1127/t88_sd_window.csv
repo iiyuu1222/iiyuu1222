@@ -1,0 +1,2401 @@
+L,values,train,test,room,model,n,right,within_auc
+5,all three,w1+w2,w3,5241,usual,24,14,0.5000
+5,all three,w1+w2,w3,5241,logistic,24,13,0.5909
+5,all three,w1+w2,w3,5241,rf,24,16,0.5455
+5,all three,w1+w2,w3,5241,mlp,24,16,0.6818
+5,all three,w1+w2,w3,5242,usual,29,22,0.5000
+5,all three,w1+w2,w3,5242,logistic,29,20,0.6000
+5,all three,w1+w2,w3,5242,rf,29,22,0.6750
+5,all three,w1+w2,w3,5242,mlp,29,20,0.7500
+5,all three,w1+w2,w3,5251,usual,30,26,0.5000
+5,all three,w1+w2,w3,5251,logistic,30,28,1.0000
+5,all three,w1+w2,w3,5251,rf,30,28,0.8571
+5,all three,w1+w2,w3,5251,mlp,30,28,1.0000
+5,all three,w1+w2,w3,5261,usual,28,21,0.5000
+5,all three,w1+w2,w3,5261,logistic,28,22,0.7895
+5,all three,w1+w2,w3,5261,rf,28,19,0.8684
+5,all three,w1+w2,w3,5261,mlp,28,23,0.6842
+5,all three,w1+w2,w3,5262,usual,28,19,0.5000
+5,all three,w1+w2,w3,5262,logistic,28,20,0.6538
+5,all three,w1+w2,w3,5262,rf,28,23,0.9231
+5,all three,w1+w2,w3,5262,mlp,28,24,0.6538
+5,all three,w1+w2,w3,5274,usual,30,26,0.5000
+5,all three,w1+w2,w3,5274,logistic,30,25,0.6429
+5,all three,w1+w2,w3,5274,rf,30,26,0.6429
+5,all three,w1+w2,w3,5274,mlp,30,24,0.5714
+5,all three,w1+w2,w3,5341,usual,26,19,0.5000
+5,all three,w1+w2,w3,5341,logistic,26,19,0.7143
+5,all three,w1+w2,w3,5341,rf,26,18,0.4524
+5,all three,w1+w2,w3,5341,mlp,26,19,0.5238
+5,all three,w1+w2,w3,5342,usual,28,24,0.5000
+5,all three,w1+w2,w3,5342,logistic,28,24,0.6154
+5,all three,w1+w2,w3,5342,rf,28,24,0.4615
+5,all three,w1+w2,w3,5342,mlp,28,22,0.5385
+5,all three,w1+w2,w3,5351,usual,28,25,0.5000
+5,all three,w1+w2,w3,5351,logistic,28,25,1.0000
+5,all three,w1+w2,w3,5351,rf,28,25,0.8182
+5,all three,w1+w2,w3,5351,mlp,28,24,0.9091
+5,all three,w1+w2,w3,5374,usual,28,24,0.5000
+5,all three,w1+w2,w3,5374,logistic,28,25,0.8000
+5,all three,w1+w2,w3,5374,rf,28,24,0.6000
+5,all three,w1+w2,w3,5374,mlp,28,23,0.7000
+5,all three,w1+w2,w3,5441,usual,24,20,0.5000
+5,all three,w1+w2,w3,5441,logistic,24,19,0.5000
+5,all three,w1+w2,w3,5441,rf,24,18,0.2000
+5,all three,w1+w2,w3,5441,mlp,24,20,0.7000
+5,all three,w1+w2,w3,5451,usual,30,27,0.5000
+5,all three,w1+w2,w3,5451,logistic,30,25,1.0000
+5,all three,w1+w2,w3,5451,rf,30,26,1.0000
+5,all three,w1+w2,w3,5451,mlp,30,26,0.9000
+5,all three,w1+w3,w2,5241,usual,25,16,0.5000
+5,all three,w1+w3,w2,5241,logistic,25,15,0.5714
+5,all three,w1+w3,w2,5241,rf,25,15,0.6190
+5,all three,w1+w3,w2,5241,mlp,25,17,0.5714
+5,all three,w1+w3,w2,5242,usual,27,22,0.5000
+5,all three,w1+w3,w2,5242,logistic,27,23,0.6923
+5,all three,w1+w3,w2,5242,rf,27,22,0.4615
+5,all three,w1+w3,w2,5242,mlp,27,23,0.8462
+5,all three,w1+w3,w2,5251,usual,30,27,0.5000
+5,all three,w1+w3,w2,5251,logistic,30,27,0.7500
+5,all three,w1+w3,w2,5251,rf,30,28,0.8333
+5,all three,w1+w3,w2,5251,mlp,30,25,0.7500
+5,all three,w1+w3,w2,5261,usual,30,22,0.5000
+5,all three,w1+w3,w2,5261,logistic,30,26,1.0000
+5,all three,w1+w3,w2,5261,rf,30,24,0.8333
+5,all three,w1+w3,w2,5261,mlp,30,26,0.8333
+5,all three,w1+w3,w2,5262,usual,28,19,0.5000
+5,all three,w1+w3,w2,5262,logistic,28,21,0.7692
+5,all three,w1+w3,w2,5262,rf,28,21,0.5769
+5,all three,w1+w3,w2,5262,mlp,28,22,0.6923
+5,all three,w1+w3,w2,5274,usual,30,26,0.5000
+5,all three,w1+w3,w2,5274,logistic,30,27,1.0000
+5,all three,w1+w3,w2,5274,rf,30,26,0.8571
+5,all three,w1+w3,w2,5274,mlp,30,26,1.0000
+5,all three,w1+w3,w2,5341,usual,26,21,0.5000
+5,all three,w1+w3,w2,5341,logistic,26,22,0.7857
+5,all three,w1+w3,w2,5341,rf,26,21,0.7143
+5,all three,w1+w3,w2,5341,mlp,26,21,0.7143
+5,all three,w1+w3,w2,5342,usual,24,21,0.5000
+5,all three,w1+w3,w2,5342,logistic,24,20,0.4444
+5,all three,w1+w3,w2,5342,rf,24,19,0.4444
+5,all three,w1+w3,w2,5342,mlp,24,19,0.5556
+5,all three,w1+w3,w2,5351,usual,30,27,0.5000
+5,all three,w1+w3,w2,5351,logistic,30,27,0.9167
+5,all three,w1+w3,w2,5351,rf,30,28,1.0000
+5,all three,w1+w3,w2,5351,mlp,30,27,0.9167
+5,all three,w1+w3,w2,5374,usual,30,25,0.5000
+5,all three,w1+w3,w2,5374,logistic,30,26,0.5000
+5,all three,w1+w3,w2,5374,rf,30,23,0.4167
+5,all three,w1+w3,w2,5374,mlp,30,25,0.5000
+5,all three,w1+w3,w2,5441,usual,24,19,0.5000
+5,all three,w1+w3,w2,5441,logistic,24,16,0.4286
+5,all three,w1+w3,w2,5441,rf,24,18,0.7143
+5,all three,w1+w3,w2,5441,mlp,24,18,0.3571
+5,all three,w1+w3,w2,5451,usual,30,27,0.5000
+5,all three,w1+w3,w2,5451,logistic,30,30,1.0000
+5,all three,w1+w3,w2,5451,rf,30,30,1.0000
+5,all three,w1+w3,w2,5451,mlp,30,29,1.0000
+5,all three,w2+w3,w1,5241,usual,27,16,0.5000
+5,all three,w2+w3,w1,5241,logistic,27,15,0.6667
+5,all three,w2+w3,w1,5241,rf,27,16,0.6667
+5,all three,w2+w3,w1,5241,mlp,27,18,0.7083
+5,all three,w2+w3,w1,5242,usual,27,21,0.5000
+5,all three,w2+w3,w1,5242,logistic,27,20,0.6111
+5,all three,w2+w3,w1,5242,rf,27,20,0.3889
+5,all three,w2+w3,w1,5242,mlp,27,20,0.6111
+5,all three,w2+w3,w1,5251,usual,29,26,0.5000
+5,all three,w2+w3,w1,5251,logistic,29,27,1.0000
+5,all three,w2+w3,w1,5251,rf,29,28,1.0000
+5,all three,w2+w3,w1,5251,mlp,29,27,0.9091
+5,all three,w2+w3,w1,5261,usual,30,22,0.5000
+5,all three,w2+w3,w1,5261,logistic,30,24,0.8750
+5,all three,w2+w3,w1,5261,rf,30,24,0.8333
+5,all three,w2+w3,w1,5261,mlp,30,24,0.8333
+5,all three,w2+w3,w1,5262,usual,30,20,0.5000
+5,all three,w2+w3,w1,5262,logistic,30,23,0.7143
+5,all three,w2+w3,w1,5262,rf,30,22,0.6429
+5,all three,w2+w3,w1,5262,mlp,30,24,0.7143
+5,all three,w2+w3,w1,5274,usual,30,26,0.5000
+5,all three,w2+w3,w1,5274,logistic,30,23,0.4286
+5,all three,w2+w3,w1,5274,rf,30,26,0.3571
+5,all three,w2+w3,w1,5274,mlp,30,23,0.5000
+5,all three,w2+w3,w1,5341,usual,26,20,0.5000
+5,all three,w2+w3,w1,5341,logistic,26,23,1.0000
+5,all three,w2+w3,w1,5341,rf,26,21,0.9167
+5,all three,w2+w3,w1,5341,mlp,26,20,0.9167
+5,all three,w2+w3,w1,5342,usual,27,22,0.5000
+5,all three,w2+w3,w1,5342,logistic,27,23,0.5625
+5,all three,w2+w3,w1,5342,rf,27,22,0.5625
+5,all three,w2+w3,w1,5342,mlp,27,20,0.4375
+5,all three,w2+w3,w1,5351,usual,29,27,0.5000
+5,all three,w2+w3,w1,5351,logistic,29,26,0.8750
+5,all three,w2+w3,w1,5351,rf,29,25,0.6250
+5,all three,w2+w3,w1,5351,mlp,29,25,0.7500
+5,all three,w2+w3,w1,5374,usual,29,25,0.5000
+5,all three,w2+w3,w1,5374,logistic,29,24,0.5000
+5,all three,w2+w3,w1,5374,rf,29,25,0.6000
+5,all three,w2+w3,w1,5374,mlp,29,24,0.5000
+5,all three,w2+w3,w1,5441,usual,25,20,0.5000
+5,all three,w2+w3,w1,5441,logistic,25,20,0.6429
+5,all three,w2+w3,w1,5441,rf,25,19,0.4643
+5,all three,w2+w3,w1,5441,mlp,25,19,0.4286
+5,all three,w2+w3,w1,5451,usual,27,26,0.5000
+5,all three,w2+w3,w1,5451,logistic,27,25,0.0000
+5,all three,w2+w3,w1,5451,rf,27,24,0.3333
+5,all three,w2+w3,w1,5451,mlp,27,24,0.0000
+5,all three,w1,w2,5241,usual,25,16,0.5000
+5,all three,w1,w2,5241,logistic,25,14,0.4762
+5,all three,w1,w2,5241,rf,25,13,0.6190
+5,all three,w1,w2,5241,mlp,25,14,0.5238
+5,all three,w1,w2,5242,usual,27,22,0.5000
+5,all three,w1,w2,5242,logistic,27,22,0.6923
+5,all three,w1,w2,5242,rf,27,21,0.4615
+5,all three,w1,w2,5242,mlp,27,24,0.7692
+5,all three,w1,w2,5251,usual,30,27,0.5000
+5,all three,w1,w2,5251,logistic,30,27,0.6667
+5,all three,w1,w2,5251,rf,30,27,0.9167
+5,all three,w1,w2,5251,mlp,30,26,0.6667
+5,all three,w1,w2,5261,usual,30,22,0.5000
+5,all three,w1,w2,5261,logistic,30,24,0.8750
+5,all three,w1,w2,5261,rf,30,20,0.8750
+5,all three,w1,w2,5261,mlp,30,25,0.7917
+5,all three,w1,w2,5262,usual,28,19,0.5000
+5,all three,w1,w2,5262,logistic,28,18,0.5385
+5,all three,w1,w2,5262,rf,28,18,0.5769
+5,all three,w1,w2,5262,mlp,28,19,0.6154
+5,all three,w1,w2,5274,usual,30,26,0.5000
+5,all three,w1,w2,5274,logistic,30,26,0.7857
+5,all three,w1,w2,5274,rf,30,25,0.5714
+5,all three,w1,w2,5274,mlp,30,25,0.8571
+5,all three,w1,w2,5341,usual,26,21,0.5000
+5,all three,w1,w2,5341,logistic,26,20,0.6429
+5,all three,w1,w2,5341,rf,26,21,0.4286
+5,all three,w1,w2,5341,mlp,26,20,0.5714
+5,all three,w1,w2,5342,usual,24,21,0.5000
+5,all three,w1,w2,5342,logistic,24,17,0.1111
+5,all three,w1,w2,5342,rf,24,20,0.3333
+5,all three,w1,w2,5342,mlp,24,18,0.1111
+5,all three,w1,w2,5351,usual,30,27,0.5000
+5,all three,w1,w2,5351,logistic,30,24,0.6667
+5,all three,w1,w2,5351,rf,30,26,0.8333
+5,all three,w1,w2,5351,mlp,30,24,0.5833
+5,all three,w1,w2,5374,usual,30,25,0.5000
+5,all three,w1,w2,5374,logistic,30,23,0.1667
+5,all three,w1,w2,5374,rf,30,24,0.3333
+5,all three,w1,w2,5374,mlp,30,23,0.2500
+5,all three,w1,w2,5441,usual,24,19,0.5000
+5,all three,w1,w2,5441,logistic,24,17,0.3571
+5,all three,w1,w2,5441,rf,24,18,0.7857
+5,all three,w1,w2,5441,mlp,24,17,0.3571
+5,all three,w1,w2,5451,usual,30,27,0.5000
+5,all three,w1,w2,5451,logistic,30,26,0.9000
+5,all three,w1,w2,5451,rf,30,24,1.0000
+5,all three,w1,w2,5451,mlp,30,26,0.8000
+5,all three,w1,w3,5241,usual,24,15,0.5000
+5,all three,w1,w3,5241,logistic,24,14,0.5909
+5,all three,w1,w3,5241,rf,24,14,0.7273
+5,all three,w1,w3,5241,mlp,24,15,0.6364
+5,all three,w1,w3,5242,usual,29,22,0.5000
+5,all three,w1,w3,5242,logistic,29,19,0.4000
+5,all three,w1,w3,5242,rf,29,19,0.5000
+5,all three,w1,w3,5242,mlp,29,22,0.7000
+5,all three,w1,w3,5251,usual,30,26,0.5000
+5,all three,w1,w3,5251,logistic,30,27,1.0000
+5,all three,w1,w3,5251,rf,30,28,1.0000
+5,all three,w1,w3,5251,mlp,30,27,1.0000
+5,all three,w1,w3,5261,usual,28,21,0.5000
+5,all three,w1,w3,5261,logistic,28,24,0.7895
+5,all three,w1,w3,5261,rf,28,18,1.0000
+5,all three,w1,w3,5261,mlp,28,23,0.7895
+5,all three,w1,w3,5262,usual,28,19,0.5000
+5,all three,w1,w3,5262,logistic,28,21,0.7692
+5,all three,w1,w3,5262,rf,28,17,0.6538
+5,all three,w1,w3,5262,mlp,28,22,0.6923
+5,all three,w1,w3,5274,usual,30,26,0.5000
+5,all three,w1,w3,5274,logistic,30,26,0.6429
+5,all three,w1,w3,5274,rf,30,24,0.7143
+5,all three,w1,w3,5274,mlp,30,25,0.7143
+5,all three,w1,w3,5341,usual,26,19,0.5000
+5,all three,w1,w3,5341,logistic,26,18,0.3810
+5,all three,w1,w3,5341,rf,26,18,0.2381
+5,all three,w1,w3,5341,mlp,26,17,0.3810
+5,all three,w1,w3,5342,usual,28,24,0.5000
+5,all three,w1,w3,5342,logistic,28,21,0.3846
+5,all three,w1,w3,5342,rf,28,24,0.6154
+5,all three,w1,w3,5342,mlp,28,22,0.3846
+5,all three,w1,w3,5351,usual,28,25,0.5000
+5,all three,w1,w3,5351,logistic,28,24,0.8182
+5,all three,w1,w3,5351,rf,28,23,0.8182
+5,all three,w1,w3,5351,mlp,28,24,0.9091
+5,all three,w1,w3,5374,usual,28,24,0.5000
+5,all three,w1,w3,5374,logistic,28,22,0.4000
+5,all three,w1,w3,5374,rf,28,24,0.5000
+5,all three,w1,w3,5374,mlp,28,23,0.4000
+5,all three,w1,w3,5441,usual,24,20,0.5000
+5,all three,w1,w3,5441,logistic,24,18,0.5000
+5,all three,w1,w3,5441,rf,24,19,0.4000
+5,all three,w1,w3,5441,mlp,24,20,0.5000
+5,all three,w1,w3,5451,usual,30,27,0.5000
+5,all three,w1,w3,5451,logistic,30,24,1.0000
+5,all three,w1,w3,5451,rf,30,23,1.0000
+5,all three,w1,w3,5451,mlp,30,24,0.9000
+5,sd+brk,w1+w2,w3,5241,usual,24,14,0.5000
+5,sd+brk,w1+w2,w3,5241,logistic,24,13,0.6364
+5,sd+brk,w1+w2,w3,5241,rf,24,16,0.7273
+5,sd+brk,w1+w2,w3,5241,mlp,24,15,0.6364
+5,sd+brk,w1+w2,w3,5242,usual,29,22,0.5000
+5,sd+brk,w1+w2,w3,5242,logistic,29,19,0.6000
+5,sd+brk,w1+w2,w3,5242,rf,29,22,0.7000
+5,sd+brk,w1+w2,w3,5242,mlp,29,21,0.7500
+5,sd+brk,w1+w2,w3,5251,usual,30,26,0.5000
+5,sd+brk,w1+w2,w3,5251,logistic,30,27,1.0000
+5,sd+brk,w1+w2,w3,5251,rf,30,28,1.0000
+5,sd+brk,w1+w2,w3,5251,mlp,30,28,1.0000
+5,sd+brk,w1+w2,w3,5261,usual,28,21,0.5000
+5,sd+brk,w1+w2,w3,5261,logistic,28,20,0.7368
+5,sd+brk,w1+w2,w3,5261,rf,28,21,0.8421
+5,sd+brk,w1+w2,w3,5261,mlp,28,19,0.5263
+5,sd+brk,w1+w2,w3,5262,usual,28,19,0.5000
+5,sd+brk,w1+w2,w3,5262,logistic,28,18,0.7308
+5,sd+brk,w1+w2,w3,5262,rf,28,22,0.7500
+5,sd+brk,w1+w2,w3,5262,mlp,28,18,0.6154
+5,sd+brk,w1+w2,w3,5274,usual,30,26,0.5000
+5,sd+brk,w1+w2,w3,5274,logistic,30,25,0.7143
+5,sd+brk,w1+w2,w3,5274,rf,30,26,0.7143
+5,sd+brk,w1+w2,w3,5274,mlp,30,25,0.7857
+5,sd+brk,w1+w2,w3,5341,usual,26,19,0.5000
+5,sd+brk,w1+w2,w3,5341,logistic,26,18,0.4762
+5,sd+brk,w1+w2,w3,5341,rf,26,17,0.3333
+5,sd+brk,w1+w2,w3,5341,mlp,26,18,0.2857
+5,sd+brk,w1+w2,w3,5342,usual,28,24,0.5000
+5,sd+brk,w1+w2,w3,5342,logistic,28,25,0.5385
+5,sd+brk,w1+w2,w3,5342,rf,28,24,0.5769
+5,sd+brk,w1+w2,w3,5342,mlp,28,24,0.4615
+5,sd+brk,w1+w2,w3,5351,usual,28,25,0.5000
+5,sd+brk,w1+w2,w3,5351,logistic,28,25,0.9091
+5,sd+brk,w1+w2,w3,5351,rf,28,25,0.8182
+5,sd+brk,w1+w2,w3,5351,mlp,28,24,0.8182
+5,sd+brk,w1+w2,w3,5374,usual,28,24,0.5000
+5,sd+brk,w1+w2,w3,5374,logistic,28,24,0.7000
+5,sd+brk,w1+w2,w3,5374,rf,28,24,0.6000
+5,sd+brk,w1+w2,w3,5374,mlp,28,24,0.7000
+5,sd+brk,w1+w2,w3,5441,usual,24,20,0.5000
+5,sd+brk,w1+w2,w3,5441,logistic,24,17,0.6000
+5,sd+brk,w1+w2,w3,5441,rf,24,18,0.3000
+5,sd+brk,w1+w2,w3,5441,mlp,24,19,0.4000
+5,sd+brk,w1+w2,w3,5451,usual,30,27,0.5000
+5,sd+brk,w1+w2,w3,5451,logistic,30,26,0.9000
+5,sd+brk,w1+w2,w3,5451,rf,30,26,0.9000
+5,sd+brk,w1+w2,w3,5451,mlp,30,24,0.9000
+5,sd+brk,w1+w3,w2,5241,usual,25,16,0.5000
+5,sd+brk,w1+w3,w2,5241,logistic,25,16,0.6190
+5,sd+brk,w1+w3,w2,5241,rf,25,13,0.4048
+5,sd+brk,w1+w3,w2,5241,mlp,25,14,0.4762
+5,sd+brk,w1+w3,w2,5242,usual,27,22,0.5000
+5,sd+brk,w1+w3,w2,5242,logistic,27,20,0.6154
+5,sd+brk,w1+w3,w2,5242,rf,27,22,0.4615
+5,sd+brk,w1+w3,w2,5242,mlp,27,20,0.6154
+5,sd+brk,w1+w3,w2,5251,usual,30,27,0.5000
+5,sd+brk,w1+w3,w2,5251,logistic,30,27,0.9167
+5,sd+brk,w1+w3,w2,5251,rf,30,28,0.8333
+5,sd+brk,w1+w3,w2,5251,mlp,30,27,0.8333
+5,sd+brk,w1+w3,w2,5261,usual,30,22,0.5000
+5,sd+brk,w1+w3,w2,5261,logistic,30,24,0.7917
+5,sd+brk,w1+w3,w2,5261,rf,30,24,0.7500
+5,sd+brk,w1+w3,w2,5261,mlp,30,23,0.7917
+5,sd+brk,w1+w3,w2,5262,usual,28,19,0.5000
+5,sd+brk,w1+w3,w2,5262,logistic,28,22,0.7308
+5,sd+brk,w1+w3,w2,5262,rf,28,22,0.5769
+5,sd+brk,w1+w3,w2,5262,mlp,28,20,0.6538
+5,sd+brk,w1+w3,w2,5274,usual,30,26,0.5000
+5,sd+brk,w1+w3,w2,5274,logistic,30,25,0.8571
+5,sd+brk,w1+w3,w2,5274,rf,30,26,0.7143
+5,sd+brk,w1+w3,w2,5274,mlp,30,24,0.7857
+5,sd+brk,w1+w3,w2,5341,usual,26,21,0.5000
+5,sd+brk,w1+w3,w2,5341,logistic,26,19,0.6429
+5,sd+brk,w1+w3,w2,5341,rf,26,19,0.5714
+5,sd+brk,w1+w3,w2,5341,mlp,26,19,0.5000
+5,sd+brk,w1+w3,w2,5342,usual,24,21,0.5000
+5,sd+brk,w1+w3,w2,5342,logistic,24,17,0.4444
+5,sd+brk,w1+w3,w2,5342,rf,24,19,0.3333
+5,sd+brk,w1+w3,w2,5342,mlp,24,17,0.4444
+5,sd+brk,w1+w3,w2,5351,usual,30,27,0.5000
+5,sd+brk,w1+w3,w2,5351,logistic,30,29,0.9167
+5,sd+brk,w1+w3,w2,5351,rf,30,28,1.0000
+5,sd+brk,w1+w3,w2,5351,mlp,30,27,0.9167
+5,sd+brk,w1+w3,w2,5374,usual,30,25,0.5000
+5,sd+brk,w1+w3,w2,5374,logistic,30,24,0.4167
+5,sd+brk,w1+w3,w2,5374,rf,30,24,0.4583
+5,sd+brk,w1+w3,w2,5374,mlp,30,24,0.3333
+5,sd+brk,w1+w3,w2,5441,usual,24,19,0.5000
+5,sd+brk,w1+w3,w2,5441,logistic,24,18,0.5714
+5,sd+brk,w1+w3,w2,5441,rf,24,18,0.7500
+5,sd+brk,w1+w3,w2,5441,mlp,24,19,0.7143
+5,sd+brk,w1+w3,w2,5451,usual,30,27,0.5000
+5,sd+brk,w1+w3,w2,5451,logistic,30,29,1.0000
+5,sd+brk,w1+w3,w2,5451,rf,30,28,1.0000
+5,sd+brk,w1+w3,w2,5451,mlp,30,29,1.0000
+5,sd+brk,w2+w3,w1,5241,usual,27,16,0.5000
+5,sd+brk,w2+w3,w1,5241,logistic,27,14,0.5417
+5,sd+brk,w2+w3,w1,5241,rf,27,16,0.4583
+5,sd+brk,w2+w3,w1,5241,mlp,27,16,0.6667
+5,sd+brk,w2+w3,w1,5242,usual,27,21,0.5000
+5,sd+brk,w2+w3,w1,5242,logistic,27,21,0.6111
+5,sd+brk,w2+w3,w1,5242,rf,27,21,0.4444
+5,sd+brk,w2+w3,w1,5242,mlp,27,20,0.7222
+5,sd+brk,w2+w3,w1,5251,usual,29,26,0.5000
+5,sd+brk,w2+w3,w1,5251,logistic,29,29,1.0000
+5,sd+brk,w2+w3,w1,5251,rf,29,28,0.9091
+5,sd+brk,w2+w3,w1,5251,mlp,29,29,1.0000
+5,sd+brk,w2+w3,w1,5261,usual,30,22,0.5000
+5,sd+brk,w2+w3,w1,5261,logistic,30,26,0.8333
+5,sd+brk,w2+w3,w1,5261,rf,30,24,0.7500
+5,sd+brk,w2+w3,w1,5261,mlp,30,25,0.9167
+5,sd+brk,w2+w3,w1,5262,usual,30,20,0.5000
+5,sd+brk,w2+w3,w1,5262,logistic,30,25,0.8214
+5,sd+brk,w2+w3,w1,5262,rf,30,22,0.6250
+5,sd+brk,w2+w3,w1,5262,mlp,30,25,0.7500
+5,sd+brk,w2+w3,w1,5274,usual,30,26,0.5000
+5,sd+brk,w2+w3,w1,5274,logistic,30,25,0.3571
+5,sd+brk,w2+w3,w1,5274,rf,30,26,0.2857
+5,sd+brk,w2+w3,w1,5274,mlp,30,23,0.2857
+5,sd+brk,w2+w3,w1,5341,usual,26,20,0.5000
+5,sd+brk,w2+w3,w1,5341,logistic,26,20,0.9167
+5,sd+brk,w2+w3,w1,5341,rf,26,21,0.8333
+5,sd+brk,w2+w3,w1,5341,mlp,26,22,0.9167
+5,sd+brk,w2+w3,w1,5342,usual,27,22,0.5000
+5,sd+brk,w2+w3,w1,5342,logistic,27,22,0.4375
+5,sd+brk,w2+w3,w1,5342,rf,27,22,0.4375
+5,sd+brk,w2+w3,w1,5342,mlp,27,21,0.4375
+5,sd+brk,w2+w3,w1,5351,usual,29,27,0.5000
+5,sd+brk,w2+w3,w1,5351,logistic,29,26,0.8750
+5,sd+brk,w2+w3,w1,5351,rf,29,25,0.6250
+5,sd+brk,w2+w3,w1,5351,mlp,29,27,0.7500
+5,sd+brk,w2+w3,w1,5374,usual,29,25,0.5000
+5,sd+brk,w2+w3,w1,5374,logistic,29,25,0.5000
+5,sd+brk,w2+w3,w1,5374,rf,29,25,0.7000
+5,sd+brk,w2+w3,w1,5374,mlp,29,24,0.5000
+5,sd+brk,w2+w3,w1,5441,usual,25,20,0.5000
+5,sd+brk,w2+w3,w1,5441,logistic,25,19,0.6429
+5,sd+brk,w2+w3,w1,5441,rf,25,20,0.6429
+5,sd+brk,w2+w3,w1,5441,mlp,25,20,0.5000
+5,sd+brk,w2+w3,w1,5451,usual,27,26,0.5000
+5,sd+brk,w2+w3,w1,5451,logistic,27,24,0.0000
+5,sd+brk,w2+w3,w1,5451,rf,27,24,0.6667
+5,sd+brk,w2+w3,w1,5451,mlp,27,25,0.3333
+5,sd+brk,w1,w2,5241,usual,25,16,0.5000
+5,sd+brk,w1,w2,5241,logistic,25,14,0.5238
+5,sd+brk,w1,w2,5241,rf,25,13,0.3810
+5,sd+brk,w1,w2,5241,mlp,25,12,0.4762
+5,sd+brk,w1,w2,5242,usual,27,22,0.5000
+5,sd+brk,w1,w2,5242,logistic,27,23,0.7692
+5,sd+brk,w1,w2,5242,rf,27,21,0.4615
+5,sd+brk,w1,w2,5242,mlp,27,23,0.6923
+5,sd+brk,w1,w2,5251,usual,30,27,0.5000
+5,sd+brk,w1,w2,5251,logistic,30,25,0.7500
+5,sd+brk,w1,w2,5251,rf,30,27,0.8333
+5,sd+brk,w1,w2,5251,mlp,30,26,0.6667
+5,sd+brk,w1,w2,5261,usual,30,22,0.5000
+5,sd+brk,w1,w2,5261,logistic,30,22,0.7500
+5,sd+brk,w1,w2,5261,rf,30,21,0.7083
+5,sd+brk,w1,w2,5261,mlp,30,21,0.6250
+5,sd+brk,w1,w2,5262,usual,28,19,0.5000
+5,sd+brk,w1,w2,5262,logistic,28,21,0.6154
+5,sd+brk,w1,w2,5262,rf,28,19,0.6154
+5,sd+brk,w1,w2,5262,mlp,28,17,0.6154
+5,sd+brk,w1,w2,5274,usual,30,26,0.5000
+5,sd+brk,w1,w2,5274,logistic,30,25,0.7857
+5,sd+brk,w1,w2,5274,rf,30,24,0.4286
+5,sd+brk,w1,w2,5274,mlp,30,27,0.7857
+5,sd+brk,w1,w2,5341,usual,26,21,0.5000
+5,sd+brk,w1,w2,5341,logistic,26,20,0.6429
+5,sd+brk,w1,w2,5341,rf,26,21,0.4286
+5,sd+brk,w1,w2,5341,mlp,26,20,0.5714
+5,sd+brk,w1,w2,5342,usual,24,21,0.5000
+5,sd+brk,w1,w2,5342,logistic,24,19,0.2222
+5,sd+brk,w1,w2,5342,rf,24,20,0.3333
+5,sd+brk,w1,w2,5342,mlp,24,17,0.1111
+5,sd+brk,w1,w2,5351,usual,30,27,0.5000
+5,sd+brk,w1,w2,5351,logistic,30,27,0.7500
+5,sd+brk,w1,w2,5351,rf,30,26,0.9167
+5,sd+brk,w1,w2,5351,mlp,30,27,0.8333
+5,sd+brk,w1,w2,5374,usual,30,25,0.5000
+5,sd+brk,w1,w2,5374,logistic,30,25,0.3333
+5,sd+brk,w1,w2,5374,rf,30,24,0.3333
+5,sd+brk,w1,w2,5374,mlp,30,23,0.2500
+5,sd+brk,w1,w2,5441,usual,24,19,0.5000
+5,sd+brk,w1,w2,5441,logistic,24,18,0.6429
+5,sd+brk,w1,w2,5441,rf,24,17,0.8571
+5,sd+brk,w1,w2,5441,mlp,24,18,0.7143
+5,sd+brk,w1,w2,5451,usual,30,27,0.5000
+5,sd+brk,w1,w2,5451,logistic,30,25,1.0000
+5,sd+brk,w1,w2,5451,rf,30,25,1.0000
+5,sd+brk,w1,w2,5451,mlp,30,27,1.0000
+5,sd+brk,w1,w3,5241,usual,24,15,0.5000
+5,sd+brk,w1,w3,5241,logistic,24,15,0.5000
+5,sd+brk,w1,w3,5241,rf,24,16,0.7727
+5,sd+brk,w1,w3,5241,mlp,24,16,0.6364
+5,sd+brk,w1,w3,5242,usual,29,22,0.5000
+5,sd+brk,w1,w3,5242,logistic,29,19,0.6500
+5,sd+brk,w1,w3,5242,rf,29,20,0.9000
+5,sd+brk,w1,w3,5242,mlp,29,23,0.7000
+5,sd+brk,w1,w3,5251,usual,30,26,0.5000
+5,sd+brk,w1,w3,5251,logistic,30,27,1.0000
+5,sd+brk,w1,w3,5251,rf,30,28,0.9286
+5,sd+brk,w1,w3,5251,mlp,30,28,1.0000
+5,sd+brk,w1,w3,5261,usual,28,21,0.5000
+5,sd+brk,w1,w3,5261,logistic,28,23,0.7368
+5,sd+brk,w1,w3,5261,rf,28,19,0.8947
+5,sd+brk,w1,w3,5261,mlp,28,21,0.6842
+5,sd+brk,w1,w3,5262,usual,28,19,0.5000
+5,sd+brk,w1,w3,5262,logistic,28,19,0.6538
+5,sd+brk,w1,w3,5262,rf,28,20,0.6538
+5,sd+brk,w1,w3,5262,mlp,28,19,0.6923
+5,sd+brk,w1,w3,5274,usual,30,26,0.5000
+5,sd+brk,w1,w3,5274,logistic,30,25,0.6429
+5,sd+brk,w1,w3,5274,rf,30,25,0.6429
+5,sd+brk,w1,w3,5274,mlp,30,25,0.6429
+5,sd+brk,w1,w3,5341,usual,26,19,0.5000
+5,sd+brk,w1,w3,5341,logistic,26,17,0.2381
+5,sd+brk,w1,w3,5341,rf,26,17,0.2381
+5,sd+brk,w1,w3,5341,mlp,26,19,0.2857
+5,sd+brk,w1,w3,5342,usual,28,24,0.5000
+5,sd+brk,w1,w3,5342,logistic,28,23,0.4615
+5,sd+brk,w1,w3,5342,rf,28,24,0.5385
+5,sd+brk,w1,w3,5342,mlp,28,23,0.4615
+5,sd+brk,w1,w3,5351,usual,28,25,0.5000
+5,sd+brk,w1,w3,5351,logistic,28,23,0.8182
+5,sd+brk,w1,w3,5351,rf,28,24,0.9091
+5,sd+brk,w1,w3,5351,mlp,28,24,0.8182
+5,sd+brk,w1,w3,5374,usual,28,24,0.5000
+5,sd+brk,w1,w3,5374,logistic,28,23,0.4000
+5,sd+brk,w1,w3,5374,rf,28,24,0.5500
+5,sd+brk,w1,w3,5374,mlp,28,24,0.6000
+5,sd+brk,w1,w3,5441,usual,24,20,0.5000
+5,sd+brk,w1,w3,5441,logistic,24,18,0.5000
+5,sd+brk,w1,w3,5441,rf,24,17,0.3000
+5,sd+brk,w1,w3,5441,mlp,24,19,0.4000
+5,sd+brk,w1,w3,5451,usual,30,27,0.5000
+5,sd+brk,w1,w3,5451,logistic,30,24,1.0000
+5,sd+brk,w1,w3,5451,rf,30,25,0.9000
+5,sd+brk,w1,w3,5451,mlp,30,24,0.9000
+9,all three,w1+w2,w3,5241,usual,24,14,0.5000
+9,all three,w1+w2,w3,5241,logistic,24,15,0.6364
+9,all three,w1+w2,w3,5241,rf,24,16,0.7727
+9,all three,w1+w2,w3,5241,mlp,24,16,0.6818
+9,all three,w1+w2,w3,5242,usual,29,22,0.5000
+9,all three,w1+w2,w3,5242,logistic,29,20,0.6000
+9,all three,w1+w2,w3,5242,rf,29,22,0.5250
+9,all three,w1+w2,w3,5242,mlp,29,22,0.7500
+9,all three,w1+w2,w3,5251,usual,30,26,0.5000
+9,all three,w1+w2,w3,5251,logistic,30,28,1.0000
+9,all three,w1+w2,w3,5251,rf,30,28,1.0000
+9,all three,w1+w2,w3,5251,mlp,30,28,1.0000
+9,all three,w1+w2,w3,5261,usual,28,21,0.5000
+9,all three,w1+w2,w3,5261,logistic,28,24,0.7895
+9,all three,w1+w2,w3,5261,rf,28,19,0.9474
+9,all three,w1+w2,w3,5261,mlp,28,21,0.7368
+9,all three,w1+w2,w3,5262,usual,28,19,0.5000
+9,all three,w1+w2,w3,5262,logistic,28,19,0.6538
+9,all three,w1+w2,w3,5262,rf,28,22,0.7500
+9,all three,w1+w2,w3,5262,mlp,28,22,0.7692
+9,all three,w1+w2,w3,5274,usual,30,26,0.5000
+9,all three,w1+w2,w3,5274,logistic,30,25,0.6429
+9,all three,w1+w2,w3,5274,rf,30,26,0.5714
+9,all three,w1+w2,w3,5274,mlp,30,24,0.7143
+9,all three,w1+w2,w3,5341,usual,26,19,0.5000
+9,all three,w1+w2,w3,5341,logistic,26,19,0.8095
+9,all three,w1+w2,w3,5341,rf,26,18,0.4286
+9,all three,w1+w2,w3,5341,mlp,26,20,0.5714
+9,all three,w1+w2,w3,5342,usual,28,24,0.5000
+9,all three,w1+w2,w3,5342,logistic,28,24,0.5385
+9,all three,w1+w2,w3,5342,rf,28,24,0.5000
+9,all three,w1+w2,w3,5342,mlp,28,23,0.6154
+9,all three,w1+w2,w3,5351,usual,28,25,0.5000
+9,all three,w1+w2,w3,5351,logistic,28,26,1.0000
+9,all three,w1+w2,w3,5351,rf,28,25,0.9091
+9,all three,w1+w2,w3,5351,mlp,28,24,0.9091
+9,all three,w1+w2,w3,5374,usual,28,24,0.5000
+9,all three,w1+w2,w3,5374,logistic,28,25,0.8000
+9,all three,w1+w2,w3,5374,rf,28,24,0.5000
+9,all three,w1+w2,w3,5374,mlp,28,24,0.7000
+9,all three,w1+w2,w3,5441,usual,24,20,0.5000
+9,all three,w1+w2,w3,5441,logistic,24,19,0.4000
+9,all three,w1+w2,w3,5441,rf,24,18,0.3000
+9,all three,w1+w2,w3,5441,mlp,24,20,0.6000
+9,all three,w1+w2,w3,5451,usual,30,27,0.5000
+9,all three,w1+w2,w3,5451,logistic,30,25,1.0000
+9,all three,w1+w2,w3,5451,rf,30,26,1.0000
+9,all three,w1+w2,w3,5451,mlp,30,25,0.9000
+9,all three,w1+w3,w2,5241,usual,25,16,0.5000
+9,all three,w1+w3,w2,5241,logistic,25,15,0.6667
+9,all three,w1+w3,w2,5241,rf,25,13,0.5238
+9,all three,w1+w3,w2,5241,mlp,25,18,0.6190
+9,all three,w1+w3,w2,5242,usual,27,22,0.5000
+9,all three,w1+w3,w2,5242,logistic,27,21,0.5385
+9,all three,w1+w3,w2,5242,rf,27,22,0.3846
+9,all three,w1+w3,w2,5242,mlp,27,23,0.6923
+9,all three,w1+w3,w2,5251,usual,30,27,0.5000
+9,all three,w1+w3,w2,5251,logistic,30,27,0.8333
+9,all three,w1+w3,w2,5251,rf,30,28,0.8333
+9,all three,w1+w3,w2,5251,mlp,30,25,0.7500
+9,all three,w1+w3,w2,5261,usual,30,22,0.5000
+9,all three,w1+w3,w2,5261,logistic,30,27,1.0000
+9,all three,w1+w3,w2,5261,rf,30,24,0.7708
+9,all three,w1+w3,w2,5261,mlp,30,27,0.8750
+9,all three,w1+w3,w2,5262,usual,28,19,0.5000
+9,all three,w1+w3,w2,5262,logistic,28,22,0.7692
+9,all three,w1+w3,w2,5262,rf,28,20,0.7308
+9,all three,w1+w3,w2,5262,mlp,28,22,0.7308
+9,all three,w1+w3,w2,5274,usual,30,26,0.5000
+9,all three,w1+w3,w2,5274,logistic,30,27,1.0000
+9,all three,w1+w3,w2,5274,rf,30,27,0.9286
+9,all three,w1+w3,w2,5274,mlp,30,26,1.0000
+9,all three,w1+w3,w2,5341,usual,26,21,0.5000
+9,all three,w1+w3,w2,5341,logistic,26,22,0.7857
+9,all three,w1+w3,w2,5341,rf,26,21,0.7857
+9,all three,w1+w3,w2,5341,mlp,26,20,0.7143
+9,all three,w1+w3,w2,5342,usual,24,21,0.5000
+9,all three,w1+w3,w2,5342,logistic,24,18,0.4444
+9,all three,w1+w3,w2,5342,rf,24,19,0.5556
+9,all three,w1+w3,w2,5342,mlp,24,19,0.5556
+9,all three,w1+w3,w2,5351,usual,30,27,0.5000
+9,all three,w1+w3,w2,5351,logistic,30,27,0.9167
+9,all three,w1+w3,w2,5351,rf,30,28,1.0000
+9,all three,w1+w3,w2,5351,mlp,30,27,0.9167
+9,all three,w1+w3,w2,5374,usual,30,25,0.5000
+9,all three,w1+w3,w2,5374,logistic,30,27,0.5833
+9,all three,w1+w3,w2,5374,rf,30,25,0.3333
+9,all three,w1+w3,w2,5374,mlp,30,26,0.6667
+9,all three,w1+w3,w2,5441,usual,24,19,0.5000
+9,all three,w1+w3,w2,5441,logistic,24,19,0.4286
+9,all three,w1+w3,w2,5441,rf,24,18,0.7857
+9,all three,w1+w3,w2,5441,mlp,24,18,0.3571
+9,all three,w1+w3,w2,5451,usual,30,27,0.5000
+9,all three,w1+w3,w2,5451,logistic,30,30,1.0000
+9,all three,w1+w3,w2,5451,rf,30,30,1.0000
+9,all three,w1+w3,w2,5451,mlp,30,29,1.0000
+9,all three,w2+w3,w1,5241,usual,27,16,0.5000
+9,all three,w2+w3,w1,5241,logistic,27,18,0.7083
+9,all three,w2+w3,w1,5241,rf,27,19,0.6250
+9,all three,w2+w3,w1,5241,mlp,27,19,0.7083
+9,all three,w2+w3,w1,5242,usual,27,21,0.5000
+9,all three,w2+w3,w1,5242,logistic,27,19,0.6667
+9,all three,w2+w3,w1,5242,rf,27,21,0.3333
+9,all three,w2+w3,w1,5242,mlp,27,20,0.6111
+9,all three,w2+w3,w1,5251,usual,29,26,0.5000
+9,all three,w2+w3,w1,5251,logistic,29,27,0.9091
+9,all three,w2+w3,w1,5251,rf,29,28,1.0000
+9,all three,w2+w3,w1,5251,mlp,29,27,0.9091
+9,all three,w2+w3,w1,5261,usual,30,22,0.5000
+9,all three,w2+w3,w1,5261,logistic,30,24,0.8333
+9,all three,w2+w3,w1,5261,rf,30,24,0.8333
+9,all three,w2+w3,w1,5261,mlp,30,24,0.8750
+9,all three,w2+w3,w1,5262,usual,30,20,0.5000
+9,all three,w2+w3,w1,5262,logistic,30,23,0.6786
+9,all three,w2+w3,w1,5262,rf,30,21,0.6607
+9,all three,w2+w3,w1,5262,mlp,30,24,0.7500
+9,all three,w2+w3,w1,5274,usual,30,26,0.5000
+9,all three,w2+w3,w1,5274,logistic,30,23,0.4286
+9,all three,w2+w3,w1,5274,rf,30,26,0.2857
+9,all three,w2+w3,w1,5274,mlp,30,25,0.4286
+9,all three,w2+w3,w1,5341,usual,26,20,0.5000
+9,all three,w2+w3,w1,5341,logistic,26,24,1.0000
+9,all three,w2+w3,w1,5341,rf,26,20,1.0000
+9,all three,w2+w3,w1,5341,mlp,26,21,0.9167
+9,all three,w2+w3,w1,5342,usual,27,22,0.5000
+9,all three,w2+w3,w1,5342,logistic,27,21,0.5625
+9,all three,w2+w3,w1,5342,rf,27,22,0.4688
+9,all three,w2+w3,w1,5342,mlp,27,19,0.5000
+9,all three,w2+w3,w1,5351,usual,29,27,0.5000
+9,all three,w2+w3,w1,5351,logistic,29,26,0.8750
+9,all three,w2+w3,w1,5351,rf,29,24,0.6250
+9,all three,w2+w3,w1,5351,mlp,29,25,0.7500
+9,all three,w2+w3,w1,5374,usual,29,25,0.5000
+9,all three,w2+w3,w1,5374,logistic,29,24,0.5000
+9,all three,w2+w3,w1,5374,rf,29,26,0.6000
+9,all three,w2+w3,w1,5374,mlp,29,25,0.5000
+9,all three,w2+w3,w1,5441,usual,25,20,0.5000
+9,all three,w2+w3,w1,5441,logistic,25,20,0.7143
+9,all three,w2+w3,w1,5441,rf,25,19,0.4286
+9,all three,w2+w3,w1,5441,mlp,25,19,0.5000
+9,all three,w2+w3,w1,5451,usual,27,26,0.5000
+9,all three,w2+w3,w1,5451,logistic,27,25,0.0000
+9,all three,w2+w3,w1,5451,rf,27,24,0.3333
+9,all three,w2+w3,w1,5451,mlp,27,24,0.0000
+9,all three,w1,w2,5241,usual,25,16,0.5000
+9,all three,w1,w2,5241,logistic,25,14,0.4286
+9,all three,w1,w2,5241,rf,25,13,0.6667
+9,all three,w1,w2,5241,mlp,25,16,0.5238
+9,all three,w1,w2,5242,usual,27,22,0.5000
+9,all three,w1,w2,5242,logistic,27,24,0.6154
+9,all three,w1,w2,5242,rf,27,22,0.3462
+9,all three,w1,w2,5242,mlp,27,23,0.6154
+9,all three,w1,w2,5251,usual,30,27,0.5000
+9,all three,w1,w2,5251,logistic,30,26,0.5833
+9,all three,w1,w2,5251,rf,30,27,0.9167
+9,all three,w1,w2,5251,mlp,30,25,0.6667
+9,all three,w1,w2,5261,usual,30,22,0.5000
+9,all three,w1,w2,5261,logistic,30,24,0.7917
+9,all three,w1,w2,5261,rf,30,21,0.8333
+9,all three,w1,w2,5261,mlp,30,25,0.7500
+9,all three,w1,w2,5262,usual,28,19,0.5000
+9,all three,w1,w2,5262,logistic,28,18,0.5385
+9,all three,w1,w2,5262,rf,28,18,0.6538
+9,all three,w1,w2,5262,mlp,28,19,0.5000
+9,all three,w1,w2,5274,usual,30,26,0.5000
+9,all three,w1,w2,5274,logistic,30,26,0.8571
+9,all three,w1,w2,5274,rf,30,25,0.6429
+9,all three,w1,w2,5274,mlp,30,26,0.9286
+9,all three,w1,w2,5341,usual,26,21,0.5000
+9,all three,w1,w2,5341,logistic,26,20,0.5714
+9,all three,w1,w2,5341,rf,26,21,0.4643
+9,all three,w1,w2,5341,mlp,26,20,0.5714
+9,all three,w1,w2,5342,usual,24,21,0.5000
+9,all three,w1,w2,5342,logistic,24,17,0.3333
+9,all three,w1,w2,5342,rf,24,20,0.2222
+9,all three,w1,w2,5342,mlp,24,18,0.2222
+9,all three,w1,w2,5351,usual,30,27,0.5000
+9,all three,w1,w2,5351,logistic,30,24,0.5833
+9,all three,w1,w2,5351,rf,30,26,0.7500
+9,all three,w1,w2,5351,mlp,30,25,0.5833
+9,all three,w1,w2,5374,usual,30,25,0.5000
+9,all three,w1,w2,5374,logistic,30,23,0.1667
+9,all three,w1,w2,5374,rf,30,25,0.2500
+9,all three,w1,w2,5374,mlp,30,24,0.3333
+9,all three,w1,w2,5441,usual,24,19,0.5000
+9,all three,w1,w2,5441,logistic,24,17,0.2857
+9,all three,w1,w2,5441,rf,24,17,0.7143
+9,all three,w1,w2,5441,mlp,24,16,0.3571
+9,all three,w1,w2,5451,usual,30,27,0.5000
+9,all three,w1,w2,5451,logistic,30,26,0.9000
+9,all three,w1,w2,5451,rf,30,25,1.0000
+9,all three,w1,w2,5451,mlp,30,27,0.9000
+9,all three,w1,w3,5241,usual,24,15,0.5000
+9,all three,w1,w3,5241,logistic,24,15,0.6818
+9,all three,w1,w3,5241,rf,24,15,0.7955
+9,all three,w1,w3,5241,mlp,24,16,0.7273
+9,all three,w1,w3,5242,usual,29,22,0.5000
+9,all three,w1,w3,5242,logistic,29,19,0.4000
+9,all three,w1,w3,5242,rf,29,19,0.7000
+9,all three,w1,w3,5242,mlp,29,22,0.7500
+9,all three,w1,w3,5251,usual,30,26,0.5000
+9,all three,w1,w3,5251,logistic,30,27,1.0000
+9,all three,w1,w3,5251,rf,30,28,1.0000
+9,all three,w1,w3,5251,mlp,30,26,0.9286
+9,all three,w1,w3,5261,usual,28,21,0.5000
+9,all three,w1,w3,5261,logistic,28,23,0.7368
+9,all three,w1,w3,5261,rf,28,18,1.0000
+9,all three,w1,w3,5261,mlp,28,23,0.7368
+9,all three,w1,w3,5262,usual,28,19,0.5000
+9,all three,w1,w3,5262,logistic,28,21,0.7308
+9,all three,w1,w3,5262,rf,28,18,0.6731
+9,all three,w1,w3,5262,mlp,28,21,0.7692
+9,all three,w1,w3,5274,usual,30,26,0.5000
+9,all three,w1,w3,5274,logistic,30,25,0.6429
+9,all three,w1,w3,5274,rf,30,25,0.8571
+9,all three,w1,w3,5274,mlp,30,25,0.7143
+9,all three,w1,w3,5341,usual,26,19,0.5000
+9,all three,w1,w3,5341,logistic,26,19,0.4286
+9,all three,w1,w3,5341,rf,26,17,0.4286
+9,all three,w1,w3,5341,mlp,26,18,0.3810
+9,all three,w1,w3,5342,usual,28,24,0.5000
+9,all three,w1,w3,5342,logistic,28,22,0.3846
+9,all three,w1,w3,5342,rf,28,24,0.4615
+9,all three,w1,w3,5342,mlp,28,22,0.3077
+9,all three,w1,w3,5351,usual,28,25,0.5000
+9,all three,w1,w3,5351,logistic,28,24,0.9091
+9,all three,w1,w3,5351,rf,28,24,0.8636
+9,all three,w1,w3,5351,mlp,28,24,0.9091
+9,all three,w1,w3,5374,usual,28,24,0.5000
+9,all three,w1,w3,5374,logistic,28,23,0.4000
+9,all three,w1,w3,5374,rf,28,24,0.6000
+9,all three,w1,w3,5374,mlp,28,23,0.5000
+9,all three,w1,w3,5441,usual,24,20,0.5000
+9,all three,w1,w3,5441,logistic,24,18,0.5000
+9,all three,w1,w3,5441,rf,24,17,0.3000
+9,all three,w1,w3,5441,mlp,24,18,0.5000
+9,all three,w1,w3,5451,usual,30,27,0.5000
+9,all three,w1,w3,5451,logistic,30,24,1.0000
+9,all three,w1,w3,5451,rf,30,24,1.0000
+9,all three,w1,w3,5451,mlp,30,24,0.9000
+9,sd+brk,w1+w2,w3,5241,usual,24,14,0.5000
+9,sd+brk,w1+w2,w3,5241,logistic,24,15,0.7727
+9,sd+brk,w1+w2,w3,5241,rf,24,16,0.7727
+9,sd+brk,w1+w2,w3,5241,mlp,24,15,0.6818
+9,sd+brk,w1+w2,w3,5242,usual,29,22,0.5000
+9,sd+brk,w1+w2,w3,5242,logistic,29,19,0.6000
+9,sd+brk,w1+w2,w3,5242,rf,29,22,0.6500
+9,sd+brk,w1+w2,w3,5242,mlp,29,21,0.8000
+9,sd+brk,w1+w2,w3,5251,usual,30,26,0.5000
+9,sd+brk,w1+w2,w3,5251,logistic,30,27,1.0000
+9,sd+brk,w1+w2,w3,5251,rf,30,28,1.0000
+9,sd+brk,w1+w2,w3,5251,mlp,30,28,1.0000
+9,sd+brk,w1+w2,w3,5261,usual,28,21,0.5000
+9,sd+brk,w1+w2,w3,5261,logistic,28,21,0.7895
+9,sd+brk,w1+w2,w3,5261,rf,28,22,0.7895
+9,sd+brk,w1+w2,w3,5261,mlp,28,21,0.6842
+9,sd+brk,w1+w2,w3,5262,usual,28,19,0.5000
+9,sd+brk,w1+w2,w3,5262,logistic,28,19,0.6923
+9,sd+brk,w1+w2,w3,5262,rf,28,22,0.6923
+9,sd+brk,w1+w2,w3,5262,mlp,28,19,0.6923
+9,sd+brk,w1+w2,w3,5274,usual,30,26,0.5000
+9,sd+brk,w1+w2,w3,5274,logistic,30,26,0.6429
+9,sd+brk,w1+w2,w3,5274,rf,30,26,0.7143
+9,sd+brk,w1+w2,w3,5274,mlp,30,26,0.7143
+9,sd+brk,w1+w2,w3,5341,usual,26,19,0.5000
+9,sd+brk,w1+w2,w3,5341,logistic,26,19,0.5238
+9,sd+brk,w1+w2,w3,5341,rf,26,17,0.2381
+9,sd+brk,w1+w2,w3,5341,mlp,26,19,0.3810
+9,sd+brk,w1+w2,w3,5342,usual,28,24,0.5000
+9,sd+brk,w1+w2,w3,5342,logistic,28,25,0.4615
+9,sd+brk,w1+w2,w3,5342,rf,28,24,0.3846
+9,sd+brk,w1+w2,w3,5342,mlp,28,25,0.4615
+9,sd+brk,w1+w2,w3,5351,usual,28,25,0.5000
+9,sd+brk,w1+w2,w3,5351,logistic,28,25,0.9091
+9,sd+brk,w1+w2,w3,5351,rf,28,25,1.0000
+9,sd+brk,w1+w2,w3,5351,mlp,28,23,0.8182
+9,sd+brk,w1+w2,w3,5374,usual,28,24,0.5000
+9,sd+brk,w1+w2,w3,5374,logistic,28,25,0.8000
+9,sd+brk,w1+w2,w3,5374,rf,28,24,0.7000
+9,sd+brk,w1+w2,w3,5374,mlp,28,24,0.7000
+9,sd+brk,w1+w2,w3,5441,usual,24,20,0.5000
+9,sd+brk,w1+w2,w3,5441,logistic,24,18,0.6000
+9,sd+brk,w1+w2,w3,5441,rf,24,18,0.1000
+9,sd+brk,w1+w2,w3,5441,mlp,24,20,0.4000
+9,sd+brk,w1+w2,w3,5451,usual,30,27,0.5000
+9,sd+brk,w1+w2,w3,5451,logistic,30,25,0.9000
+9,sd+brk,w1+w2,w3,5451,rf,30,26,0.9000
+9,sd+brk,w1+w2,w3,5451,mlp,30,24,0.9000
+9,sd+brk,w1+w3,w2,5241,usual,25,16,0.5000
+9,sd+brk,w1+w3,w2,5241,logistic,25,14,0.6190
+9,sd+brk,w1+w3,w2,5241,rf,25,15,0.5238
+9,sd+brk,w1+w3,w2,5241,mlp,25,16,0.5238
+9,sd+brk,w1+w3,w2,5242,usual,27,22,0.5000
+9,sd+brk,w1+w3,w2,5242,logistic,27,21,0.5385
+9,sd+brk,w1+w3,w2,5242,rf,27,21,0.6154
+9,sd+brk,w1+w3,w2,5242,mlp,27,21,0.5385
+9,sd+brk,w1+w3,w2,5251,usual,30,27,0.5000
+9,sd+brk,w1+w3,w2,5251,logistic,30,27,0.9167
+9,sd+brk,w1+w3,w2,5251,rf,30,28,0.8333
+9,sd+brk,w1+w3,w2,5251,mlp,30,27,0.8333
+9,sd+brk,w1+w3,w2,5261,usual,30,22,0.5000
+9,sd+brk,w1+w3,w2,5261,logistic,30,24,0.8333
+9,sd+brk,w1+w3,w2,5261,rf,30,24,0.6667
+9,sd+brk,w1+w3,w2,5261,mlp,30,23,0.8333
+9,sd+brk,w1+w3,w2,5262,usual,28,19,0.5000
+9,sd+brk,w1+w3,w2,5262,logistic,28,21,0.6923
+9,sd+brk,w1+w3,w2,5262,rf,28,19,0.5385
+9,sd+brk,w1+w3,w2,5262,mlp,28,19,0.6538
+9,sd+brk,w1+w3,w2,5274,usual,30,26,0.5000
+9,sd+brk,w1+w3,w2,5274,logistic,30,26,0.7143
+9,sd+brk,w1+w3,w2,5274,rf,30,26,0.9286
+9,sd+brk,w1+w3,w2,5274,mlp,30,28,0.8571
+9,sd+brk,w1+w3,w2,5341,usual,26,21,0.5000
+9,sd+brk,w1+w3,w2,5341,logistic,26,20,0.7143
+9,sd+brk,w1+w3,w2,5341,rf,26,19,0.8571
+9,sd+brk,w1+w3,w2,5341,mlp,26,19,0.5714
+9,sd+brk,w1+w3,w2,5342,usual,24,21,0.5000
+9,sd+brk,w1+w3,w2,5342,logistic,24,18,0.4444
+9,sd+brk,w1+w3,w2,5342,rf,24,18,0.4444
+9,sd+brk,w1+w3,w2,5342,mlp,24,17,0.4444
+9,sd+brk,w1+w3,w2,5351,usual,30,27,0.5000
+9,sd+brk,w1+w3,w2,5351,logistic,30,28,0.9167
+9,sd+brk,w1+w3,w2,5351,rf,30,28,1.0000
+9,sd+brk,w1+w3,w2,5351,mlp,30,27,0.9167
+9,sd+brk,w1+w3,w2,5374,usual,30,25,0.5000
+9,sd+brk,w1+w3,w2,5374,logistic,30,24,0.6667
+9,sd+brk,w1+w3,w2,5374,rf,30,24,0.5000
+9,sd+brk,w1+w3,w2,5374,mlp,30,26,0.4167
+9,sd+brk,w1+w3,w2,5441,usual,24,19,0.5000
+9,sd+brk,w1+w3,w2,5441,logistic,24,19,0.5714
+9,sd+brk,w1+w3,w2,5441,rf,24,18,0.7143
+9,sd+brk,w1+w3,w2,5441,mlp,24,19,0.6429
+9,sd+brk,w1+w3,w2,5451,usual,30,27,0.5000
+9,sd+brk,w1+w3,w2,5451,logistic,30,30,1.0000
+9,sd+brk,w1+w3,w2,5451,rf,30,29,1.0000
+9,sd+brk,w1+w3,w2,5451,mlp,30,30,1.0000
+9,sd+brk,w2+w3,w1,5241,usual,27,16,0.5000
+9,sd+brk,w2+w3,w1,5241,logistic,27,14,0.6667
+9,sd+brk,w2+w3,w1,5241,rf,27,18,0.6667
+9,sd+brk,w2+w3,w1,5241,mlp,27,18,0.6667
+9,sd+brk,w2+w3,w1,5242,usual,27,21,0.5000
+9,sd+brk,w2+w3,w1,5242,logistic,27,22,0.6111
+9,sd+brk,w2+w3,w1,5242,rf,27,21,0.4722
+9,sd+brk,w2+w3,w1,5242,mlp,27,20,0.5556
+9,sd+brk,w2+w3,w1,5251,usual,29,26,0.5000
+9,sd+brk,w2+w3,w1,5251,logistic,29,29,1.0000
+9,sd+brk,w2+w3,w1,5251,rf,29,28,0.9091
+9,sd+brk,w2+w3,w1,5251,mlp,29,29,1.0000
+9,sd+brk,w2+w3,w1,5261,usual,30,22,0.5000
+9,sd+brk,w2+w3,w1,5261,logistic,30,25,0.7500
+9,sd+brk,w2+w3,w1,5261,rf,30,24,0.7500
+9,sd+brk,w2+w3,w1,5261,mlp,30,25,0.8750
+9,sd+brk,w2+w3,w1,5262,usual,30,20,0.5000
+9,sd+brk,w2+w3,w1,5262,logistic,30,25,0.8214
+9,sd+brk,w2+w3,w1,5262,rf,30,21,0.6250
+9,sd+brk,w2+w3,w1,5262,mlp,30,24,0.7857
+9,sd+brk,w2+w3,w1,5274,usual,30,26,0.5000
+9,sd+brk,w2+w3,w1,5274,logistic,30,25,0.4286
+9,sd+brk,w2+w3,w1,5274,rf,30,26,0.1429
+9,sd+brk,w2+w3,w1,5274,mlp,30,24,0.2857
+9,sd+brk,w2+w3,w1,5341,usual,26,20,0.5000
+9,sd+brk,w2+w3,w1,5341,logistic,26,22,0.9167
+9,sd+brk,w2+w3,w1,5341,rf,26,20,0.9167
+9,sd+brk,w2+w3,w1,5341,mlp,26,22,0.9167
+9,sd+brk,w2+w3,w1,5342,usual,27,22,0.5000
+9,sd+brk,w2+w3,w1,5342,logistic,27,22,0.4375
+9,sd+brk,w2+w3,w1,5342,rf,27,22,0.4375
+9,sd+brk,w2+w3,w1,5342,mlp,27,20,0.4375
+9,sd+brk,w2+w3,w1,5351,usual,29,27,0.5000
+9,sd+brk,w2+w3,w1,5351,logistic,29,26,0.8750
+9,sd+brk,w2+w3,w1,5351,rf,29,24,0.6250
+9,sd+brk,w2+w3,w1,5351,mlp,29,27,0.7500
+9,sd+brk,w2+w3,w1,5374,usual,29,25,0.5000
+9,sd+brk,w2+w3,w1,5374,logistic,29,25,0.6000
+9,sd+brk,w2+w3,w1,5374,rf,29,24,0.7000
+9,sd+brk,w2+w3,w1,5374,mlp,29,25,0.5000
+9,sd+brk,w2+w3,w1,5441,usual,25,20,0.5000
+9,sd+brk,w2+w3,w1,5441,logistic,25,20,0.7143
+9,sd+brk,w2+w3,w1,5441,rf,25,19,0.6429
+9,sd+brk,w2+w3,w1,5441,mlp,25,20,0.5000
+9,sd+brk,w2+w3,w1,5451,usual,27,26,0.5000
+9,sd+brk,w2+w3,w1,5451,logistic,27,24,0.0000
+9,sd+brk,w2+w3,w1,5451,rf,27,24,0.6667
+9,sd+brk,w2+w3,w1,5451,mlp,27,24,0.3333
+9,sd+brk,w1,w2,5241,usual,25,16,0.5000
+9,sd+brk,w1,w2,5241,logistic,25,13,0.4286
+9,sd+brk,w1,w2,5241,rf,25,13,0.3095
+9,sd+brk,w1,w2,5241,mlp,25,11,0.4286
+9,sd+brk,w1,w2,5242,usual,27,22,0.5000
+9,sd+brk,w1,w2,5242,logistic,27,24,0.5385
+9,sd+brk,w1,w2,5242,rf,27,21,0.4231
+9,sd+brk,w1,w2,5242,mlp,27,24,0.6923
+9,sd+brk,w1,w2,5251,usual,30,27,0.5000
+9,sd+brk,w1,w2,5251,logistic,30,25,0.7500
+9,sd+brk,w1,w2,5251,rf,30,27,0.9167
+9,sd+brk,w1,w2,5251,mlp,30,24,0.5833
+9,sd+brk,w1,w2,5261,usual,30,22,0.5000
+9,sd+brk,w1,w2,5261,logistic,30,23,0.7083
+9,sd+brk,w1,w2,5261,rf,30,23,0.7083
+9,sd+brk,w1,w2,5261,mlp,30,21,0.5833
+9,sd+brk,w1,w2,5262,usual,28,19,0.5000
+9,sd+brk,w1,w2,5262,logistic,28,21,0.5769
+9,sd+brk,w1,w2,5262,rf,28,20,0.5000
+9,sd+brk,w1,w2,5262,mlp,28,17,0.5769
+9,sd+brk,w1,w2,5274,usual,30,26,0.5000
+9,sd+brk,w1,w2,5274,logistic,30,26,0.7857
+9,sd+brk,w1,w2,5274,rf,30,25,0.5000
+9,sd+brk,w1,w2,5274,mlp,30,27,0.7857
+9,sd+brk,w1,w2,5341,usual,26,21,0.5000
+9,sd+brk,w1,w2,5341,logistic,26,20,0.6429
+9,sd+brk,w1,w2,5341,rf,26,21,0.5000
+9,sd+brk,w1,w2,5341,mlp,26,20,0.5000
+9,sd+brk,w1,w2,5342,usual,24,21,0.5000
+9,sd+brk,w1,w2,5342,logistic,24,19,0.5556
+9,sd+brk,w1,w2,5342,rf,24,19,0.3889
+9,sd+brk,w1,w2,5342,mlp,24,18,0.5556
+9,sd+brk,w1,w2,5351,usual,30,27,0.5000
+9,sd+brk,w1,w2,5351,logistic,30,26,0.8333
+9,sd+brk,w1,w2,5351,rf,30,26,0.9167
+9,sd+brk,w1,w2,5351,mlp,30,27,0.8333
+9,sd+brk,w1,w2,5374,usual,30,25,0.5000
+9,sd+brk,w1,w2,5374,logistic,30,25,0.4167
+9,sd+brk,w1,w2,5374,rf,30,24,0.3333
+9,sd+brk,w1,w2,5374,mlp,30,24,0.3333
+9,sd+brk,w1,w2,5441,usual,24,19,0.5000
+9,sd+brk,w1,w2,5441,logistic,24,18,0.5714
+9,sd+brk,w1,w2,5441,rf,24,17,0.7857
+9,sd+brk,w1,w2,5441,mlp,24,18,0.5714
+9,sd+brk,w1,w2,5451,usual,30,27,0.5000
+9,sd+brk,w1,w2,5451,logistic,30,26,1.0000
+9,sd+brk,w1,w2,5451,rf,30,25,1.0000
+9,sd+brk,w1,w2,5451,mlp,30,28,1.0000
+9,sd+brk,w1,w3,5241,usual,24,15,0.5000
+9,sd+brk,w1,w3,5241,logistic,24,14,0.6364
+9,sd+brk,w1,w3,5241,rf,24,16,0.7727
+9,sd+brk,w1,w3,5241,mlp,24,15,0.6818
+9,sd+brk,w1,w3,5242,usual,29,22,0.5000
+9,sd+brk,w1,w3,5242,logistic,29,19,0.6500
+9,sd+brk,w1,w3,5242,rf,29,21,0.7500
+9,sd+brk,w1,w3,5242,mlp,29,22,0.7500
+9,sd+brk,w1,w3,5251,usual,30,26,0.5000
+9,sd+brk,w1,w3,5251,logistic,30,27,1.0000
+9,sd+brk,w1,w3,5251,rf,30,28,0.9286
+9,sd+brk,w1,w3,5251,mlp,30,27,0.9286
+9,sd+brk,w1,w3,5261,usual,28,21,0.5000
+9,sd+brk,w1,w3,5261,logistic,28,22,0.7368
+9,sd+brk,w1,w3,5261,rf,28,21,0.8158
+9,sd+brk,w1,w3,5261,mlp,28,22,0.7368
+9,sd+brk,w1,w3,5262,usual,28,19,0.5000
+9,sd+brk,w1,w3,5262,logistic,28,18,0.6923
+9,sd+brk,w1,w3,5262,rf,28,21,0.7115
+9,sd+brk,w1,w3,5262,mlp,28,21,0.7308
+9,sd+brk,w1,w3,5274,usual,30,26,0.5000
+9,sd+brk,w1,w3,5274,logistic,30,26,0.5714
+9,sd+brk,w1,w3,5274,rf,30,25,0.7143
+9,sd+brk,w1,w3,5274,mlp,30,27,0.6429
+9,sd+brk,w1,w3,5341,usual,26,19,0.5000
+9,sd+brk,w1,w3,5341,logistic,26,16,0.2381
+9,sd+brk,w1,w3,5341,rf,26,17,0.2857
+9,sd+brk,w1,w3,5341,mlp,26,18,0.2857
+9,sd+brk,w1,w3,5342,usual,28,24,0.5000
+9,sd+brk,w1,w3,5342,logistic,28,22,0.3846
+9,sd+brk,w1,w3,5342,rf,28,24,0.6923
+9,sd+brk,w1,w3,5342,mlp,28,23,0.3077
+9,sd+brk,w1,w3,5351,usual,28,25,0.5000
+9,sd+brk,w1,w3,5351,logistic,28,24,0.9091
+9,sd+brk,w1,w3,5351,rf,28,25,0.9091
+9,sd+brk,w1,w3,5351,mlp,28,25,0.8182
+9,sd+brk,w1,w3,5374,usual,28,24,0.5000
+9,sd+brk,w1,w3,5374,logistic,28,23,0.6000
+9,sd+brk,w1,w3,5374,rf,28,24,0.5000
+9,sd+brk,w1,w3,5374,mlp,28,24,0.6000
+9,sd+brk,w1,w3,5441,usual,24,20,0.5000
+9,sd+brk,w1,w3,5441,logistic,24,17,0.5000
+9,sd+brk,w1,w3,5441,rf,24,17,0.2000
+9,sd+brk,w1,w3,5441,mlp,24,18,0.4000
+9,sd+brk,w1,w3,5451,usual,30,27,0.5000
+9,sd+brk,w1,w3,5451,logistic,30,24,1.0000
+9,sd+brk,w1,w3,5451,rf,30,24,0.9000
+9,sd+brk,w1,w3,5451,mlp,30,24,0.9000
+17,all three,w1+w2,w3,5241,usual,24,14,0.5000
+17,all three,w1+w2,w3,5241,logistic,24,16,0.7727
+17,all three,w1+w2,w3,5241,rf,24,15,0.7955
+17,all three,w1+w2,w3,5241,mlp,24,16,0.6364
+17,all three,w1+w2,w3,5242,usual,29,22,0.5000
+17,all three,w1+w2,w3,5242,logistic,29,21,0.5500
+17,all three,w1+w2,w3,5242,rf,29,22,0.5500
+17,all three,w1+w2,w3,5242,mlp,29,22,0.7500
+17,all three,w1+w2,w3,5251,usual,30,26,0.5000
+17,all three,w1+w2,w3,5251,logistic,30,28,1.0000
+17,all three,w1+w2,w3,5251,rf,30,28,0.8571
+17,all three,w1+w2,w3,5251,mlp,30,28,1.0000
+17,all three,w1+w2,w3,5261,usual,28,21,0.5000
+17,all three,w1+w2,w3,5261,logistic,28,24,0.8421
+17,all three,w1+w2,w3,5261,rf,28,21,0.8947
+17,all three,w1+w2,w3,5261,mlp,28,22,0.7368
+17,all three,w1+w2,w3,5262,usual,28,19,0.5000
+17,all three,w1+w2,w3,5262,logistic,28,20,0.6923
+17,all three,w1+w2,w3,5262,rf,28,20,0.6923
+17,all three,w1+w2,w3,5262,mlp,28,20,0.7308
+17,all three,w1+w2,w3,5274,usual,30,26,0.5000
+17,all three,w1+w2,w3,5274,logistic,30,26,0.6429
+17,all three,w1+w2,w3,5274,rf,30,26,0.6786
+17,all three,w1+w2,w3,5274,mlp,30,24,0.6429
+17,all three,w1+w2,w3,5341,usual,26,19,0.5000
+17,all three,w1+w2,w3,5341,logistic,26,19,0.8095
+17,all three,w1+w2,w3,5341,rf,26,19,0.7143
+17,all three,w1+w2,w3,5341,mlp,26,19,0.5714
+17,all three,w1+w2,w3,5342,usual,28,24,0.5000
+17,all three,w1+w2,w3,5342,logistic,28,24,0.6154
+17,all three,w1+w2,w3,5342,rf,28,24,0.3846
+17,all three,w1+w2,w3,5342,mlp,28,23,0.5385
+17,all three,w1+w2,w3,5351,usual,28,25,0.5000
+17,all three,w1+w2,w3,5351,logistic,28,26,1.0000
+17,all three,w1+w2,w3,5351,rf,28,26,1.0000
+17,all three,w1+w2,w3,5351,mlp,28,24,0.8182
+17,all three,w1+w2,w3,5374,usual,28,24,0.5000
+17,all three,w1+w2,w3,5374,logistic,28,25,0.8000
+17,all three,w1+w2,w3,5374,rf,28,24,0.5000
+17,all three,w1+w2,w3,5374,mlp,28,24,0.6000
+17,all three,w1+w2,w3,5441,usual,24,20,0.5000
+17,all three,w1+w2,w3,5441,logistic,24,18,0.4000
+17,all three,w1+w2,w3,5441,rf,24,19,0.2000
+17,all three,w1+w2,w3,5441,mlp,24,19,0.5000
+17,all three,w1+w2,w3,5451,usual,30,27,0.5000
+17,all three,w1+w2,w3,5451,logistic,30,25,1.0000
+17,all three,w1+w2,w3,5451,rf,30,26,1.0000
+17,all three,w1+w2,w3,5451,mlp,30,25,0.9000
+17,all three,w1+w3,w2,5241,usual,25,16,0.5000
+17,all three,w1+w3,w2,5241,logistic,25,15,0.7143
+17,all three,w1+w3,w2,5241,rf,25,13,0.7619
+17,all three,w1+w3,w2,5241,mlp,25,19,0.7143
+17,all three,w1+w3,w2,5242,usual,27,22,0.5000
+17,all three,w1+w3,w2,5242,logistic,27,22,0.6154
+17,all three,w1+w3,w2,5242,rf,27,22,0.6154
+17,all three,w1+w3,w2,5242,mlp,27,23,0.6923
+17,all three,w1+w3,w2,5251,usual,30,27,0.5000
+17,all three,w1+w3,w2,5251,logistic,30,26,0.8333
+17,all three,w1+w3,w2,5251,rf,30,28,0.9167
+17,all three,w1+w3,w2,5251,mlp,30,25,0.7500
+17,all three,w1+w3,w2,5261,usual,30,22,0.5000
+17,all three,w1+w3,w2,5261,logistic,30,28,1.0000
+17,all three,w1+w3,w2,5261,rf,30,23,0.7917
+17,all three,w1+w3,w2,5261,mlp,30,25,0.8750
+17,all three,w1+w3,w2,5262,usual,28,19,0.5000
+17,all three,w1+w3,w2,5262,logistic,28,22,0.7692
+17,all three,w1+w3,w2,5262,rf,28,21,0.5385
+17,all three,w1+w3,w2,5262,mlp,28,21,0.7308
+17,all three,w1+w3,w2,5274,usual,30,26,0.5000
+17,all three,w1+w3,w2,5274,logistic,30,27,1.0000
+17,all three,w1+w3,w2,5274,rf,30,27,0.7857
+17,all three,w1+w3,w2,5274,mlp,30,27,1.0000
+17,all three,w1+w3,w2,5341,usual,26,21,0.5000
+17,all three,w1+w3,w2,5341,logistic,26,22,0.7857
+17,all three,w1+w3,w2,5341,rf,26,21,0.7143
+17,all three,w1+w3,w2,5341,mlp,26,20,0.7143
+17,all three,w1+w3,w2,5342,usual,24,21,0.5000
+17,all three,w1+w3,w2,5342,logistic,24,19,0.4444
+17,all three,w1+w3,w2,5342,rf,24,20,0.4444
+17,all three,w1+w3,w2,5342,mlp,24,18,0.5556
+17,all three,w1+w3,w2,5351,usual,30,27,0.5000
+17,all three,w1+w3,w2,5351,logistic,30,28,0.9167
+17,all three,w1+w3,w2,5351,rf,30,28,1.0000
+17,all three,w1+w3,w2,5351,mlp,30,28,0.9167
+17,all three,w1+w3,w2,5374,usual,30,25,0.5000
+17,all three,w1+w3,w2,5374,logistic,30,27,0.5833
+17,all three,w1+w3,w2,5374,rf,30,25,0.4167
+17,all three,w1+w3,w2,5374,mlp,30,25,0.6667
+17,all three,w1+w3,w2,5441,usual,24,19,0.5000
+17,all three,w1+w3,w2,5441,logistic,24,19,0.5000
+17,all three,w1+w3,w2,5441,rf,24,18,0.7857
+17,all three,w1+w3,w2,5441,mlp,24,18,0.4286
+17,all three,w1+w3,w2,5451,usual,30,27,0.5000
+17,all three,w1+w3,w2,5451,logistic,30,30,1.0000
+17,all three,w1+w3,w2,5451,rf,30,30,1.0000
+17,all three,w1+w3,w2,5451,mlp,30,30,1.0000
+17,all three,w2+w3,w1,5241,usual,27,16,0.5000
+17,all three,w2+w3,w1,5241,logistic,27,17,0.7083
+17,all three,w2+w3,w1,5241,rf,27,19,0.6667
+17,all three,w2+w3,w1,5241,mlp,27,19,0.7917
+17,all three,w2+w3,w1,5242,usual,27,21,0.5000
+17,all three,w2+w3,w1,5242,logistic,27,19,0.6111
+17,all three,w2+w3,w1,5242,rf,27,21,0.3056
+17,all three,w2+w3,w1,5242,mlp,27,19,0.6111
+17,all three,w2+w3,w1,5251,usual,29,26,0.5000
+17,all three,w2+w3,w1,5251,logistic,29,27,0.9091
+17,all three,w2+w3,w1,5251,rf,29,28,0.9091
+17,all three,w2+w3,w1,5251,mlp,29,28,0.9091
+17,all three,w2+w3,w1,5261,usual,30,22,0.5000
+17,all three,w2+w3,w1,5261,logistic,30,24,0.7917
+17,all three,w2+w3,w1,5261,rf,30,24,0.8333
+17,all three,w2+w3,w1,5261,mlp,30,23,0.8333
+17,all three,w2+w3,w1,5262,usual,30,20,0.5000
+17,all three,w2+w3,w1,5262,logistic,30,22,0.6786
+17,all three,w2+w3,w1,5262,rf,30,21,0.6071
+17,all three,w2+w3,w1,5262,mlp,30,25,0.7143
+17,all three,w2+w3,w1,5274,usual,30,26,0.5000
+17,all three,w2+w3,w1,5274,logistic,30,23,0.4286
+17,all three,w2+w3,w1,5274,rf,30,26,0.2500
+17,all three,w2+w3,w1,5274,mlp,30,24,0.4286
+17,all three,w2+w3,w1,5341,usual,26,20,0.5000
+17,all three,w2+w3,w1,5341,logistic,26,23,1.0000
+17,all three,w2+w3,w1,5341,rf,26,22,0.9167
+17,all three,w2+w3,w1,5341,mlp,26,20,0.9167
+17,all three,w2+w3,w1,5342,usual,27,22,0.5000
+17,all three,w2+w3,w1,5342,logistic,27,22,0.5000
+17,all three,w2+w3,w1,5342,rf,27,22,0.4375
+17,all three,w2+w3,w1,5342,mlp,27,19,0.4375
+17,all three,w2+w3,w1,5351,usual,29,27,0.5000
+17,all three,w2+w3,w1,5351,logistic,29,26,0.8750
+17,all three,w2+w3,w1,5351,rf,29,25,0.6250
+17,all three,w2+w3,w1,5351,mlp,29,26,0.7500
+17,all three,w2+w3,w1,5374,usual,29,25,0.5000
+17,all three,w2+w3,w1,5374,logistic,29,24,0.5000
+17,all three,w2+w3,w1,5374,rf,29,25,0.6000
+17,all three,w2+w3,w1,5374,mlp,29,25,0.5000
+17,all three,w2+w3,w1,5441,usual,25,20,0.5000
+17,all three,w2+w3,w1,5441,logistic,25,20,0.6429
+17,all three,w2+w3,w1,5441,rf,25,19,0.6429
+17,all three,w2+w3,w1,5441,mlp,25,19,0.5000
+17,all three,w2+w3,w1,5451,usual,27,26,0.5000
+17,all three,w2+w3,w1,5451,logistic,27,25,0.0000
+17,all three,w2+w3,w1,5451,rf,27,24,0.3333
+17,all three,w2+w3,w1,5451,mlp,27,25,0.3333
+17,all three,w1,w2,5241,usual,25,16,0.5000
+17,all three,w1,w2,5241,logistic,25,15,0.5714
+17,all three,w1,w2,5241,rf,25,14,0.6190
+17,all three,w1,w2,5241,mlp,25,17,0.6190
+17,all three,w1,w2,5242,usual,27,22,0.5000
+17,all three,w1,w2,5242,logistic,27,23,0.6923
+17,all three,w1,w2,5242,rf,27,21,0.3462
+17,all three,w1,w2,5242,mlp,27,24,0.6923
+17,all three,w1,w2,5251,usual,30,27,0.5000
+17,all three,w1,w2,5251,logistic,30,26,0.5833
+17,all three,w1,w2,5251,rf,30,26,0.9167
+17,all three,w1,w2,5251,mlp,30,25,0.6667
+17,all three,w1,w2,5261,usual,30,22,0.5000
+17,all three,w1,w2,5261,logistic,30,25,0.7917
+17,all three,w1,w2,5261,rf,30,20,0.7292
+17,all three,w1,w2,5261,mlp,30,24,0.7083
+17,all three,w1,w2,5262,usual,28,19,0.5000
+17,all three,w1,w2,5262,logistic,28,20,0.5769
+17,all three,w1,w2,5262,rf,28,18,0.6538
+17,all three,w1,w2,5262,mlp,28,20,0.5385
+17,all three,w1,w2,5274,usual,30,26,0.5000
+17,all three,w1,w2,5274,logistic,30,26,0.8571
+17,all three,w1,w2,5274,rf,30,26,0.8571
+17,all three,w1,w2,5274,mlp,30,26,1.0000
+17,all three,w1,w2,5341,usual,26,21,0.5000
+17,all three,w1,w2,5341,logistic,26,20,0.5714
+17,all three,w1,w2,5341,rf,26,21,0.5714
+17,all three,w1,w2,5341,mlp,26,19,0.5714
+17,all three,w1,w2,5342,usual,24,21,0.5000
+17,all three,w1,w2,5342,logistic,24,17,0.3333
+17,all three,w1,w2,5342,rf,24,20,0.2222
+17,all three,w1,w2,5342,mlp,24,18,0.3333
+17,all three,w1,w2,5351,usual,30,27,0.5000
+17,all three,w1,w2,5351,logistic,30,24,0.5833
+17,all three,w1,w2,5351,rf,30,26,0.7500
+17,all three,w1,w2,5351,mlp,30,25,0.5833
+17,all three,w1,w2,5374,usual,30,25,0.5000
+17,all three,w1,w2,5374,logistic,30,22,0.1667
+17,all three,w1,w2,5374,rf,30,26,0.4167
+17,all three,w1,w2,5374,mlp,30,25,0.3333
+17,all three,w1,w2,5441,usual,24,19,0.5000
+17,all three,w1,w2,5441,logistic,24,18,0.2857
+17,all three,w1,w2,5441,rf,24,16,0.7143
+17,all three,w1,w2,5441,mlp,24,16,0.3571
+17,all three,w1,w2,5451,usual,30,27,0.5000
+17,all three,w1,w2,5451,logistic,30,26,1.0000
+17,all three,w1,w2,5451,rf,30,24,1.0000
+17,all three,w1,w2,5451,mlp,30,27,0.9000
+17,all three,w1,w3,5241,usual,24,15,0.5000
+17,all three,w1,w3,5241,logistic,24,15,0.7727
+17,all three,w1,w3,5241,rf,24,16,0.6818
+17,all three,w1,w3,5241,mlp,24,16,0.8182
+17,all three,w1,w3,5242,usual,29,22,0.5000
+17,all three,w1,w3,5242,logistic,29,20,0.5000
+17,all three,w1,w3,5242,rf,29,19,0.7500
+17,all three,w1,w3,5242,mlp,29,22,0.6500
+17,all three,w1,w3,5251,usual,30,26,0.5000
+17,all three,w1,w3,5251,logistic,30,27,0.9286
+17,all three,w1,w3,5251,rf,30,28,0.8571
+17,all three,w1,w3,5251,mlp,30,27,0.9286
+17,all three,w1,w3,5261,usual,28,21,0.5000
+17,all three,w1,w3,5261,logistic,28,23,0.7368
+17,all three,w1,w3,5261,rf,28,18,0.8947
+17,all three,w1,w3,5261,mlp,28,22,0.7368
+17,all three,w1,w3,5262,usual,28,19,0.5000
+17,all three,w1,w3,5262,logistic,28,21,0.7308
+17,all three,w1,w3,5262,rf,28,19,0.7308
+17,all three,w1,w3,5262,mlp,28,22,0.7692
+17,all three,w1,w3,5274,usual,30,26,0.5000
+17,all three,w1,w3,5274,logistic,30,25,0.6429
+17,all three,w1,w3,5274,rf,30,24,0.7857
+17,all three,w1,w3,5274,mlp,30,24,0.6429
+17,all three,w1,w3,5341,usual,26,19,0.5000
+17,all three,w1,w3,5341,logistic,26,19,0.4286
+17,all three,w1,w3,5341,rf,26,18,0.5238
+17,all three,w1,w3,5341,mlp,26,17,0.4286
+17,all three,w1,w3,5342,usual,28,24,0.5000
+17,all three,w1,w3,5342,logistic,28,22,0.4615
+17,all three,w1,w3,5342,rf,28,24,0.4615
+17,all three,w1,w3,5342,mlp,28,22,0.2308
+17,all three,w1,w3,5351,usual,28,25,0.5000
+17,all three,w1,w3,5351,logistic,28,24,0.9091
+17,all three,w1,w3,5351,rf,28,24,0.8182
+17,all three,w1,w3,5351,mlp,28,24,0.9091
+17,all three,w1,w3,5374,usual,28,24,0.5000
+17,all three,w1,w3,5374,logistic,28,23,0.5000
+17,all three,w1,w3,5374,rf,28,24,0.5000
+17,all three,w1,w3,5374,mlp,28,23,0.4000
+17,all three,w1,w3,5441,usual,24,20,0.5000
+17,all three,w1,w3,5441,logistic,24,18,0.5000
+17,all three,w1,w3,5441,rf,24,18,0.3000
+17,all three,w1,w3,5441,mlp,24,17,0.5000
+17,all three,w1,w3,5451,usual,30,27,0.5000
+17,all three,w1,w3,5451,logistic,30,24,1.0000
+17,all three,w1,w3,5451,rf,30,23,1.0000
+17,all three,w1,w3,5451,mlp,30,25,0.9000
+17,sd+brk,w1+w2,w3,5241,usual,24,14,0.5000
+17,sd+brk,w1+w2,w3,5241,logistic,24,14,0.6818
+17,sd+brk,w1+w2,w3,5241,rf,24,14,0.7273
+17,sd+brk,w1+w2,w3,5241,mlp,24,15,0.6364
+17,sd+brk,w1+w2,w3,5242,usual,29,22,0.5000
+17,sd+brk,w1+w2,w3,5242,logistic,29,20,0.7000
+17,sd+brk,w1+w2,w3,5242,rf,29,22,0.7000
+17,sd+brk,w1+w2,w3,5242,mlp,29,22,0.7000
+17,sd+brk,w1+w2,w3,5251,usual,30,26,0.5000
+17,sd+brk,w1+w2,w3,5251,logistic,30,28,1.0000
+17,sd+brk,w1+w2,w3,5251,rf,30,28,0.9286
+17,sd+brk,w1+w2,w3,5251,mlp,30,28,1.0000
+17,sd+brk,w1+w2,w3,5261,usual,28,21,0.5000
+17,sd+brk,w1+w2,w3,5261,logistic,28,22,0.7895
+17,sd+brk,w1+w2,w3,5261,rf,28,21,0.8421
+17,sd+brk,w1+w2,w3,5261,mlp,28,23,0.6842
+17,sd+brk,w1+w2,w3,5262,usual,28,19,0.5000
+17,sd+brk,w1+w2,w3,5262,logistic,28,19,0.7308
+17,sd+brk,w1+w2,w3,5262,rf,28,23,0.8462
+17,sd+brk,w1+w2,w3,5262,mlp,28,22,0.6923
+17,sd+brk,w1+w2,w3,5274,usual,30,26,0.5000
+17,sd+brk,w1+w2,w3,5274,logistic,30,26,0.6429
+17,sd+brk,w1+w2,w3,5274,rf,30,26,0.7143
+17,sd+brk,w1+w2,w3,5274,mlp,30,26,0.7143
+17,sd+brk,w1+w2,w3,5341,usual,26,19,0.5000
+17,sd+brk,w1+w2,w3,5341,logistic,26,20,0.5714
+17,sd+brk,w1+w2,w3,5341,rf,26,18,0.3333
+17,sd+brk,w1+w2,w3,5341,mlp,26,20,0.3810
+17,sd+brk,w1+w2,w3,5342,usual,28,24,0.5000
+17,sd+brk,w1+w2,w3,5342,logistic,28,24,0.4615
+17,sd+brk,w1+w2,w3,5342,rf,28,24,0.6154
+17,sd+brk,w1+w2,w3,5342,mlp,28,24,0.4615
+17,sd+brk,w1+w2,w3,5351,usual,28,25,0.5000
+17,sd+brk,w1+w2,w3,5351,logistic,28,25,1.0000
+17,sd+brk,w1+w2,w3,5351,rf,28,25,0.9091
+17,sd+brk,w1+w2,w3,5351,mlp,28,24,0.8182
+17,sd+brk,w1+w2,w3,5374,usual,28,24,0.5000
+17,sd+brk,w1+w2,w3,5374,logistic,28,25,0.8000
+17,sd+brk,w1+w2,w3,5374,rf,28,24,0.7000
+17,sd+brk,w1+w2,w3,5374,mlp,28,24,0.8000
+17,sd+brk,w1+w2,w3,5441,usual,24,20,0.5000
+17,sd+brk,w1+w2,w3,5441,logistic,24,20,0.5000
+17,sd+brk,w1+w2,w3,5441,rf,24,19,0.0000
+17,sd+brk,w1+w2,w3,5441,mlp,24,20,0.4000
+17,sd+brk,w1+w2,w3,5451,usual,30,27,0.5000
+17,sd+brk,w1+w2,w3,5451,logistic,30,26,0.9000
+17,sd+brk,w1+w2,w3,5451,rf,30,26,0.8000
+17,sd+brk,w1+w2,w3,5451,mlp,30,25,0.9000
+17,sd+brk,w1+w3,w2,5241,usual,25,16,0.5000
+17,sd+brk,w1+w3,w2,5241,logistic,25,14,0.7143
+17,sd+brk,w1+w3,w2,5241,rf,25,15,0.6905
+17,sd+brk,w1+w3,w2,5241,mlp,25,15,0.6190
+17,sd+brk,w1+w3,w2,5242,usual,27,22,0.5000
+17,sd+brk,w1+w3,w2,5242,logistic,27,21,0.5385
+17,sd+brk,w1+w3,w2,5242,rf,27,22,0.6154
+17,sd+brk,w1+w3,w2,5242,mlp,27,20,0.4615
+17,sd+brk,w1+w3,w2,5251,usual,30,27,0.5000
+17,sd+brk,w1+w3,w2,5251,logistic,30,27,0.9167
+17,sd+brk,w1+w3,w2,5251,rf,30,28,0.9167
+17,sd+brk,w1+w3,w2,5251,mlp,30,26,0.8333
+17,sd+brk,w1+w3,w2,5261,usual,30,22,0.5000
+17,sd+brk,w1+w3,w2,5261,logistic,30,26,0.7500
+17,sd+brk,w1+w3,w2,5261,rf,30,23,0.6250
+17,sd+brk,w1+w3,w2,5261,mlp,30,24,0.7500
+17,sd+brk,w1+w3,w2,5262,usual,28,19,0.5000
+17,sd+brk,w1+w3,w2,5262,logistic,28,21,0.6923
+17,sd+brk,w1+w3,w2,5262,rf,28,20,0.5385
+17,sd+brk,w1+w3,w2,5262,mlp,28,21,0.6538
+17,sd+brk,w1+w3,w2,5274,usual,30,26,0.5000
+17,sd+brk,w1+w3,w2,5274,logistic,30,26,0.7857
+17,sd+brk,w1+w3,w2,5274,rf,30,26,0.7857
+17,sd+brk,w1+w3,w2,5274,mlp,30,28,0.7857
+17,sd+brk,w1+w3,w2,5341,usual,26,21,0.5000
+17,sd+brk,w1+w3,w2,5341,logistic,26,20,0.7143
+17,sd+brk,w1+w3,w2,5341,rf,26,20,0.6429
+17,sd+brk,w1+w3,w2,5341,mlp,26,19,0.6429
+17,sd+brk,w1+w3,w2,5342,usual,24,21,0.5000
+17,sd+brk,w1+w3,w2,5342,logistic,24,17,0.4444
+17,sd+brk,w1+w3,w2,5342,rf,24,20,0.4444
+17,sd+brk,w1+w3,w2,5342,mlp,24,17,0.4444
+17,sd+brk,w1+w3,w2,5351,usual,30,27,0.5000
+17,sd+brk,w1+w3,w2,5351,logistic,30,28,0.9167
+17,sd+brk,w1+w3,w2,5351,rf,30,27,0.9167
+17,sd+brk,w1+w3,w2,5351,mlp,30,28,0.9167
+17,sd+brk,w1+w3,w2,5374,usual,30,25,0.5000
+17,sd+brk,w1+w3,w2,5374,logistic,30,24,0.5833
+17,sd+brk,w1+w3,w2,5374,rf,30,24,0.3333
+17,sd+brk,w1+w3,w2,5374,mlp,30,25,0.4167
+17,sd+brk,w1+w3,w2,5441,usual,24,19,0.5000
+17,sd+brk,w1+w3,w2,5441,logistic,24,21,0.5000
+17,sd+brk,w1+w3,w2,5441,rf,24,18,0.7857
+17,sd+brk,w1+w3,w2,5441,mlp,24,19,0.6429
+17,sd+brk,w1+w3,w2,5451,usual,30,27,0.5000
+17,sd+brk,w1+w3,w2,5451,logistic,30,30,1.0000
+17,sd+brk,w1+w3,w2,5451,rf,30,28,1.0000
+17,sd+brk,w1+w3,w2,5451,mlp,30,30,1.0000
+17,sd+brk,w2+w3,w1,5241,usual,27,16,0.5000
+17,sd+brk,w2+w3,w1,5241,logistic,27,14,0.5833
+17,sd+brk,w2+w3,w1,5241,rf,27,18,0.6250
+17,sd+brk,w2+w3,w1,5241,mlp,27,18,0.6250
+17,sd+brk,w2+w3,w1,5242,usual,27,21,0.5000
+17,sd+brk,w2+w3,w1,5242,logistic,27,21,0.6111
+17,sd+brk,w2+w3,w1,5242,rf,27,21,0.4444
+17,sd+brk,w2+w3,w1,5242,mlp,27,21,0.6111
+17,sd+brk,w2+w3,w1,5251,usual,29,26,0.5000
+17,sd+brk,w2+w3,w1,5251,logistic,29,29,1.0000
+17,sd+brk,w2+w3,w1,5251,rf,29,28,0.9091
+17,sd+brk,w2+w3,w1,5251,mlp,29,29,1.0000
+17,sd+brk,w2+w3,w1,5261,usual,30,22,0.5000
+17,sd+brk,w2+w3,w1,5261,logistic,30,25,0.7500
+17,sd+brk,w2+w3,w1,5261,rf,30,24,0.6667
+17,sd+brk,w2+w3,w1,5261,mlp,30,24,0.8750
+17,sd+brk,w2+w3,w1,5262,usual,30,20,0.5000
+17,sd+brk,w2+w3,w1,5262,logistic,30,25,0.8214
+17,sd+brk,w2+w3,w1,5262,rf,30,20,0.6071
+17,sd+brk,w2+w3,w1,5262,mlp,30,23,0.7857
+17,sd+brk,w2+w3,w1,5274,usual,30,26,0.5000
+17,sd+brk,w2+w3,w1,5274,logistic,30,25,0.4286
+17,sd+brk,w2+w3,w1,5274,rf,30,26,0.1429
+17,sd+brk,w2+w3,w1,5274,mlp,30,23,0.2857
+17,sd+brk,w2+w3,w1,5341,usual,26,20,0.5000
+17,sd+brk,w2+w3,w1,5341,logistic,26,21,0.9167
+17,sd+brk,w2+w3,w1,5341,rf,26,20,0.8333
+17,sd+brk,w2+w3,w1,5341,mlp,26,21,0.9167
+17,sd+brk,w2+w3,w1,5342,usual,27,22,0.5000
+17,sd+brk,w2+w3,w1,5342,logistic,27,21,0.3125
+17,sd+brk,w2+w3,w1,5342,rf,27,22,0.4688
+17,sd+brk,w2+w3,w1,5342,mlp,27,20,0.4375
+17,sd+brk,w2+w3,w1,5351,usual,29,27,0.5000
+17,sd+brk,w2+w3,w1,5351,logistic,29,26,0.8750
+17,sd+brk,w2+w3,w1,5351,rf,29,24,0.6250
+17,sd+brk,w2+w3,w1,5351,mlp,29,25,0.7500
+17,sd+brk,w2+w3,w1,5374,usual,29,25,0.5000
+17,sd+brk,w2+w3,w1,5374,logistic,29,24,0.4000
+17,sd+brk,w2+w3,w1,5374,rf,29,25,0.6000
+17,sd+brk,w2+w3,w1,5374,mlp,29,24,0.4000
+17,sd+brk,w2+w3,w1,5441,usual,25,20,0.5000
+17,sd+brk,w2+w3,w1,5441,logistic,25,20,0.6429
+17,sd+brk,w2+w3,w1,5441,rf,25,19,0.5000
+17,sd+brk,w2+w3,w1,5441,mlp,25,19,0.5000
+17,sd+brk,w2+w3,w1,5451,usual,27,26,0.5000
+17,sd+brk,w2+w3,w1,5451,logistic,27,25,0.0000
+17,sd+brk,w2+w3,w1,5451,rf,27,24,0.6667
+17,sd+brk,w2+w3,w1,5451,mlp,27,24,0.6667
+17,sd+brk,w1,w2,5241,usual,25,16,0.5000
+17,sd+brk,w1,w2,5241,logistic,25,12,0.6190
+17,sd+brk,w1,w2,5241,rf,25,13,0.3810
+17,sd+brk,w1,w2,5241,mlp,25,14,0.5238
+17,sd+brk,w1,w2,5242,usual,27,22,0.5000
+17,sd+brk,w1,w2,5242,logistic,27,24,0.6154
+17,sd+brk,w1,w2,5242,rf,27,21,0.4615
+17,sd+brk,w1,w2,5242,mlp,27,23,0.5385
+17,sd+brk,w1,w2,5251,usual,30,27,0.5000
+17,sd+brk,w1,w2,5251,logistic,30,25,0.7500
+17,sd+brk,w1,w2,5251,rf,30,26,0.9167
+17,sd+brk,w1,w2,5251,mlp,30,24,0.5833
+17,sd+brk,w1,w2,5261,usual,30,22,0.5000
+17,sd+brk,w1,w2,5261,logistic,30,22,0.7500
+17,sd+brk,w1,w2,5261,rf,30,23,0.5000
+17,sd+brk,w1,w2,5261,mlp,30,23,0.6250
+17,sd+brk,w1,w2,5262,usual,28,19,0.5000
+17,sd+brk,w1,w2,5262,logistic,28,20,0.5769
+17,sd+brk,w1,w2,5262,rf,28,18,0.5385
+17,sd+brk,w1,w2,5262,mlp,28,18,0.5000
+17,sd+brk,w1,w2,5274,usual,30,26,0.5000
+17,sd+brk,w1,w2,5274,logistic,30,26,0.8571
+17,sd+brk,w1,w2,5274,rf,30,26,0.7857
+17,sd+brk,w1,w2,5274,mlp,30,27,0.8571
+17,sd+brk,w1,w2,5341,usual,26,21,0.5000
+17,sd+brk,w1,w2,5341,logistic,26,20,0.5714
+17,sd+brk,w1,w2,5341,rf,26,20,0.4286
+17,sd+brk,w1,w2,5341,mlp,26,20,0.5000
+17,sd+brk,w1,w2,5342,usual,24,21,0.5000
+17,sd+brk,w1,w2,5342,logistic,24,19,0.4444
+17,sd+brk,w1,w2,5342,rf,24,20,0.1111
+17,sd+brk,w1,w2,5342,mlp,24,19,0.4444
+17,sd+brk,w1,w2,5351,usual,30,27,0.5000
+17,sd+brk,w1,w2,5351,logistic,30,26,0.8333
+17,sd+brk,w1,w2,5351,rf,30,26,0.7500
+17,sd+brk,w1,w2,5351,mlp,30,27,0.8333
+17,sd+brk,w1,w2,5374,usual,30,25,0.5000
+17,sd+brk,w1,w2,5374,logistic,30,24,0.4167
+17,sd+brk,w1,w2,5374,rf,30,25,0.4167
+17,sd+brk,w1,w2,5374,mlp,30,25,0.5000
+17,sd+brk,w1,w2,5441,usual,24,19,0.5000
+17,sd+brk,w1,w2,5441,logistic,24,19,0.5714
+17,sd+brk,w1,w2,5441,rf,24,17,0.7143
+17,sd+brk,w1,w2,5441,mlp,24,18,0.6429
+17,sd+brk,w1,w2,5451,usual,30,27,0.5000
+17,sd+brk,w1,w2,5451,logistic,30,26,1.0000
+17,sd+brk,w1,w2,5451,rf,30,25,1.0000
+17,sd+brk,w1,w2,5451,mlp,30,27,1.0000
+17,sd+brk,w1,w3,5241,usual,24,15,0.5000
+17,sd+brk,w1,w3,5241,logistic,24,15,0.7273
+17,sd+brk,w1,w3,5241,rf,24,15,0.8182
+17,sd+brk,w1,w3,5241,mlp,24,15,0.7727
+17,sd+brk,w1,w3,5242,usual,29,22,0.5000
+17,sd+brk,w1,w3,5242,logistic,29,20,0.6000
+17,sd+brk,w1,w3,5242,rf,29,19,0.7500
+17,sd+brk,w1,w3,5242,mlp,29,23,0.8500
+17,sd+brk,w1,w3,5251,usual,30,26,0.5000
+17,sd+brk,w1,w3,5251,logistic,30,27,0.9286
+17,sd+brk,w1,w3,5251,rf,30,28,0.9286
+17,sd+brk,w1,w3,5251,mlp,30,26,0.7143
+17,sd+brk,w1,w3,5261,usual,28,21,0.5000
+17,sd+brk,w1,w3,5261,logistic,28,21,0.6316
+17,sd+brk,w1,w3,5261,rf,28,20,0.7368
+17,sd+brk,w1,w3,5261,mlp,28,22,0.7368
+17,sd+brk,w1,w3,5262,usual,28,19,0.5000
+17,sd+brk,w1,w3,5262,logistic,28,18,0.6923
+17,sd+brk,w1,w3,5262,rf,28,21,0.7500
+17,sd+brk,w1,w3,5262,mlp,28,18,0.6923
+17,sd+brk,w1,w3,5274,usual,30,26,0.5000
+17,sd+brk,w1,w3,5274,logistic,30,26,0.5714
+17,sd+brk,w1,w3,5274,rf,30,26,0.6786
+17,sd+brk,w1,w3,5274,mlp,30,26,0.6429
+17,sd+brk,w1,w3,5341,usual,26,19,0.5000
+17,sd+brk,w1,w3,5341,logistic,26,18,0.2381
+17,sd+brk,w1,w3,5341,rf,26,18,0.2857
+17,sd+brk,w1,w3,5341,mlp,26,18,0.2857
+17,sd+brk,w1,w3,5342,usual,28,24,0.5000
+17,sd+brk,w1,w3,5342,logistic,28,23,0.3846
+17,sd+brk,w1,w3,5342,rf,28,24,0.6923
+17,sd+brk,w1,w3,5342,mlp,28,22,0.3077
+17,sd+brk,w1,w3,5351,usual,28,25,0.5000
+17,sd+brk,w1,w3,5351,logistic,28,24,0.8182
+17,sd+brk,w1,w3,5351,rf,28,24,0.9091
+17,sd+brk,w1,w3,5351,mlp,28,25,0.8182
+17,sd+brk,w1,w3,5374,usual,28,24,0.5000
+17,sd+brk,w1,w3,5374,logistic,28,23,0.6000
+17,sd+brk,w1,w3,5374,rf,28,24,0.6000
+17,sd+brk,w1,w3,5374,mlp,28,23,0.4000
+17,sd+brk,w1,w3,5441,usual,24,20,0.5000
+17,sd+brk,w1,w3,5441,logistic,24,18,0.5000
+17,sd+brk,w1,w3,5441,rf,24,18,0.2000
+17,sd+brk,w1,w3,5441,mlp,24,19,0.5000
+17,sd+brk,w1,w3,5451,usual,30,27,0.5000
+17,sd+brk,w1,w3,5451,logistic,30,24,1.0000
+17,sd+brk,w1,w3,5451,rf,30,24,0.8000
+17,sd+brk,w1,w3,5451,mlp,30,24,0.9000
+33,all three,w1+w2,w3,5241,usual,24,14,0.5000
+33,all three,w1+w2,w3,5241,logistic,24,16,0.7273
+33,all three,w1+w2,w3,5241,rf,24,14,0.7045
+33,all three,w1+w2,w3,5241,mlp,24,15,0.6364
+33,all three,w1+w2,w3,5242,usual,29,22,0.5000
+33,all three,w1+w2,w3,5242,logistic,29,21,0.4500
+33,all three,w1+w2,w3,5242,rf,29,22,0.5500
+33,all three,w1+w2,w3,5242,mlp,29,22,0.8000
+33,all three,w1+w2,w3,5251,usual,30,26,0.5000
+33,all three,w1+w2,w3,5251,logistic,30,27,0.9286
+33,all three,w1+w2,w3,5251,rf,30,27,0.8571
+33,all three,w1+w2,w3,5251,mlp,30,27,1.0000
+33,all three,w1+w2,w3,5261,usual,28,21,0.5000
+33,all three,w1+w2,w3,5261,logistic,28,23,0.8421
+33,all three,w1+w2,w3,5261,rf,28,22,0.9474
+33,all three,w1+w2,w3,5261,mlp,28,24,0.8947
+33,all three,w1+w2,w3,5262,usual,28,19,0.5000
+33,all three,w1+w2,w3,5262,logistic,28,23,0.8462
+33,all three,w1+w2,w3,5262,rf,28,24,0.9423
+33,all three,w1+w2,w3,5262,mlp,28,23,0.8077
+33,all three,w1+w2,w3,5274,usual,30,26,0.5000
+33,all three,w1+w2,w3,5274,logistic,30,26,0.7143
+33,all three,w1+w2,w3,5274,rf,30,26,0.7143
+33,all three,w1+w2,w3,5274,mlp,30,24,0.6429
+33,all three,w1+w2,w3,5341,usual,26,19,0.5000
+33,all three,w1+w2,w3,5341,logistic,26,20,0.7619
+33,all three,w1+w2,w3,5341,rf,26,17,0.5000
+33,all three,w1+w2,w3,5341,mlp,26,18,0.5714
+33,all three,w1+w2,w3,5342,usual,28,24,0.5000
+33,all three,w1+w2,w3,5342,logistic,28,23,0.6154
+33,all three,w1+w2,w3,5342,rf,28,24,0.7308
+33,all three,w1+w2,w3,5342,mlp,28,22,0.4615
+33,all three,w1+w2,w3,5351,usual,28,25,0.5000
+33,all three,w1+w2,w3,5351,logistic,28,27,1.0000
+33,all three,w1+w2,w3,5351,rf,28,25,0.9545
+33,all three,w1+w2,w3,5351,mlp,28,26,1.0000
+33,all three,w1+w2,w3,5374,usual,28,24,0.5000
+33,all three,w1+w2,w3,5374,logistic,28,25,0.7000
+33,all three,w1+w2,w3,5374,rf,28,24,0.5000
+33,all three,w1+w2,w3,5374,mlp,28,24,0.7000
+33,all three,w1+w2,w3,5441,usual,24,20,0.5000
+33,all three,w1+w2,w3,5441,logistic,24,20,0.5000
+33,all three,w1+w2,w3,5441,rf,24,20,0.2000
+33,all three,w1+w2,w3,5441,mlp,24,19,0.5000
+33,all three,w1+w2,w3,5451,usual,30,27,0.5000
+33,all three,w1+w2,w3,5451,logistic,30,26,1.0000
+33,all three,w1+w2,w3,5451,rf,30,26,1.0000
+33,all three,w1+w2,w3,5451,mlp,30,27,0.9000
+33,all three,w1+w3,w2,5241,usual,25,16,0.5000
+33,all three,w1+w3,w2,5241,logistic,25,16,0.7143
+33,all three,w1+w3,w2,5241,rf,25,13,0.6429
+33,all three,w1+w3,w2,5241,mlp,25,19,0.7143
+33,all three,w1+w3,w2,5242,usual,27,22,0.5000
+33,all three,w1+w3,w2,5242,logistic,27,22,0.5385
+33,all three,w1+w3,w2,5242,rf,27,23,0.6154
+33,all three,w1+w3,w2,5242,mlp,27,23,0.7692
+33,all three,w1+w3,w2,5251,usual,30,27,0.5000
+33,all three,w1+w3,w2,5251,logistic,30,26,0.8333
+33,all three,w1+w3,w2,5251,rf,30,28,0.9167
+33,all three,w1+w3,w2,5251,mlp,30,25,0.7500
+33,all three,w1+w3,w2,5261,usual,30,22,0.5000
+33,all three,w1+w3,w2,5261,logistic,30,26,1.0000
+33,all three,w1+w3,w2,5261,rf,30,22,0.8125
+33,all three,w1+w3,w2,5261,mlp,30,26,0.8750
+33,all three,w1+w3,w2,5262,usual,28,19,0.5000
+33,all three,w1+w3,w2,5262,logistic,28,21,0.7308
+33,all three,w1+w3,w2,5262,rf,28,24,0.7308
+33,all three,w1+w3,w2,5262,mlp,28,21,0.7308
+33,all three,w1+w3,w2,5274,usual,30,26,0.5000
+33,all three,w1+w3,w2,5274,logistic,30,27,1.0000
+33,all three,w1+w3,w2,5274,rf,30,27,0.8571
+33,all three,w1+w3,w2,5274,mlp,30,27,1.0000
+33,all three,w1+w3,w2,5341,usual,26,21,0.5000
+33,all three,w1+w3,w2,5341,logistic,26,21,0.7857
+33,all three,w1+w3,w2,5341,rf,26,20,0.7857
+33,all three,w1+w3,w2,5341,mlp,26,20,0.7857
+33,all three,w1+w3,w2,5342,usual,24,21,0.5000
+33,all three,w1+w3,w2,5342,logistic,24,20,0.4444
+33,all three,w1+w3,w2,5342,rf,24,20,0.3333
+33,all three,w1+w3,w2,5342,mlp,24,19,0.5556
+33,all three,w1+w3,w2,5351,usual,30,27,0.5000
+33,all three,w1+w3,w2,5351,logistic,30,28,0.9167
+33,all three,w1+w3,w2,5351,rf,30,28,0.9167
+33,all three,w1+w3,w2,5351,mlp,30,28,0.7500
+33,all three,w1+w3,w2,5374,usual,30,25,0.5000
+33,all three,w1+w3,w2,5374,logistic,30,26,0.5000
+33,all three,w1+w3,w2,5374,rf,30,25,0.3333
+33,all three,w1+w3,w2,5374,mlp,30,24,0.5833
+33,all three,w1+w3,w2,5441,usual,24,19,0.5000
+33,all three,w1+w3,w2,5441,logistic,24,18,0.4286
+33,all three,w1+w3,w2,5441,rf,24,18,0.7857
+33,all three,w1+w3,w2,5441,mlp,24,17,0.4286
+33,all three,w1+w3,w2,5451,usual,30,27,0.5000
+33,all three,w1+w3,w2,5451,logistic,30,29,1.0000
+33,all three,w1+w3,w2,5451,rf,30,30,1.0000
+33,all three,w1+w3,w2,5451,mlp,30,30,1.0000
+33,all three,w2+w3,w1,5241,usual,27,16,0.5000
+33,all three,w2+w3,w1,5241,logistic,27,20,0.7917
+33,all three,w2+w3,w1,5241,rf,27,16,0.6250
+33,all three,w2+w3,w1,5241,mlp,27,19,0.8333
+33,all three,w2+w3,w1,5242,usual,27,21,0.5000
+33,all three,w2+w3,w1,5242,logistic,27,21,0.6111
+33,all three,w2+w3,w1,5242,rf,27,21,0.5000
+33,all three,w2+w3,w1,5242,mlp,27,20,0.5556
+33,all three,w2+w3,w1,5251,usual,29,26,0.5000
+33,all three,w2+w3,w1,5251,logistic,29,27,0.9091
+33,all three,w2+w3,w1,5251,rf,29,27,1.0000
+33,all three,w2+w3,w1,5251,mlp,29,28,1.0000
+33,all three,w2+w3,w1,5261,usual,30,22,0.5000
+33,all three,w2+w3,w1,5261,logistic,30,25,0.8750
+33,all three,w2+w3,w1,5261,rf,30,24,0.7500
+33,all three,w2+w3,w1,5261,mlp,30,24,0.8333
+33,all three,w2+w3,w1,5262,usual,30,20,0.5000
+33,all three,w2+w3,w1,5262,logistic,30,21,0.7500
+33,all three,w2+w3,w1,5262,rf,30,22,0.7500
+33,all three,w2+w3,w1,5262,mlp,30,21,0.6786
+33,all three,w2+w3,w1,5274,usual,30,26,0.5000
+33,all three,w2+w3,w1,5274,logistic,30,23,0.4286
+33,all three,w2+w3,w1,5274,rf,30,26,0.5000
+33,all three,w2+w3,w1,5274,mlp,30,23,0.4286
+33,all three,w2+w3,w1,5341,usual,26,20,0.5000
+33,all three,w2+w3,w1,5341,logistic,26,24,1.0000
+33,all three,w2+w3,w1,5341,rf,26,23,1.0000
+33,all three,w2+w3,w1,5341,mlp,26,20,0.9167
+33,all three,w2+w3,w1,5342,usual,27,22,0.5000
+33,all three,w2+w3,w1,5342,logistic,27,21,0.4375
+33,all three,w2+w3,w1,5342,rf,27,22,0.5625
+33,all three,w2+w3,w1,5342,mlp,27,20,0.4375
+33,all three,w2+w3,w1,5351,usual,29,27,0.5000
+33,all three,w2+w3,w1,5351,logistic,29,26,0.8750
+33,all three,w2+w3,w1,5351,rf,29,24,0.5000
+33,all three,w2+w3,w1,5351,mlp,29,25,0.7500
+33,all three,w2+w3,w1,5374,usual,29,25,0.5000
+33,all three,w2+w3,w1,5374,logistic,29,24,0.5000
+33,all three,w2+w3,w1,5374,rf,29,25,0.5000
+33,all three,w2+w3,w1,5374,mlp,29,25,0.5000
+33,all three,w2+w3,w1,5441,usual,25,20,0.5000
+33,all three,w2+w3,w1,5441,logistic,25,20,0.6429
+33,all three,w2+w3,w1,5441,rf,25,19,0.5714
+33,all three,w2+w3,w1,5441,mlp,25,19,0.4286
+33,all three,w2+w3,w1,5451,usual,27,26,0.5000
+33,all three,w2+w3,w1,5451,logistic,27,25,0.0000
+33,all three,w2+w3,w1,5451,rf,27,24,0.3333
+33,all three,w2+w3,w1,5451,mlp,27,25,0.3333
+33,all three,w1,w2,5241,usual,25,16,0.5000
+33,all three,w1,w2,5241,logistic,25,13,0.6190
+33,all three,w1,w2,5241,rf,25,14,0.6667
+33,all three,w1,w2,5241,mlp,25,18,0.7143
+33,all three,w1,w2,5242,usual,27,22,0.5000
+33,all three,w1,w2,5242,logistic,27,23,0.6923
+33,all three,w1,w2,5242,rf,27,22,0.3846
+33,all three,w1,w2,5242,mlp,27,24,0.7692
+33,all three,w1,w2,5251,usual,30,27,0.5000
+33,all three,w1,w2,5251,logistic,30,25,0.5833
+33,all three,w1,w2,5251,rf,30,27,0.9167
+33,all three,w1,w2,5251,mlp,30,25,0.6667
+33,all three,w1,w2,5261,usual,30,22,0.5000
+33,all three,w1,w2,5261,logistic,30,24,0.7083
+33,all three,w1,w2,5261,rf,30,21,0.7917
+33,all three,w1,w2,5261,mlp,30,21,0.6250
+33,all three,w1,w2,5262,usual,28,19,0.5000
+33,all three,w1,w2,5262,logistic,28,20,0.5385
+33,all three,w1,w2,5262,rf,28,18,0.6731
+33,all three,w1,w2,5262,mlp,28,18,0.5385
+33,all three,w1,w2,5274,usual,30,26,0.5000
+33,all three,w1,w2,5274,logistic,30,26,0.9286
+33,all three,w1,w2,5274,rf,30,26,0.9286
+33,all three,w1,w2,5274,mlp,30,26,1.0000
+33,all three,w1,w2,5341,usual,26,21,0.5000
+33,all three,w1,w2,5341,logistic,26,20,0.5714
+33,all three,w1,w2,5341,rf,26,22,0.5000
+33,all three,w1,w2,5341,mlp,26,18,0.5714
+33,all three,w1,w2,5342,usual,24,21,0.5000
+33,all three,w1,w2,5342,logistic,24,18,0.3333
+33,all three,w1,w2,5342,rf,24,20,0.4444
+33,all three,w1,w2,5342,mlp,24,18,0.3333
+33,all three,w1,w2,5351,usual,30,27,0.5000
+33,all three,w1,w2,5351,logistic,30,24,0.5000
+33,all three,w1,w2,5351,rf,30,25,0.7500
+33,all three,w1,w2,5351,mlp,30,25,0.6667
+33,all three,w1,w2,5374,usual,30,25,0.5000
+33,all three,w1,w2,5374,logistic,30,21,0.1667
+33,all three,w1,w2,5374,rf,30,26,0.5000
+33,all three,w1,w2,5374,mlp,30,24,0.3333
+33,all three,w1,w2,5441,usual,24,19,0.5000
+33,all three,w1,w2,5441,logistic,24,18,0.3571
+33,all three,w1,w2,5441,rf,24,17,0.6429
+33,all three,w1,w2,5441,mlp,24,16,0.5000
+33,all three,w1,w2,5451,usual,30,27,0.5000
+33,all three,w1,w2,5451,logistic,30,26,0.9000
+33,all three,w1,w2,5451,rf,30,24,1.0000
+33,all three,w1,w2,5451,mlp,30,27,0.9000
+33,all three,w1,w3,5241,usual,24,15,0.5000
+33,all three,w1,w3,5241,logistic,24,16,0.7727
+33,all three,w1,w3,5241,rf,24,15,0.7273
+33,all three,w1,w3,5241,mlp,24,19,0.8182
+33,all three,w1,w3,5242,usual,29,22,0.5000
+33,all three,w1,w3,5242,logistic,29,20,0.5000
+33,all three,w1,w3,5242,rf,29,20,0.6500
+33,all three,w1,w3,5242,mlp,29,23,0.7000
+33,all three,w1,w3,5251,usual,30,26,0.5000
+33,all three,w1,w3,5251,logistic,30,26,0.6429
+33,all three,w1,w3,5251,rf,30,27,0.8571
+33,all three,w1,w3,5251,mlp,30,25,0.6429
+33,all three,w1,w3,5261,usual,28,21,0.5000
+33,all three,w1,w3,5261,logistic,28,22,0.7368
+33,all three,w1,w3,5261,rf,28,18,0.7895
+33,all three,w1,w3,5261,mlp,28,23,0.7368
+33,all three,w1,w3,5262,usual,28,19,0.5000
+33,all three,w1,w3,5262,logistic,28,22,0.8077
+33,all three,w1,w3,5262,rf,28,21,0.6923
+33,all three,w1,w3,5262,mlp,28,22,0.7692
+33,all three,w1,w3,5274,usual,30,26,0.5000
+33,all three,w1,w3,5274,logistic,30,26,0.6429
+33,all three,w1,w3,5274,rf,30,25,0.8571
+33,all three,w1,w3,5274,mlp,30,25,0.6429
+33,all three,w1,w3,5341,usual,26,19,0.5000
+33,all three,w1,w3,5341,logistic,26,19,0.4762
+33,all three,w1,w3,5341,rf,26,18,0.4762
+33,all three,w1,w3,5341,mlp,26,16,0.4286
+33,all three,w1,w3,5342,usual,28,24,0.5000
+33,all three,w1,w3,5342,logistic,28,20,0.3077
+33,all three,w1,w3,5342,rf,28,24,0.4615
+33,all three,w1,w3,5342,mlp,28,21,0.2308
+33,all three,w1,w3,5351,usual,28,25,0.5000
+33,all three,w1,w3,5351,logistic,28,24,0.9091
+33,all three,w1,w3,5351,rf,28,24,0.9091
+33,all three,w1,w3,5351,mlp,28,24,0.9091
+33,all three,w1,w3,5374,usual,28,24,0.5000
+33,all three,w1,w3,5374,logistic,28,23,0.5000
+33,all three,w1,w3,5374,rf,28,24,0.5000
+33,all three,w1,w3,5374,mlp,28,24,0.4000
+33,all three,w1,w3,5441,usual,24,20,0.5000
+33,all three,w1,w3,5441,logistic,24,19,0.6000
+33,all three,w1,w3,5441,rf,24,19,0.4000
+33,all three,w1,w3,5441,mlp,24,17,0.5000
+33,all three,w1,w3,5451,usual,30,27,0.5000
+33,all three,w1,w3,5451,logistic,30,24,1.0000
+33,all three,w1,w3,5451,rf,30,23,0.8000
+33,all three,w1,w3,5451,mlp,30,25,0.9000
+33,sd+brk,w1+w2,w3,5241,usual,24,14,0.5000
+33,sd+brk,w1+w2,w3,5241,logistic,24,14,0.6364
+33,sd+brk,w1+w2,w3,5241,rf,24,15,0.7727
+33,sd+brk,w1+w2,w3,5241,mlp,24,14,0.5909
+33,sd+brk,w1+w2,w3,5242,usual,29,22,0.5000
+33,sd+brk,w1+w2,w3,5242,logistic,29,20,0.6500
+33,sd+brk,w1+w2,w3,5242,rf,29,22,0.6500
+33,sd+brk,w1+w2,w3,5242,mlp,29,21,0.7500
+33,sd+brk,w1+w2,w3,5251,usual,30,26,0.5000
+33,sd+brk,w1+w2,w3,5251,logistic,30,28,0.9286
+33,sd+brk,w1+w2,w3,5251,rf,30,28,0.8571
+33,sd+brk,w1+w2,w3,5251,mlp,30,28,1.0000
+33,sd+brk,w1+w2,w3,5261,usual,28,21,0.5000
+33,sd+brk,w1+w2,w3,5261,logistic,28,24,0.8421
+33,sd+brk,w1+w2,w3,5261,rf,28,24,0.8947
+33,sd+brk,w1+w2,w3,5261,mlp,28,24,0.6842
+33,sd+brk,w1+w2,w3,5262,usual,28,19,0.5000
+33,sd+brk,w1+w2,w3,5262,logistic,28,22,0.8077
+33,sd+brk,w1+w2,w3,5262,rf,28,23,0.8462
+33,sd+brk,w1+w2,w3,5262,mlp,28,22,0.8077
+33,sd+brk,w1+w2,w3,5274,usual,30,26,0.5000
+33,sd+brk,w1+w2,w3,5274,logistic,30,26,0.7143
+33,sd+brk,w1+w2,w3,5274,rf,30,27,0.8571
+33,sd+brk,w1+w2,w3,5274,mlp,30,25,0.7143
+33,sd+brk,w1+w2,w3,5341,usual,26,19,0.5000
+33,sd+brk,w1+w2,w3,5341,logistic,26,20,0.5238
+33,sd+brk,w1+w2,w3,5341,rf,26,18,0.3810
+33,sd+brk,w1+w2,w3,5341,mlp,26,20,0.4762
+33,sd+brk,w1+w2,w3,5342,usual,28,24,0.5000
+33,sd+brk,w1+w2,w3,5342,logistic,28,24,0.6154
+33,sd+brk,w1+w2,w3,5342,rf,28,24,0.6538
+33,sd+brk,w1+w2,w3,5342,mlp,28,23,0.3077
+33,sd+brk,w1+w2,w3,5351,usual,28,25,0.5000
+33,sd+brk,w1+w2,w3,5351,logistic,28,26,1.0000
+33,sd+brk,w1+w2,w3,5351,rf,28,25,0.8182
+33,sd+brk,w1+w2,w3,5351,mlp,28,25,0.9091
+33,sd+brk,w1+w2,w3,5374,usual,28,24,0.5000
+33,sd+brk,w1+w2,w3,5374,logistic,28,25,0.6000
+33,sd+brk,w1+w2,w3,5374,rf,28,23,0.6000
+33,sd+brk,w1+w2,w3,5374,mlp,28,25,0.7000
+33,sd+brk,w1+w2,w3,5441,usual,24,20,0.5000
+33,sd+brk,w1+w2,w3,5441,logistic,24,19,0.4000
+33,sd+brk,w1+w2,w3,5441,rf,24,18,0.2000
+33,sd+brk,w1+w2,w3,5441,mlp,24,18,0.5000
+33,sd+brk,w1+w2,w3,5451,usual,30,27,0.5000
+33,sd+brk,w1+w2,w3,5451,logistic,30,26,0.9000
+33,sd+brk,w1+w2,w3,5451,rf,30,26,0.9000
+33,sd+brk,w1+w2,w3,5451,mlp,30,25,0.8000
+33,sd+brk,w1+w3,w2,5241,usual,25,16,0.5000
+33,sd+brk,w1+w3,w2,5241,logistic,25,14,0.6667
+33,sd+brk,w1+w3,w2,5241,rf,25,13,0.6190
+33,sd+brk,w1+w3,w2,5241,mlp,25,15,0.7143
+33,sd+brk,w1+w3,w2,5242,usual,27,22,0.5000
+33,sd+brk,w1+w3,w2,5242,logistic,27,20,0.5385
+33,sd+brk,w1+w3,w2,5242,rf,27,23,0.6154
+33,sd+brk,w1+w3,w2,5242,mlp,27,19,0.3846
+33,sd+brk,w1+w3,w2,5251,usual,30,27,0.5000
+33,sd+brk,w1+w3,w2,5251,logistic,30,27,0.9167
+33,sd+brk,w1+w3,w2,5251,rf,30,28,0.9167
+33,sd+brk,w1+w3,w2,5251,mlp,30,25,0.8333
+33,sd+brk,w1+w3,w2,5261,usual,30,22,0.5000
+33,sd+brk,w1+w3,w2,5261,logistic,30,24,0.7083
+33,sd+brk,w1+w3,w2,5261,rf,30,24,0.6667
+33,sd+brk,w1+w3,w2,5261,mlp,30,25,0.7083
+33,sd+brk,w1+w3,w2,5262,usual,28,19,0.5000
+33,sd+brk,w1+w3,w2,5262,logistic,28,23,0.7308
+33,sd+brk,w1+w3,w2,5262,rf,28,22,0.6538
+33,sd+brk,w1+w3,w2,5262,mlp,28,21,0.6538
+33,sd+brk,w1+w3,w2,5274,usual,30,26,0.5000
+33,sd+brk,w1+w3,w2,5274,logistic,30,25,0.7857
+33,sd+brk,w1+w3,w2,5274,rf,30,27,0.7857
+33,sd+brk,w1+w3,w2,5274,mlp,30,26,0.7143
+33,sd+brk,w1+w3,w2,5341,usual,26,21,0.5000
+33,sd+brk,w1+w3,w2,5341,logistic,26,20,0.6429
+33,sd+brk,w1+w3,w2,5341,rf,26,20,0.7857
+33,sd+brk,w1+w3,w2,5341,mlp,26,20,0.6429
+33,sd+brk,w1+w3,w2,5342,usual,24,21,0.5000
+33,sd+brk,w1+w3,w2,5342,logistic,24,18,0.4444
+33,sd+brk,w1+w3,w2,5342,rf,24,19,0.4444
+33,sd+brk,w1+w3,w2,5342,mlp,24,18,0.4444
+33,sd+brk,w1+w3,w2,5351,usual,30,27,0.5000
+33,sd+brk,w1+w3,w2,5351,logistic,30,28,0.9167
+33,sd+brk,w1+w3,w2,5351,rf,30,26,0.8333
+33,sd+brk,w1+w3,w2,5351,mlp,30,28,0.8333
+33,sd+brk,w1+w3,w2,5374,usual,30,25,0.5000
+33,sd+brk,w1+w3,w2,5374,logistic,30,24,0.5000
+33,sd+brk,w1+w3,w2,5374,rf,30,23,0.4167
+33,sd+brk,w1+w3,w2,5374,mlp,30,23,0.4167
+33,sd+brk,w1+w3,w2,5441,usual,24,19,0.5000
+33,sd+brk,w1+w3,w2,5441,logistic,24,21,0.5714
+33,sd+brk,w1+w3,w2,5441,rf,24,18,0.6429
+33,sd+brk,w1+w3,w2,5441,mlp,24,19,0.6429
+33,sd+brk,w1+w3,w2,5451,usual,30,27,0.5000
+33,sd+brk,w1+w3,w2,5451,logistic,30,30,1.0000
+33,sd+brk,w1+w3,w2,5451,rf,30,29,1.0000
+33,sd+brk,w1+w3,w2,5451,mlp,30,30,1.0000
+33,sd+brk,w2+w3,w1,5241,usual,27,16,0.5000
+33,sd+brk,w2+w3,w1,5241,logistic,27,16,0.6250
+33,sd+brk,w2+w3,w1,5241,rf,27,17,0.5417
+33,sd+brk,w2+w3,w1,5241,mlp,27,18,0.7083
+33,sd+brk,w2+w3,w1,5242,usual,27,21,0.5000
+33,sd+brk,w2+w3,w1,5242,logistic,27,20,0.4444
+33,sd+brk,w2+w3,w1,5242,rf,27,21,0.5556
+33,sd+brk,w2+w3,w1,5242,mlp,27,20,0.5000
+33,sd+brk,w2+w3,w1,5251,usual,29,26,0.5000
+33,sd+brk,w2+w3,w1,5251,logistic,29,29,1.0000
+33,sd+brk,w2+w3,w1,5251,rf,29,28,1.0000
+33,sd+brk,w2+w3,w1,5251,mlp,29,29,1.0000
+33,sd+brk,w2+w3,w1,5261,usual,30,22,0.5000
+33,sd+brk,w2+w3,w1,5261,logistic,30,23,0.7500
+33,sd+brk,w2+w3,w1,5261,rf,30,24,0.6875
+33,sd+brk,w2+w3,w1,5261,mlp,30,24,0.7917
+33,sd+brk,w2+w3,w1,5262,usual,30,20,0.5000
+33,sd+brk,w2+w3,w1,5262,logistic,30,25,0.8214
+33,sd+brk,w2+w3,w1,5262,rf,30,21,0.5893
+33,sd+brk,w2+w3,w1,5262,mlp,30,21,0.7857
+33,sd+brk,w2+w3,w1,5274,usual,30,26,0.5000
+33,sd+brk,w2+w3,w1,5274,logistic,30,24,0.3571
+33,sd+brk,w2+w3,w1,5274,rf,30,26,0.4286
+33,sd+brk,w2+w3,w1,5274,mlp,30,21,0.2857
+33,sd+brk,w2+w3,w1,5341,usual,26,20,0.5000
+33,sd+brk,w2+w3,w1,5341,logistic,26,22,0.9167
+33,sd+brk,w2+w3,w1,5341,rf,26,22,0.6667
+33,sd+brk,w2+w3,w1,5341,mlp,26,22,0.9167
+33,sd+brk,w2+w3,w1,5342,usual,27,22,0.5000
+33,sd+brk,w2+w3,w1,5342,logistic,27,20,0.3750
+33,sd+brk,w2+w3,w1,5342,rf,27,22,0.5312
+33,sd+brk,w2+w3,w1,5342,mlp,27,19,0.5000
+33,sd+brk,w2+w3,w1,5351,usual,29,27,0.5000
+33,sd+brk,w2+w3,w1,5351,logistic,29,26,0.8750
+33,sd+brk,w2+w3,w1,5351,rf,29,23,0.5000
+33,sd+brk,w2+w3,w1,5351,mlp,29,24,0.7500
+33,sd+brk,w2+w3,w1,5374,usual,29,25,0.5000
+33,sd+brk,w2+w3,w1,5374,logistic,29,24,0.3000
+33,sd+brk,w2+w3,w1,5374,rf,29,25,0.7000
+33,sd+brk,w2+w3,w1,5374,mlp,29,24,0.4000
+33,sd+brk,w2+w3,w1,5441,usual,25,20,0.5000
+33,sd+brk,w2+w3,w1,5441,logistic,25,19,0.5714
+33,sd+brk,w2+w3,w1,5441,rf,25,19,0.4286
+33,sd+brk,w2+w3,w1,5441,mlp,25,20,0.5000
+33,sd+brk,w2+w3,w1,5451,usual,27,26,0.5000
+33,sd+brk,w2+w3,w1,5451,logistic,27,25,0.3333
+33,sd+brk,w2+w3,w1,5451,rf,27,24,0.6667
+33,sd+brk,w2+w3,w1,5451,mlp,27,24,1.0000
+33,sd+brk,w1,w2,5241,usual,25,16,0.5000
+33,sd+brk,w1,w2,5241,logistic,25,13,0.5714
+33,sd+brk,w1,w2,5241,rf,25,12,0.2381
+33,sd+brk,w1,w2,5241,mlp,25,15,0.5238
+33,sd+brk,w1,w2,5242,usual,27,22,0.5000
+33,sd+brk,w1,w2,5242,logistic,27,25,0.6923
+33,sd+brk,w1,w2,5242,rf,27,22,0.3846
+33,sd+brk,w1,w2,5242,mlp,27,22,0.6154
+33,sd+brk,w1,w2,5251,usual,30,27,0.5000
+33,sd+brk,w1,w2,5251,logistic,30,25,0.7500
+33,sd+brk,w1,w2,5251,rf,30,28,0.9167
+33,sd+brk,w1,w2,5251,mlp,30,24,0.5833
+33,sd+brk,w1,w2,5261,usual,30,22,0.5000
+33,sd+brk,w1,w2,5261,logistic,30,21,0.6250
+33,sd+brk,w1,w2,5261,rf,30,21,0.5000
+33,sd+brk,w1,w2,5261,mlp,30,23,0.5417
+33,sd+brk,w1,w2,5262,usual,28,19,0.5000
+33,sd+brk,w1,w2,5262,logistic,28,22,0.6154
+33,sd+brk,w1,w2,5262,rf,28,19,0.4615
+33,sd+brk,w1,w2,5262,mlp,28,20,0.5000
+33,sd+brk,w1,w2,5274,usual,30,26,0.5000
+33,sd+brk,w1,w2,5274,logistic,30,26,0.7857
+33,sd+brk,w1,w2,5274,rf,30,26,0.7857
+33,sd+brk,w1,w2,5274,mlp,30,26,0.7857
+33,sd+brk,w1,w2,5341,usual,26,21,0.5000
+33,sd+brk,w1,w2,5341,logistic,26,20,0.5714
+33,sd+brk,w1,w2,5341,rf,26,20,0.4643
+33,sd+brk,w1,w2,5341,mlp,26,20,0.5714
+33,sd+brk,w1,w2,5342,usual,24,21,0.5000
+33,sd+brk,w1,w2,5342,logistic,24,19,0.4444
+33,sd+brk,w1,w2,5342,rf,24,20,0.3333
+33,sd+brk,w1,w2,5342,mlp,24,19,0.4444
+33,sd+brk,w1,w2,5351,usual,30,27,0.5000
+33,sd+brk,w1,w2,5351,logistic,30,25,0.7500
+33,sd+brk,w1,w2,5351,rf,30,24,0.6667
+33,sd+brk,w1,w2,5351,mlp,30,26,0.8333
+33,sd+brk,w1,w2,5374,usual,30,25,0.5000
+33,sd+brk,w1,w2,5374,logistic,30,24,0.5000
+33,sd+brk,w1,w2,5374,rf,30,25,0.5000
+33,sd+brk,w1,w2,5374,mlp,30,24,0.5000
+33,sd+brk,w1,w2,5441,usual,24,19,0.5000
+33,sd+brk,w1,w2,5441,logistic,24,18,0.5714
+33,sd+brk,w1,w2,5441,rf,24,17,0.7857
+33,sd+brk,w1,w2,5441,mlp,24,18,0.6429
+33,sd+brk,w1,w2,5451,usual,30,27,0.5000
+33,sd+brk,w1,w2,5451,logistic,30,26,1.0000
+33,sd+brk,w1,w2,5451,rf,30,25,1.0000
+33,sd+brk,w1,w2,5451,mlp,30,27,1.0000
+33,sd+brk,w1,w3,5241,usual,24,15,0.5000
+33,sd+brk,w1,w3,5241,logistic,24,17,0.6818
+33,sd+brk,w1,w3,5241,rf,24,14,0.7273
+33,sd+brk,w1,w3,5241,mlp,24,15,0.7727
+33,sd+brk,w1,w3,5242,usual,29,22,0.5000
+33,sd+brk,w1,w3,5242,logistic,29,22,0.5500
+33,sd+brk,w1,w3,5242,rf,29,21,0.7500
+33,sd+brk,w1,w3,5242,mlp,29,22,0.8500
+33,sd+brk,w1,w3,5251,usual,30,26,0.5000
+33,sd+brk,w1,w3,5251,logistic,30,26,0.7143
+33,sd+brk,w1,w3,5251,rf,30,28,0.8571
+33,sd+brk,w1,w3,5251,mlp,30,26,0.7143
+33,sd+brk,w1,w3,5261,usual,28,21,0.5000
+33,sd+brk,w1,w3,5261,logistic,28,22,0.7895
+33,sd+brk,w1,w3,5261,rf,28,23,0.8158
+33,sd+brk,w1,w3,5261,mlp,28,21,0.6842
+33,sd+brk,w1,w3,5262,usual,28,19,0.5000
+33,sd+brk,w1,w3,5262,logistic,28,20,0.7692
+33,sd+brk,w1,w3,5262,rf,28,23,0.8462
+33,sd+brk,w1,w3,5262,mlp,28,19,0.6923
+33,sd+brk,w1,w3,5274,usual,30,26,0.5000
+33,sd+brk,w1,w3,5274,logistic,30,27,0.6429
+33,sd+brk,w1,w3,5274,rf,30,26,0.7857
+33,sd+brk,w1,w3,5274,mlp,30,26,0.6429
+33,sd+brk,w1,w3,5341,usual,26,19,0.5000
+33,sd+brk,w1,w3,5341,logistic,26,18,0.2381
+33,sd+brk,w1,w3,5341,rf,26,17,0.4286
+33,sd+brk,w1,w3,5341,mlp,26,18,0.3333
+33,sd+brk,w1,w3,5342,usual,28,24,0.5000
+33,sd+brk,w1,w3,5342,logistic,28,22,0.2308
+33,sd+brk,w1,w3,5342,rf,28,24,0.5385
+33,sd+brk,w1,w3,5342,mlp,28,21,0.2308
+33,sd+brk,w1,w3,5351,usual,28,25,0.5000
+33,sd+brk,w1,w3,5351,logistic,28,24,0.9091
+33,sd+brk,w1,w3,5351,rf,28,24,1.0000
+33,sd+brk,w1,w3,5351,mlp,28,25,0.8182
+33,sd+brk,w1,w3,5374,usual,28,24,0.5000
+33,sd+brk,w1,w3,5374,logistic,28,24,0.5000
+33,sd+brk,w1,w3,5374,rf,28,24,0.7000
+33,sd+brk,w1,w3,5374,mlp,28,23,0.5000
+33,sd+brk,w1,w3,5441,usual,24,20,0.5000
+33,sd+brk,w1,w3,5441,logistic,24,19,0.5000
+33,sd+brk,w1,w3,5441,rf,24,18,0.4000
+33,sd+brk,w1,w3,5441,mlp,24,18,0.4000
+33,sd+brk,w1,w3,5451,usual,30,27,0.5000
+33,sd+brk,w1,w3,5451,logistic,30,24,1.0000
+33,sd+brk,w1,w3,5451,rf,30,24,0.9000
+33,sd+brk,w1,w3,5451,mlp,30,25,0.9000
+50,all three,w1+w2,w3,5241,usual,24,14,0.5000
+50,all three,w1+w2,w3,5241,logistic,24,16,0.8182
+50,all three,w1+w2,w3,5241,rf,24,14,0.7273
+50,all three,w1+w2,w3,5241,mlp,24,16,0.7273
+50,all three,w1+w2,w3,5242,usual,29,22,0.5000
+50,all three,w1+w2,w3,5242,logistic,29,21,0.5000
+50,all three,w1+w2,w3,5242,rf,29,22,0.6000
+50,all three,w1+w2,w3,5242,mlp,29,21,0.7500
+50,all three,w1+w2,w3,5251,usual,30,26,0.5000
+50,all three,w1+w2,w3,5251,logistic,30,26,0.9286
+50,all three,w1+w2,w3,5251,rf,30,27,0.8571
+50,all three,w1+w2,w3,5251,mlp,30,26,0.9286
+50,all three,w1+w2,w3,5261,usual,28,21,0.5000
+50,all three,w1+w2,w3,5261,logistic,28,24,0.8947
+50,all three,w1+w2,w3,5261,rf,28,22,0.8421
+50,all three,w1+w2,w3,5261,mlp,28,23,0.8947
+50,all three,w1+w2,w3,5262,usual,28,19,0.5000
+50,all three,w1+w2,w3,5262,logistic,28,22,0.9231
+50,all three,w1+w2,w3,5262,rf,28,23,0.8846
+50,all three,w1+w2,w3,5262,mlp,28,22,0.8846
+50,all three,w1+w2,w3,5274,usual,30,26,0.5000
+50,all three,w1+w2,w3,5274,logistic,30,26,0.7857
+50,all three,w1+w2,w3,5274,rf,30,26,0.8214
+50,all three,w1+w2,w3,5274,mlp,30,25,0.6429
+50,all three,w1+w2,w3,5341,usual,26,19,0.5000
+50,all three,w1+w2,w3,5341,logistic,26,20,0.7143
+50,all three,w1+w2,w3,5341,rf,26,19,0.5238
+50,all three,w1+w2,w3,5341,mlp,26,18,0.5714
+50,all three,w1+w2,w3,5342,usual,28,24,0.5000
+50,all three,w1+w2,w3,5342,logistic,28,23,0.6154
+50,all three,w1+w2,w3,5342,rf,28,24,0.7692
+50,all three,w1+w2,w3,5342,mlp,28,23,0.4615
+50,all three,w1+w2,w3,5351,usual,28,25,0.5000
+50,all three,w1+w2,w3,5351,logistic,28,25,0.9091
+50,all three,w1+w2,w3,5351,rf,28,23,0.8182
+50,all three,w1+w2,w3,5351,mlp,28,26,0.9091
+50,all three,w1+w2,w3,5374,usual,28,24,0.5000
+50,all three,w1+w2,w3,5374,logistic,28,24,0.7000
+50,all three,w1+w2,w3,5374,rf,28,24,0.5000
+50,all three,w1+w2,w3,5374,mlp,28,24,0.7000
+50,all three,w1+w2,w3,5441,usual,24,20,0.5000
+50,all three,w1+w2,w3,5441,logistic,24,19,0.5000
+50,all three,w1+w2,w3,5441,rf,24,20,0.3000
+50,all three,w1+w2,w3,5441,mlp,24,20,0.6000
+50,all three,w1+w2,w3,5451,usual,30,27,0.5000
+50,all three,w1+w2,w3,5451,logistic,30,27,1.0000
+50,all three,w1+w2,w3,5451,rf,30,26,1.0000
+50,all three,w1+w2,w3,5451,mlp,30,27,1.0000
+50,all three,w1+w3,w2,5241,usual,25,16,0.5000
+50,all three,w1+w3,w2,5241,logistic,25,17,0.7619
+50,all three,w1+w3,w2,5241,rf,25,13,0.6667
+50,all three,w1+w3,w2,5241,mlp,25,17,0.8095
+50,all three,w1+w3,w2,5242,usual,27,22,0.5000
+50,all three,w1+w3,w2,5242,logistic,27,22,0.6154
+50,all three,w1+w3,w2,5242,rf,27,23,0.6923
+50,all three,w1+w3,w2,5242,mlp,27,23,0.7692
+50,all three,w1+w3,w2,5251,usual,30,27,0.5000
+50,all three,w1+w3,w2,5251,logistic,30,25,0.8333
+50,all three,w1+w3,w2,5251,rf,30,28,0.9167
+50,all three,w1+w3,w2,5251,mlp,30,25,0.8333
+50,all three,w1+w3,w2,5261,usual,30,22,0.5000
+50,all three,w1+w3,w2,5261,logistic,30,25,0.9583
+50,all three,w1+w3,w2,5261,rf,30,22,0.7083
+50,all three,w1+w3,w2,5261,mlp,30,23,0.8333
+50,all three,w1+w3,w2,5262,usual,28,19,0.5000
+50,all three,w1+w3,w2,5262,logistic,28,21,0.7692
+50,all three,w1+w3,w2,5262,rf,28,18,0.5385
+50,all three,w1+w3,w2,5262,mlp,28,21,0.7692
+50,all three,w1+w3,w2,5274,usual,30,26,0.5000
+50,all three,w1+w3,w2,5274,logistic,30,27,1.0000
+50,all three,w1+w3,w2,5274,rf,30,27,0.8571
+50,all three,w1+w3,w2,5274,mlp,30,28,1.0000
+50,all three,w1+w3,w2,5341,usual,26,21,0.5000
+50,all three,w1+w3,w2,5341,logistic,26,20,0.7857
+50,all three,w1+w3,w2,5341,rf,26,21,0.8571
+50,all three,w1+w3,w2,5341,mlp,26,20,0.6429
+50,all three,w1+w3,w2,5342,usual,24,21,0.5000
+50,all three,w1+w3,w2,5342,logistic,24,20,0.4444
+50,all three,w1+w3,w2,5342,rf,24,19,0.4444
+50,all three,w1+w3,w2,5342,mlp,24,19,0.5556
+50,all three,w1+w3,w2,5351,usual,30,27,0.5000
+50,all three,w1+w3,w2,5351,logistic,30,28,1.0000
+50,all three,w1+w3,w2,5351,rf,30,27,0.9167
+50,all three,w1+w3,w2,5351,mlp,30,28,0.9167
+50,all three,w1+w3,w2,5374,usual,30,25,0.5000
+50,all three,w1+w3,w2,5374,logistic,30,25,0.5000
+50,all three,w1+w3,w2,5374,rf,30,25,0.4167
+50,all three,w1+w3,w2,5374,mlp,30,24,0.5000
+50,all three,w1+w3,w2,5441,usual,24,19,0.5000
+50,all three,w1+w3,w2,5441,logistic,24,18,0.5000
+50,all three,w1+w3,w2,5441,rf,24,18,0.6429
+50,all three,w1+w3,w2,5441,mlp,24,17,0.4286
+50,all three,w1+w3,w2,5451,usual,30,27,0.5000
+50,all three,w1+w3,w2,5451,logistic,30,28,1.0000
+50,all three,w1+w3,w2,5451,rf,30,30,1.0000
+50,all three,w1+w3,w2,5451,mlp,30,30,1.0000
+50,all three,w2+w3,w1,5241,usual,27,16,0.5000
+50,all three,w2+w3,w1,5241,logistic,27,19,0.7917
+50,all three,w2+w3,w1,5241,rf,27,18,0.7083
+50,all three,w2+w3,w1,5241,mlp,27,20,0.8333
+50,all three,w2+w3,w1,5242,usual,27,21,0.5000
+50,all three,w2+w3,w1,5242,logistic,27,21,0.6667
+50,all three,w2+w3,w1,5242,rf,27,21,0.5556
+50,all three,w2+w3,w1,5242,mlp,27,20,0.6111
+50,all three,w2+w3,w1,5251,usual,29,26,0.5000
+50,all three,w2+w3,w1,5251,logistic,29,27,0.9091
+50,all three,w2+w3,w1,5251,rf,29,28,1.0000
+50,all three,w2+w3,w1,5251,mlp,29,28,1.0000
+50,all three,w2+w3,w1,5261,usual,30,22,0.5000
+50,all three,w2+w3,w1,5261,logistic,30,23,0.8333
+50,all three,w2+w3,w1,5261,rf,30,23,0.8333
+50,all three,w2+w3,w1,5261,mlp,30,24,0.7917
+50,all three,w2+w3,w1,5262,usual,30,20,0.5000
+50,all three,w2+w3,w1,5262,logistic,30,21,0.7500
+50,all three,w2+w3,w1,5262,rf,30,21,0.6429
+50,all three,w2+w3,w1,5262,mlp,30,21,0.6429
+50,all three,w2+w3,w1,5274,usual,30,26,0.5000
+50,all three,w2+w3,w1,5274,logistic,30,24,0.4286
+50,all three,w2+w3,w1,5274,rf,30,26,0.6071
+50,all three,w2+w3,w1,5274,mlp,30,23,0.4286
+50,all three,w2+w3,w1,5341,usual,26,20,0.5000
+50,all three,w2+w3,w1,5341,logistic,26,24,1.0000
+50,all three,w2+w3,w1,5341,rf,26,22,1.0000
+50,all three,w2+w3,w1,5341,mlp,26,20,0.9167
+50,all three,w2+w3,w1,5342,usual,27,22,0.5000
+50,all three,w2+w3,w1,5342,logistic,27,22,0.4375
+50,all three,w2+w3,w1,5342,rf,27,22,0.5000
+50,all three,w2+w3,w1,5342,mlp,27,20,0.4375
+50,all three,w2+w3,w1,5351,usual,29,27,0.5000
+50,all three,w2+w3,w1,5351,logistic,29,26,0.8750
+50,all three,w2+w3,w1,5351,rf,29,24,0.5000
+50,all three,w2+w3,w1,5351,mlp,29,25,0.7500
+50,all three,w2+w3,w1,5374,usual,29,25,0.5000
+50,all three,w2+w3,w1,5374,logistic,29,24,0.5000
+50,all three,w2+w3,w1,5374,rf,29,25,0.5000
+50,all three,w2+w3,w1,5374,mlp,29,25,0.5000
+50,all three,w2+w3,w1,5441,usual,25,20,0.5000
+50,all three,w2+w3,w1,5441,logistic,25,19,0.7143
+50,all three,w2+w3,w1,5441,rf,25,19,0.5000
+50,all three,w2+w3,w1,5441,mlp,25,20,0.4286
+50,all three,w2+w3,w1,5451,usual,27,26,0.5000
+50,all three,w2+w3,w1,5451,logistic,27,25,0.3333
+50,all three,w2+w3,w1,5451,rf,27,24,0.0000
+50,all three,w2+w3,w1,5451,mlp,27,25,0.3333
+50,all three,w1,w2,5241,usual,25,16,0.5000
+50,all three,w1,w2,5241,logistic,25,13,0.4762
+50,all three,w1,w2,5241,rf,25,12,0.7143
+50,all three,w1,w2,5241,mlp,25,16,0.6190
+50,all three,w1,w2,5242,usual,27,22,0.5000
+50,all three,w1,w2,5242,logistic,27,24,0.6923
+50,all three,w1,w2,5242,rf,27,20,0.5385
+50,all three,w1,w2,5242,mlp,27,23,0.7692
+50,all three,w1,w2,5251,usual,30,27,0.5000
+50,all three,w1,w2,5251,logistic,30,25,0.6667
+50,all three,w1,w2,5251,rf,30,28,0.9167
+50,all three,w1,w2,5251,mlp,30,25,0.6667
+50,all three,w1,w2,5261,usual,30,22,0.5000
+50,all three,w1,w2,5261,logistic,30,22,0.7083
+50,all three,w1,w2,5261,rf,30,21,0.7083
+50,all three,w1,w2,5261,mlp,30,21,0.6667
+50,all three,w1,w2,5262,usual,28,19,0.5000
+50,all three,w1,w2,5262,logistic,28,19,0.5385
+50,all three,w1,w2,5262,rf,28,18,0.5385
+50,all three,w1,w2,5262,mlp,28,19,0.5385
+50,all three,w1,w2,5274,usual,30,26,0.5000
+50,all three,w1,w2,5274,logistic,30,26,0.9286
+50,all three,w1,w2,5274,rf,30,26,0.7857
+50,all three,w1,w2,5274,mlp,30,26,0.9286
+50,all three,w1,w2,5341,usual,26,21,0.5000
+50,all three,w1,w2,5341,logistic,26,20,0.5714
+50,all three,w1,w2,5341,rf,26,22,0.5000
+50,all three,w1,w2,5341,mlp,26,18,0.5714
+50,all three,w1,w2,5342,usual,24,21,0.5000
+50,all three,w1,w2,5342,logistic,24,19,0.3333
+50,all three,w1,w2,5342,rf,24,21,0.2222
+50,all three,w1,w2,5342,mlp,24,18,0.3333
+50,all three,w1,w2,5351,usual,30,27,0.5000
+50,all three,w1,w2,5351,logistic,30,24,0.5000
+50,all three,w1,w2,5351,rf,30,25,0.6667
+50,all three,w1,w2,5351,mlp,30,25,0.5000
+50,all three,w1,w2,5374,usual,30,25,0.5000
+50,all three,w1,w2,5374,logistic,30,21,0.2500
+50,all three,w1,w2,5374,rf,30,25,0.5000
+50,all three,w1,w2,5374,mlp,30,24,0.2500
+50,all three,w1,w2,5441,usual,24,19,0.5000
+50,all three,w1,w2,5441,logistic,24,18,0.2857
+50,all three,w1,w2,5441,rf,24,18,0.7143
+50,all three,w1,w2,5441,mlp,24,16,0.4286
+50,all three,w1,w2,5451,usual,30,27,0.5000
+50,all three,w1,w2,5451,logistic,30,26,0.8000
+50,all three,w1,w2,5451,rf,30,24,1.0000
+50,all three,w1,w2,5451,mlp,30,27,0.8000
+50,all three,w1,w3,5241,usual,24,15,0.5000
+50,all three,w1,w3,5241,logistic,24,18,0.8182
+50,all three,w1,w3,5241,rf,24,16,0.6591
+50,all three,w1,w3,5241,mlp,24,18,0.8636
+50,all three,w1,w3,5242,usual,29,22,0.5000
+50,all three,w1,w3,5242,logistic,29,21,0.4000
+50,all three,w1,w3,5242,rf,29,20,0.6500
+50,all three,w1,w3,5242,mlp,29,22,0.7500
+50,all three,w1,w3,5251,usual,30,26,0.5000
+50,all three,w1,w3,5251,logistic,30,26,0.7143
+50,all three,w1,w3,5251,rf,30,27,0.8571
+50,all three,w1,w3,5251,mlp,30,25,0.6429
+50,all three,w1,w3,5261,usual,28,21,0.5000
+50,all three,w1,w3,5261,logistic,28,23,0.7368
+50,all three,w1,w3,5261,rf,28,18,0.7895
+50,all three,w1,w3,5261,mlp,28,22,0.7368
+50,all three,w1,w3,5262,usual,28,19,0.5000
+50,all three,w1,w3,5262,logistic,28,22,0.8077
+50,all three,w1,w3,5262,rf,28,22,0.7692
+50,all three,w1,w3,5262,mlp,28,21,0.8077
+50,all three,w1,w3,5274,usual,30,26,0.5000
+50,all three,w1,w3,5274,logistic,30,26,0.7143
+50,all three,w1,w3,5274,rf,30,25,0.7857
+50,all three,w1,w3,5274,mlp,30,24,0.7143
+50,all three,w1,w3,5341,usual,26,19,0.5000
+50,all three,w1,w3,5341,logistic,26,18,0.4762
+50,all three,w1,w3,5341,rf,26,18,0.5238
+50,all three,w1,w3,5341,mlp,26,16,0.4286
+50,all three,w1,w3,5342,usual,28,24,0.5000
+50,all three,w1,w3,5342,logistic,28,20,0.2308
+50,all three,w1,w3,5342,rf,28,24,0.6154
+50,all three,w1,w3,5342,mlp,28,21,0.2308
+50,all three,w1,w3,5351,usual,28,25,0.5000
+50,all three,w1,w3,5351,logistic,28,24,0.8182
+50,all three,w1,w3,5351,rf,28,23,0.8182
+50,all three,w1,w3,5351,mlp,28,24,0.9091
+50,all three,w1,w3,5374,usual,28,24,0.5000
+50,all three,w1,w3,5374,logistic,28,23,0.5000
+50,all three,w1,w3,5374,rf,28,24,0.5000
+50,all three,w1,w3,5374,mlp,28,24,0.5000
+50,all three,w1,w3,5441,usual,24,20,0.5000
+50,all three,w1,w3,5441,logistic,24,20,0.6000
+50,all three,w1,w3,5441,rf,24,19,0.3000
+50,all three,w1,w3,5441,mlp,24,18,0.5000
+50,all three,w1,w3,5451,usual,30,27,0.5000
+50,all three,w1,w3,5451,logistic,30,24,0.9000
+50,all three,w1,w3,5451,rf,30,23,0.9000
+50,all three,w1,w3,5451,mlp,30,25,0.9000
+50,sd+brk,w1+w2,w3,5241,usual,24,14,0.5000
+50,sd+brk,w1+w2,w3,5241,logistic,24,13,0.6818
+50,sd+brk,w1+w2,w3,5241,rf,24,14,0.7727
+50,sd+brk,w1+w2,w3,5241,mlp,24,16,0.5909
+50,sd+brk,w1+w2,w3,5242,usual,29,22,0.5000
+50,sd+brk,w1+w2,w3,5242,logistic,29,20,0.6000
+50,sd+brk,w1+w2,w3,5242,rf,29,21,0.7000
+50,sd+brk,w1+w2,w3,5242,mlp,29,21,0.8000
+50,sd+brk,w1+w2,w3,5251,usual,30,26,0.5000
+50,sd+brk,w1+w2,w3,5251,logistic,30,26,0.7857
+50,sd+brk,w1+w2,w3,5251,rf,30,27,0.8571
+50,sd+brk,w1+w2,w3,5251,mlp,30,25,0.8571
+50,sd+brk,w1+w2,w3,5261,usual,28,21,0.5000
+50,sd+brk,w1+w2,w3,5261,logistic,28,24,0.8947
+50,sd+brk,w1+w2,w3,5261,rf,28,24,0.7368
+50,sd+brk,w1+w2,w3,5261,mlp,28,22,0.7368
+50,sd+brk,w1+w2,w3,5262,usual,28,19,0.5000
+50,sd+brk,w1+w2,w3,5262,logistic,28,22,0.8846
+50,sd+brk,w1+w2,w3,5262,rf,28,22,0.8846
+50,sd+brk,w1+w2,w3,5262,mlp,28,20,0.7308
+50,sd+brk,w1+w2,w3,5274,usual,30,26,0.5000
+50,sd+brk,w1+w2,w3,5274,logistic,30,25,0.7857
+50,sd+brk,w1+w2,w3,5274,rf,30,27,0.8571
+50,sd+brk,w1+w2,w3,5274,mlp,30,25,0.7143
+50,sd+brk,w1+w2,w3,5341,usual,26,19,0.5000
+50,sd+brk,w1+w2,w3,5341,logistic,26,19,0.5238
+50,sd+brk,w1+w2,w3,5341,rf,26,20,0.4762
+50,sd+brk,w1+w2,w3,5341,mlp,26,20,0.5238
+50,sd+brk,w1+w2,w3,5342,usual,28,24,0.5000
+50,sd+brk,w1+w2,w3,5342,logistic,28,24,0.6154
+50,sd+brk,w1+w2,w3,5342,rf,28,24,0.6154
+50,sd+brk,w1+w2,w3,5342,mlp,28,23,0.4615
+50,sd+brk,w1+w2,w3,5351,usual,28,25,0.5000
+50,sd+brk,w1+w2,w3,5351,logistic,28,26,0.9091
+50,sd+brk,w1+w2,w3,5351,rf,28,25,0.9091
+50,sd+brk,w1+w2,w3,5351,mlp,28,25,0.9091
+50,sd+brk,w1+w2,w3,5374,usual,28,24,0.5000
+50,sd+brk,w1+w2,w3,5374,logistic,28,25,0.6000
+50,sd+brk,w1+w2,w3,5374,rf,28,23,0.4000
+50,sd+brk,w1+w2,w3,5374,mlp,28,25,0.7000
+50,sd+brk,w1+w2,w3,5441,usual,24,20,0.5000
+50,sd+brk,w1+w2,w3,5441,logistic,24,20,0.3000
+50,sd+brk,w1+w2,w3,5441,rf,24,20,0.2000
+50,sd+brk,w1+w2,w3,5441,mlp,24,19,0.5000
+50,sd+brk,w1+w2,w3,5451,usual,30,27,0.5000
+50,sd+brk,w1+w2,w3,5451,logistic,30,27,1.0000
+50,sd+brk,w1+w2,w3,5451,rf,30,26,0.9000
+50,sd+brk,w1+w2,w3,5451,mlp,30,26,0.7000
+50,sd+brk,w1+w3,w2,5241,usual,25,16,0.5000
+50,sd+brk,w1+w3,w2,5241,logistic,25,16,0.7143
+50,sd+brk,w1+w3,w2,5241,rf,25,11,0.4762
+50,sd+brk,w1+w3,w2,5241,mlp,25,16,0.7143
+50,sd+brk,w1+w3,w2,5242,usual,27,22,0.5000
+50,sd+brk,w1+w3,w2,5242,logistic,27,19,0.5385
+50,sd+brk,w1+w3,w2,5242,rf,27,22,0.5769
+50,sd+brk,w1+w3,w2,5242,mlp,27,20,0.4615
+50,sd+brk,w1+w3,w2,5251,usual,30,27,0.5000
+50,sd+brk,w1+w3,w2,5251,logistic,30,26,0.9167
+50,sd+brk,w1+w3,w2,5251,rf,30,28,0.9167
+50,sd+brk,w1+w3,w2,5251,mlp,30,25,0.8333
+50,sd+brk,w1+w3,w2,5261,usual,30,22,0.5000
+50,sd+brk,w1+w3,w2,5261,logistic,30,23,0.7083
+50,sd+brk,w1+w3,w2,5261,rf,30,24,0.7500
+50,sd+brk,w1+w3,w2,5261,mlp,30,22,0.7083
+50,sd+brk,w1+w3,w2,5262,usual,28,19,0.5000
+50,sd+brk,w1+w3,w2,5262,logistic,28,22,0.6923
+50,sd+brk,w1+w3,w2,5262,rf,28,23,0.7308
+50,sd+brk,w1+w3,w2,5262,mlp,28,21,0.6154
+50,sd+brk,w1+w3,w2,5274,usual,30,26,0.5000
+50,sd+brk,w1+w3,w2,5274,logistic,30,27,0.7857
+50,sd+brk,w1+w3,w2,5274,rf,30,26,0.8571
+50,sd+brk,w1+w3,w2,5274,mlp,30,27,0.7143
+50,sd+brk,w1+w3,w2,5341,usual,26,21,0.5000
+50,sd+brk,w1+w3,w2,5341,logistic,26,20,0.5714
+50,sd+brk,w1+w3,w2,5341,rf,26,20,0.6429
+50,sd+brk,w1+w3,w2,5341,mlp,26,20,0.6429
+50,sd+brk,w1+w3,w2,5342,usual,24,21,0.5000
+50,sd+brk,w1+w3,w2,5342,logistic,24,19,0.4444
+50,sd+brk,w1+w3,w2,5342,rf,24,19,0.3333
+50,sd+brk,w1+w3,w2,5342,mlp,24,17,0.4444
+50,sd+brk,w1+w3,w2,5351,usual,30,27,0.5000
+50,sd+brk,w1+w3,w2,5351,logistic,30,28,1.0000
+50,sd+brk,w1+w3,w2,5351,rf,30,27,0.8333
+50,sd+brk,w1+w3,w2,5351,mlp,30,28,0.8333
+50,sd+brk,w1+w3,w2,5374,usual,30,25,0.5000
+50,sd+brk,w1+w3,w2,5374,logistic,30,23,0.5000
+50,sd+brk,w1+w3,w2,5374,rf,30,24,0.3333
+50,sd+brk,w1+w3,w2,5374,mlp,30,24,0.4167
+50,sd+brk,w1+w3,w2,5441,usual,24,19,0.5000
+50,sd+brk,w1+w3,w2,5441,logistic,24,20,0.5714
+50,sd+brk,w1+w3,w2,5441,rf,24,19,0.6429
+50,sd+brk,w1+w3,w2,5441,mlp,24,19,0.6429
+50,sd+brk,w1+w3,w2,5451,usual,30,27,0.5000
+50,sd+brk,w1+w3,w2,5451,logistic,30,28,1.0000
+50,sd+brk,w1+w3,w2,5451,rf,30,29,1.0000
+50,sd+brk,w1+w3,w2,5451,mlp,30,30,1.0000
+50,sd+brk,w2+w3,w1,5241,usual,27,16,0.5000
+50,sd+brk,w2+w3,w1,5241,logistic,27,16,0.6250
+50,sd+brk,w2+w3,w1,5241,rf,27,19,0.6667
+50,sd+brk,w2+w3,w1,5241,mlp,27,17,0.6667
+50,sd+brk,w2+w3,w1,5242,usual,27,21,0.5000
+50,sd+brk,w2+w3,w1,5242,logistic,27,20,0.4444
+50,sd+brk,w2+w3,w1,5242,rf,27,20,0.5556
+50,sd+brk,w2+w3,w1,5242,mlp,27,21,0.5000
+50,sd+brk,w2+w3,w1,5251,usual,29,26,0.5000
+50,sd+brk,w2+w3,w1,5251,logistic,29,28,1.0000
+50,sd+brk,w2+w3,w1,5251,rf,29,28,1.0000
+50,sd+brk,w2+w3,w1,5251,mlp,29,28,1.0000
+50,sd+brk,w2+w3,w1,5261,usual,30,22,0.5000
+50,sd+brk,w2+w3,w1,5261,logistic,30,25,0.7917
+50,sd+brk,w2+w3,w1,5261,rf,30,22,0.7500
+50,sd+brk,w2+w3,w1,5261,mlp,30,25,0.7917
+50,sd+brk,w2+w3,w1,5262,usual,30,20,0.5000
+50,sd+brk,w2+w3,w1,5262,logistic,30,25,0.8214
+50,sd+brk,w2+w3,w1,5262,rf,30,19,0.6071
+50,sd+brk,w2+w3,w1,5262,mlp,30,23,0.7857
+50,sd+brk,w2+w3,w1,5274,usual,30,26,0.5000
+50,sd+brk,w2+w3,w1,5274,logistic,30,24,0.5000
+50,sd+brk,w2+w3,w1,5274,rf,30,26,0.5714
+50,sd+brk,w2+w3,w1,5274,mlp,30,22,0.2857
+50,sd+brk,w2+w3,w1,5341,usual,26,20,0.5000
+50,sd+brk,w2+w3,w1,5341,logistic,26,23,1.0000
+50,sd+brk,w2+w3,w1,5341,rf,26,21,0.6667
+50,sd+brk,w2+w3,w1,5341,mlp,26,22,0.9167
+50,sd+brk,w2+w3,w1,5342,usual,27,22,0.5000
+50,sd+brk,w2+w3,w1,5342,logistic,27,21,0.3750
+50,sd+brk,w2+w3,w1,5342,rf,27,21,0.4375
+50,sd+brk,w2+w3,w1,5342,mlp,27,19,0.5000
+50,sd+brk,w2+w3,w1,5351,usual,29,27,0.5000
+50,sd+brk,w2+w3,w1,5351,logistic,29,26,0.8750
+50,sd+brk,w2+w3,w1,5351,rf,29,24,0.5000
+50,sd+brk,w2+w3,w1,5351,mlp,29,25,0.7500
+50,sd+brk,w2+w3,w1,5374,usual,29,25,0.5000
+50,sd+brk,w2+w3,w1,5374,logistic,29,23,0.4000
+50,sd+brk,w2+w3,w1,5374,rf,29,25,0.6000
+50,sd+brk,w2+w3,w1,5374,mlp,29,25,0.5000
+50,sd+brk,w2+w3,w1,5441,usual,25,20,0.5000
+50,sd+brk,w2+w3,w1,5441,logistic,25,18,0.6429
+50,sd+brk,w2+w3,w1,5441,rf,25,19,0.4286
+50,sd+brk,w2+w3,w1,5441,mlp,25,20,0.5000
+50,sd+brk,w2+w3,w1,5451,usual,27,26,0.5000
+50,sd+brk,w2+w3,w1,5451,logistic,27,25,0.6667
+50,sd+brk,w2+w3,w1,5451,rf,27,24,0.6667
+50,sd+brk,w2+w3,w1,5451,mlp,27,25,1.0000
+50,sd+brk,w1,w2,5241,usual,25,16,0.5000
+50,sd+brk,w1,w2,5241,logistic,25,13,0.4286
+50,sd+brk,w1,w2,5241,rf,25,12,0.4762
+50,sd+brk,w1,w2,5241,mlp,25,13,0.4286
+50,sd+brk,w1,w2,5242,usual,27,22,0.5000
+50,sd+brk,w1,w2,5242,logistic,27,25,0.7692
+50,sd+brk,w1,w2,5242,rf,27,21,0.4615
+50,sd+brk,w1,w2,5242,mlp,27,24,0.6923
+50,sd+brk,w1,w2,5251,usual,30,27,0.5000
+50,sd+brk,w1,w2,5251,logistic,30,25,0.7500
+50,sd+brk,w1,w2,5251,rf,30,27,0.9167
+50,sd+brk,w1,w2,5251,mlp,30,25,0.6667
+50,sd+brk,w1,w2,5261,usual,30,22,0.5000
+50,sd+brk,w1,w2,5261,logistic,30,22,0.5833
+50,sd+brk,w1,w2,5261,rf,30,21,0.4583
+50,sd+brk,w1,w2,5261,mlp,30,23,0.6250
+50,sd+brk,w1,w2,5262,usual,28,19,0.5000
+50,sd+brk,w1,w2,5262,logistic,28,21,0.6154
+50,sd+brk,w1,w2,5262,rf,28,18,0.4808
+50,sd+brk,w1,w2,5262,mlp,28,19,0.5385
+50,sd+brk,w1,w2,5274,usual,30,26,0.5000
+50,sd+brk,w1,w2,5274,logistic,30,26,0.7857
+50,sd+brk,w1,w2,5274,rf,30,26,0.7143
+50,sd+brk,w1,w2,5274,mlp,30,25,0.7857
+50,sd+brk,w1,w2,5341,usual,26,21,0.5000
+50,sd+brk,w1,w2,5341,logistic,26,20,0.5714
+50,sd+brk,w1,w2,5341,rf,26,20,0.4643
+50,sd+brk,w1,w2,5341,mlp,26,18,0.5714
+50,sd+brk,w1,w2,5342,usual,24,21,0.5000
+50,sd+brk,w1,w2,5342,logistic,24,19,0.4444
+50,sd+brk,w1,w2,5342,rf,24,20,0.4444
+50,sd+brk,w1,w2,5342,mlp,24,19,0.4444
+50,sd+brk,w1,w2,5351,usual,30,27,0.5000
+50,sd+brk,w1,w2,5351,logistic,30,24,0.6667
+50,sd+brk,w1,w2,5351,rf,30,24,0.6667
+50,sd+brk,w1,w2,5351,mlp,30,25,0.8333
+50,sd+brk,w1,w2,5374,usual,30,25,0.5000
+50,sd+brk,w1,w2,5374,logistic,30,24,0.5000
+50,sd+brk,w1,w2,5374,rf,30,25,0.5417
+50,sd+brk,w1,w2,5374,mlp,30,24,0.4167
+50,sd+brk,w1,w2,5441,usual,24,19,0.5000
+50,sd+brk,w1,w2,5441,logistic,24,17,0.5000
+50,sd+brk,w1,w2,5441,rf,24,18,0.7143
+50,sd+brk,w1,w2,5441,mlp,24,17,0.6429
+50,sd+brk,w1,w2,5451,usual,30,27,0.5000
+50,sd+brk,w1,w2,5451,logistic,30,26,1.0000
+50,sd+brk,w1,w2,5451,rf,30,25,1.0000
+50,sd+brk,w1,w2,5451,mlp,30,27,1.0000
+50,sd+brk,w1,w3,5241,usual,24,15,0.5000
+50,sd+brk,w1,w3,5241,logistic,24,17,0.8636
+50,sd+brk,w1,w3,5241,rf,24,15,0.6818
+50,sd+brk,w1,w3,5241,mlp,24,16,0.8636
+50,sd+brk,w1,w3,5242,usual,29,22,0.5000
+50,sd+brk,w1,w3,5242,logistic,29,22,0.5500
+50,sd+brk,w1,w3,5242,rf,29,21,0.6500
+50,sd+brk,w1,w3,5242,mlp,29,22,0.7500
+50,sd+brk,w1,w3,5251,usual,30,26,0.5000
+50,sd+brk,w1,w3,5251,logistic,30,26,0.7143
+50,sd+brk,w1,w3,5251,rf,30,28,0.8571
+50,sd+brk,w1,w3,5251,mlp,30,26,0.7143
+50,sd+brk,w1,w3,5261,usual,28,21,0.5000
+50,sd+brk,w1,w3,5261,logistic,28,23,0.7895
+50,sd+brk,w1,w3,5261,rf,28,24,0.7895
+50,sd+brk,w1,w3,5261,mlp,28,21,0.7895
+50,sd+brk,w1,w3,5262,usual,28,19,0.5000
+50,sd+brk,w1,w3,5262,logistic,28,21,0.8077
+50,sd+brk,w1,w3,5262,rf,28,23,0.7692
+50,sd+brk,w1,w3,5262,mlp,28,21,0.7692
+50,sd+brk,w1,w3,5274,usual,30,26,0.5000
+50,sd+brk,w1,w3,5274,logistic,30,26,0.7143
+50,sd+brk,w1,w3,5274,rf,30,25,0.7857
+50,sd+brk,w1,w3,5274,mlp,30,26,0.6429
+50,sd+brk,w1,w3,5341,usual,26,19,0.5000
+50,sd+brk,w1,w3,5341,logistic,26,18,0.2381
+50,sd+brk,w1,w3,5341,rf,26,19,0.3810
+50,sd+brk,w1,w3,5341,mlp,26,18,0.2857
+50,sd+brk,w1,w3,5342,usual,28,24,0.5000
+50,sd+brk,w1,w3,5342,logistic,28,22,0.2308
+50,sd+brk,w1,w3,5342,rf,28,24,0.7692
+50,sd+brk,w1,w3,5342,mlp,28,22,0.2308
+50,sd+brk,w1,w3,5351,usual,28,25,0.5000
+50,sd+brk,w1,w3,5351,logistic,28,24,0.9091
+50,sd+brk,w1,w3,5351,rf,28,24,0.8182
+50,sd+brk,w1,w3,5351,mlp,28,25,0.8182
+50,sd+brk,w1,w3,5374,usual,28,24,0.5000
+50,sd+brk,w1,w3,5374,logistic,28,24,0.5000
+50,sd+brk,w1,w3,5374,rf,28,24,0.6000
+50,sd+brk,w1,w3,5374,mlp,28,23,0.6000
+50,sd+brk,w1,w3,5441,usual,24,20,0.5000
+50,sd+brk,w1,w3,5441,logistic,24,18,0.5000
+50,sd+brk,w1,w3,5441,rf,24,19,0.4000
+50,sd+brk,w1,w3,5441,mlp,24,20,0.5000
+50,sd+brk,w1,w3,5451,usual,30,27,0.5000
+50,sd+brk,w1,w3,5451,logistic,30,25,0.9000
+50,sd+brk,w1,w3,5451,rf,30,24,0.8000
+50,sd+brk,w1,w3,5451,mlp,30,25,0.9000

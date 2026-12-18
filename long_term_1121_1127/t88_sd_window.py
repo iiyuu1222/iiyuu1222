@@ -144,7 +144,7 @@ def figure(Rr=None):
                     v.append(zz.right.sum() / zz.n.sum() if m == "acc" else zz.within_auc.mean())
                 a_.plot(mins, v, ls, marker=mk, color=cols[k], lw=2 if sname == "all three" else 1.2, ms=6,
                         label=f"{lab[k]}（{'3つの値' if sname == 'all three' else '揺れ2つだけ'}）")
-                if sname == "all three":
+                if sname == "all three" and k == "logistic":
                     for mm, vv in zip(mins, v):
                         a_.text(mm, vv + (0.002 if m == "acc" else 0.003), f"{100 * vv:.1f}" if m == "acc" else f"{vv:.3f}",
                                 ha="center", fontsize=7.5, color=cols[k])

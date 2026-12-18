@@ -1,0 +1,75 @@
+window 5 samples (2.4 min, >= 2 received): SD valid 97.51 %, median T 1.58 dB, period values missing 0.84 %
+  window 5: all three done
+  window 5: sd+brk done
+window 9 samples (4.8 min, >= 3 received): SD valid 97.73 %, median T 1.48 dB, period values missing 0.89 %
+  window 9: all three done
+  window 9: sd+brk done
+window 17 samples (9.6 min, >= 6 received): SD valid 97.64 %, median T 1.37 dB, period values missing 1.02 %
+  window 17: all three done
+  window 17: sd+brk done
+window 33 samples (19.2 min, >= 10 received): SD valid 97.90 %, median T 1.31 dB, period values missing 1.07 %
+  window 33: all three done
+  window 33: sd+brk done
+window 50 samples (29.4 min, >= 15 received): SD valid 97.95 %, median T 1.28 dB, period values missing 1.18 %
+  window 50: all three done
+  window 50: sd+brk done
+[two weeks] all 12 rooms: all three, window 5: logistic 81.56 % AUC 0.712, rf 81.36 % AUC 0.664, mlp 81.26 % AUC 0.685
+[two weeks] all 12 rooms: all three, window 9: logistic 82.25 % AUC 0.714, rf 81.46 % AUC 0.668, mlp 81.85 % AUC 0.702
+[two weeks] all 12 rooms: all three, window 17: logistic 82.65 % AUC 0.720, rf 81.95 % AUC 0.671, mlp 81.46 % AUC 0.700
+[two weeks] all 12 rooms: all three, window 33: logistic 83.15 % AUC 0.717, rf 81.95 % AUC 0.692, mlp 81.66 % AUC 0.710
+[two weeks] all 12 rooms: all three, window 50: logistic 82.15 % AUC 0.742, rf 81.16 % AUC 0.685, mlp 81.46 % AUC 0.717
+[two weeks] all 12 rooms: sd+brk, window 5: logistic 80.06 % AUC 0.683, rf 81.16 % AUC 0.653, mlp 79.66 % AUC 0.659
+[two weeks] all 12 rooms: sd+brk, window 9: logistic 81.26 % AUC 0.698, rf 80.76 % AUC 0.670, mlp 81.26 % AUC 0.669
+[two weeks] all 12 rooms: sd+brk, window 17: logistic 81.75 % AUC 0.685, rf 80.96 % AUC 0.653, mlp 81.36 % AUC 0.672
+[two weeks] all 12 rooms: sd+brk, window 33: logistic 81.85 % AUC 0.678, rf 81.46 % AUC 0.670, mlp 80.26 % AUC 0.677
+[two weeks] all 12 rooms: sd+brk, window 50: logistic 81.36 % AUC 0.699, rf 81.06 % AUC 0.663, mlp 80.56 % AUC 0.679
+[two weeks] node rooms: all three, window 5: logistic 91.25 % AUC 0.838, rf 92.02 % AUC 0.830, mlp 89.35 % AUC 0.793
+[two weeks] node rooms: all three, window 9: logistic 91.63 % AUC 0.837, rf 91.63 % AUC 0.856, mlp 88.97 % AUC 0.793
+[two weeks] node rooms: all three, window 17: logistic 91.63 % AUC 0.837, rf 92.40 % AUC 0.849, mlp 90.87 % AUC 0.820
+[two weeks] node rooms: all three, window 33: logistic 91.63 % AUC 0.829, rf 90.87 % AUC 0.831, mlp 91.63 % AUC 0.831
+[two weeks] node rooms: all three, window 50: logistic 90.11 % AUC 0.865, rf 90.11 % AUC 0.779, mlp 91.25 % AUC 0.852
+[two weeks] node rooms: sd+brk, window 5: logistic 92.02 % AUC 0.835, rf 91.25 % AUC 0.861, mlp 91.25 % AUC 0.839
+[two weeks] node rooms: sd+brk, window 9: logistic 91.63 % AUC 0.835, rf 91.25 % AUC 0.882, mlp 90.87 % AUC 0.839
+[two weeks] node rooms: sd+brk, window 17: logistic 92.78 % AUC 0.845, rf 90.49 % AUC 0.852, mlp 90.87 % AUC 0.876
+[two weeks] node rooms: sd+brk, window 33: logistic 93.16 % AUC 0.874, rf 90.11 % AUC 0.832, mlp 90.49 % AUC 0.903
+[two weeks] node rooms: sd+brk, window 50: logistic 91.25 % AUC 0.906, rf 90.49 % AUC 0.843, mlp 90.11 % AUC 0.876
+[two weeks] other rooms: all three, window 5: logistic 78.11 % AUC 0.670, rf 77.57 % AUC 0.609, mlp 78.38 % AUC 0.649
+[two weeks] other rooms: all three, window 9: logistic 78.92 % AUC 0.673, rf 77.84 % AUC 0.605, mlp 79.32 % AUC 0.672
+[two weeks] other rooms: all three, window 17: logistic 79.46 % AUC 0.681, rf 78.24 % AUC 0.612, mlp 78.11 % AUC 0.660
+[two weeks] other rooms: all three, window 33: logistic 80.14 % AUC 0.679, rf 78.78 % AUC 0.646, mlp 78.11 % AUC 0.669
+[two weeks] other rooms: all three, window 50: logistic 79.32 % AUC 0.700, rf 77.97 % AUC 0.653, mlp 77.97 % AUC 0.672
+[two weeks] other rooms: sd+brk, window 5: logistic 75.81 % AUC 0.633, rf 77.57 % AUC 0.583, mlp 75.54 % AUC 0.599
+[two weeks] other rooms: sd+brk, window 9: logistic 77.57 % AUC 0.653, rf 77.03 % AUC 0.599, mlp 77.84 % AUC 0.612
+[two weeks] other rooms: sd+brk, window 17: logistic 77.84 % AUC 0.632, rf 77.57 % AUC 0.586, mlp 77.97 % AUC 0.605
+[two weeks] other rooms: sd+brk, window 33: logistic 77.84 % AUC 0.613, rf 78.38 % AUC 0.615, mlp 76.62 % AUC 0.602
+[two weeks] other rooms: sd+brk, window 50: logistic 77.84 % AUC 0.630, rf 77.70 % AUC 0.603, mlp 77.16 % AUC 0.614
+[one week] all 12 rooms: all three, window 5: logistic 77.36 % AUC 0.606, rf 76.16 % AUC 0.663, mlp 78.71 % AUC 0.621
+[one week] all 12 rooms: all three, window 9: logistic 77.81 % AUC 0.603, rf 76.91 % AUC 0.672, mlp 78.86 % AUC 0.628
+[one week] all 12 rooms: all three, window 17: logistic 78.41 % AUC 0.630, rf 76.91 % AUC 0.671, mlp 79.01 % AUC 0.634
+[one week] all 12 rooms: all three, window 33: logistic 77.81 % AUC 0.616, rf 77.96 % AUC 0.680, mlp 78.56 % AUC 0.637
+[one week] all 12 rooms: all three, window 50: logistic 78.26 % AUC 0.603, rf 77.81 % AUC 0.666, mlp 77.66 % AUC 0.627
+[one week] all 12 rooms: sd+brk, window 5: logistic 77.96 % AUC 0.641, rf 77.51 % AUC 0.647, mlp 78.41 % AUC 0.632
+[one week] all 12 rooms: sd+brk, window 9: logistic 77.66 % AUC 0.655, rf 78.56 % AUC 0.644, mlp 78.71 % AUC 0.634
+[one week] all 12 rooms: sd+brk, window 17: logistic 77.96 % AUC 0.654, rf 78.11 % AUC 0.631, mlp 78.86 % AUC 0.632
+[one week] all 12 rooms: sd+brk, window 33: logistic 79.31 % AUC 0.642, rf 78.71 % AUC 0.658, mlp 78.41 % AUC 0.628
+[one week] all 12 rooms: sd+brk, window 50: logistic 79.16 % AUC 0.639, rf 79.01 % AUC 0.652, mlp 78.56 % AUC 0.646
+[one week] node rooms: all three, window 5: logistic 85.39 % AUC 0.842, rf 84.83 % AUC 0.928, mlp 84.83 % AUC 0.810
+[one week] node rooms: all three, window 9: logistic 84.83 % AUC 0.829, rf 86.52 % AUC 0.922, mlp 84.83 % AUC 0.815
+[one week] node rooms: all three, window 17: logistic 84.83 % AUC 0.834, rf 84.83 % AUC 0.890, mlp 85.96 % AUC 0.815
+[one week] node rooms: all three, window 33: logistic 83.71 % AUC 0.756, rf 84.27 % AUC 0.872, mlp 84.83 % AUC 0.781
+[one week] node rooms: all three, window 50: logistic 83.71 % AUC 0.733, rf 84.27 % AUC 0.860, mlp 84.83 % AUC 0.736
+[one week] node rooms: sd+brk, window 5: logistic 84.83 % AUC 0.886, rf 87.08 % AUC 0.915, mlp 87.64 % AUC 0.870
+[one week] node rooms: sd+brk, window 9: logistic 85.39 % AUC 0.915, rf 87.08 % AUC 0.928, mlp 87.08 % AUC 0.844
+[one week] node rooms: sd+brk, window 17: logistic 85.39 % AUC 0.888, rf 85.96 % AUC 0.884, mlp 85.96 % AUC 0.808
+[one week] node rooms: sd+brk, window 33: logistic 84.27 % AUC 0.854, rf 85.96 % AUC 0.890, mlp 85.96 % AUC 0.808
+[one week] node rooms: sd+brk, window 50: logistic 84.27 % AUC 0.823, rf 85.39 % AUC 0.843, mlp 85.96 % AUC 0.822
+[one week] other rooms: all three, window 5: logistic 74.44 % AUC 0.528, rf 73.01 % AUC 0.574, mlp 76.48 % AUC 0.558
+[one week] other rooms: all three, window 9: logistic 75.26 % AUC 0.527, rf 73.42 % AUC 0.589, mlp 76.69 % AUC 0.566
+[one week] other rooms: all three, window 17: logistic 76.07 % AUC 0.562, rf 74.03 % AUC 0.598, mlp 76.48 % AUC 0.574
+[one week] other rooms: all three, window 33: logistic 75.66 % AUC 0.570, rf 75.66 % AUC 0.616, mlp 76.28 % AUC 0.590
+[one week] other rooms: all three, window 50: logistic 76.28 % AUC 0.559, rf 75.46 % AUC 0.601, mlp 75.05 % AUC 0.591
+[one week] other rooms: sd+brk, window 5: logistic 75.46 % AUC 0.559, rf 74.03 % AUC 0.558, mlp 75.05 % AUC 0.552
+[one week] other rooms: sd+brk, window 9: logistic 74.85 % AUC 0.569, rf 75.46 % AUC 0.550, mlp 75.66 % AUC 0.565
+[one week] other rooms: sd+brk, window 17: logistic 75.26 % AUC 0.576, rf 75.26 % AUC 0.547, mlp 76.28 % AUC 0.573
+[one week] other rooms: sd+brk, window 33: logistic 77.51 % AUC 0.571, rf 76.07 % AUC 0.580, mlp 75.66 % AUC 0.568
+[one week] other rooms: sd+brk, window 50: logistic 77.30 % AUC 0.577, rf 76.69 % AUC 0.588, mlp 75.87 % AUC 0.588
