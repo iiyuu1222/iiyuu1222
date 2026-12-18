@@ -174,9 +174,155 @@ def description(nper, nlink, nraw):
         ("学習とテストの組", "2週で学習して残り1週でテスト（3通り）と、1週で学習（2通り）。"),
         ("計算例", "1つの時限・1本のリンクについて、加工した入力の3つの値を実際の数字で計算したもの。"),
         ("使っていないもの", "環境センサーのシート、土日の時限（閾値 T を作るのにだけ使う）、夜。"),
+        ("結果_生データと加工", "生データ（欠損を直前の値・-105 dBm で埋める）と加工したデータの、9つのモデルの正解率と同じ時限どうしの AUC（2週・1週で学習、部屋の種類ごと）。同じ日の未来は使わない。"),
+        ("結果_生データの欠損", "生データの欠損の扱い3通り（-105 dBm、直前の値、NaN のまま）×モデル。"),
+        ("結果_3つの値", "加工した3つの値の1つだけ・2つ・3つ全部 × モデル × 部屋の種類。"),
+        ("結果_揺れの窓の長さ", "揺れの窓を2.4〜29.4分に変えたとき。"),
+        ("結果_未来と閾値", "同じ日の未来（後の休み時間）を使うか、閾値 T をどの土日から作るか、時限の途中で判定するか。"),
+        ("結果_逆問題", "逆問題（12部屋の4096通りから選ぶ）と、部屋ごとのロジスティック回帰・電波なし。"),
+        ("欠損値の扱い一覧", "これまでの解析で使った欠損値の扱い方すべてと、その結果・理由。"),
+        ("正解率・AUC", "正解率＝確率0.5以上を1と答えたときに予約と合った割合（2週で学習は3通り、1週で学習は2通りの合計）。同じ時限どうしの AUC＝同じ時限番号のコマどうしだけで、授業ありを高く出せたか（0.5＝見分けられない）。電波なし＝学習の週でその部屋・その時限に授業が多かったかだけで答える方法（2週で学習なら80.76%）。"),
     ]
     return pd.DataFrame(rows, columns=["シート・列", "説明"])
 
 
+def add_results():
+    from openpyxl import load_workbook
+    path = os.path.join(OUT, "ml_dataset.xlsx")
+    tabs = results_tables()
+    with pd.ExcelWriter(path, mode="a", engine="openpyxl", if_sheet_exists="replace") as xw:
+        for name, df in tabs.items():
+            df.to_excel(xw, sheet_name=name, index=False)
+    for name, df in tabs.items():
+        df.to_csv(os.path.join(OUT, f"{name}.csv"), index=False, encoding="utf-8-sig")
+    wb = load_workbook(path)
+    print(wb.sheetnames)
+
+
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# results and missing-value handling, added to ml_dataset.xlsx (run: python3 t89_export_ml_data.py --results)
+MODEL_JA = {"usual": "電波なし（時限の傾向）", "logistic": "ロジスティック回帰", "tree": "決定木", "rf": "ランダムフォレスト",
+            "xgb": "XGBoost", "lgbm": "LightGBM", "svm": "SVM", "mlp": "DL：全結合（MLP）", "cnn": "DL：1次元CNN", "gru": "DL：GRU"}
+
+
+def pooled(x):
+    return round(100 * x.right.sum() / x.n.sum(), 2), round(x.within_auc.mean(), 3)
+
+
+def results_tables():
+    H = W.HERE
+    out = {}
+    # 1. raw vs processed, nine models (t86)
+    Tb = pd.read_csv(os.path.join(H, "t86_table.csv"))
+    rows = []
+    for _, r in Tb.iterrows():
+        rows.append({"学習": "2週" if r.scheme == "two weeks" else "1週",
+                     "部屋": {"all 12 rooms": "12部屋", "node rooms": "ノードのある3部屋", "other rooms": "ほかの9部屋"}[r.group],
+                     "モデル": MODEL_JA[r.model],
+                     "生データ・直前の値で埋める 正解率(%)": round(100 * r.raw_prev_acc, 2), "同 AUC": round(r.raw_prev_auc, 3),
+                     "生データ・-105dBmで埋める 正解率(%)": round(100 * r.raw_105_acc, 2), "同 AUC ": round(r.raw_105_auc, 3),
+                     "加工したデータ 正解率(%)": round(100 * r.processed_acc, 2), "同 AUC  ": round(r.processed_auc, 3)})
+    out["結果_生データと加工"] = pd.DataFrame(rows)
+    # 2. raw missing patterns (t82), all models incl. NaN for trees
+    Q = pd.read_csv(os.path.join(H, "t82_raw_missing.csv"), dtype={"room": str})
+    rows = []
+    for two in (True, False):
+        x = Q[Q.train.str.contains(r"\+") == two]
+        for fill, ja in (("-105", "-105 dBm で埋める"), ("previous", "直前の値で埋める"), ("none", "埋めない（NaN）")):
+            for k in MODEL_JA:
+                z = x[(x.fill == fill) & (x.model == k)]
+                if len(z):
+                    a, u = pooled(z)
+                    rows.append({"学習": "2週" if two else "1週", "欠損の扱い": ja, "モデル": MODEL_JA[k], "正解率(%)": a, "同じ時限AUC": u})
+    out["結果_生データの欠損"] = pd.DataFrame(rows)
+    # 3. three values (t87)
+    A = pd.read_csv(os.path.join(H, "t87_feature_ablation.csv"), dtype={"room": str})
+    ja = {"sd": "揺れ", "lev": "強さの変化", "brk": "休み時間の揺れ"}
+    rows = []
+    for two in (True, False):
+        x = A[A.train.str.contains(r"\+") == two]
+        for sub in x.subset.unique():
+            for k in ("logistic", "rf", "mlp"):
+                for grp, m in (("12部屋", x.room.notna()), ("ノードのある3部屋", x.room.isin(T70.NODE_ROOMS)), ("ほかの9部屋", ~x.room.isin(T70.NODE_ROOMS))):
+                    a, u = pooled(x[m & (x.subset == sub) & (x.model == k)])
+                    rows.append({"学習": "2週" if two else "1週", "使う値": "＋".join(ja[s] for s in sub.split("+")), "モデル": MODEL_JA[k],
+                                 "部屋": grp, "正解率(%)": a, "同じ時限AUC": u})
+    out["結果_3つの値"] = pd.DataFrame(rows)
+    # 4. window length (t88)
+    B = pd.read_csv(os.path.join(H, "t88_sd_window.csv"), dtype={"room": str})
+    rows = []
+    for two in (True, False):
+        x = B[B.train.str.contains(r"\+") == two]
+        for L in sorted(x.L.unique()):
+            for vals, vja in (("all three", "3つの値"), ("sd+brk", "揺れ2つだけ")):
+                for k in ("logistic", "rf", "mlp"):
+                    a, u = pooled(x[(x.L == L) & (x["values"] == vals) & (x.model == k)])
+                    rows.append({"学習": "2週" if two else "1週", "窓の長さ": f"{(L - 1) * 36 / 60:.1f}分（{L}サンプル）", "入力": vja,
+                                 "モデル": MODEL_JA[k], "正解率(%)": a, "同じ時限AUC": u})
+    out["結果_揺れの窓の長さ"] = pd.DataFrame(rows)
+    # 5. same-day future and T (t81)
+    C = pd.read_csv(os.path.join(H, "t81_no_future.csv"), dtype={"room": str})
+    way = {"earlier": "これまで（後の休み時間あり、Tは3週の土日）", "past 100 allT": "時限の終わりに判定、Tは3週の土日",
+           "past 100 trainT": "時限の終わりに判定、Tは学習週の土日", "past 100": "時限の終わりに判定、Tは各週の土日",
+           "past 30": "開始30分で判定、Tは各週の土日", "past 10": "開始10分で判定、Tは各週の土日"}
+    rows = []
+    for two in (True, False):
+        x = C[C.train.str.contains(r"\+") == two]
+        for w_, wja in way.items():
+            for k in ("logistic", "rf", "mlp"):
+                a, u = pooled(x[(x.way == w_) & (x.model == k)])
+                rows.append({"学習": "2週" if two else "1週", "やり方": wja, "モデル": MODEL_JA[k], "正解率(%)": a, "同じ時限AUC": u})
+    out["結果_未来と閾値"] = pd.DataFrame(rows)
+    # 6. inverse (t83)
+    D = pd.read_csv(os.path.join(H, "t83_inverse.csv"), dtype={"room": str})
+    mja = {"usual": "電波なし", "direct": "部屋ごとのロジスティック回帰", "inverse flat": "逆問題（電波だけ）", "inverse prior": "逆問題＋時限の傾向"}
+    rows = []
+    for two in (True, False):
+        x = D[D.train.str.contains(r"\+") == two]
+        for k, kja in mja.items():
+            for grp, m in (("12部屋", x.room.notna()), ("ノードのある3部屋", x.room.isin(T70.NODE_ROOMS)), ("ほかの9部屋", ~x.room.isin(T70.NODE_ROOMS))):
+                z = x[m & (x.method == k)]
+                acc = ((z.prob >= 0.5).astype(int) == z.truth).mean()
+                aucs = [T70.within(g.truth.values, g.prob.values, g.period.values) for _, g in z.groupby(["train", "test", "room"]) if g.truth.nunique() == 2]
+                rows.append({"学習": "2週" if two else "1週", "方法": kja, "部屋": grp, "正解率(%)": round(100 * acc, 2), "同じ時限AUC": round(np.nanmean(aucs), 3)})
+    out["結果_逆問題"] = pd.DataFrame(rows)
+    # 7. missing-value handling, every pattern used so far
+    out["欠損値の扱い一覧"] = pd.DataFrame(MISSING, columns=["場面", "扱い方", "使ったところ", "結果・理由"])
+    return out
+
+
+MISSING = [
+    ("欠損とは", "36秒の間に何も受け取れなかったサンプル（空欄）。0などの印はない", "全体",
+     "148本で4.43%。平日の昼5.82%、土日の昼2.73%、夜4.04%。72.35%は1サンプル（36秒）だけ、94.69%は3分以内、1時間より長いのは0.09%"),
+    ("リンクを選ぶ（1週目の解析）", "値がある割合が90%以上のリンクだけ使う", "1週目の解析（t1〜t40）", "212本のうち123本"),
+    ("リンクを選ぶ（3週間）", "その週の土日の昼と平日の昼の両方で、10分の窓の揺れが半分以上計算できるリンクだけ使う", "3週間の判定・機械学習", "第1週165本、第2週162本、第3週166本、3週とも148本"),
+    ("揺れ（10分の窓のSD）", "埋めない。窓の中の受け取れた値だけでSDを出す。17サンプル中5つ未満の窓は計算しない", "揺れ・閾値T・機械学習のすべて",
+     "計算できない窓は123本で0.3%、164本で4.6%。前の値や線形補完で埋めるとSDが小さく出て、人がいるときほど欠けるので人の影響を消してしまうため、埋めない"),
+    ("揺れの窓の条件を変える", "受け取れた値が窓の30%以上（17サンプルなら6つ）", "揺れの窓の長さの比較（t88）", "10分窓で正解率82.65%（5つ以上のときは82.55%）。ほとんど変わらない"),
+    ("受信率を値として使う", "欠けたこと自体を「受信率」として数える", "1週目の解析（t9）、生データの性質（t79）",
+     "人がいると受け取れないことが増える（123本の受信率：平日の昼0.973、休日の昼0.990）。148本のうち112本で平日の昼の方が多く失う"),
+    ("Isolation Forest と論文の方法", "同じリンクの直前の値で埋める（最初が欠けているときは最初に出てくる値）", "1週目のDBSCAN（3〜5章）",
+     "論文（式(1)）と同じ。Isolation Forest は欠損を扱えないため"),
+    ("Isolation Forest の外れ値", "drop：外れ値のサンプルを除く（空欄にする）／ffill：直前の値で置きかえる", "1週目のDBSCAN（3章）",
+     "平日昼のノイズ率（分散）：IFなし37.0%、drop 23.1%、ffill 34.3%。dropは人の影響を消してしまう"),
+    ("1週目の機械学習・DBSCANの特徴量", "計算できないところを中央値で埋める", "1週目の解析（t1・t2）", "—"),
+    ("時限ごとの値（加工した入力）", "時限の中の窓・サンプルを、空欄を除いて平均する", "0/1の判定（t70〜t88）", "—"),
+    ("時限まるごと値がない（加工した入力）", "学習の週のその値の中央値で埋める（テストの週も学習の週の中央値）。学習の週に値が1つもない列は外す", "0/1の判定（t70〜t88）",
+     "444個×90時限の0.95%"),
+    ("朝の基準（強さの変化）", "7:00〜8:30の受け取れた値の中央値（空欄は除く）", "強さの変化", "—"),
+    ("投票の方法（良い5つの値）", "標準化したあと空欄を0（平均）にする", "t70", "—"),
+    ("ディープラーニングの時系列（加工）", "標準化したあと空欄を0（そのチャンネルの平均）にする", "1次元CNN・GRU（t77、t86）", "加工したデータのCNN 79.36%、GRU 79.06%"),
+    ("生データの学習①", "-105 dBm で埋める（受けた最小値 -102 より弱い値）", "t80、t82、t86", "2週・12部屋：最良 MLP 73.88%（AUC 0.658）"),
+    ("生データの学習②", "直前に受け取れた値で埋める（過去だけ）", "t82、t86", "2週・12部屋：最良 MLP 74.48%（AUC 0.674、ロジスティック回帰）。採用"),
+    ("生データの学習③", "埋めない（NaNのまま）。決定木・ランダムフォレスト・XGBoost・LightGBMだけ", "t82", "2週・12部屋：最良 ランダムフォレスト 72.18%（AUC 0.628）"),
+    ("比べる相手", "電波なし（時限の傾向）", "", "80.76%。どの埋め方でも生データだけでは届かない。加工したデータは82.55%"),
+]
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--results" not in sys.argv:
+        main()
+    add_results()
