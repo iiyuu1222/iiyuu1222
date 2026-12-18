@@ -30,6 +30,7 @@
 | **機械学習の結果のまとめ**（授業あり／なしの 0/1、9 つのモデルとディープラーニング、生データだけ、同じ日の未来を使わない形、逆問題、部屋ごと・ノードの置き方、ほかに当てられるもの） | [docs/11_ml_summary.pdf](docs/11_ml_summary.pdf)、REPORT.md の 7-38〜7-57 |
 | **先生への報告用：機械学習の結果**（4 ページ。目的・方法・生データと加工したデータ・3 つの値は必要か・逆問題・わかったこと・課題） | [docs/12_ml_brief.pdf](docs/12_ml_brief.pdf)、REPORT.md の 7-53〜7-59 |
 | **機械学習の実行方法**（準備、処理の流れ、スクリプトごとのコマンドと時間、変えたいときに直す場所。まとめて実行は `bash run_ml.sh`） | [docs/13_ml_howto.md](docs/13_ml_howto.md)（[PDF](docs/13_ml_howto.pdf)） |
+| **機械学習に入れるデータ**（先生への説明用。正解ラベル・生データの入力・加工した入力・閾値 T の作り方と中身、実際の数字での計算例。データそのものは `ml_data/` の Excel と CSV） | [docs/14_ml_data.pdf](docs/14_ml_data.pdf)、[ml_data/ml_dataset.xlsx](ml_data/ml_dataset.xlsx)、[ml_data/ml_raw_input.xlsx](ml_data/ml_raw_input.xlsx) |
 | **2 週間の測定値による検証**（方針に沿って：生の値→標準偏差は適切か→リンクごと→1 週間ずらし→リンク間の相関→部屋の利用） | [docs/09_two_weeks_analysis.pdf](docs/09_two_weeks_analysis.pdf)、図 `fig_raw2w_*`・`fig_sd_check`・`fig_link_focus`・`fig_week_shift`・`fig_link_corr`・`fig_room_use`、REPORT.md の 7-32 |
 | **デモ用の動画（今の地図）**：反応した組だけ赤い線、授業・予約が入っている部屋を黄色にした動画（11/24 の 1 日と 1 週間）。線の動画（v4・v5）も今の地図で描き直した | [video/v6_class_lines_1124.mp4](video/v6_class_lines_1124.mp4)・[video/v6_class_lines_week.mp4](video/v6_class_lines_week.mp4)、REPORT.md の 7-26 |
 | **デモ用の動画（図と日付と時刻だけ）**：線、反応した組＋授業・予約の部屋、ななめから見たヒートマップ。それぞれ 11/24 の 1 日と 1 週間 | [video/demo/](video/demo/)（`lines_*`・`class_lines_*`・`heat3d_*`）、REPORT.md の 7-28 |
@@ -69,7 +70,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t88_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t89_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |

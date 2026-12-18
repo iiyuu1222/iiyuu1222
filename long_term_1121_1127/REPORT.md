@@ -1850,6 +1850,16 @@ RSSI シートのうち 5 % 以上受け取れた 199 本（235 列のうち）�
 - 9.6 分の数値が 7-53（82.55 %）と少し違うのは、窓に必要な受信の数を 5 から 6（30 %）にしたため。
 - 数値は `t88_sd_window_numbers.txt`、表は `t88_sd_window.csv`。
 
+### 7-61. 機械学習に入れるデータを書き出す（`t89_export_ml_data.py`、`ml_data/`、文書 `docs/14_ml_data.pdf`）
+
+先生に見せるため、0/1 の判定（同じ日の未来なし、7-53）で使うデータをすべて書き出した。
+
+- `ml_data/ml_dataset.xlsx`：説明、正解ラベル（90 時限 × 12 部屋、1／0／空欄）、予約の種類、加工した入力（90 × 444）、リンクと閾値 T（148 本）、学習とテストの組、計算例。
+- `ml_data/ml_raw_input.xlsx`：生データの入力（90 時限 × 183〜184 サンプル ＝ 16,500 行 × 148 本、空欄＝受け取れなかった 5.68 %）。
+- CSV（`ml_labels.csv`・`ml_processed_input.csv`・`ml_raw_input.csv`）も同じ中身。
+- 正解：1080 問のうち授業 590、予約なし 413（使う）、授業以外の予約 72、一部だけ予約 5（除く）。T の中央値 1.371 dB（0.514〜4.417）。
+- 計算例（12/8 2 限、リンク 9-8）：揺れ 0.1659、強さの変化 −5.4606 dB、休み時間の揺れ 0.3794、正解 1（表の値と一致することを確かめた）。
+
 ## 8. 注意点・限界
 
 1. **正解データがない**：「平日昼＝人が多い」は仮定です。結果は「人の影響と考えると矛盾がない」ことを示しますが、人数との対応は確かめられません。
@@ -2010,6 +2020,7 @@ RSSI シートのうち 5 % 以上受け取れた 199 本（235 列のうち）�
 | `t86_raw_vs_processed.py` | 生データと加工したデータを、同じ日の未来なし・同じ 9 モデル・同じテストで並べる。図 `fig_raw_vs_processed`、数値 `t86_raw_vs_processed_numbers.txt`、表 `t86_table.csv`・`t86_processed.csv`（`--figure` で図だけ描き直す） |
 | `t87_feature_ablation.py` | 加工した 3 つの値（揺れ・強さの変化・休み時間の揺れ）の 1 つだけ・2 つ・3 つ全部でくらべる。図 `fig_feature_ablation`、数値 `t87_feature_ablation_numbers.txt`、表 `t87_feature_ablation.csv` |
 | `t88_sd_window.py` | 揺れの窓の長さ（2.4〜29.4 分）を変えて 0/1 の判定をくらべる。図 `fig_sd_window`、数値 `t88_sd_window_numbers.txt`、表 `t88_sd_window.csv`（`--figure` で図だけ描き直す） |
+| `t89_export_ml_data.py` | 機械学習に入れるデータ（正解ラベル、加工した入力、生データの入力、閾値 T、学習とテストの組、計算例）を `ml_data/` に Excel と CSV で書き出す。数値 `t89_export_numbers.txt` |
 | `keep_old_version.sh` | 地図・動画を描き直す前に、今の図・動画・数字（t30〜t32・t36 が同じ名前で上書きするもの）を `old_versions/<名前>/` に同じ並びで写す |
 | `old_versions/` | 描き直す前の地図・動画。`1_5steps/`（t26 の判定、コミット 64403e2）、`2_4steps/`（t34 の判定、コミット ab60ed3）。説明は `old_versions/README.md` |
 | `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |
