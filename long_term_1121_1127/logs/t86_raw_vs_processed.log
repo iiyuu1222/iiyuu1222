@@ -1,1 +1,66 @@
 processed: 444 values a period, missing 0.95 %; series (90, 296, 183), missing 8.29 %
+  w1+w2 -> w3 done
+  w1+w3 -> w2 done
+  w2+w3 -> w1 done
+  w1 -> w2 done
+  w1 -> w3 done
+[two weeks] all 12 rooms: usual: processed 80.76 % AUC 0.500 | raw (previous) 80.76 % AUC 0.500 | raw (-105) 80.76 % AUC 0.500
+[two weeks] all 12 rooms: logistic: processed 82.55 % AUC 0.713 | raw (previous) 73.78 % AUC 0.674 | raw (-105) 72.78 % AUC 0.645
+[two weeks] all 12 rooms: tree: processed 69.79 % AUC 0.552 | raw (previous) 62.01 % AUC 0.547 | raw (-105) 61.71 % AUC 0.515
+[two weeks] all 12 rooms: rf: processed 82.05 % AUC 0.670 | raw (previous) 71.98 % AUC 0.651 | raw (-105) 71.49 % AUC 0.641
+[two weeks] all 12 rooms: xgb: processed 81.06 % AUC 0.656 | raw (previous) 72.38 % AUC 0.638 | raw (-105) 70.99 % AUC 0.599
+[two weeks] all 12 rooms: lgbm: processed 80.86 % AUC 0.694 | raw (previous) 70.79 % AUC 0.636 | raw (-105) 71.39 % AUC 0.610
+[two weeks] all 12 rooms: svm: processed 78.46 % AUC 0.674 | raw (previous) 67.10 % AUC 0.513 | raw (-105) 62.81 % AUC 0.557
+[two weeks] all 12 rooms: mlp: processed 81.66 % AUC 0.699 | raw (previous) 74.48 % AUC 0.643 | raw (-105) 73.88 % AUC 0.658
+[two weeks] all 12 rooms: cnn: processed 79.36 % AUC 0.615 | raw (previous) 70.39 % AUC 0.577 | raw (-105) 71.09 % AUC 0.624
+[two weeks] all 12 rooms: gru: processed 79.06 % AUC 0.632 | raw (previous) 71.19 % AUC 0.626 | raw (-105) 67.00 % AUC 0.593
+[two weeks] node rooms: usual: processed 90.49 % AUC 0.500 | raw (previous) 90.49 % AUC 0.500 | raw (-105) 90.49 % AUC 0.500
+[two weeks] node rooms: logistic: processed 91.63 % AUC 0.837 | raw (previous) 81.75 % AUC 0.663 | raw (-105) 84.79 % AUC 0.743
+[two weeks] node rooms: tree: processed 82.51 % AUC 0.696 | raw (previous) 69.20 % AUC 0.574 | raw (-105) 69.96 % AUC 0.507
+[two weeks] node rooms: rf: processed 92.02 % AUC 0.812 | raw (previous) 82.89 % AUC 0.801 | raw (-105) 81.37 % AUC 0.779
+[two weeks] node rooms: xgb: processed 92.02 % AUC 0.801 | raw (previous) 81.37 % AUC 0.743 | raw (-105) 79.09 % AUC 0.687
+[two weeks] node rooms: lgbm: processed 91.25 % AUC 0.830 | raw (previous) 80.61 % AUC 0.715 | raw (-105) 78.71 % AUC 0.612
+[two weeks] node rooms: svm: processed 88.59 % AUC 0.788 | raw (previous) 73.38 % AUC 0.475 | raw (-105) 63.12 % AUC 0.611
+[two weeks] node rooms: mlp: processed 91.25 % AUC 0.830 | raw (previous) 82.13 % AUC 0.606 | raw (-105) 83.65 % AUC 0.682
+[two weeks] node rooms: cnn: processed 89.73 % AUC 0.651 | raw (previous) 77.19 % AUC 0.448 | raw (-105) 77.57 % AUC 0.490
+[two weeks] node rooms: gru: processed 89.35 % AUC 0.736 | raw (previous) 80.23 % AUC 0.596 | raw (-105) 76.43 % AUC 0.579
+[two weeks] other rooms: usual: processed 77.30 % AUC 0.500 | raw (previous) 77.30 % AUC 0.500 | raw (-105) 77.30 % AUC 0.500
+[two weeks] other rooms: logistic: processed 79.32 % AUC 0.672 | raw (previous) 70.95 % AUC 0.677 | raw (-105) 68.51 % AUC 0.612
+[two weeks] other rooms: tree: processed 65.27 % AUC 0.503 | raw (previous) 59.46 % AUC 0.537 | raw (-105) 58.78 % AUC 0.518
+[two weeks] other rooms: rf: processed 78.51 % AUC 0.623 | raw (previous) 68.11 % AUC 0.601 | raw (-105) 67.97 % AUC 0.595
+[two weeks] other rooms: xgb: processed 77.16 % AUC 0.607 | raw (previous) 69.19 % AUC 0.603 | raw (-105) 68.11 % AUC 0.569
+[two weeks] other rooms: lgbm: processed 77.16 % AUC 0.649 | raw (previous) 67.30 % AUC 0.609 | raw (-105) 68.78 % AUC 0.610
+[two weeks] other rooms: svm: processed 74.86 % AUC 0.636 | raw (previous) 64.86 % AUC 0.526 | raw (-105) 62.70 % AUC 0.540
+[two weeks] other rooms: mlp: processed 78.24 % AUC 0.655 | raw (previous) 71.76 % AUC 0.656 | raw (-105) 70.41 % AUC 0.650
+[two weeks] other rooms: cnn: processed 75.68 % AUC 0.603 | raw (previous) 67.97 % AUC 0.621 | raw (-105) 68.78 % AUC 0.668
+[two weeks] other rooms: gru: processed 75.41 % AUC 0.597 | raw (previous) 67.97 % AUC 0.636 | raw (-105) 63.65 % AUC 0.598
+[one week] all 12 rooms: usual: processed 80.96 % AUC 0.500 | raw (previous) 80.96 % AUC 0.500 | raw (-105) 80.96 % AUC 0.500
+[one week] all 12 rooms: logistic: processed 79.46 % AUC 0.633 | raw (previous) 71.66 % AUC 0.599 | raw (-105) 68.82 % AUC 0.618
+[one week] all 12 rooms: tree: processed 67.77 % AUC 0.515 | raw (previous) 59.52 % AUC 0.484 | raw (-105) 58.02 % AUC 0.465
+[one week] all 12 rooms: rf: processed 77.06 % AUC 0.671 | raw (previous) 66.72 % AUC 0.647 | raw (-105) 66.42 % AUC 0.639
+[one week] all 12 rooms: xgb: processed 74.36 % AUC 0.625 | raw (previous) 69.87 % AUC 0.614 | raw (-105) 69.12 % AUC 0.586
+[one week] all 12 rooms: lgbm: processed 74.81 % AUC 0.594 | raw (previous) 62.67 % AUC 0.462 | raw (-105) 64.02 % AUC 0.478
+[one week] all 12 rooms: svm: processed 71.66 % AUC 0.571 | raw (previous) 63.42 % AUC 0.497 | raw (-105) 63.27 % AUC 0.551
+[one week] all 12 rooms: mlp: processed 79.01 % AUC 0.623 | raw (previous) 69.87 % AUC 0.635 | raw (-105) 68.37 % AUC 0.650
+[one week] all 12 rooms: cnn: processed 78.86 % AUC 0.549 | raw (previous) 68.22 % AUC 0.639 | raw (-105) 69.12 % AUC 0.630
+[one week] all 12 rooms: gru: processed 76.76 % AUC 0.590 | raw (previous) 67.17 % AUC 0.641 | raw (-105) 67.32 % AUC 0.626
+[one week] node rooms: usual: processed 89.33 % AUC 0.500 | raw (previous) 89.33 % AUC 0.500 | raw (-105) 89.33 % AUC 0.500
+[one week] node rooms: logistic: processed 85.39 % AUC 0.848 | raw (previous) 70.79 % AUC 0.532 | raw (-105) 69.10 % AUC 0.622
+[one week] node rooms: tree: processed 82.02 % AUC 0.523 | raw (previous) 66.85 % AUC 0.536 | raw (-105) 69.10 % AUC 0.519
+[one week] node rooms: rf: processed 85.39 % AUC 0.888 | raw (previous) 73.03 % AUC 0.799 | raw (-105) 71.35 % AUC 0.764
+[one week] node rooms: xgb: processed 89.33 % AUC 0.900 | raw (previous) 78.65 % AUC 0.783 | raw (-105) 82.58 % AUC 0.774
+[one week] node rooms: lgbm: processed 85.96 % AUC 0.742 | raw (previous) 75.28 % AUC 0.587 | raw (-105) 73.60 % AUC 0.522
+[one week] node rooms: svm: processed 83.71 % AUC 0.679 | raw (previous) 62.36 % AUC 0.572 | raw (-105) 62.36 % AUC 0.637
+[one week] node rooms: mlp: processed 85.96 % AUC 0.801 | raw (previous) 70.79 % AUC 0.623 | raw (-105) 71.91 % AUC 0.740
+[one week] node rooms: cnn: processed 87.64 % AUC 0.500 | raw (previous) 68.54 % AUC 0.520 | raw (-105) 73.03 % AUC 0.672
+[one week] node rooms: gru: processed 87.08 % AUC 0.664 | raw (previous) 72.47 % AUC 0.548 | raw (-105) 74.72 % AUC 0.665
+[one week] other rooms: usual: processed 77.91 % AUC 0.500 | raw (previous) 77.91 % AUC 0.500 | raw (-105) 77.91 % AUC 0.500
+[one week] other rooms: logistic: processed 77.30 % AUC 0.561 | raw (previous) 71.98 % AUC 0.621 | raw (-105) 68.71 % AUC 0.617
+[one week] other rooms: tree: processed 62.58 % AUC 0.513 | raw (previous) 56.85 % AUC 0.466 | raw (-105) 53.99 % AUC 0.447
+[one week] other rooms: rf: processed 74.03 % AUC 0.599 | raw (previous) 64.42 % AUC 0.596 | raw (-105) 64.62 % AUC 0.597
+[one week] other rooms: xgb: processed 68.92 % AUC 0.533 | raw (previous) 66.67 % AUC 0.558 | raw (-105) 64.21 % AUC 0.523
+[one week] other rooms: lgbm: processed 70.76 % AUC 0.544 | raw (previous) 58.08 % AUC 0.420 | raw (-105) 60.53 % AUC 0.463
+[one week] other rooms: svm: processed 67.28 % AUC 0.535 | raw (previous) 63.80 % AUC 0.472 | raw (-105) 63.60 % AUC 0.522
+[one week] other rooms: mlp: processed 76.48 % AUC 0.563 | raw (previous) 69.53 % AUC 0.639 | raw (-105) 67.08 % AUC 0.620
+[one week] other rooms: cnn: processed 75.66 % AUC 0.565 | raw (previous) 68.10 % AUC 0.678 | raw (-105) 67.69 % AUC 0.616
+[one week] other rooms: gru: processed 73.01 % AUC 0.565 | raw (previous) 65.24 % AUC 0.673 | raw (-105) 64.62 % AUC 0.613

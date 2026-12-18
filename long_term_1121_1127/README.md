@@ -67,7 +67,7 @@ Claude の上の元の文書・ページ（ログインが必要）：
 | `_cache_t37_night.npz` | 対照実験（T を土日の夜だけでつくった）の窓ごとの判定 |
 | `_cache_t30_weights.npz` | 地図の色を作るときの、マスとリンクの重み |
 | `t18_raw_rssi.xlsx` | RSSI を見やすく並べ直した表 |
-| `t1_*.py` 〜 `t85_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
+| `t1_*.py` 〜 `t86_*.py` | 解析のスクリプト（番号の順に作った。何をするかは各ファイルの最初と REPORT.md の表） |
 | `t*_numbers.txt`・`t*.csv` | スクリプトが出した数字 |
 | `fig_*.png`・`fig_*.pdf` | 図 |
 | `building_layout.csv`・`building_nodes.csv` | 地図（部屋とノードの位置）。表計算ソフトで開いて直せる |
