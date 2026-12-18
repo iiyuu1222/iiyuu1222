@@ -29,7 +29,7 @@
 | **3 週間の測定値による検証**（2 週間版に第 3 週を加えて作り直した。方針→生の値→標準偏差→リンクごと→週をずらす→リンク間の相関→部屋の利用） | [docs/10_three_weeks_analysis.pdf](docs/10_three_weeks_analysis.pdf)、図 `fig_raw3w_*`・`fig_sd_check`・`fig_link_focus`・`fig_week_shift`・`fig_link_corr`・`fig_room_use`、13 部屋の図 `fig_sched_rooms_all_w1`〜`_w3`、REPORT.md の 7-36 |
 | **機械学習の結果のまとめ**（授業あり／なしの 0/1、9 つのモデルとディープラーニング、生データだけ、同じ日の未来を使わない形、逆問題、部屋ごと・ノードの置き方、ほかに当てられるもの） | [docs/11_ml_summary.pdf](docs/11_ml_summary.pdf)、REPORT.md の 7-38〜7-57 |
 | **先生への報告用：機械学習の結果**（4 ページ。目的・方法・生データと加工したデータ・3 つの値は必要か・逆問題・わかったこと・課題） | [docs/12_ml_brief.pdf](docs/12_ml_brief.pdf)、REPORT.md の 7-53〜7-59 |
-| **機械学習の実行方法**（準備、処理の流れ、スクリプトごとのコマンドと時間、変えたいときに直す場所。まとめて実行は `bash run_ml.sh`） | [docs/13_ml_howto.md](docs/13_ml_howto.md) |
+| **機械学習の実行方法**（準備、処理の流れ、スクリプトごとのコマンドと時間、変えたいときに直す場所。まとめて実行は `bash run_ml.sh`） | [docs/13_ml_howto.md](docs/13_ml_howto.md)（[PDF](docs/13_ml_howto.pdf)） |
 | **2 週間の測定値による検証**（方針に沿って：生の値→標準偏差は適切か→リンクごと→1 週間ずらし→リンク間の相関→部屋の利用） | [docs/09_two_weeks_analysis.pdf](docs/09_two_weeks_analysis.pdf)、図 `fig_raw2w_*`・`fig_sd_check`・`fig_link_focus`・`fig_week_shift`・`fig_link_corr`・`fig_room_use`、REPORT.md の 7-32 |
 | **デモ用の動画（今の地図）**：反応した組だけ赤い線、授業・予約が入っている部屋を黄色にした動画（11/24 の 1 日と 1 週間）。線の動画（v4・v5）も今の地図で描き直した | [video/v6_class_lines_1124.mp4](video/v6_class_lines_1124.mp4)・[video/v6_class_lines_week.mp4](video/v6_class_lines_week.mp4)、REPORT.md の 7-26 |
 | **デモ用の動画（図と日付と時刻だけ）**：線、反応した組＋授業・予約の部屋、ななめから見たヒートマップ。それぞれ 11/24 の 1 日と 1 週間 | [video/demo/](video/demo/)（`lines_*`・`class_lines_*`・`heat3d_*`）、REPORT.md の 7-28 |

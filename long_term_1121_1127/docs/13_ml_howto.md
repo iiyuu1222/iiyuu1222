@@ -1,6 +1,7 @@
 # 機械学習の実行方法（授業あり／なしの 0/1、3 週間）
 
 フォルダ `long_term_1121_1127/` の中で実行する。結果の数値は REPORT.md の 7-44〜7-60、まとめは `docs/11_ml_summary.pdf`・`docs/12_ml_brief.pdf`。
+この文書の PDF は `pandoc 13_ml_howto.md -o 13_ml_howto.pdf --pdf-engine=lualatex -V documentclass=ltjsarticle -V geometry:margin=16mm -V fontsize=10pt` で作る（docs の中で）。
 
 ## 1. 準備
 
