@@ -1,0 +1,55 @@
+  sd done
+  lev done
+  brk done
+  sd+lev done
+  sd+brk done
+  lev+brk done
+  sd+lev+brk done
+[two weeks] all 12 rooms: sd: logistic 78.86 % AUC 0.648, rf 80.36 % AUC 0.628, mlp 80.86 % AUC 0.645
+[two weeks] all 12 rooms: lev: logistic 74.18 % AUC 0.630, rf 72.48 % AUC 0.683, mlp 75.07 % AUC 0.599
+[two weeks] all 12 rooms: brk: logistic 78.76 % AUC 0.659, rf 78.46 % AUC 0.711, mlp 78.56 % AUC 0.683
+[two weeks] all 12 rooms: sd+lev: logistic 81.85 % AUC 0.687, rf 81.16 % AUC 0.646, mlp 81.85 % AUC 0.681
+[two weeks] all 12 rooms: sd+brk: logistic 81.36 % AUC 0.674, rf 80.46 % AUC 0.658, mlp 81.06 % AUC 0.705
+[two weeks] all 12 rooms: lev+brk: logistic 80.36 % AUC 0.683, rf 79.46 % AUC 0.717, mlp 80.36 % AUC 0.670
+[two weeks] all 12 rooms: sd+lev+brk: logistic 82.55 % AUC 0.713, rf 82.05 % AUC 0.670, mlp 81.66 % AUC 0.699
+[two weeks] all 12 rooms: no radio 80.76 %
+[two weeks] node rooms: sd: logistic 93.16 % AUC 0.859, rf 91.25 % AUC 0.829, mlp 92.78 % AUC 0.816
+[two weeks] node rooms: lev: logistic 84.79 % AUC 0.572, rf 78.71 % AUC 0.717, mlp 82.13 % AUC 0.454
+[two weeks] node rooms: brk: logistic 85.93 % AUC 0.729, rf 81.75 % AUC 0.859, mlp 85.55 % AUC 0.800
+[two weeks] node rooms: sd+lev: logistic 92.02 % AUC 0.832, rf 90.87 % AUC 0.803, mlp 91.25 % AUC 0.783
+[two weeks] node rooms: sd+brk: logistic 92.78 % AUC 0.845, rf 90.49 % AUC 0.846, mlp 90.49 % AUC 0.913
+[two weeks] node rooms: lev+brk: logistic 86.69 % AUC 0.723, rf 84.03 % AUC 0.858, mlp 87.07 % AUC 0.681
+[two weeks] node rooms: sd+lev+brk: logistic 91.63 % AUC 0.837, rf 92.02 % AUC 0.812, mlp 91.25 % AUC 0.830
+[two weeks] node rooms: no radio 90.49 %
+[two weeks] other rooms: sd: logistic 73.78 % AUC 0.577, rf 76.49 % AUC 0.561, mlp 76.62 % AUC 0.589
+[two weeks] other rooms: lev: logistic 70.41 % AUC 0.649, rf 70.27 % AUC 0.672, mlp 72.57 % AUC 0.648
+[two weeks] other rooms: brk: logistic 76.22 % AUC 0.635, rf 77.30 % AUC 0.662, mlp 76.08 % AUC 0.644
+[two weeks] other rooms: sd+lev: logistic 78.24 % AUC 0.639, rf 77.70 % AUC 0.593, mlp 78.51 % AUC 0.648
+[two weeks] other rooms: sd+brk: logistic 77.30 % AUC 0.616, rf 76.89 % AUC 0.595, mlp 77.70 % AUC 0.636
+[two weeks] other rooms: lev+brk: logistic 78.11 % AUC 0.670, rf 77.84 % AUC 0.670, mlp 77.97 % AUC 0.666
+[two weeks] other rooms: sd+lev+brk: logistic 79.32 % AUC 0.672, rf 78.51 % AUC 0.623, mlp 78.24 % AUC 0.655
+[two weeks] other rooms: no radio 77.30 %
+[one week] all 12 rooms: sd: logistic 77.51 % AUC 0.567, rf 78.11 % AUC 0.627, mlp 77.36 % AUC 0.618
+[one week] all 12 rooms: lev: logistic 67.62 % AUC 0.548, rf 68.67 % AUC 0.598, mlp 68.67 % AUC 0.560
+[one week] all 12 rooms: brk: logistic 77.81 % AUC 0.652, rf 75.56 % AUC 0.664, mlp 77.66 % AUC 0.656
+[one week] all 12 rooms: sd+lev: logistic 78.41 % AUC 0.576, rf 76.31 % AUC 0.630, mlp 78.41 % AUC 0.584
+[one week] all 12 rooms: sd+brk: logistic 78.26 % AUC 0.656, rf 78.71 % AUC 0.639, mlp 79.01 % AUC 0.625
+[one week] all 12 rooms: lev+brk: logistic 77.21 % AUC 0.585, rf 73.61 % AUC 0.655, mlp 78.71 % AUC 0.617
+[one week] all 12 rooms: sd+lev+brk: logistic 79.46 % AUC 0.633, rf 77.06 % AUC 0.671, mlp 79.01 % AUC 0.623
+[one week] all 12 rooms: no radio 80.96 %
+[one week] node rooms: sd: logistic 86.52 % AUC 0.821, rf 86.52 % AUC 0.900, mlp 85.39 % AUC 0.821
+[one week] node rooms: lev: logistic 76.40 % AUC 0.271, rf 69.66 % AUC 0.620, mlp 76.40 % AUC 0.288
+[one week] node rooms: brk: logistic 83.15 % AUC 0.698, rf 76.40 % AUC 0.775, mlp 83.15 % AUC 0.765
+[one week] node rooms: sd+lev: logistic 84.27 % AUC 0.692, rf 86.52 % AUC 0.829, mlp 85.39 % AUC 0.685
+[one week] node rooms: sd+brk: logistic 85.96 % AUC 0.890, rf 86.52 % AUC 0.884, mlp 85.39 % AUC 0.808
+[one week] node rooms: lev+brk: logistic 80.34 % AUC 0.515, rf 76.97 % AUC 0.774, mlp 81.46 % AUC 0.596
+[one week] node rooms: sd+lev+brk: logistic 85.39 % AUC 0.848, rf 85.39 % AUC 0.888, mlp 85.96 % AUC 0.801
+[one week] node rooms: no radio 89.33 %
+[one week] other rooms: sd: logistic 74.23 % AUC 0.483, rf 75.05 % AUC 0.536, mlp 74.44 % AUC 0.551
+[one week] other rooms: lev: logistic 64.42 % AUC 0.640, rf 68.30 % AUC 0.591, mlp 65.85 % AUC 0.651
+[one week] other rooms: brk: logistic 75.87 % AUC 0.636, rf 75.26 % AUC 0.627, mlp 75.66 % AUC 0.620
+[one week] other rooms: sd+lev: logistic 76.28 % AUC 0.537, rf 72.60 % AUC 0.564, mlp 75.87 % AUC 0.550
+[one week] other rooms: sd+brk: logistic 75.46 % AUC 0.578, rf 75.87 % AUC 0.558, mlp 76.69 % AUC 0.563
+[one week] other rooms: lev+brk: logistic 76.07 % AUC 0.608, rf 72.39 % AUC 0.615, mlp 77.71 % AUC 0.624
+[one week] other rooms: sd+lev+brk: logistic 77.30 % AUC 0.561, rf 74.03 % AUC 0.599, mlp 76.48 % AUC 0.563
+[one week] other rooms: no radio 77.91 %
