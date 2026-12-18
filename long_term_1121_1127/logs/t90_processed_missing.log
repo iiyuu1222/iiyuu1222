@@ -1,2 +1,41 @@
 previous: T median 1.372 dB; period values missing 0.00 %; series missing 4.28 %
   previous: w1+w2 -> w3 done
+  previous: w1+w3 -> w2 done
+  previous: w2+w3 -> w1 done
+  previous: w1 -> w2 done
+  previous: w1 -> w3 done
+-105: T median 5.911 dB; period values missing 0.00 %; series missing 4.28 %
+  -105: w1+w2 -> w3 done
+  -105: w1+w3 -> w2 done
+  -105: w2+w3 -> w1 done
+  -105: w1 -> w2 done
+  -105: w1 -> w3 done
+  nan: w1+w2 -> w3 done
+  nan: w1+w3 -> w2 done
+  nan: w2+w3 -> w1 done
+  nan: w1 -> w2 done
+  nan: w1 -> w3 done
+[two weeks] all 12 rooms: current: usual 80.76 % AUC 0.500, logistic 82.55 % AUC 0.713, tree 69.79 % AUC 0.552, rf 82.05 % AUC 0.670, xgb 81.06 % AUC 0.656, lgbm 80.86 % AUC 0.694, svm 78.46 % AUC 0.674, mlp 81.66 % AUC 0.699, cnn 79.36 % AUC 0.615, gru 79.06 % AUC 0.632
+[two weeks] all 12 rooms: previous: usual 80.76 % AUC 0.500, logistic 81.36 % AUC 0.695, tree 71.68 % AUC 0.564, rf 81.46 % AUC 0.685, xgb 80.86 % AUC 0.668, lgbm 81.75 % AUC 0.673, svm 78.56 % AUC 0.655, mlp 80.16 % AUC 0.682, cnn 77.37 % AUC 0.598, gru 78.27 % AUC 0.612
+[two weeks] all 12 rooms: -105: usual 80.76 % AUC 0.500, logistic 79.06 % AUC 0.682, tree 69.69 % AUC 0.596, rf 80.06 % AUC 0.676, xgb 80.66 % AUC 0.697, lgbm 78.36 % AUC 0.675, svm 76.57 % AUC 0.682, mlp 78.66 % AUC 0.675, cnn 73.68 % AUC 0.516, gru 73.18 % AUC 0.557
+[two weeks] all 12 rooms: nan: usual 80.76 % AUC 0.500, tree 71.88 % AUC 0.577, rf 82.75 % AUC 0.662, xgb 80.96 % AUC 0.667, lgbm 80.56 % AUC 0.683
+[two weeks] node rooms: current: usual 90.49 % AUC 0.500, logistic 91.63 % AUC 0.837, tree 82.51 % AUC 0.696, rf 92.02 % AUC 0.812, xgb 92.02 % AUC 0.801, lgbm 91.25 % AUC 0.830, svm 88.59 % AUC 0.788, mlp 91.25 % AUC 0.830, cnn 89.73 % AUC 0.651, gru 89.35 % AUC 0.736
+[two weeks] node rooms: previous: usual 90.49 % AUC 0.500, logistic 91.25 % AUC 0.852, tree 83.65 % AUC 0.681, rf 92.02 % AUC 0.840, xgb 92.02 % AUC 0.746, lgbm 91.63 % AUC 0.754, svm 91.25 % AUC 0.775, mlp 91.25 % AUC 0.851, cnn 88.21 % AUC 0.642, gru 89.35 % AUC 0.728
+[two weeks] node rooms: -105: usual 90.49 % AUC 0.500, logistic 87.45 % AUC 0.758, tree 77.57 % AUC 0.605, rf 87.83 % AUC 0.816, xgb 89.73 % AUC 0.852, lgbm 87.83 % AUC 0.840, svm 87.83 % AUC 0.859, mlp 89.73 % AUC 0.766, cnn 87.83 % AUC 0.593, gru 86.31 % AUC 0.613
+[two weeks] node rooms: nan: usual 90.49 % AUC 0.500, tree 82.51 % AUC 0.696, rf 92.02 % AUC 0.802, xgb 92.40 % AUC 0.801, lgbm 92.02 % AUC 0.805
+[two weeks] other rooms: current: usual 77.30 % AUC 0.500, logistic 79.32 % AUC 0.672, tree 65.27 % AUC 0.503, rf 78.51 % AUC 0.623, xgb 77.16 % AUC 0.607, lgbm 77.16 % AUC 0.649, svm 74.86 % AUC 0.636, mlp 78.24 % AUC 0.655, cnn 75.68 % AUC 0.603, gru 75.41 % AUC 0.597
+[two weeks] other rooms: previous: usual 77.30 % AUC 0.500, logistic 77.84 % AUC 0.643, tree 67.43 % AUC 0.525, rf 77.70 % AUC 0.633, xgb 76.89 % AUC 0.642, lgbm 78.24 % AUC 0.647, svm 74.05 % AUC 0.614, mlp 76.22 % AUC 0.625, cnn 73.51 % AUC 0.584, gru 74.32 % AUC 0.573
+[two weeks] other rooms: -105: usual 77.30 % AUC 0.500, logistic 76.08 % AUC 0.656, tree 66.89 % AUC 0.593, rf 77.30 % AUC 0.629, xgb 77.43 % AUC 0.645, lgbm 75.00 % AUC 0.620, svm 72.57 % AUC 0.622, mlp 74.73 % AUC 0.645, cnn 68.65 % AUC 0.490, gru 68.51 % AUC 0.538
+[two weeks] other rooms: nan: usual 77.30 % AUC 0.500, tree 68.11 % AUC 0.538, rf 79.46 % AUC 0.615, xgb 76.89 % AUC 0.622, lgbm 76.49 % AUC 0.643
+[one week] all 12 rooms: current: usual 80.96 % AUC 0.500, logistic 79.46 % AUC 0.633, tree 67.77 % AUC 0.515, rf 77.06 % AUC 0.671, xgb 74.36 % AUC 0.625, lgbm 74.81 % AUC 0.594, svm 71.66 % AUC 0.571, mlp 79.01 % AUC 0.623, cnn 78.86 % AUC 0.549, gru 76.76 % AUC 0.590
+[one week] all 12 rooms: previous: usual 80.96 % AUC 0.500, logistic 78.11 % AUC 0.607, tree 70.46 % AUC 0.585, rf 77.06 % AUC 0.661, xgb 75.41 % AUC 0.640, lgbm 76.76 % AUC 0.602, svm 71.96 % AUC 0.581, mlp 77.36 % AUC 0.614, cnn 78.56 % AUC 0.551, gru 78.26 % AUC 0.572
+[one week] all 12 rooms: -105: usual 80.96 % AUC 0.500, logistic 78.11 % AUC 0.644, tree 65.52 % AUC 0.539, rf 74.06 % AUC 0.648, xgb 73.31 % AUC 0.598, lgbm 71.06 % AUC 0.598, svm 70.61 % AUC 0.573, mlp 79.91 % AUC 0.652, cnn 75.56 % AUC 0.555, gru 73.16 % AUC 0.579
+[one week] all 12 rooms: nan: usual 80.96 % AUC 0.500, tree 71.81 % AUC 0.572, rf 77.66 % AUC 0.689, xgb 77.06 % AUC 0.636, lgbm 76.61 % AUC 0.621
+[one week] node rooms: current: usual 89.33 % AUC 0.500, logistic 85.39 % AUC 0.848, tree 82.02 % AUC 0.523, rf 85.39 % AUC 0.888, xgb 89.33 % AUC 0.900, lgbm 85.96 % AUC 0.742, svm 83.71 % AUC 0.679, mlp 85.96 % AUC 0.801, cnn 87.64 % AUC 0.500, gru 87.08 % AUC 0.664
+[one week] node rooms: previous: usual 89.33 % AUC 0.500, logistic 83.71 % AUC 0.785, tree 84.27 % AUC 0.623, rf 84.83 % AUC 0.849, xgb 89.89 % AUC 0.836, lgbm 91.01 % AUC 0.790, svm 85.39 % AUC 0.682, mlp 84.83 % AUC 0.775, cnn 87.08 % AUC 0.486, gru 87.64 % AUC 0.664
+[one week] node rooms: -105: usual 89.33 % AUC 0.500, logistic 84.83 % AUC 0.794, tree 71.35 % AUC 0.594, rf 79.78 % AUC 0.868, xgb 81.46 % AUC 0.689, lgbm 76.97 % AUC 0.690, svm 83.71 % AUC 0.677, mlp 87.64 % AUC 0.841, cnn 88.76 % AUC 0.629, gru 88.20 % AUC 0.675
+[one week] node rooms: nan: usual 89.33 % AUC 0.500, tree 83.15 % AUC 0.623, rf 85.39 % AUC 0.869, xgb 91.57 % AUC 0.834, lgbm 85.39 % AUC 0.809
+[one week] other rooms: current: usual 77.91 % AUC 0.500, logistic 77.30 % AUC 0.561, tree 62.58 % AUC 0.513, rf 74.03 % AUC 0.599, xgb 68.92 % AUC 0.533, lgbm 70.76 % AUC 0.544, svm 67.28 % AUC 0.535, mlp 76.48 % AUC 0.563, cnn 75.66 % AUC 0.565, gru 73.01 % AUC 0.565
+[one week] other rooms: previous: usual 77.91 % AUC 0.500, logistic 76.07 % AUC 0.548, tree 65.44 % AUC 0.572, rf 74.23 % AUC 0.599, xgb 70.14 % AUC 0.574, lgbm 71.57 % AUC 0.539, svm 67.08 % AUC 0.547, mlp 74.64 % AUC 0.560, cnn 75.46 % AUC 0.572, gru 74.85 % AUC 0.541
+[one week] other rooms: -105: usual 77.91 % AUC 0.500, logistic 75.66 % AUC 0.594, tree 63.39 % AUC 0.521, rf 71.98 % AUC 0.575, xgb 70.35 % AUC 0.568, lgbm 68.92 % AUC 0.567, svm 65.85 % AUC 0.538, mlp 77.10 % AUC 0.589, cnn 70.76 % AUC 0.530, gru 67.69 % AUC 0.547
+[one week] other rooms: nan: usual 77.91 % AUC 0.500, tree 67.69 % AUC 0.555, rf 74.85 % AUC 0.629, xgb 71.78 % AUC 0.570, lgbm 73.42 % AUC 0.559
