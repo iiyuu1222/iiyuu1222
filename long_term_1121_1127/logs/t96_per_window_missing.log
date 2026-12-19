@@ -1,3 +1,61 @@
 raw -105: (15015, 148)
   raw -105 ① done
   raw -105 ② done
+  raw -105 ③ done
+  raw -105 ④ done
+  raw -105 ⑤ done
+raw none: (15015, 148), missing 5.57 %
+  raw none ① done
+  raw none ② done
+  raw none ③ done
+  raw none ④ done
+  raw none ⑤ done
+window previous: (13575, 444), T median 1.372, missing 0.00 %
+  window previous ① done
+  window previous ② done
+  window previous ③ done
+  window previous ④ done
+  window previous ⑤ done
+window -105: (13575, 444), T median 5.911, missing 0.00 %
+  window -105 ① done
+  window -105 ② done
+  window -105 ③ done
+  window -105 ④ done
+  window -105 ⑤ done
+window nan: (13575, 444), missing 2.52 %
+  window nan ① done
+  window nan ② done
+  window nan ③ done
+  window nan ④ done
+  window nan ⑤ done
+[raw -105] usual: ① 80.18 % AUC 0.500, ② 80.84 % AUC 0.500, ③ 80.66 % AUC 0.500, ④ 80.84 % AUC 0.500, ⑤ 80.18 % AUC 0.500
+[raw -105] logistic: ① 65.35 % AUC 0.616, ② 68.50 % AUC 0.609, ③ 64.05 % AUC 0.553, ④ 64.09 % AUC 0.551, ⑤ 63.79 % AUC 0.599
+[raw -105] tree: ① 61.59 % AUC 0.516, ② 63.19 % AUC 0.554, ③ 63.44 % AUC 0.566, ④ 61.65 % AUC 0.530, ⑤ 59.10 % AUC 0.517
+[raw -105] rf: ① 66.74 % AUC 0.589, ② 72.38 % AUC 0.590, ③ 67.50 % AUC 0.551, ④ 67.44 % AUC 0.550, ⑤ 64.87 % AUC 0.617
+[raw -105] xgb: ① 67.73 % AUC 0.584, ② 71.10 % AUC 0.576, ③ 68.28 % AUC 0.548, ④ 67.00 % AUC 0.549, ⑤ 65.59 % AUC 0.588
+[raw -105] lgbm: ① 66.98 % AUC 0.580, ② 70.83 % AUC 0.578, ③ 68.07 % AUC 0.549, ④ 66.63 % AUC 0.541, ⑤ 64.80 % AUC 0.581
+[raw -105] mlp: ① 68.96 % AUC 0.618, ② 69.86 % AUC 0.636, ③ 69.17 % AUC 0.539, ④ 67.07 % AUC 0.568, ⑤ 63.82 % AUC 0.612
+[raw none] usual: ① 80.18 % AUC 0.500, ② 80.84 % AUC 0.500, ③ 80.66 % AUC 0.500, ④ 80.84 % AUC 0.500, ⑤ 80.18 % AUC 0.500
+[raw none] tree: ① 62.53 % AUC 0.531, ② 64.34 % AUC 0.577, ③ 62.96 % AUC 0.597, ④ 60.42 % AUC 0.525, ⑤ 59.64 % AUC 0.527
+[raw none] rf: ① 65.72 % AUC 0.589, ② 72.50 % AUC 0.592, ③ 67.60 % AUC 0.556, ④ 67.13 % AUC 0.564, ⑤ 64.48 % AUC 0.611
+[raw none] xgb: ① 67.68 % AUC 0.593, ② 71.21 % AUC 0.582, ③ 69.03 % AUC 0.573, ④ 67.68 % AUC 0.563, ⑤ 64.62 % AUC 0.586
+[raw none] lgbm: ① 66.88 % AUC 0.584, ② 70.79 % AUC 0.582, ③ 69.04 % AUC 0.593, ④ 67.43 % AUC 0.561, ⑤ 64.16 % AUC 0.578
+[window previous] usual: ① 80.18 % AUC 0.500, ② 80.84 % AUC 0.500, ③ 80.66 % AUC 0.500, ④ 80.84 % AUC 0.500, ⑤ 80.18 % AUC 0.500
+[window previous] logistic: ① 78.26 % AUC 0.718, ② 73.58 % AUC 0.587, ③ 74.97 % AUC 0.636, ④ 70.89 % AUC 0.483, ⑤ 75.46 % AUC 0.650
+[window previous] tree: ① 69.01 % AUC 0.590, ② 67.78 % AUC 0.640, ③ 66.30 % AUC 0.509, ④ 65.21 % AUC 0.508, ⑤ 57.98 % AUC 0.486
+[window previous] rf: ① 73.92 % AUC 0.661, ② 79.66 % AUC 0.713, ③ 76.47 % AUC 0.603, ④ 73.61 % AUC 0.613, ⑤ 72.77 % AUC 0.575
+[window previous] xgb: ① 77.64 % AUC 0.710, ② 77.47 % AUC 0.635, ③ 75.63 % AUC 0.590, ④ 75.32 % AUC 0.626, ⑤ 73.79 % AUC 0.637
+[window previous] lgbm: ① 77.74 % AUC 0.694, ② 77.49 % AUC 0.654, ③ 75.10 % AUC 0.568, ④ 73.76 % AUC 0.613, ⑤ 72.37 % AUC 0.589
+[window previous] mlp: ① 79.84 % AUC 0.688, ② 77.98 % AUC 0.653, ③ 76.58 % AUC 0.612, ④ 75.50 % AUC 0.525, ⑤ 77.71 % AUC 0.646
+[window -105] usual: ① 80.18 % AUC 0.500, ② 80.84 % AUC 0.500, ③ 80.66 % AUC 0.500, ④ 80.84 % AUC 0.500, ⑤ 80.18 % AUC 0.500
+[window -105] logistic: ① 74.81 % AUC 0.662, ② 75.67 % AUC 0.616, ③ 71.38 % AUC 0.589, ④ 70.80 % AUC 0.528, ⑤ 72.03 % AUC 0.612
+[window -105] tree: ① 61.09 % AUC 0.510, ② 63.97 % AUC 0.504, ③ 64.25 % AUC 0.481, ④ 61.93 % AUC 0.521, ⑤ 59.26 % AUC 0.515
+[window -105] rf: ① 72.01 % AUC 0.634, ② 76.95 % AUC 0.630, ③ 74.89 % AUC 0.579, ④ 73.26 % AUC 0.579, ⑤ 71.88 % AUC 0.611
+[window -105] xgb: ① 75.56 % AUC 0.662, ② 76.34 % AUC 0.611, ③ 75.26 % AUC 0.572, ④ 75.07 % AUC 0.597, ⑤ 72.85 % AUC 0.619
+[window -105] lgbm: ① 75.47 % AUC 0.631, ② 76.65 % AUC 0.627, ③ 74.59 % AUC 0.559, ④ 75.14 % AUC 0.611, ⑤ 71.70 % AUC 0.593
+[window -105] mlp: ① 77.48 % AUC 0.647, ② 77.04 % AUC 0.628, ③ 73.93 % AUC 0.601, ④ 74.04 % AUC 0.563, ⑤ 76.74 % AUC 0.637
+[window nan] usual: ① 80.18 % AUC 0.500, ② 80.84 % AUC 0.500, ③ 80.66 % AUC 0.500, ④ 80.84 % AUC 0.500, ⑤ 80.18 % AUC 0.500
+[window nan] tree: ① 64.62 % AUC 0.541, ② 67.20 % AUC 0.566, ③ 65.77 % AUC 0.527, ④ 62.26 % AUC 0.469, ⑤ 57.75 % AUC 0.499
+[window nan] rf: ① 74.08 % AUC 0.665, ② 78.00 % AUC 0.707, ③ 75.68 % AUC 0.606, ④ 72.95 % AUC 0.606, ⑤ 71.80 % AUC 0.577
+[window nan] xgb: ① 77.48 % AUC 0.698, ② 77.84 % AUC 0.652, ③ 74.90 % AUC 0.581, ④ 74.94 % AUC 0.622, ⑤ 72.61 % AUC 0.623
+[window nan] lgbm: ① 76.45 % AUC 0.684, ② 77.78 % AUC 0.656, ③ 75.39 % AUC 0.580, ④ 73.06 % AUC 0.618, ⑤ 71.89 % AUC 0.595
