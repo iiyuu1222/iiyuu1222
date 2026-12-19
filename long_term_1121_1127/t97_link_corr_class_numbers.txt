@@ -1,0 +1,55 @@
+links (columns with >= 5 % of samples received): 199 of 235
+授業時間: 15015 samples, 13575 windows wholly inside
+休み時間: 2985 samples, 1545 windows wholly inside
+土日の同じ時間: 6006 samples, 5430 windows wholly inside
+夜（1〜5時）: 8400 samples, 8064 windows wholly inside
+pairs: 19701
+[level] class: pairs 19149, median 0.015, mean 0.022, |r| >= 0.3 4.78 %, r >= 0.5 0.80 %
+[level] break: pairs 17022, median 0.017, mean 0.023, |r| >= 0.3 3.85 %, r >= 0.5 0.46 %
+[level] weekend class: pairs 18523, median 0.016, mean 0.017, |r| >= 0.3 24.93 %, r >= 0.5 4.35 %
+[level] night: pairs 18720, median 0.016, mean 0.018, |r| >= 0.3 17.17 %, r >= 0.5 1.97 %
+[level] weekday day (t85): pairs 19202, median 0.016, mean 0.022, |r| >= 0.3 4.05 %, r >= 0.5 0.65 %
+[level]   reciprocal (91 pairs): class 0.510, break 0.471, weekend class 0.453, night 0.495, weekday day (t85) 0.499; class minus night +0.015, class minus weekend +0.056, break minus class -0.052
+[level]   same sender (1049 pairs): class 0.028, break 0.030, weekend class 0.030, night 0.027, weekday day (t85) 0.028; class minus night +0.002, class minus weekend -0.001, break minus class +0.001
+[level]   same receiver (1067 pairs): class 0.092, break 0.081, weekend class 0.070, night 0.096, weekday day (t85) 0.089; class minus night -0.006, class minus weekend +0.021, break minus class -0.001
+[level]   share node (2107 pairs): class 0.013, break 0.018, weekend class 0.010, night 0.015, weekday day (t85) 0.014; class minus night -0.001, class minus weekend +0.005, break minus class +0.004
+[level]   none (15387 pairs): class 0.015, break 0.016, weekend class 0.011, night 0.009, weekday day (t85) 0.015; class minus night +0.006, class minus weekend +0.004, break minus class +0.002
+[level] pairs that move together most more in class time than at night: 9-17&15-17 (same receiver, 0.52 vs -0.18), 15-14&24-15 (share node, 0.20 vs -0.50), 6-9&10-7 (none, 0.18 vs -0.53), 15-14&15-24 (same sender, 0.18 vs -0.51), 9-17&11-17 (same receiver, 0.69 vs 0.03), 6-18&11-17 (none, 0.30 vs -0.35), 11-17&18-6 (none, 0.30 vs -0.34), 7-22&15-24 (none, -0.16 vs -0.77), 12-14&23-3 (none, -0.11 vs -0.71), 15-24&22-7 (none, -0.13 vs -0.74)
+[level] highest in class time: 8-7&18-7 (same receiver, 1.00; night 1.00), 4-10&10-4 (reciprocal, 0.98; night 0.99), 17-18&18-17 (reciprocal, 0.93; night 0.91), 4-14&14-4 (reciprocal, 0.91; night 0.89), 7-24&24-7 (reciprocal, 0.91; night 0.94), 3-23&23-3 (reciprocal, 0.90; night 0.97), 9-13&13-9 (reciprocal, 0.89; night 0.98), 9-16&16-9 (reciprocal, 0.88; night 0.99), 6-17&17-6 (reciprocal, 0.88; night 0.97), 15-16&16-15 (reciprocal, 0.87; night 0.63)
+[change] class: pairs 18515, median 0.001, mean 0.002, |r| >= 0.3 0.03 %, r >= 0.5 0.01 %
+[change] break: pairs 15021, median 0.001, mean 0.002, |r| >= 0.3 0.04 %, r >= 0.5 0.01 %
+[change] weekend class: pairs 17213, median 0.000, mean 0.001, |r| >= 0.3 0.08 %, r >= 0.5 0.01 %
+[change] night: pairs 17729, median 0.000, mean 0.001, |r| >= 0.3 0.05 %, r >= 0.5 0.01 %
+[change] weekday day (t85): pairs 18334, median 0.001, mean 0.002, |r| >= 0.3 0.04 %, r >= 0.5 0.01 %
+[change]   reciprocal (91 pairs): class 0.079, break 0.083, weekend class 0.037, night 0.022, weekday day (t85) 0.079; class minus night +0.057, class minus weekend +0.045, break minus class -0.006
+[change]   same sender (1049 pairs): class 0.002, break 0.004, weekend class 0.003, night 0.000, weekday day (t85) 0.002; class minus night +0.002, class minus weekend +0.000, break minus class +0.001
+[change]   same receiver (1067 pairs): class 0.014, break 0.011, weekend class 0.005, night 0.012, weekday day (t85) 0.015; class minus night +0.002, class minus weekend +0.009, break minus class -0.002
+[change]   share node (2107 pairs): class 0.001, break 0.003, weekend class 0.001, night 0.000, weekday day (t85) 0.002; class minus night +0.001, class minus weekend +0.000, break minus class +0.002
+[change]   none (15387 pairs): class 0.000, break 0.000, weekend class -0.000, night 0.000, weekday day (t85) 0.000; class minus night -0.000, class minus weekend +0.000, break minus class +0.000
+[change] pairs that move together most more in class time than at night: 22-4&22-10 (same sender, 0.42 vs 0.04), 8-9&9-8 (reciprocal, 0.37 vs -0.00), 15-16&16-15 (reciprocal, 0.39 vs 0.04), 3-23&23-3 (reciprocal, 0.45 vs 0.11), 9-13&13-9 (reciprocal, 0.28 vs 0.01), 7-8&8-7 (reciprocal, 0.28 vs 0.01), 10-11&11-10 (reciprocal, 0.27 vs 0.03), 12-13&13-12 (reciprocal, 0.28 vs 0.04), 10-22&10-24 (same sender, 0.25 vs 0.02), 23-24&24-23 (reciprocal, 0.20 vs -0.02)
+[change] highest in class time: 8-7&18-7 (same receiver, 1.00; night 1.00), 11-12&12-11 (reciprocal, 0.46; night 0.30), 3-23&23-3 (reciprocal, 0.45; night 0.11), 22-4&22-10 (same sender, 0.42; night 0.04), 15-16&16-15 (reciprocal, 0.39; night 0.04), 8-9&9-8 (reciprocal, 0.37; night -0.00), 9-18&16-18 (same receiver, 0.29; night 0.30), 12-13&13-12 (reciprocal, 0.28; night 0.04), 7-8&8-7 (reciprocal, 0.28; night 0.01), 9-13&13-9 (reciprocal, 0.28; night 0.01)
+[sd] class: pairs 19149, median 0.043, mean 0.057, |r| >= 0.3 3.43 %, r >= 0.5 0.56 %
+[sd] break: pairs 15997, median 0.085, mean 0.093, |r| >= 0.3 6.87 %, r >= 0.5 0.93 %
+[sd] weekend class: pairs 18661, median 0.011, mean 0.016, |r| >= 0.3 7.70 %, r >= 0.5 1.22 %
+[sd] night: pairs 19070, median 0.008, mean 0.016, |r| >= 0.3 6.21 %, r >= 0.5 1.20 %
+[sd] weekday day (t85): pairs 19341, median 0.052, mean 0.072, |r| >= 0.3 5.23 %, r >= 0.5 0.63 %
+[sd]   reciprocal (91 pairs): class 0.287, break 0.341, weekend class 0.172, night 0.119, weekday day (t85) 0.313; class minus night +0.168, class minus weekend +0.115, break minus class +0.034
+[sd]   same sender (1049 pairs): class 0.092, break 0.132, weekend class 0.035, night 0.017, weekday day (t85) 0.106; class minus night +0.076, class minus weekend +0.059, break minus class +0.028
+[sd]   same receiver (1067 pairs): class 0.169, break 0.201, weekend class 0.169, night 0.133, weekday day (t85) 0.190; class minus night +0.036, class minus weekend +0.001, break minus class +0.025
+[sd]   share node (2107 pairs): class 0.085, break 0.127, weekend class 0.031, night 0.021, weekday day (t85) 0.103; class minus night +0.065, class minus weekend +0.056, break minus class +0.031
+[sd]   none (15387 pairs): class 0.042, break 0.076, weekend class 0.001, night 0.007, weekday day (t85) 0.055; class minus night +0.037, class minus weekend +0.042, break minus class +0.029
+[sd] pairs that move together most more in class time than at night: 9-18&24-4 (none, 0.46 vs -0.59), 9-18&18-4 (share node, 0.48 vs -0.52), 9-18&15-22 (none, 0.47 vs -0.52), 4-6&22-24 (none, 0.53 vs -0.44), 7-4&9-18 (none, 0.40 vs -0.51), 9-18&23-4 (none, 0.41 vs -0.49), 9-18&13-22 (none, 0.37 vs -0.53), 8-4&9-18 (none, 0.38 vs -0.51), 9-18&15-4 (none, 0.33 vs -0.54), 9-18&12-4 (none, 0.37 vs -0.47)
+[sd] highest in class time: 8-7&18-7 (same receiver, 1.00; night 1.00), 9-16&16-9 (reciprocal, 0.94; night 0.47), 9-13&13-9 (reciprocal, 0.92; night 0.17), 8-9&9-8 (reciprocal, 0.86; night 0.05), 3-12&12-3 (reciprocal, 0.83; night 0.77), 4-10&10-4 (reciprocal, 0.80; night 0.42), 3-23&23-3 (reciprocal, 0.80; night 0.46), 15-16&16-15 (reciprocal, 0.77; night 0.21), 13-9&16-9 (same receiver, 0.75; night 0.04), 9-13&16-9 (share node, 0.75; night 0.15)
+[change] pairs sharing no node: correlation of 'class minus night' with the distance between the link middles -0.010; near (< 60 map units) +0.002, far (>= 150) -0.000
+[sd] pairs sharing no node: correlation of 'class minus night' with the distance between the link middles -0.007; near (< 60 map units) +0.044, far (>= 150) +0.038
+[sd] class within period (mean of each day x period taken away): median 0.018, mean 0.027, |r| >= 0.3 0.70 %
+[sd]   reciprocal: class within period 0.227 (class 0.287)
+[sd]   same sender: class within period 0.056 (class 0.092)
+[sd]   same receiver: class within period 0.093 (class 0.169)
+[sd]   share node: class within period 0.051 (class 0.085)
+[sd]   none: class within period 0.016 (class 0.042)
+[sd] highest in class within period: 8-7&18-7 (same receiver, 1.00), 3-12&12-3 (reciprocal, 0.75), 3-23&23-3 (reciprocal, 0.69), 4-10&10-4 (reciprocal, 0.66), 9-13&13-9 (reciprocal, 0.63), 8-9&9-8 (reciprocal, 0.62), 9-16&16-9 (reciprocal, 0.61), 15-16&16-15 (reciprocal, 0.60), 22-4&22-10 (same sender, 0.59), 11-13&13-11 (reciprocal, 0.56)
+[sd] pairs whose senders are both in 8/11/12/13/15/16 (2926 pairs): class mean 0.090; other pairs 0.051
+[sd] pairs whose senders are both in 8/11/12/13/15/16 (2926 pairs): break mean 0.104; other pairs 0.091
+[sd] pairs whose senders are both in 8/11/12/13/15/16 (2926 pairs): weekend class mean 0.027; other pairs 0.014
+[sd] pairs whose senders are both in 8/11/12/13/15/16 (2926 pairs): night mean 0.025; other pairs 0.014
