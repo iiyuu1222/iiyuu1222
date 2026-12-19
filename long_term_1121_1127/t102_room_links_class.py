@@ -2,7 +2,8 @@
 t102: the other way round from t100/t101: for each room, ONLY the links over the room that react while the room has a
 class. A link counted over the room in a week (t100) is picked in that week when the mean, over the class periods of
 the room in that week (weekdays, periods 1-6, booked as class for at least half of the period, as fig_sched_rooms), of
-its share of "reaction" windows is at least 20 % (REACT of t46: on weekend days 2.7-2.8 % of link-periods reach it).
+its share of "reaction" windows is above 2 % (H.QUIET: the colour is not blue; at or below 2 % is drawn blue, the
+usual level of the times without people). The first version (dd586cf) picked at least 20 % (REACT of t46).
 For comparison the same mean over the periods of that room with no booking on the class days.
 
 One page per room, the building seen from the side as t101:
@@ -31,7 +32,7 @@ import t100_room_links_weeks as T100
 from common import save
 
 N = W.Notes(os.path.join(W.HERE, "t102_room_links_class_numbers.txt"))
-REACT = 0.20
+REACT = H.QUIET          # 2 %: picked when the class-time mean is above it (not blue)
 WEEK_JA = T100.WEEK_JA
 
 
@@ -48,7 +49,7 @@ def means(R, B):
         "none_mean": R[R.kind == "なし"].groupby(["room", "week", "link"]).reaction_share.mean(),
         "none_periods": R[R.kind == "なし"].groupby(["room", "week", "link"]).reaction_share.count(),
     }).reindex(g.size().index).reset_index()
-    out["picked"] = out.class_mean >= REACT
+    out["picked"] = out.class_mean > REACT
     return out
 
 
@@ -174,7 +175,7 @@ def page(R, B, Mn, f, room, sid, top_in=7.2):
                Patch(fc="white", ec="#111111", ls=(0, (1.5, 1.2)), label="予約：授業以外")]
     fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.085, 0.05 / FH), ncol=4, frameon=False, fontsize=8.5)
     fig.text(0.085, 0.42 / FH, f"選び方：その週に数えたリンクのうち、その部屋の授業の時限（平日 1〜6 限、時限の半分以上が授業の予約）で"
-                               f"「反応あり」の割合の平均が {REACT:.0%} 以上のもの。図の線の色と太さ＝その平均（両方向とも選ばれた組は大きいほう）。",
+                               f"「反応あり」の割合の平均が {REACT:.0%} より高い（色が青でない）もの。図の線の色と太さ＝その平均（両方向とも選ばれた組は大きいほう）。",
              fontsize=8.5, color="#333333")
     cax = fig.add_axes([0.80, 0.62 / FH, 0.16, 0.12 / FH])
     cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cm), cax=cax, orientation="horizontal")
