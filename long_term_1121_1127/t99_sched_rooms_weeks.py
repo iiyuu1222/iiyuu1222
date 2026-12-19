@@ -7,7 +7,10 @@ the six weekend days 11/21, 11/22, 11/28, 11/29, 12/05, 12/06; a weekend day jud
 in that week). The numbers are those of t63 (t63_three_weeks_rooms.csv). The first version (b6ab5e8) drew every
 booking with the same solid box, as t46.
 
-Output fig_sched_rooms_week1 / _week2 / _week3 (.png/.pdf)
+Also the same figures with the same links in every week (the 148 links usable in all three weeks, as the machine
+learning): fig_sched_rooms_week1_same / _week2_same / _week3_same.
+
+Output fig_sched_rooms_week1 / _week2 / _week3 (.png/.pdf), fig_sched_rooms_week*_same (.png/.pdf)
 """
 import numpy as np
 
@@ -27,6 +30,14 @@ def main():
         R = T53.summary(R, w, info)
         T53.figure(R, info, w, name=f"fig_sched_rooms_week{k}", dashed=True)
         print(w, "booked periods", int((R.kind != "なし").sum()), "rooms", R.room.nunique())
+    # the same links in every week: the 148 links usable in all three weeks (as the machine learning)
+    same = list(J["links"][J["all"]])
+    J["use"] = {w: same for w in W.WEEKS}
+    for k, w in enumerate(W.WEEKS, 1):
+        R, info = T53.table(J, w)
+        R = T53.summary(R, w, info)
+        T53.figure(R, info, w, name=f"fig_sched_rooms_week{k}_same", dashed=True)
+        print(w, "same 148 links; links over each room:", ", ".join(f"{r} {len(v[0])}" for r, v in info.items()))
 
 
 if __name__ == "__main__":

@@ -55,3 +55,60 @@ w2 booked periods 344 rooms 13
 [w3]   5441: なし 4 mean 0.019; 授業 16 mean 0.015; 授業以外 5 mean 0.022
 [w3]   5451: なし 8 mean 0.085; 授業 17 mean 0.138
 w3 booked periods 249 rooms 13
+[w1] links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
+[w1] weekend 1-5限: mean reaction share 0.003; room-periods >= 20%: 0 of 130; booked room-periods 6
+[w1]   2026-11-21: mean 0.002, booked 6 of 65
+[w1]   2026-11-22: mean 0.005, booked 0 of 65
+[w1] weekdays 1-5限, 12 rooms: なし 67 periods, mean 0.058, median 0.044; 授業 144 periods, mean 0.092, median 0.050; 授業以外 12 periods, mean 0.056, median 0.003
+[w1]   5241: なし 11 mean 0.000; 授業 11 mean 0.000; 授業以外 3 mean 0.000
+[w1]   5242: なし 7 mean nan; 授業 17 mean nan; 授業以外 1 mean nan
+[w1]   5251: なし 5 mean 0.080; 授業 19 mean 0.239; 授業以外 1 mean 0.202
+[w1]   5261: なし 15 mean 0.125; 授業 10 mean 0.114
+[w1]   5262: なし 13 mean 0.029; 授業 12 mean 0.040
+[w1]   5271: なし 20 mean 0.037; 授業 3 mean 0.011; 授業以外 2 mean 0.072
+[w1]   5274: なし 4 mean 0.027; 授業 21 mean 0.030
+[w1]   5341: なし 6 mean 0.000; 授業 16 mean 0.000; 授業以外 3 mean 0.000
+[w1]   5342: なし 5 mean nan; 授業 17 mean nan; 授業以外 3 mean nan
+[w1]   5351: なし 5 mean 0.102; 授業 19 mean 0.178; 授業以外 1 mean 0.098
+[w1]   5374: なし 4 mean 0.027; 授業 20 mean 0.021; 授業以外 1 mean 0.007
+[w1]   5441: なし 5 mean nan; 授業 16 mean nan; 授業以外 4 mean nan
+[w1]   5451: なし 5 mean 0.105; 授業 17 mean 0.155; 授業以外 3 mean 0.120
+w1 same 148 links; links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
+[w2] links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
+[w2] weekend 1-5限: mean reaction share 0.014; room-periods >= 20%: 0 of 130; booked room-periods 96
+[w2]   2026-11-28: mean 0.008, booked 31 of 65
+[w2]   2026-11-29: mean 0.020, booked 65 of 65
+[w2] weekdays 1-5限, 12 rooms: なし 67 periods, mean 0.050, median 0.034; 授業 148 periods, mean 0.084, median 0.042; 授業以外 8 periods, mean 0.007, median 0.000
+[w2]   5241: なし 8 mean 0.000; 授業 13 mean 0.000; 授業以外 4 mean 0.000
+[w2]   5242: なし 5 mean nan; 授業 17 mean nan; 授業以外 3 mean nan
+[w2]   5251: なし 6 mean 0.063; 授業 19 mean 0.212
+[w2]   5261: なし 15 mean 0.110; 授業 10 mean 0.108
+[w2]   5262: なし 12 mean 0.054; 授業 12 mean 0.058; 授業以外 1 mean 0.055
+[w2]   5271: なし 20 mean 0.022; 授業 3 mean 0.015; 授業以外 2 mean 0.051
+[w2]   5274: なし 4 mean 0.006; 授業 21 mean 0.018
+[w2]   5341: なし 4 mean 0.000; 授業 18 mean 0.000; 授業以外 3 mean 0.000
+[w2]   5342: なし 3 mean nan; 授業 17 mean nan; 授業以外 5 mean nan
+[w2]   5351: なし 6 mean 0.041; 授業 19 mean 0.166
+[w2]   5374: なし 5 mean 0.006; 授業 20 mean 0.013
+[w2]   5441: なし 5 mean nan; 授業 16 mean nan; 授業以外 4 mean nan
+[w2]   5451: なし 8 mean 0.048; 授業 17 mean 0.163
+w2 same 148 links; links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
+[w3] links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
+[w3] weekend 1-5限: mean reaction share 0.001; room-periods >= 20%: 0 of 130; booked room-periods 5
+[w3]   2026-12-05: mean 0.002, booked 5 of 65
+[w3]   2026-12-06: mean 0.001, booked 0 of 65
+[w3] weekdays 1-5限, 12 rooms: なし 69 periods, mean 0.071, median 0.051; 授業 144 periods, mean 0.100, median 0.079; 授業以外 12 periods, mean 0.047, median 0.000
+[w3]   5241: なし 10 mean 0.000; 授業 11 mean 0.000; 授業以外 4 mean 0.000
+[w3]   5242: なし 7 mean nan; 授業 17 mean nan; 授業以外 1 mean nan
+[w3]   5251: なし 5 mean 0.098; 授業 20 mean 0.224
+[w3]   5261: なし 13 mean 0.157; 授業 10 mean 0.171; 授業以外 2 mean 0.130
+[w3]   5262: なし 12 mean 0.090; 授業 12 mean 0.119; 授業以外 1 mean 0.184
+[w3]   5271: なし 5 mean 0.056; 授業 3 mean 0.060; 授業以外 17 mean 0.045
+[w3]   5274: なし 4 mean 0.024; 授業 21 mean 0.022
+[w3]   5341: なし 8 mean 0.000; 授業 14 mean 0.000; 授業以外 3 mean 0.000
+[w3]   5342: なし 4 mean nan; 授業 19 mean nan; 授業以外 2 mean nan
+[w3]   5351: なし 5 mean 0.085; 授業 19 mean 0.173; 授業以外 1 mean 0.114
+[w3]   5374: なし 4 mean 0.003; 授業 20 mean 0.019; 授業以外 1 mean 0.008
+[w3]   5441: なし 4 mean nan; 授業 16 mean nan; 授業以外 5 mean nan
+[w3]   5451: なし 8 mean 0.095; 授業 17 mean 0.157
+w3 same 148 links; links over each room: 5241 1, 5242 0, 5251 23, 5261 16, 5262 4, 5271 11, 5274 9, 5341 1, 5342 0, 5351 41, 5374 13, 5441 0, 5451 29
