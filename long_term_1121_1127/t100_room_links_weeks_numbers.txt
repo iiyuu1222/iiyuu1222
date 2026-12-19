@@ -1,0 +1,57 @@
+[2F 5241] counted links: week 1 5, week 2 5, week 3 2; all three weeks 1, any week 6
+    第1週 only some weeks: 18-4, 18-7, 4-18, 6-14
+    第2週 only some weeks: 18-4, 18-7, 4-18, 6-8
+    第3週 only some weeks: 6-8
+    periods with no window with data (link, week): 20 of 504 (3.97 %); links: 6-8 8, 18-7 6, 6-14 4, 8-6 2
+[2F 5242] counted links: week 1 4, week 2 3, week 3 0; all three weeks 0, any week 4
+    第1週 only some weeks: 18-4, 18-7, 4-18, 6-14
+    第2週 only some weeks: 18-4, 18-7, 4-18
+    periods with no window with data (link, week): 10 of 294 (3.40 %); links: 18-7 6, 6-14 4
+[2F 5251] counted links: week 1 27, week 2 28, week 3 30; all three weeks 23, any week 35
+    第1週 only some weeks: 17-9, 18-7, 7-16, 9-17
+    第2週 only some weeks: 13-8, 16-8, 18-7, 18-9, 6-8
+    第3週 only some weeks: 13-7, 13-8, 18-9, 6-8, 7-13, 9-18, 9-7
+    periods with no window with data (link, week): 88 of 3570 (2.46 %); links: 6-9 12, 9-17 8, 6-8 8, 18-9 7, 9-8 6, 11-9 6, 16-8 6, 18-7 6
+[2F 5261] counted links: week 1 18, week 2 22, week 3 23; all three weeks 16, any week 27
+    第1週 only some weeks: 18-7, 7-16
+    第2週 only some weeks: 13-8, 16-8, 18-7, 22-8, 6-8, 7-8
+    第3週 only some weeks: 13-7, 13-8, 6-8, 7-13, 7-8, 8-24, 9-7
+    periods with no window with data (link, week): 72 of 2646 (2.72 %); links: 6-8 8, 8-7 6, 11-9 6, 9-8 6, 15-8 6, 16-8 6, 18-7 6, 8-16 6
+[2F 5262] counted links: week 1 5, week 2 4, week 3 7; all three weeks 4, any week 8
+    第1週 only some weeks: 7-16
+    第3週 only some weeks: 13-7, 7-13, 9-7
+    periods with no window with data (link, week): 13 of 672 (1.93 %); links: 13-7 6, 9-7 4, 7-16 1, 13-22 1, 7-13 1
+[2F 5274] counted links: week 1 17, week 2 14, week 3 14; all three weeks 9, any week 20
+    第1週 only some weeks: 11-17, 17-11, 17-9, 18-4, 18-7, 4-18, 6-14, 9-17
+    第2週 only some weeks: 18-4, 18-7, 18-9, 4-18, 6-8
+    第3週 only some weeks: 11-17, 17-11, 18-9, 6-8, 9-18
+    periods with no window with data (link, week): 71 of 1890 (3.76 %); links: 11-17 13, 6-9 12, 9-17 8, 6-8 8, 18-9 7, 18-7 6, 9-18 6, 17-11 5
+[3F 5341] counted links: week 1 9, week 2 5, week 3 6; all three weeks 1, any week 10
+    第1週 only some weeks: 11-17, 15-17, 17-11, 17-15, 18-4, 18-7, 4-18, 6-14
+    第2週 only some weeks: 18-4, 18-7, 4-18, 6-8
+    第3週 only some weeks: 11-17, 15-17, 17-11, 17-15, 6-8
+    periods with no window with data (link, week): 38 of 840 (4.52 %); links: 11-17 13, 6-8 8, 18-7 6, 17-11 5, 6-14 4, 8-6 2
+[3F 5342] counted links: week 1 4, week 2 3, week 3 0; all three weeks 0, any week 4
+    第1週 only some weeks: 18-4, 18-7, 4-18, 6-14
+    第2週 only some weeks: 18-4, 18-7, 4-18
+    periods with no window with data (link, week): 10 of 294 (3.40 %); links: 18-7 6, 6-14 4
+[3F 5351] counted links: week 1 49, week 2 46, week 3 52; all three weeks 41, any week 57
+    第1週 only some weeks: 11-17, 15-17, 17-11, 17-15, 17-9, 18-7, 7-16, 9-17
+    第2週 only some weeks: 13-8, 16-8, 18-7, 18-9, 6-8
+    第3週 only some weeks: 11-17, 13-7, 13-8, 15-17, 17-11, 17-15, 18-9, 6-8, 7-13, 9-18, 9-7
+    periods with no window with data (link, week): 95 of 6174 (1.54 %); links: 11-17 13, 9-17 8, 6-8 8, 18-9 7, 9-8 6, 11-9 6, 16-8 6, 18-7 6
+[3F 5374] counted links: week 1 24, week 2 19, week 3 20; all three weeks 13, any week 27
+    第1週 only some weeks: 11-17, 15-17, 17-11, 17-15, 17-16, 17-9, 18-4, 18-7, 4-18, 6-14, 9-17
+    第2週 only some weeks: 17-16, 18-4, 18-7, 18-9, 4-18, 6-8
+    第3週 only some weeks: 11-17, 15-17, 17-11, 17-15, 18-9, 6-8, 9-18
+    periods with no window with data (link, week): 76 of 2646 (2.87 %); links: 11-17 13, 6-9 12, 9-17 8, 6-8 8, 18-9 7, 18-7 6, 9-18 6, 17-11 5
+[4F 5441] counted links: week 1 8, week 2 3, week 3 4; all three weeks 0, any week 8
+    第1週 only some weeks: 11-17, 15-17, 17-11, 17-15, 18-4, 18-7, 4-18, 6-14
+    第2週 only some weeks: 18-4, 18-7, 4-18
+    第3週 only some weeks: 11-17, 15-17, 17-11, 17-15
+    periods with no window with data (link, week): 28 of 630 (4.44 %); links: 11-17 13, 18-7 6, 17-11 5, 6-14 4
+[4F 5451] counted links: week 1 36, week 2 32, week 3 35; all three weeks 29, any week 39
+    第1週 only some weeks: 11-17, 15-17, 17-11, 17-15, 17-16, 18-7, 7-16
+    第2週 only some weeks: 16-8, 17-16, 18-7
+    第3週 only some weeks: 11-17, 13-7, 15-17, 17-11, 17-15, 7-13
+    periods with no window with data (link, week): 50 of 4326 (1.16 %); links: 11-17 13, 16-8 6, 18-7 6, 8-16 6, 13-7 6, 17-11 5, 17-16 4, 16-18 1
