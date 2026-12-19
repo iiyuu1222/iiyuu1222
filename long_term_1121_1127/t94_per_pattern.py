@@ -207,6 +207,18 @@ def main():
     T = per_pattern(pd.concat(rows).sort_values("_o"), ["lab"])
     tabs["立体の効果"] = T
     tex.append(r"\newcommand{\TabFloors}{" + latex(T, ["lab"], "使うリンクの範囲（開始30分の時点，ロジスティック回帰，12部屋，正解率だけ）．", ["リンク"]) + "}")
+    # 9. answers per window / per sample, not summarised (t95)
+    p95 = os.path.join(H, "t95_per_window.csv")
+    if os.path.exists(p95):
+        P5 = pd.read_csv(p95, dtype={"room": str})
+        vja = {"window slide 3": "窓・3つの値", "window slide 2": "窓・2つの値", "window 10min 3": "重ねない窓・3つの値",
+               "window 10min 2": "重ねない窓・2つの値", "raw sample": "生データ"}
+        P5["var_ja"] = P5.variant.map(vja)
+        P5["_f"] = P5.variant.map({v: i for i, v in enumerate(vja)})
+        P5 = P5[P5.model != "tree"]
+        T = models_table(P5, ["var_ja"], model_list=["usual", "logistic", "rf", "xgb", "lgbm", "mlp"])
+        tabs["36秒ごとの判定"] = T
+        tex.append(r"\newcommand{\TabPerWindow}{" + latex(T, ["var_ja", "model_ja"], "まとめずに36秒ごとに1つ答えたときの正解率（12部屋）．窓は10分の窓を36秒ずつずらす．重ねない窓は10分ごとに1つ．生データは36秒の1サンプル（148次元）．", ["入力", "モデル"], label="tab:perwin") + "}")
     open(os.path.join(H, "docs", "14_tables.tex"), "w", encoding="utf-8").write("\n".join(tex) + "\n")
     os.makedirs(os.path.join(H, "ml_data"), exist_ok=True)
     for name, T in tabs.items():

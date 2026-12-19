@@ -1,0 +1,2101 @@
+variant,pattern,train,test,room,model,n,right,within_auc
+window slide 3,①,w1+w2,w3,5241,usual,3620,2112,0.5000
+window slide 3,①,w1+w2,w3,5241,logistic,3620,2240,0.6381
+window slide 3,①,w1+w2,w3,5241,tree,3620,1905,0.4974
+window slide 3,①,w1+w2,w3,5241,rf,3620,1926,0.5849
+window slide 3,①,w1+w2,w3,5241,xgb,3620,2024,0.5009
+window slide 3,①,w1+w2,w3,5241,lgbm,3620,2011,0.5596
+window slide 3,①,w1+w2,w3,5241,mlp,3620,2287,0.6404
+window slide 3,①,w1+w2,w3,5242,usual,4374,3319,0.5000
+window slide 3,①,w1+w2,w3,5242,logistic,4374,2754,0.4775
+window slide 3,①,w1+w2,w3,5242,tree,4374,2607,0.5024
+window slide 3,①,w1+w2,w3,5242,rf,4374,3184,0.4722
+window slide 3,①,w1+w2,w3,5242,xgb,4374,3401,0.5825
+window slide 3,①,w1+w2,w3,5242,lgbm,4374,3288,0.4813
+window slide 3,①,w1+w2,w3,5242,mlp,4374,3354,0.6049
+window slide 3,①,w1+w2,w3,5251,usual,4525,3922,0.5000
+window slide 3,①,w1+w2,w3,5251,logistic,4525,4049,0.7430
+window slide 3,①,w1+w2,w3,5251,tree,4525,3475,0.5190
+window slide 3,①,w1+w2,w3,5251,rf,4525,4224,0.8388
+window slide 3,①,w1+w2,w3,5251,xgb,4525,4127,0.8281
+window slide 3,①,w1+w2,w3,5251,lgbm,4525,4138,0.8116
+window slide 3,①,w1+w2,w3,5251,mlp,4525,4062,0.8202
+window slide 3,①,w1+w2,w3,5261,usual,4224,3168,0.5000
+window slide 3,①,w1+w2,w3,5261,logistic,4224,3356,0.8206
+window slide 3,①,w1+w2,w3,5261,tree,4224,2869,0.5001
+window slide 3,①,w1+w2,w3,5261,rf,4224,2728,0.6968
+window slide 3,①,w1+w2,w3,5261,xgb,4224,2931,0.7398
+window slide 3,①,w1+w2,w3,5261,lgbm,4224,2820,0.7294
+window slide 3,①,w1+w2,w3,5261,mlp,4224,3225,0.7136
+window slide 3,①,w1+w2,w3,5262,usual,4223,2866,0.5000
+window slide 3,①,w1+w2,w3,5262,logistic,4223,2842,0.6875
+window slide 3,①,w1+w2,w3,5262,tree,4223,2191,0.5059
+window slide 3,①,w1+w2,w3,5262,rf,4223,2446,0.6469
+window slide 3,①,w1+w2,w3,5262,xgb,4223,2530,0.5720
+window slide 3,①,w1+w2,w3,5262,lgbm,4223,2487,0.5553
+window slide 3,①,w1+w2,w3,5262,mlp,4223,3113,0.7164
+window slide 3,①,w1+w2,w3,5274,usual,4525,3922,0.5000
+window slide 3,①,w1+w2,w3,5274,logistic,4525,3792,0.7599
+window slide 3,①,w1+w2,w3,5274,tree,4525,2368,0.3946
+window slide 3,①,w1+w2,w3,5274,rf,4525,3603,0.6047
+window slide 3,①,w1+w2,w3,5274,xgb,4525,3747,0.7191
+window slide 3,①,w1+w2,w3,5274,lgbm,4525,3785,0.7534
+window slide 3,①,w1+w2,w3,5274,mlp,4525,3782,0.5616
+window slide 3,①,w1+w2,w3,5341,usual,3922,2866,0.5000
+window slide 3,①,w1+w2,w3,5341,logistic,3922,3223,0.8753
+window slide 3,①,w1+w2,w3,5341,tree,3922,2471,0.5528
+window slide 3,①,w1+w2,w3,5341,rf,3922,2359,0.7672
+window slide 3,①,w1+w2,w3,5341,xgb,3922,3130,0.8641
+window slide 3,①,w1+w2,w3,5341,lgbm,3922,3221,0.8594
+window slide 3,①,w1+w2,w3,5341,mlp,3922,2805,0.6867
+window slide 3,①,w1+w2,w3,5342,usual,4223,3619,0.5000
+window slide 3,①,w1+w2,w3,5342,logistic,4223,3260,0.5739
+window slide 3,①,w1+w2,w3,5342,tree,4223,1960,0.4131
+window slide 3,①,w1+w2,w3,5342,rf,4223,3331,0.5405
+window slide 3,①,w1+w2,w3,5342,xgb,4223,3056,0.6407
+window slide 3,①,w1+w2,w3,5342,lgbm,4223,3213,0.5792
+window slide 3,①,w1+w2,w3,5342,mlp,4223,3358,0.5229
+window slide 3,①,w1+w2,w3,5351,usual,4223,3771,0.5000
+window slide 3,①,w1+w2,w3,5351,logistic,4223,3785,0.8924
+window slide 3,①,w1+w2,w3,5351,tree,4223,3784,0.6185
+window slide 3,①,w1+w2,w3,5351,rf,4223,3799,0.8767
+window slide 3,①,w1+w2,w3,5351,xgb,4223,3822,0.8768
+window slide 3,①,w1+w2,w3,5351,lgbm,4223,3780,0.8257
+window slide 3,①,w1+w2,w3,5351,mlp,4223,3748,0.7771
+window slide 3,①,w1+w2,w3,5374,usual,4223,3619,0.5000
+window slide 3,①,w1+w2,w3,5374,logistic,4223,3687,0.7358
+window slide 3,①,w1+w2,w3,5374,tree,4223,3357,0.6080
+window slide 3,①,w1+w2,w3,5374,rf,4223,3460,0.6130
+window slide 3,①,w1+w2,w3,5374,xgb,4223,3668,0.8463
+window slide 3,①,w1+w2,w3,5374,lgbm,4223,3561,0.8355
+window slide 3,①,w1+w2,w3,5374,mlp,4223,3689,0.6638
+window slide 3,①,w1+w2,w3,5441,usual,3620,3016,0.5000
+window slide 3,①,w1+w2,w3,5441,logistic,3620,2678,0.6625
+window slide 3,①,w1+w2,w3,5441,tree,3620,2223,0.4358
+window slide 3,①,w1+w2,w3,5441,rf,3620,2436,0.3997
+window slide 3,①,w1+w2,w3,5441,xgb,3620,2475,0.4855
+window slide 3,①,w1+w2,w3,5441,lgbm,3620,2227,0.4501
+window slide 3,①,w1+w2,w3,5441,mlp,3620,2817,0.6202
+window slide 3,①,w1+w2,w3,5451,usual,4525,4074,0.5000
+window slide 3,①,w1+w2,w3,5451,logistic,4525,3913,0.7960
+window slide 3,①,w1+w2,w3,5451,tree,4525,3924,0.8588
+window slide 3,①,w1+w2,w3,5451,rf,4525,3877,0.8312
+window slide 3,①,w1+w2,w3,5451,xgb,4525,4012,0.8282
+window slide 3,①,w1+w2,w3,5451,lgbm,4525,4045,0.7866
+window slide 3,①,w1+w2,w3,5451,mlp,4525,3943,0.7688
+window slide 3,②,w1+w3,w2,5241,usual,3771,1961,0.5000
+window slide 3,②,w1+w3,w2,5241,logistic,3771,2197,0.5072
+window slide 3,②,w1+w3,w2,5241,tree,3771,2318,0.5357
+window slide 3,②,w1+w3,w2,5241,rf,3771,2579,0.8418
+window slide 3,②,w1+w3,w2,5241,xgb,3771,2567,0.7947
+window slide 3,②,w1+w3,w2,5241,lgbm,3771,2679,0.7815
+window slide 3,②,w1+w3,w2,5241,mlp,3771,2363,0.6384
+window slide 3,②,w1+w3,w2,5242,usual,4073,3319,0.5000
+window slide 3,②,w1+w3,w2,5242,logistic,4073,2829,0.5825
+window slide 3,②,w1+w3,w2,5242,tree,4073,3008,0.6056
+window slide 3,②,w1+w3,w2,5242,rf,4073,3562,0.7201
+window slide 3,②,w1+w3,w2,5242,xgb,4073,3344,0.6542
+window slide 3,②,w1+w3,w2,5242,lgbm,4073,3192,0.6594
+window slide 3,②,w1+w3,w2,5242,mlp,4073,3278,0.7017
+window slide 3,②,w1+w3,w2,5251,usual,4525,4073,0.5000
+window slide 3,②,w1+w3,w2,5251,logistic,4525,3932,0.6778
+window slide 3,②,w1+w3,w2,5251,tree,4525,3811,0.8480
+window slide 3,②,w1+w3,w2,5251,rf,4525,4185,0.8665
+window slide 3,②,w1+w3,w2,5251,xgb,4525,4190,0.7718
+window slide 3,②,w1+w3,w2,5251,lgbm,4525,4191,0.7726
+window slide 3,②,w1+w3,w2,5251,mlp,4525,4050,0.7759
+window slide 3,②,w1+w3,w2,5261,usual,4525,3319,0.5000
+window slide 3,②,w1+w3,w2,5261,logistic,4525,3653,0.8351
+window slide 3,②,w1+w3,w2,5261,tree,4525,2941,0.6578
+window slide 3,②,w1+w3,w2,5261,rf,4525,3196,0.7424
+window slide 3,②,w1+w3,w2,5261,xgb,4525,3462,0.7812
+window slide 3,②,w1+w3,w2,5261,lgbm,4525,3572,0.8388
+window slide 3,②,w1+w3,w2,5261,mlp,4525,3568,0.7518
+window slide 3,②,w1+w3,w2,5262,usual,4223,2866,0.5000
+window slide 3,②,w1+w3,w2,5262,logistic,4223,2860,0.6256
+window slide 3,②,w1+w3,w2,5262,tree,4223,2223,0.4852
+window slide 3,②,w1+w3,w2,5262,rf,4223,2848,0.6149
+window slide 3,②,w1+w3,w2,5262,xgb,4223,2847,0.5926
+window slide 3,②,w1+w3,w2,5262,lgbm,4223,2888,0.6069
+window slide 3,②,w1+w3,w2,5262,mlp,4223,2918,0.6630
+window slide 3,②,w1+w3,w2,5274,usual,4525,3922,0.5000
+window slide 3,②,w1+w3,w2,5274,logistic,4525,3805,0.8913
+window slide 3,②,w1+w3,w2,5274,tree,4525,3560,0.5973
+window slide 3,②,w1+w3,w2,5274,rf,4525,3669,0.6735
+window slide 3,②,w1+w3,w2,5274,xgb,4525,3649,0.8409
+window slide 3,②,w1+w3,w2,5274,lgbm,4525,3598,0.8616
+window slide 3,②,w1+w3,w2,5274,mlp,4525,3827,0.8435
+window slide 3,②,w1+w3,w2,5341,usual,3922,3167,0.5000
+window slide 3,②,w1+w3,w2,5341,logistic,3922,2558,0.6108
+window slide 3,②,w1+w3,w2,5341,tree,3922,2201,0.4922
+window slide 3,②,w1+w3,w2,5341,rf,3922,2832,0.7340
+window slide 3,②,w1+w3,w2,5341,xgb,3922,2560,0.6699
+window slide 3,②,w1+w3,w2,5341,lgbm,3922,2556,0.6610
+window slide 3,②,w1+w3,w2,5341,mlp,3922,2578,0.6591
+window slide 3,②,w1+w3,w2,5342,usual,3620,3167,0.5000
+window slide 3,②,w1+w3,w2,5342,logistic,3620,2394,0.3296
+window slide 3,②,w1+w3,w2,5342,tree,3620,2365,0.7431
+window slide 3,②,w1+w3,w2,5342,rf,3620,2789,0.3395
+window slide 3,②,w1+w3,w2,5342,xgb,3620,2660,0.2508
+window slide 3,②,w1+w3,w2,5342,lgbm,3620,2613,0.3539
+window slide 3,②,w1+w3,w2,5342,mlp,3620,2658,0.3840
+window slide 3,②,w1+w3,w2,5351,usual,4525,4073,0.5000
+window slide 3,②,w1+w3,w2,5351,logistic,4525,3602,0.4059
+window slide 3,②,w1+w3,w2,5351,tree,4525,3404,0.6219
+window slide 3,②,w1+w3,w2,5351,rf,4525,3788,0.7811
+window slide 3,②,w1+w3,w2,5351,xgb,4525,4215,0.8906
+window slide 3,②,w1+w3,w2,5351,lgbm,4525,4130,0.8326
+window slide 3,②,w1+w3,w2,5351,mlp,4525,4067,0.6936
+window slide 3,②,w1+w3,w2,5374,usual,4525,3921,0.5000
+window slide 3,②,w1+w3,w2,5374,logistic,4525,3832,0.5867
+window slide 3,②,w1+w3,w2,5374,tree,4525,3397,0.5905
+window slide 3,②,w1+w3,w2,5374,rf,4525,3668,0.4724
+window slide 3,②,w1+w3,w2,5374,xgb,4525,3737,0.4689
+window slide 3,②,w1+w3,w2,5374,lgbm,4525,3651,0.4425
+window slide 3,②,w1+w3,w2,5374,mlp,4525,3945,0.7680
+window slide 3,②,w1+w3,w2,5441,usual,3619,2866,0.5000
+window slide 3,②,w1+w3,w2,5441,logistic,3619,1601,0.2110
+window slide 3,②,w1+w3,w2,5441,tree,3619,2609,0.4345
+window slide 3,②,w1+w3,w2,5441,rf,3619,2717,0.4404
+window slide 3,②,w1+w3,w2,5441,xgb,3619,1891,0.3005
+window slide 3,②,w1+w3,w2,5441,lgbm,3619,1940,0.3118
+window slide 3,②,w1+w3,w2,5441,mlp,3619,2019,0.2684
+window slide 3,②,w1+w3,w2,5451,usual,4525,4074,0.5000
+window slide 3,②,w1+w3,w2,5451,logistic,4525,3984,0.7441
+window slide 3,②,w1+w3,w2,5451,tree,4525,3524,0.3449
+window slide 3,②,w1+w3,w2,5451,rf,4525,4168,0.9953
+window slide 3,②,w1+w3,w2,5451,xgb,4525,4393,0.9851
+window slide 3,②,w1+w3,w2,5451,lgbm,4525,4443,0.9953
+window slide 3,②,w1+w3,w2,5451,mlp,4525,4004,0.7975
+window slide 3,③,w2+w3,w1,5241,usual,4073,2414,0.5000
+window slide 3,③,w2+w3,w1,5241,logistic,4073,2943,0.7116
+window slide 3,③,w2+w3,w1,5241,tree,4073,2113,0.4140
+window slide 3,③,w2+w3,w1,5241,rf,4073,2624,0.6539
+window slide 3,③,w2+w3,w1,5241,xgb,4073,2308,0.5261
+window slide 3,③,w2+w3,w1,5241,lgbm,4073,2534,0.5749
+window slide 3,③,w2+w3,w1,5241,mlp,4073,2896,0.7223
+window slide 3,③,w2+w3,w1,5242,usual,4072,3017,0.5000
+window slide 3,③,w2+w3,w1,5242,logistic,4072,2937,0.5645
+window slide 3,③,w2+w3,w1,5242,tree,4072,2800,0.6335
+window slide 3,③,w2+w3,w1,5242,rf,4072,3217,0.3537
+window slide 3,③,w2+w3,w1,5242,xgb,4072,3239,0.4339
+window slide 3,③,w2+w3,w1,5242,lgbm,4072,3162,0.3675
+window slide 3,③,w2+w3,w1,5242,mlp,4072,2877,0.4944
+window slide 3,③,w2+w3,w1,5251,usual,4374,3922,0.5000
+window slide 3,③,w2+w3,w1,5251,logistic,4374,4049,0.8078
+window slide 3,③,w2+w3,w1,5251,tree,4374,3667,0.7692
+window slide 3,③,w2+w3,w1,5251,rf,4374,4045,0.9065
+window slide 3,③,w2+w3,w1,5251,xgb,4374,4117,0.8031
+window slide 3,③,w2+w3,w1,5251,lgbm,4374,4151,0.7978
+window slide 3,③,w2+w3,w1,5251,mlp,4374,3983,0.8835
+window slide 3,③,w2+w3,w1,5261,usual,4525,3319,0.5000
+window slide 3,③,w2+w3,w1,5261,logistic,4525,3508,0.7549
+window slide 3,③,w2+w3,w1,5261,tree,4525,3198,0.7255
+window slide 3,③,w2+w3,w1,5261,rf,4525,3282,0.6572
+window slide 3,③,w2+w3,w1,5261,xgb,4525,3069,0.6185
+window slide 3,③,w2+w3,w1,5261,lgbm,4525,3100,0.6111
+window slide 3,③,w2+w3,w1,5261,mlp,4525,3624,0.7395
+window slide 3,③,w2+w3,w1,5262,usual,4525,3168,0.5000
+window slide 3,③,w2+w3,w1,5262,logistic,4525,2802,0.5285
+window slide 3,③,w2+w3,w1,5262,tree,4525,2482,0.6698
+window slide 3,③,w2+w3,w1,5262,rf,4525,3029,0.6615
+window slide 3,③,w2+w3,w1,5262,xgb,4525,3138,0.7214
+window slide 3,③,w2+w3,w1,5262,lgbm,4525,3108,0.7115
+window slide 3,③,w2+w3,w1,5262,mlp,4525,3325,0.6732
+window slide 3,③,w2+w3,w1,5274,usual,4525,3922,0.5000
+window slide 3,③,w2+w3,w1,5274,logistic,4525,3502,0.6172
+window slide 3,③,w2+w3,w1,5274,tree,4525,2856,0.3962
+window slide 3,③,w2+w3,w1,5274,rf,4525,3711,0.4100
+window slide 3,③,w2+w3,w1,5274,xgb,4525,3513,0.4215
+window slide 3,③,w2+w3,w1,5274,lgbm,4525,3531,0.3755
+window slide 3,③,w2+w3,w1,5274,mlp,4525,3568,0.5641
+window slide 3,③,w2+w3,w1,5341,usual,3922,3016,0.5000
+window slide 3,③,w2+w3,w1,5341,logistic,3922,3293,0.9027
+window slide 3,③,w2+w3,w1,5341,tree,3922,2165,0.4205
+window slide 3,③,w2+w3,w1,5341,rf,3922,2775,0.9548
+window slide 3,③,w2+w3,w1,5341,xgb,3922,2755,0.9183
+window slide 3,③,w2+w3,w1,5341,lgbm,3922,2909,0.9416
+window slide 3,③,w2+w3,w1,5341,mlp,3922,3085,0.9231
+window slide 3,③,w2+w3,w1,5342,usual,4072,3318,0.5000
+window slide 3,③,w2+w3,w1,5342,logistic,4072,2654,0.5293
+window slide 3,③,w2+w3,w1,5342,tree,4072,2548,0.4024
+window slide 3,③,w2+w3,w1,5342,rf,4072,2926,0.4180
+window slide 3,③,w2+w3,w1,5342,xgb,4072,2808,0.2922
+window slide 3,③,w2+w3,w1,5342,lgbm,4072,2707,0.3486
+window slide 3,③,w2+w3,w1,5342,mlp,4072,2934,0.5463
+window slide 3,③,w2+w3,w1,5351,usual,4374,4073,0.5000
+window slide 3,③,w2+w3,w1,5351,logistic,4374,4007,0.7667
+window slide 3,③,w2+w3,w1,5351,tree,4374,2920,0.2359
+window slide 3,③,w2+w3,w1,5351,rf,4374,3277,0.4872
+window slide 3,③,w2+w3,w1,5351,xgb,4374,3320,0.4766
+window slide 3,③,w2+w3,w1,5351,lgbm,4374,3394,0.4246
+window slide 3,③,w2+w3,w1,5351,mlp,4374,3857,0.6075
+window slide 3,③,w2+w3,w1,5374,usual,4374,3770,0.5000
+window slide 3,③,w2+w3,w1,5374,logistic,4374,3362,0.4579
+window slide 3,③,w2+w3,w1,5374,tree,4374,3340,0.6166
+window slide 3,③,w2+w3,w1,5374,rf,4374,3600,0.8180
+window slide 3,③,w2+w3,w1,5374,xgb,4374,3549,0.5985
+window slide 3,③,w2+w3,w1,5374,lgbm,4374,3443,0.5965
+window slide 3,③,w2+w3,w1,5374,mlp,4374,3577,0.5276
+window slide 3,③,w2+w3,w1,5441,usual,3770,3016,0.5000
+window slide 3,③,w2+w3,w1,5441,logistic,3770,2473,0.6813
+window slide 3,③,w2+w3,w1,5441,tree,3770,2313,0.5122
+window slide 3,③,w2+w3,w1,5441,rf,3770,2694,0.6161
+window slide 3,③,w2+w3,w1,5441,xgb,3770,2707,0.6068
+window slide 3,③,w2+w3,w1,5441,lgbm,3770,2976,0.6721
+window slide 3,③,w2+w3,w1,5441,mlp,3770,2690,0.5784
+window slide 3,③,w2+w3,w1,5451,usual,4073,3923,0.5000
+window slide 3,③,w2+w3,w1,5451,logistic,4073,3453,0.1751
+window slide 3,③,w2+w3,w1,5451,tree,4073,3243,0.5207
+window slide 3,③,w2+w3,w1,5451,rf,4073,3668,0.4170
+window slide 3,③,w2+w3,w1,5451,xgb,4073,3719,0.6851
+window slide 3,③,w2+w3,w1,5451,lgbm,4073,3577,0.5862
+window slide 3,③,w2+w3,w1,5451,mlp,4073,3615,0.3223
+window slide 3,④,w1,w2,5241,usual,3771,1961,0.5000
+window slide 3,④,w1,w2,5241,logistic,3771,1962,0.4354
+window slide 3,④,w1,w2,5241,tree,3771,1508,0.3677
+window slide 3,④,w1,w2,5241,rf,3771,2038,0.6967
+window slide 3,④,w1,w2,5241,xgb,3771,2442,0.7241
+window slide 3,④,w1,w2,5241,lgbm,3771,2244,0.6585
+window slide 3,④,w1,w2,5241,mlp,3771,1932,0.4822
+window slide 3,④,w1,w2,5242,usual,4073,3319,0.5000
+window slide 3,④,w1,w2,5242,logistic,4073,3225,0.6965
+window slide 3,④,w1,w2,5242,tree,4073,2947,0.5523
+window slide 3,④,w1,w2,5242,rf,4073,3414,0.6491
+window slide 3,④,w1,w2,5242,xgb,4073,3372,0.6116
+window slide 3,④,w1,w2,5242,lgbm,4073,3276,0.6363
+window slide 3,④,w1,w2,5242,mlp,4073,3361,0.6439
+window slide 3,④,w1,w2,5251,usual,4525,4073,0.5000
+window slide 3,④,w1,w2,5251,logistic,4525,3860,0.5117
+window slide 3,④,w1,w2,5251,tree,4525,3760,0.6530
+window slide 3,④,w1,w2,5251,rf,4525,4154,0.7495
+window slide 3,④,w1,w2,5251,xgb,4525,4133,0.6823
+window slide 3,④,w1,w2,5251,lgbm,4525,4105,0.6920
+window slide 3,④,w1,w2,5251,mlp,4525,3946,0.6672
+window slide 3,④,w1,w2,5261,usual,4525,3319,0.5000
+window slide 3,④,w1,w2,5261,logistic,4525,3464,0.8062
+window slide 3,④,w1,w2,5261,tree,4525,2866,0.5506
+window slide 3,④,w1,w2,5261,rf,4525,3053,0.8143
+window slide 3,④,w1,w2,5261,xgb,4525,3303,0.8862
+window slide 3,④,w1,w2,5261,lgbm,4525,3165,0.8505
+window slide 3,④,w1,w2,5261,mlp,4525,3679,0.7552
+window slide 3,④,w1,w2,5262,usual,4223,2866,0.5000
+window slide 3,④,w1,w2,5262,logistic,4223,3050,0.6522
+window slide 3,④,w1,w2,5262,tree,4223,2339,0.4697
+window slide 3,④,w1,w2,5262,rf,4223,2579,0.6383
+window slide 3,④,w1,w2,5262,xgb,4223,2805,0.6927
+window slide 3,④,w1,w2,5262,lgbm,4223,2626,0.6031
+window slide 3,④,w1,w2,5262,mlp,4223,3202,0.6518
+window slide 3,④,w1,w2,5274,usual,4525,3922,0.5000
+window slide 3,④,w1,w2,5274,logistic,4525,3803,0.9018
+window slide 3,④,w1,w2,5274,tree,4525,3354,0.5928
+window slide 3,④,w1,w2,5274,rf,4525,3412,0.6163
+window slide 3,④,w1,w2,5274,xgb,4525,3583,0.5986
+window slide 3,④,w1,w2,5274,lgbm,4525,3653,0.5697
+window slide 3,④,w1,w2,5274,mlp,4525,3977,0.8622
+window slide 3,④,w1,w2,5341,usual,3922,3167,0.5000
+window slide 3,④,w1,w2,5341,logistic,3922,2520,0.5434
+window slide 3,④,w1,w2,5341,tree,3922,2147,0.4577
+window slide 3,④,w1,w2,5341,rf,3922,2803,0.5589
+window slide 3,④,w1,w2,5341,xgb,3922,2627,0.6595
+window slide 3,④,w1,w2,5341,lgbm,3922,2541,0.6585
+window slide 3,④,w1,w2,5341,mlp,3922,2444,0.5955
+window slide 3,④,w1,w2,5342,usual,3620,3167,0.5000
+window slide 3,④,w1,w2,5342,logistic,3620,2084,0.3477
+window slide 3,④,w1,w2,5342,tree,3620,1910,0.4850
+window slide 3,④,w1,w2,5342,rf,3620,2560,0.2994
+window slide 3,④,w1,w2,5342,xgb,3620,2113,0.3019
+window slide 3,④,w1,w2,5342,lgbm,3620,1973,0.3067
+window slide 3,④,w1,w2,5342,mlp,3620,2463,0.3170
+window slide 3,④,w1,w2,5351,usual,4525,4073,0.5000
+window slide 3,④,w1,w2,5351,logistic,4525,3249,0.1027
+window slide 3,④,w1,w2,5351,tree,4525,2818,0.3158
+window slide 3,④,w1,w2,5351,rf,4525,3471,0.6304
+window slide 3,④,w1,w2,5351,xgb,4525,3716,0.5831
+window slide 3,④,w1,w2,5351,lgbm,4525,3471,0.5310
+window slide 3,④,w1,w2,5351,mlp,4525,3668,0.1426
+window slide 3,④,w1,w2,5374,usual,4525,3921,0.5000
+window slide 3,④,w1,w2,5374,logistic,4525,3405,0.2133
+window slide 3,④,w1,w2,5374,tree,4525,3434,0.3740
+window slide 3,④,w1,w2,5374,rf,4525,3429,0.3997
+window slide 3,④,w1,w2,5374,xgb,4525,3416,0.3627
+window slide 3,④,w1,w2,5374,lgbm,4525,3434,0.3510
+window slide 3,④,w1,w2,5374,mlp,4525,3570,0.4179
+window slide 3,④,w1,w2,5441,usual,3619,2866,0.5000
+window slide 3,④,w1,w2,5441,logistic,3619,1626,0.2055
+window slide 3,④,w1,w2,5441,tree,3619,1866,0.6376
+window slide 3,④,w1,w2,5441,rf,3619,2321,0.4336
+window slide 3,④,w1,w2,5441,xgb,3619,1820,0.3862
+window slide 3,④,w1,w2,5441,lgbm,3619,1989,0.4028
+window slide 3,④,w1,w2,5441,mlp,3619,1793,0.2551
+window slide 3,④,w1,w2,5451,usual,4525,4074,0.5000
+window slide 3,④,w1,w2,5451,logistic,4525,3594,0.5391
+window slide 3,④,w1,w2,5451,tree,4525,3451,0.2155
+window slide 3,④,w1,w2,5451,rf,4525,3547,0.8821
+window slide 3,④,w1,w2,5451,xgb,4525,3945,0.8912
+window slide 3,④,w1,w2,5451,lgbm,4525,4031,0.8956
+window slide 3,④,w1,w2,5451,mlp,4525,3910,0.3410
+window slide 3,⑤,w1,w3,5241,usual,3620,2112,0.5000
+window slide 3,⑤,w1,w3,5241,logistic,3620,2288,0.6179
+window slide 3,⑤,w1,w3,5241,tree,3620,1570,0.4937
+window slide 3,⑤,w1,w3,5241,rf,3620,1960,0.6304
+window slide 3,⑤,w1,w3,5241,xgb,3620,2452,0.7015
+window slide 3,⑤,w1,w3,5241,lgbm,3620,2016,0.6787
+window slide 3,⑤,w1,w3,5241,mlp,3620,2292,0.6369
+window slide 3,⑤,w1,w3,5242,usual,4374,3319,0.5000
+window slide 3,⑤,w1,w3,5242,logistic,4374,2763,0.4489
+window slide 3,⑤,w1,w3,5242,tree,4374,2789,0.4132
+window slide 3,⑤,w1,w3,5242,rf,4374,2903,0.3735
+window slide 3,⑤,w1,w3,5242,xgb,4374,2971,0.3675
+window slide 3,⑤,w1,w3,5242,lgbm,4374,3114,0.3362
+window slide 3,⑤,w1,w3,5242,mlp,4374,3245,0.5359
+window slide 3,⑤,w1,w3,5251,usual,4525,3922,0.5000
+window slide 3,⑤,w1,w3,5251,logistic,4525,3918,0.7189
+window slide 3,⑤,w1,w3,5251,tree,4525,3033,0.5480
+window slide 3,⑤,w1,w3,5251,rf,4525,4099,0.7989
+window slide 3,⑤,w1,w3,5251,xgb,4525,3997,0.8275
+window slide 3,⑤,w1,w3,5251,lgbm,4525,3920,0.7779
+window slide 3,⑤,w1,w3,5251,mlp,4525,4007,0.7563
+window slide 3,⑤,w1,w3,5261,usual,4224,3168,0.5000
+window slide 3,⑤,w1,w3,5261,logistic,4224,3251,0.8318
+window slide 3,⑤,w1,w3,5261,tree,4224,2439,0.4123
+window slide 3,⑤,w1,w3,5261,rf,4224,2717,0.6703
+window slide 3,⑤,w1,w3,5261,xgb,4224,2720,0.6971
+window slide 3,⑤,w1,w3,5261,lgbm,4224,2720,0.6766
+window slide 3,⑤,w1,w3,5261,mlp,4224,3318,0.7789
+window slide 3,⑤,w1,w3,5262,usual,4223,2866,0.5000
+window slide 3,⑤,w1,w3,5262,logistic,4223,3115,0.7332
+window slide 3,⑤,w1,w3,5262,tree,4223,1532,0.3253
+window slide 3,⑤,w1,w3,5262,rf,4223,2450,0.5979
+window slide 3,⑤,w1,w3,5262,xgb,4223,2372,0.6280
+window slide 3,⑤,w1,w3,5262,lgbm,4223,2458,0.6399
+window slide 3,⑤,w1,w3,5262,mlp,4223,3240,0.7294
+window slide 3,⑤,w1,w3,5274,usual,4525,3922,0.5000
+window slide 3,⑤,w1,w3,5274,logistic,4525,3754,0.7708
+window slide 3,⑤,w1,w3,5274,tree,4525,2452,0.2785
+window slide 3,⑤,w1,w3,5274,rf,4525,3468,0.5358
+window slide 3,⑤,w1,w3,5274,xgb,4525,3575,0.6307
+window slide 3,⑤,w1,w3,5274,lgbm,4525,3353,0.4768
+window slide 3,⑤,w1,w3,5274,mlp,4525,3786,0.6703
+window slide 3,⑤,w1,w3,5341,usual,3922,2866,0.5000
+window slide 3,⑤,w1,w3,5341,logistic,3922,2908,0.7184
+window slide 3,⑤,w1,w3,5341,tree,3922,1885,0.4295
+window slide 3,⑤,w1,w3,5341,rf,3922,2719,0.7213
+window slide 3,⑤,w1,w3,5341,xgb,3922,2355,0.6273
+window slide 3,⑤,w1,w3,5341,lgbm,3922,2546,0.6157
+window slide 3,⑤,w1,w3,5341,mlp,3922,2604,0.6576
+window slide 3,⑤,w1,w3,5342,usual,4223,3619,0.5000
+window slide 3,⑤,w1,w3,5342,logistic,4223,2846,0.4926
+window slide 3,⑤,w1,w3,5342,tree,4223,2806,0.3554
+window slide 3,⑤,w1,w3,5342,rf,4223,3240,0.3975
+window slide 3,⑤,w1,w3,5342,xgb,4223,2793,0.5450
+window slide 3,⑤,w1,w3,5342,lgbm,4223,2558,0.6198
+window slide 3,⑤,w1,w3,5342,mlp,4223,3248,0.3918
+window slide 3,⑤,w1,w3,5351,usual,4223,3771,0.5000
+window slide 3,⑤,w1,w3,5351,logistic,4223,3625,0.5812
+window slide 3,⑤,w1,w3,5351,tree,4223,3195,0.7234
+window slide 3,⑤,w1,w3,5351,rf,4223,3432,0.6880
+window slide 3,⑤,w1,w3,5351,xgb,4223,3594,0.7432
+window slide 3,⑤,w1,w3,5351,lgbm,4223,3691,0.6851
+window slide 3,⑤,w1,w3,5351,mlp,4223,3681,0.5726
+window slide 3,⑤,w1,w3,5374,usual,4223,3619,0.5000
+window slide 3,⑤,w1,w3,5374,logistic,4223,3524,0.6234
+window slide 3,⑤,w1,w3,5374,tree,4223,2983,0.5098
+window slide 3,⑤,w1,w3,5374,rf,4223,3435,0.5632
+window slide 3,⑤,w1,w3,5374,xgb,4223,3592,0.6533
+window slide 3,⑤,w1,w3,5374,lgbm,4223,3338,0.5558
+window slide 3,⑤,w1,w3,5374,mlp,4223,3617,0.6316
+window slide 3,⑤,w1,w3,5441,usual,3620,3016,0.5000
+window slide 3,⑤,w1,w3,5441,logistic,3620,2452,0.6220
+window slide 3,⑤,w1,w3,5441,tree,3620,1278,0.3854
+window slide 3,⑤,w1,w3,5441,rf,3620,2611,0.4081
+window slide 3,⑤,w1,w3,5441,xgb,3620,1936,0.5231
+window slide 3,⑤,w1,w3,5441,lgbm,3620,2009,0.5599
+window slide 3,⑤,w1,w3,5441,mlp,3620,2632,0.7148
+window slide 3,⑤,w1,w3,5451,usual,4525,4074,0.5000
+window slide 3,⑤,w1,w3,5451,logistic,4525,3575,0.6445
+window slide 3,⑤,w1,w3,5451,tree,4525,2610,0.5239
+window slide 3,⑤,w1,w3,5451,rf,4525,3344,0.6473
+window slide 3,⑤,w1,w3,5451,xgb,4525,3749,0.6143
+window slide 3,⑤,w1,w3,5451,lgbm,4525,3521,0.4915
+window slide 3,⑤,w1,w3,5451,mlp,4525,3926,0.6108
+window slide 2,①,w1+w2,w3,5241,usual,3620,2112,0.5000
+window slide 2,①,w1+w2,w3,5241,logistic,3620,2250,0.6381
+window slide 2,①,w1+w2,w3,5241,tree,3620,1905,0.4974
+window slide 2,①,w1+w2,w3,5241,rf,3620,1981,0.6275
+window slide 2,①,w1+w2,w3,5241,xgb,3620,2071,0.5617
+window slide 2,①,w1+w2,w3,5241,lgbm,3620,2017,0.5537
+window slide 2,①,w1+w2,w3,5241,mlp,3620,2181,0.6227
+window slide 2,①,w1+w2,w3,5242,usual,4374,3319,0.5000
+window slide 2,①,w1+w2,w3,5242,logistic,4374,2575,0.4508
+window slide 2,①,w1+w2,w3,5242,tree,4374,2786,0.5703
+window slide 2,①,w1+w2,w3,5242,rf,4374,3369,0.5413
+window slide 2,①,w1+w2,w3,5242,xgb,4374,3380,0.5957
+window slide 2,①,w1+w2,w3,5242,lgbm,4374,3289,0.5858
+window slide 2,①,w1+w2,w3,5242,mlp,4374,3332,0.5177
+window slide 2,①,w1+w2,w3,5251,usual,4525,3922,0.5000
+window slide 2,①,w1+w2,w3,5251,logistic,4525,3939,0.6645
+window slide 2,①,w1+w2,w3,5251,tree,4525,3329,0.5177
+window slide 2,①,w1+w2,w3,5251,rf,4525,4173,0.8151
+window slide 2,①,w1+w2,w3,5251,xgb,4525,4139,0.8015
+window slide 2,①,w1+w2,w3,5251,lgbm,4525,4165,0.7614
+window slide 2,①,w1+w2,w3,5251,mlp,4525,4017,0.7267
+window slide 2,①,w1+w2,w3,5261,usual,4224,3168,0.5000
+window slide 2,①,w1+w2,w3,5261,logistic,4224,3274,0.7907
+window slide 2,①,w1+w2,w3,5261,tree,4224,2868,0.4949
+window slide 2,①,w1+w2,w3,5261,rf,4224,2731,0.7387
+window slide 2,①,w1+w2,w3,5261,xgb,4224,2885,0.6721
+window slide 2,①,w1+w2,w3,5261,lgbm,4224,2817,0.6880
+window slide 2,①,w1+w2,w3,5261,mlp,4224,3110,0.6901
+window slide 2,①,w1+w2,w3,5262,usual,4223,2866,0.5000
+window slide 2,①,w1+w2,w3,5262,logistic,4223,2838,0.6530
+window slide 2,①,w1+w2,w3,5262,tree,4223,2218,0.5175
+window slide 2,①,w1+w2,w3,5262,rf,4223,2403,0.6262
+window slide 2,①,w1+w2,w3,5262,xgb,4223,2475,0.5535
+window slide 2,①,w1+w2,w3,5262,lgbm,4223,2769,0.6187
+window slide 2,①,w1+w2,w3,5262,mlp,4223,2950,0.6834
+window slide 2,①,w1+w2,w3,5274,usual,4525,3922,0.5000
+window slide 2,①,w1+w2,w3,5274,logistic,4525,3621,0.7524
+window slide 2,①,w1+w2,w3,5274,tree,4525,2368,0.3946
+window slide 2,①,w1+w2,w3,5274,rf,4525,3570,0.6404
+window slide 2,①,w1+w2,w3,5274,xgb,4525,3725,0.7313
+window slide 2,①,w1+w2,w3,5274,lgbm,4525,3654,0.7303
+window slide 2,①,w1+w2,w3,5274,mlp,4525,3732,0.6084
+window slide 2,①,w1+w2,w3,5341,usual,3922,2866,0.5000
+window slide 2,①,w1+w2,w3,5341,logistic,3922,3148,0.8744
+window slide 2,①,w1+w2,w3,5341,tree,3922,2471,0.5528
+window slide 2,①,w1+w2,w3,5341,rf,3922,2357,0.8297
+window slide 2,①,w1+w2,w3,5341,xgb,3922,3107,0.8483
+window slide 2,①,w1+w2,w3,5341,lgbm,3922,3179,0.8876
+window slide 2,①,w1+w2,w3,5341,mlp,3922,2949,0.7566
+window slide 2,①,w1+w2,w3,5342,usual,4223,3619,0.5000
+window slide 2,①,w1+w2,w3,5342,logistic,4223,3110,0.6171
+window slide 2,①,w1+w2,w3,5342,tree,4223,1954,0.4101
+window slide 2,①,w1+w2,w3,5342,rf,4223,3120,0.6295
+window slide 2,①,w1+w2,w3,5342,xgb,4223,2905,0.5527
+window slide 2,①,w1+w2,w3,5342,lgbm,4223,2975,0.5585
+window slide 2,①,w1+w2,w3,5342,mlp,4223,3358,0.5310
+window slide 2,①,w1+w2,w3,5351,usual,4223,3771,0.5000
+window slide 2,①,w1+w2,w3,5351,logistic,4223,3747,0.8241
+window slide 2,①,w1+w2,w3,5351,tree,4223,3596,0.7392
+window slide 2,①,w1+w2,w3,5351,rf,4223,3698,0.8557
+window slide 2,①,w1+w2,w3,5351,xgb,4223,3798,0.8531
+window slide 2,①,w1+w2,w3,5351,lgbm,4223,3849,0.8561
+window slide 2,①,w1+w2,w3,5351,mlp,4223,3654,0.7008
+window slide 2,①,w1+w2,w3,5374,usual,4223,3619,0.5000
+window slide 2,①,w1+w2,w3,5374,logistic,4223,3572,0.6835
+window slide 2,①,w1+w2,w3,5374,tree,4223,3357,0.6080
+window slide 2,①,w1+w2,w3,5374,rf,4223,3433,0.6468
+window slide 2,①,w1+w2,w3,5374,xgb,4223,3650,0.8607
+window slide 2,①,w1+w2,w3,5374,lgbm,4223,3544,0.8417
+window slide 2,①,w1+w2,w3,5374,mlp,4223,3694,0.6700
+window slide 2,①,w1+w2,w3,5441,usual,3620,3016,0.5000
+window slide 2,①,w1+w2,w3,5441,logistic,3620,2569,0.7356
+window slide 2,①,w1+w2,w3,5441,tree,3620,2223,0.4358
+window slide 2,①,w1+w2,w3,5441,rf,3620,2414,0.4704
+window slide 2,①,w1+w2,w3,5441,xgb,3620,2426,0.5277
+window slide 2,①,w1+w2,w3,5441,lgbm,3620,2346,0.5172
+window slide 2,①,w1+w2,w3,5441,mlp,3620,2807,0.6593
+window slide 2,①,w1+w2,w3,5451,usual,4525,4074,0.5000
+window slide 2,①,w1+w2,w3,5451,logistic,4525,3858,0.7318
+window slide 2,①,w1+w2,w3,5451,tree,4525,4055,0.8588
+window slide 2,①,w1+w2,w3,5451,rf,4525,3791,0.8216
+window slide 2,①,w1+w2,w3,5451,xgb,4525,3988,0.8253
+window slide 2,①,w1+w2,w3,5451,lgbm,4525,3990,0.8235
+window slide 2,①,w1+w2,w3,5451,mlp,4525,3894,0.7148
+window slide 2,②,w1+w3,w2,5241,usual,3771,1961,0.5000
+window slide 2,②,w1+w3,w2,5241,logistic,3771,2201,0.4829
+window slide 2,②,w1+w3,w2,5241,tree,3771,2323,0.5349
+window slide 2,②,w1+w3,w2,5241,rf,3771,2523,0.7961
+window slide 2,②,w1+w3,w2,5241,xgb,3771,2458,0.7389
+window slide 2,②,w1+w3,w2,5241,lgbm,3771,2559,0.7492
+window slide 2,②,w1+w3,w2,5241,mlp,3771,2382,0.6275
+window slide 2,②,w1+w3,w2,5242,usual,4073,3319,0.5000
+window slide 2,②,w1+w3,w2,5242,logistic,4073,2755,0.4801
+window slide 2,②,w1+w3,w2,5242,tree,4073,2877,0.5531
+window slide 2,②,w1+w3,w2,5242,rf,4073,3581,0.7795
+window slide 2,②,w1+w3,w2,5242,xgb,4073,3306,0.6684
+window slide 2,②,w1+w3,w2,5242,lgbm,4073,3299,0.7312
+window slide 2,②,w1+w3,w2,5242,mlp,4073,3264,0.6377
+window slide 2,②,w1+w3,w2,5251,usual,4525,4073,0.5000
+window slide 2,②,w1+w3,w2,5251,logistic,4525,3564,0.5229
+window slide 2,②,w1+w3,w2,5251,tree,4525,3765,0.8414
+window slide 2,②,w1+w3,w2,5251,rf,4525,4193,0.8901
+window slide 2,②,w1+w3,w2,5251,xgb,4525,4165,0.7926
+window slide 2,②,w1+w3,w2,5251,lgbm,4525,4180,0.8086
+window slide 2,②,w1+w3,w2,5251,mlp,4525,4062,0.7717
+window slide 2,②,w1+w3,w2,5261,usual,4525,3319,0.5000
+window slide 2,②,w1+w3,w2,5261,logistic,4525,3542,0.8030
+window slide 2,②,w1+w3,w2,5261,tree,4525,2941,0.6578
+window slide 2,②,w1+w3,w2,5261,rf,4525,3238,0.7194
+window slide 2,②,w1+w3,w2,5261,xgb,4525,3506,0.7941
+window slide 2,②,w1+w3,w2,5261,lgbm,4525,3509,0.8064
+window slide 2,②,w1+w3,w2,5261,mlp,4525,3568,0.7257
+window slide 2,②,w1+w3,w2,5262,usual,4223,2866,0.5000
+window slide 2,②,w1+w3,w2,5262,logistic,4223,2556,0.5862
+window slide 2,②,w1+w3,w2,5262,tree,4223,2245,0.4907
+window slide 2,②,w1+w3,w2,5262,rf,4223,3009,0.6198
+window slide 2,②,w1+w3,w2,5262,xgb,4223,2853,0.5985
+window slide 2,②,w1+w3,w2,5262,lgbm,4223,2673,0.5866
+window slide 2,②,w1+w3,w2,5262,mlp,4223,2814,0.6430
+window slide 2,②,w1+w3,w2,5274,usual,4525,3922,0.5000
+window slide 2,②,w1+w3,w2,5274,logistic,4525,3770,0.8720
+window slide 2,②,w1+w3,w2,5274,tree,4525,3560,0.5963
+window slide 2,②,w1+w3,w2,5274,rf,4525,3512,0.6659
+window slide 2,②,w1+w3,w2,5274,xgb,4525,3590,0.8215
+window slide 2,②,w1+w3,w2,5274,lgbm,4525,3596,0.8415
+window slide 2,②,w1+w3,w2,5274,mlp,4525,3871,0.8387
+window slide 2,②,w1+w3,w2,5341,usual,3922,3167,0.5000
+window slide 2,②,w1+w3,w2,5341,logistic,3922,2514,0.5798
+window slide 2,②,w1+w3,w2,5341,tree,3922,2149,0.5005
+window slide 2,②,w1+w3,w2,5341,rf,3922,2734,0.7462
+window slide 2,②,w1+w3,w2,5341,xgb,3922,2557,0.6768
+window slide 2,②,w1+w3,w2,5341,lgbm,3922,2520,0.6908
+window slide 2,②,w1+w3,w2,5341,mlp,3922,2519,0.6798
+window slide 2,②,w1+w3,w2,5342,usual,3620,3167,0.5000
+window slide 2,②,w1+w3,w2,5342,logistic,3620,2391,0.3700
+window slide 2,②,w1+w3,w2,5342,tree,3620,2365,0.7431
+window slide 2,②,w1+w3,w2,5342,rf,3620,2808,0.3918
+window slide 2,②,w1+w3,w2,5342,xgb,3620,2599,0.3192
+window slide 2,②,w1+w3,w2,5342,lgbm,3620,2586,0.3315
+window slide 2,②,w1+w3,w2,5342,mlp,3620,2589,0.3872
+window slide 2,②,w1+w3,w2,5351,usual,4525,4073,0.5000
+window slide 2,②,w1+w3,w2,5351,logistic,4525,3640,0.3732
+window slide 2,②,w1+w3,w2,5351,tree,4525,3446,0.6633
+window slide 2,②,w1+w3,w2,5351,rf,4525,3701,0.8277
+window slide 2,②,w1+w3,w2,5351,xgb,4525,4208,0.8874
+window slide 2,②,w1+w3,w2,5351,lgbm,4525,4194,0.9145
+window slide 2,②,w1+w3,w2,5351,mlp,4525,4045,0.6999
+window slide 2,②,w1+w3,w2,5374,usual,4525,3921,0.5000
+window slide 2,②,w1+w3,w2,5374,logistic,4525,3852,0.6522
+window slide 2,②,w1+w3,w2,5374,tree,4525,3397,0.5905
+window slide 2,②,w1+w3,w2,5374,rf,4525,3615,0.5484
+window slide 2,②,w1+w3,w2,5374,xgb,4525,3608,0.3951
+window slide 2,②,w1+w3,w2,5374,lgbm,4525,3828,0.4804
+window slide 2,②,w1+w3,w2,5374,mlp,4525,3781,0.7253
+window slide 2,②,w1+w3,w2,5441,usual,3619,2866,0.5000
+window slide 2,②,w1+w3,w2,5441,logistic,3619,1712,0.2366
+window slide 2,②,w1+w3,w2,5441,tree,3619,2600,0.4345
+window slide 2,②,w1+w3,w2,5441,rf,3619,2567,0.3922
+window slide 2,②,w1+w3,w2,5441,xgb,3619,1886,0.2941
+window slide 2,②,w1+w3,w2,5441,lgbm,3619,1785,0.2866
+window slide 2,②,w1+w3,w2,5441,mlp,3619,2046,0.2847
+window slide 2,②,w1+w3,w2,5451,usual,4525,4074,0.5000
+window slide 2,②,w1+w3,w2,5451,logistic,4525,3983,0.6501
+window slide 2,②,w1+w3,w2,5451,tree,4525,3460,0.3449
+window slide 2,②,w1+w3,w2,5451,rf,4525,4137,0.9934
+window slide 2,②,w1+w3,w2,5451,xgb,4525,4454,0.9944
+window slide 2,②,w1+w3,w2,5451,lgbm,4525,4431,0.9821
+window slide 2,②,w1+w3,w2,5451,mlp,4525,4048,0.8194
+window slide 2,③,w2+w3,w1,5241,usual,4073,2414,0.5000
+window slide 2,③,w2+w3,w1,5241,logistic,4073,2815,0.7172
+window slide 2,③,w2+w3,w1,5241,tree,4073,2113,0.4140
+window slide 2,③,w2+w3,w1,5241,rf,4073,2611,0.6597
+window slide 2,③,w2+w3,w1,5241,xgb,4073,2561,0.6042
+window slide 2,③,w2+w3,w1,5241,lgbm,4073,2542,0.5560
+window slide 2,③,w2+w3,w1,5241,mlp,4073,2932,0.7228
+window slide 2,③,w2+w3,w1,5242,usual,4072,3017,0.5000
+window slide 2,③,w2+w3,w1,5242,logistic,4072,3103,0.6221
+window slide 2,③,w2+w3,w1,5242,tree,4072,2407,0.6181
+window slide 2,③,w2+w3,w1,5242,rf,4072,3170,0.3299
+window slide 2,③,w2+w3,w1,5242,xgb,4072,3241,0.4493
+window slide 2,③,w2+w3,w1,5242,lgbm,4072,3161,0.3906
+window slide 2,③,w2+w3,w1,5242,mlp,4072,2930,0.4220
+window slide 2,③,w2+w3,w1,5251,usual,4374,3922,0.5000
+window slide 2,③,w2+w3,w1,5251,logistic,4374,4033,0.8016
+window slide 2,③,w2+w3,w1,5251,tree,4374,3639,0.6932
+window slide 2,③,w2+w3,w1,5251,rf,4374,3990,0.8922
+window slide 2,③,w2+w3,w1,5251,xgb,4374,4098,0.7775
+window slide 2,③,w2+w3,w1,5251,lgbm,4374,4103,0.8412
+window slide 2,③,w2+w3,w1,5251,mlp,4374,3802,0.8193
+window slide 2,③,w2+w3,w1,5261,usual,4525,3319,0.5000
+window slide 2,③,w2+w3,w1,5261,logistic,4525,3597,0.7901
+window slide 2,③,w2+w3,w1,5261,tree,4525,3201,0.7271
+window slide 2,③,w2+w3,w1,5261,rf,4525,3183,0.6531
+window slide 2,③,w2+w3,w1,5261,xgb,4525,3114,0.6658
+window slide 2,③,w2+w3,w1,5261,lgbm,4525,3069,0.6287
+window slide 2,③,w2+w3,w1,5261,mlp,4525,3596,0.7408
+window slide 2,③,w2+w3,w1,5262,usual,4525,3168,0.5000
+window slide 2,③,w2+w3,w1,5262,logistic,4525,2652,0.5222
+window slide 2,③,w2+w3,w1,5262,tree,4525,2482,0.6698
+window slide 2,③,w2+w3,w1,5262,rf,4525,2971,0.6641
+window slide 2,③,w2+w3,w1,5262,xgb,4525,3085,0.7581
+window slide 2,③,w2+w3,w1,5262,lgbm,4525,3094,0.7401
+window slide 2,③,w2+w3,w1,5262,mlp,4525,3295,0.6690
+window slide 2,③,w2+w3,w1,5274,usual,4525,3922,0.5000
+window slide 2,③,w2+w3,w1,5274,logistic,4525,3415,0.5624
+window slide 2,③,w2+w3,w1,5274,tree,4525,2854,0.3976
+window slide 2,③,w2+w3,w1,5274,rf,4525,3604,0.4879
+window slide 2,③,w2+w3,w1,5274,xgb,4525,3618,0.5073
+window slide 2,③,w2+w3,w1,5274,lgbm,4525,3583,0.4477
+window slide 2,③,w2+w3,w1,5274,mlp,4525,3645,0.5442
+window slide 2,③,w2+w3,w1,5341,usual,3922,3016,0.5000
+window slide 2,③,w2+w3,w1,5341,logistic,3922,3279,0.8796
+window slide 2,③,w2+w3,w1,5341,tree,3922,2198,0.4920
+window slide 2,③,w2+w3,w1,5341,rf,3922,2714,0.9724
+window slide 2,③,w2+w3,w1,5341,xgb,3922,2736,0.9197
+window slide 2,③,w2+w3,w1,5341,lgbm,3922,2893,0.9414
+window slide 2,③,w2+w3,w1,5341,mlp,3922,3054,0.9323
+window slide 2,③,w2+w3,w1,5342,usual,4072,3318,0.5000
+window slide 2,③,w2+w3,w1,5342,logistic,4072,2787,0.5678
+window slide 2,③,w2+w3,w1,5342,tree,4072,2548,0.4024
+window slide 2,③,w2+w3,w1,5342,rf,4072,2822,0.4319
+window slide 2,③,w2+w3,w1,5342,xgb,4072,2774,0.2735
+window slide 2,③,w2+w3,w1,5342,lgbm,4072,2674,0.3582
+window slide 2,③,w2+w3,w1,5342,mlp,4072,2884,0.5193
+window slide 2,③,w2+w3,w1,5351,usual,4374,4073,0.5000
+window slide 2,③,w2+w3,w1,5351,logistic,4374,3877,0.8128
+window slide 2,③,w2+w3,w1,5351,tree,4374,2879,0.2418
+window slide 2,③,w2+w3,w1,5351,rf,4374,3224,0.4836
+window slide 2,③,w2+w3,w1,5351,xgb,4374,3291,0.4474
+window slide 2,③,w2+w3,w1,5351,lgbm,4374,3391,0.4067
+window slide 2,③,w2+w3,w1,5351,mlp,4374,3679,0.6120
+window slide 2,③,w2+w3,w1,5374,usual,4374,3770,0.5000
+window slide 2,③,w2+w3,w1,5374,logistic,4374,3339,0.4435
+window slide 2,③,w2+w3,w1,5374,tree,4374,3172,0.6354
+window slide 2,③,w2+w3,w1,5374,rf,4374,3538,0.8171
+window slide 2,③,w2+w3,w1,5374,xgb,4374,3626,0.6459
+window slide 2,③,w2+w3,w1,5374,lgbm,4374,3462,0.6039
+window slide 2,③,w2+w3,w1,5374,mlp,4374,3548,0.4859
+window slide 2,③,w2+w3,w1,5441,usual,3770,3016,0.5000
+window slide 2,③,w2+w3,w1,5441,logistic,3770,2518,0.7342
+window slide 2,③,w2+w3,w1,5441,tree,3770,2360,0.5305
+window slide 2,③,w2+w3,w1,5441,rf,3770,2624,0.6180
+window slide 2,③,w2+w3,w1,5441,xgb,3770,2846,0.6228
+window slide 2,③,w2+w3,w1,5441,lgbm,3770,2914,0.6637
+window slide 2,③,w2+w3,w1,5441,mlp,3770,2659,0.6122
+window slide 2,③,w2+w3,w1,5451,usual,4073,3923,0.5000
+window slide 2,③,w2+w3,w1,5451,logistic,4073,3389,0.1674
+window slide 2,③,w2+w3,w1,5451,tree,4073,3243,0.5207
+window slide 2,③,w2+w3,w1,5451,rf,4073,3718,0.4966
+window slide 2,③,w2+w3,w1,5451,xgb,4073,3693,0.7213
+window slide 2,③,w2+w3,w1,5451,lgbm,4073,3602,0.5888
+window slide 2,③,w2+w3,w1,5451,mlp,4073,3460,0.2641
+window slide 2,④,w1,w2,5241,usual,3771,1961,0.5000
+window slide 2,④,w1,w2,5241,logistic,3771,1999,0.4697
+window slide 2,④,w1,w2,5241,tree,3771,1831,0.4546
+window slide 2,④,w1,w2,5241,rf,3771,2068,0.6519
+window slide 2,④,w1,w2,5241,xgb,3771,2375,0.7033
+window slide 2,④,w1,w2,5241,lgbm,3771,2146,0.6166
+window slide 2,④,w1,w2,5241,mlp,3771,1982,0.4951
+window slide 2,④,w1,w2,5242,usual,4073,3319,0.5000
+window slide 2,④,w1,w2,5242,logistic,4073,3198,0.6445
+window slide 2,④,w1,w2,5242,tree,4073,2963,0.5538
+window slide 2,④,w1,w2,5242,rf,4073,3214,0.5916
+window slide 2,④,w1,w2,5242,xgb,4073,3496,0.5865
+window slide 2,④,w1,w2,5242,lgbm,4073,3225,0.5916
+window slide 2,④,w1,w2,5242,mlp,4073,3273,0.6025
+window slide 2,④,w1,w2,5251,usual,4525,4073,0.5000
+window slide 2,④,w1,w2,5251,logistic,4525,3489,0.3584
+window slide 2,④,w1,w2,5251,tree,4525,2206,0.3473
+window slide 2,④,w1,w2,5251,rf,4525,4166,0.7450
+window slide 2,④,w1,w2,5251,xgb,4525,4037,0.6669
+window slide 2,④,w1,w2,5251,lgbm,4525,3995,0.6849
+window slide 2,④,w1,w2,5251,mlp,4525,3837,0.5864
+window slide 2,④,w1,w2,5261,usual,4525,3319,0.5000
+window slide 2,④,w1,w2,5261,logistic,4525,3495,0.7960
+window slide 2,④,w1,w2,5261,tree,4525,3087,0.5917
+window slide 2,④,w1,w2,5261,rf,4525,3023,0.7586
+window slide 2,④,w1,w2,5261,xgb,4525,3201,0.8558
+window slide 2,④,w1,w2,5261,lgbm,4525,3198,0.8951
+window slide 2,④,w1,w2,5261,mlp,4525,3654,0.7648
+window slide 2,④,w1,w2,5262,usual,4223,2866,0.5000
+window slide 2,④,w1,w2,5262,logistic,4223,2980,0.6202
+window slide 2,④,w1,w2,5262,tree,4223,2339,0.4697
+window slide 2,④,w1,w2,5262,rf,4223,2522,0.5870
+window slide 2,④,w1,w2,5262,xgb,4223,2779,0.7225
+window slide 2,④,w1,w2,5262,lgbm,4223,2680,0.6338
+window slide 2,④,w1,w2,5262,mlp,4223,3080,0.6439
+window slide 2,④,w1,w2,5274,usual,4525,3922,0.5000
+window slide 2,④,w1,w2,5274,logistic,4525,3755,0.8935
+window slide 2,④,w1,w2,5274,tree,4525,3354,0.5928
+window slide 2,④,w1,w2,5274,rf,4525,3274,0.6347
+window slide 2,④,w1,w2,5274,xgb,4525,3499,0.5748
+window slide 2,④,w1,w2,5274,lgbm,4525,3663,0.5969
+window slide 2,④,w1,w2,5274,mlp,4525,3840,0.8697
+window slide 2,④,w1,w2,5341,usual,3922,3167,0.5000
+window slide 2,④,w1,w2,5341,logistic,3922,2195,0.5447
+window slide 2,④,w1,w2,5341,tree,3922,2147,0.4755
+window slide 2,④,w1,w2,5341,rf,3922,2601,0.5160
+window slide 2,④,w1,w2,5341,xgb,3922,2576,0.6741
+window slide 2,④,w1,w2,5341,lgbm,3922,2433,0.5956
+window slide 2,④,w1,w2,5341,mlp,3922,2282,0.6190
+window slide 2,④,w1,w2,5342,usual,3620,3167,0.5000
+window slide 2,④,w1,w2,5342,logistic,3620,1853,0.4021
+window slide 2,④,w1,w2,5342,tree,3620,2017,0.4659
+window slide 2,④,w1,w2,5342,rf,3620,2533,0.2208
+window slide 2,④,w1,w2,5342,xgb,3620,2040,0.2637
+window slide 2,④,w1,w2,5342,lgbm,3620,1923,0.3397
+window slide 2,④,w1,w2,5342,mlp,3620,2332,0.3568
+window slide 2,④,w1,w2,5351,usual,4525,4073,0.5000
+window slide 2,④,w1,w2,5351,logistic,4525,3144,0.0899
+window slide 2,④,w1,w2,5351,tree,4525,2818,0.3369
+window slide 2,④,w1,w2,5351,rf,4525,3263,0.5823
+window slide 2,④,w1,w2,5351,xgb,4525,3601,0.5248
+window slide 2,④,w1,w2,5351,lgbm,4525,3313,0.4736
+window slide 2,④,w1,w2,5351,mlp,4525,3513,0.1217
+window slide 2,④,w1,w2,5374,usual,4525,3921,0.5000
+window slide 2,④,w1,w2,5374,logistic,4525,3196,0.3099
+window slide 2,④,w1,w2,5374,tree,4525,3028,0.3158
+window slide 2,④,w1,w2,5374,rf,4525,3434,0.3472
+window slide 2,④,w1,w2,5374,xgb,4525,3433,0.3259
+window slide 2,④,w1,w2,5374,lgbm,4525,3384,0.3181
+window slide 2,④,w1,w2,5374,mlp,4525,3613,0.4152
+window slide 2,④,w1,w2,5441,usual,3619,2866,0.5000
+window slide 2,④,w1,w2,5441,logistic,3619,1388,0.1992
+window slide 2,④,w1,w2,5441,tree,3619,1737,0.5112
+window slide 2,④,w1,w2,5441,rf,3619,2359,0.4687
+window slide 2,④,w1,w2,5441,xgb,3619,1642,0.3118
+window slide 2,④,w1,w2,5441,lgbm,3619,1729,0.3615
+window slide 2,④,w1,w2,5441,mlp,3619,1599,0.2181
+window slide 2,④,w1,w2,5451,usual,4525,4074,0.5000
+window slide 2,④,w1,w2,5451,logistic,4525,3580,0.4392
+window slide 2,④,w1,w2,5451,tree,4525,3876,0.6890
+window slide 2,④,w1,w2,5451,rf,4525,3450,0.7806
+window slide 2,④,w1,w2,5451,xgb,4525,3796,0.8686
+window slide 2,④,w1,w2,5451,lgbm,4525,3862,0.8315
+window slide 2,④,w1,w2,5451,mlp,4525,3828,0.2947
+window slide 2,⑤,w1,w3,5241,usual,3620,2112,0.5000
+window slide 2,⑤,w1,w3,5241,logistic,3620,2345,0.5913
+window slide 2,⑤,w1,w3,5241,tree,3620,1800,0.5958
+window slide 2,⑤,w1,w3,5241,rf,3620,1957,0.6294
+window slide 2,⑤,w1,w3,5241,xgb,3620,2381,0.6924
+window slide 2,⑤,w1,w3,5241,lgbm,3620,2019,0.6542
+window slide 2,⑤,w1,w3,5241,mlp,3620,2334,0.6336
+window slide 2,⑤,w1,w3,5242,usual,4374,3319,0.5000
+window slide 2,⑤,w1,w3,5242,logistic,4374,2749,0.4726
+window slide 2,⑤,w1,w3,5242,tree,4374,2733,0.4467
+window slide 2,⑤,w1,w3,5242,rf,4374,2911,0.3284
+window slide 2,⑤,w1,w3,5242,xgb,4374,2850,0.3360
+window slide 2,⑤,w1,w3,5242,lgbm,4374,2918,0.3051
+window slide 2,⑤,w1,w3,5242,mlp,4374,3078,0.5151
+window slide 2,⑤,w1,w3,5251,usual,4525,3922,0.5000
+window slide 2,⑤,w1,w3,5251,logistic,4525,3771,0.6106
+window slide 2,⑤,w1,w3,5251,tree,4525,2869,0.5667
+window slide 2,⑤,w1,w3,5251,rf,4525,3915,0.6963
+window slide 2,⑤,w1,w3,5251,xgb,4525,3978,0.7887
+window slide 2,⑤,w1,w3,5251,lgbm,4525,4043,0.7908
+window slide 2,⑤,w1,w3,5251,mlp,4525,3859,0.6655
+window slide 2,⑤,w1,w3,5261,usual,4224,3168,0.5000
+window slide 2,⑤,w1,w3,5261,logistic,4224,3311,0.8395
+window slide 2,⑤,w1,w3,5261,tree,4224,2664,0.4401
+window slide 2,⑤,w1,w3,5261,rf,4224,2717,0.6810
+window slide 2,⑤,w1,w3,5261,xgb,4224,2723,0.7107
+window slide 2,⑤,w1,w3,5261,lgbm,4224,2719,0.7320
+window slide 2,⑤,w1,w3,5261,mlp,4224,3268,0.7662
+window slide 2,⑤,w1,w3,5262,usual,4223,2866,0.5000
+window slide 2,⑤,w1,w3,5262,logistic,4223,2972,0.7499
+window slide 2,⑤,w1,w3,5262,tree,4223,1532,0.3253
+window slide 2,⑤,w1,w3,5262,rf,4223,2446,0.6212
+window slide 2,⑤,w1,w3,5262,xgb,4223,2316,0.6915
+window slide 2,⑤,w1,w3,5262,lgbm,4223,2402,0.6557
+window slide 2,⑤,w1,w3,5262,mlp,4223,3179,0.7397
+window slide 2,⑤,w1,w3,5274,usual,4525,3922,0.5000
+window slide 2,⑤,w1,w3,5274,logistic,4525,3679,0.8064
+window slide 2,⑤,w1,w3,5274,tree,4525,2452,0.2785
+window slide 2,⑤,w1,w3,5274,rf,4525,3359,0.5498
+window slide 2,⑤,w1,w3,5274,xgb,4525,3636,0.5953
+window slide 2,⑤,w1,w3,5274,lgbm,4525,3491,0.4951
+window slide 2,⑤,w1,w3,5274,mlp,4525,3689,0.6903
+window slide 2,⑤,w1,w3,5341,usual,3922,2866,0.5000
+window slide 2,⑤,w1,w3,5341,logistic,3922,3085,0.7937
+window slide 2,⑤,w1,w3,5341,tree,3922,1885,0.4391
+window slide 2,⑤,w1,w3,5341,rf,3922,2635,0.7618
+window slide 2,⑤,w1,w3,5341,xgb,3922,2571,0.6789
+window slide 2,⑤,w1,w3,5341,lgbm,3922,2621,0.6748
+window slide 2,⑤,w1,w3,5341,mlp,3922,2719,0.7605
+window slide 2,⑤,w1,w3,5342,usual,4223,3619,0.5000
+window slide 2,⑤,w1,w3,5342,logistic,4223,2537,0.4867
+window slide 2,⑤,w1,w3,5342,tree,4223,2477,0.3268
+window slide 2,⑤,w1,w3,5342,rf,4223,3138,0.4517
+window slide 2,⑤,w1,w3,5342,xgb,4223,2651,0.5424
+window slide 2,⑤,w1,w3,5342,lgbm,4223,2483,0.6531
+window slide 2,⑤,w1,w3,5342,mlp,4223,3144,0.4138
+window slide 2,⑤,w1,w3,5351,usual,4223,3771,0.5000
+window slide 2,⑤,w1,w3,5351,logistic,4223,3368,0.4312
+window slide 2,⑤,w1,w3,5351,tree,4223,3195,0.7287
+window slide 2,⑤,w1,w3,5351,rf,4223,3254,0.6074
+window slide 2,⑤,w1,w3,5351,xgb,4223,3403,0.6195
+window slide 2,⑤,w1,w3,5351,lgbm,4223,3562,0.6006
+window slide 2,⑤,w1,w3,5351,mlp,4223,3525,0.4232
+window slide 2,⑤,w1,w3,5374,usual,4223,3619,0.5000
+window slide 2,⑤,w1,w3,5374,logistic,4223,3295,0.6038
+window slide 2,⑤,w1,w3,5374,tree,4223,2997,0.3736
+window slide 2,⑤,w1,w3,5374,rf,4223,3478,0.5929
+window slide 2,⑤,w1,w3,5374,xgb,4223,3634,0.6516
+window slide 2,⑤,w1,w3,5374,lgbm,4223,3471,0.6290
+window slide 2,⑤,w1,w3,5374,mlp,4223,3585,0.6367
+window slide 2,⑤,w1,w3,5441,usual,3620,3016,0.5000
+window slide 2,⑤,w1,w3,5441,logistic,3620,2116,0.5940
+window slide 2,⑤,w1,w3,5441,tree,3620,1442,0.3968
+window slide 2,⑤,w1,w3,5441,rf,3620,2557,0.5052
+window slide 2,⑤,w1,w3,5441,xgb,3620,2073,0.6576
+window slide 2,⑤,w1,w3,5441,lgbm,3620,2034,0.6374
+window slide 2,⑤,w1,w3,5441,mlp,3620,2465,0.6813
+window slide 2,⑤,w1,w3,5451,usual,4525,4074,0.5000
+window slide 2,⑤,w1,w3,5451,logistic,4525,3519,0.4850
+window slide 2,⑤,w1,w3,5451,tree,4525,2738,0.5131
+window slide 2,⑤,w1,w3,5451,rf,4525,3089,0.5716
+window slide 2,⑤,w1,w3,5451,xgb,4525,3792,0.6712
+window slide 2,⑤,w1,w3,5451,lgbm,4525,3527,0.5245
+window slide 2,⑤,w1,w3,5451,mlp,4525,3897,0.4641
+window 10min 3,①,w1+w2,w3,5241,usual,216,126,0.5000
+window 10min 3,①,w1+w2,w3,5241,logistic,216,138,0.6751
+window 10min 3,①,w1+w2,w3,5241,tree,216,106,0.5168
+window 10min 3,①,w1+w2,w3,5241,rf,216,121,0.5791
+window 10min 3,①,w1+w2,w3,5241,xgb,216,127,0.5404
+window 10min 3,①,w1+w2,w3,5241,lgbm,216,126,0.5028
+window 10min 3,①,w1+w2,w3,5241,mlp,216,136,0.6510
+window 10min 3,①,w1+w2,w3,5242,usual,261,198,0.5000
+window 10min 3,①,w1+w2,w3,5242,logistic,261,169,0.4599
+window 10min 3,①,w1+w2,w3,5242,tree,261,126,0.4778
+window 10min 3,①,w1+w2,w3,5242,rf,261,199,0.6049
+window 10min 3,①,w1+w2,w3,5242,xgb,261,200,0.5049
+window 10min 3,①,w1+w2,w3,5242,lgbm,261,199,0.5062
+window 10min 3,①,w1+w2,w3,5242,mlp,261,201,0.6179
+window 10min 3,①,w1+w2,w3,5251,usual,270,234,0.5000
+window 10min 3,①,w1+w2,w3,5251,logistic,270,241,0.7822
+window 10min 3,①,w1+w2,w3,5251,tree,270,200,0.6362
+window 10min 3,①,w1+w2,w3,5251,rf,270,250,0.8382
+window 10min 3,①,w1+w2,w3,5251,xgb,270,247,0.8360
+window 10min 3,①,w1+w2,w3,5251,lgbm,270,243,0.7989
+window 10min 3,①,w1+w2,w3,5251,mlp,270,243,0.8069
+window 10min 3,①,w1+w2,w3,5261,usual,252,189,0.5000
+window 10min 3,①,w1+w2,w3,5261,logistic,252,197,0.8155
+window 10min 3,①,w1+w2,w3,5261,tree,252,166,0.5507
+window 10min 3,①,w1+w2,w3,5261,rf,252,164,0.7378
+window 10min 3,①,w1+w2,w3,5261,xgb,252,175,0.8311
+window 10min 3,①,w1+w2,w3,5261,lgbm,252,167,0.6979
+window 10min 3,①,w1+w2,w3,5261,mlp,252,193,0.7290
+window 10min 3,①,w1+w2,w3,5262,usual,252,171,0.5000
+window 10min 3,①,w1+w2,w3,5262,logistic,252,170,0.6852
+window 10min 3,①,w1+w2,w3,5262,tree,252,162,0.6223
+window 10min 3,①,w1+w2,w3,5262,rf,252,144,0.6358
+window 10min 3,①,w1+w2,w3,5262,xgb,252,155,0.6135
+window 10min 3,①,w1+w2,w3,5262,lgbm,252,153,0.5655
+window 10min 3,①,w1+w2,w3,5262,mlp,252,181,0.7009
+window 10min 3,①,w1+w2,w3,5274,usual,270,234,0.5000
+window 10min 3,①,w1+w2,w3,5274,logistic,270,222,0.6922
+window 10min 3,①,w1+w2,w3,5274,tree,270,174,0.5198
+window 10min 3,①,w1+w2,w3,5274,rf,270,216,0.5525
+window 10min 3,①,w1+w2,w3,5274,xgb,270,216,0.6764
+window 10min 3,①,w1+w2,w3,5274,lgbm,270,217,0.6481
+window 10min 3,①,w1+w2,w3,5274,mlp,270,224,0.5203
+window 10min 3,①,w1+w2,w3,5341,usual,234,171,0.5000
+window 10min 3,①,w1+w2,w3,5341,logistic,234,175,0.8195
+window 10min 3,①,w1+w2,w3,5341,tree,234,117,0.4630
+window 10min 3,①,w1+w2,w3,5341,rf,234,151,0.8086
+window 10min 3,①,w1+w2,w3,5341,xgb,234,177,0.7684
+window 10min 3,①,w1+w2,w3,5341,lgbm,234,183,0.7907
+window 10min 3,①,w1+w2,w3,5341,mlp,234,167,0.6943
+window 10min 3,①,w1+w2,w3,5342,usual,252,216,0.5000
+window 10min 3,①,w1+w2,w3,5342,logistic,252,194,0.5831
+window 10min 3,①,w1+w2,w3,5342,tree,252,128,0.5014
+window 10min 3,①,w1+w2,w3,5342,rf,252,197,0.4164
+window 10min 3,①,w1+w2,w3,5342,xgb,252,198,0.6325
+window 10min 3,①,w1+w2,w3,5342,lgbm,252,185,0.6068
+window 10min 3,①,w1+w2,w3,5342,mlp,252,194,0.5052
+window 10min 3,①,w1+w2,w3,5351,usual,252,225,0.5000
+window 10min 3,①,w1+w2,w3,5351,logistic,252,226,0.8990
+window 10min 3,①,w1+w2,w3,5351,tree,252,222,0.6515
+window 10min 3,①,w1+w2,w3,5351,rf,252,228,0.8474
+window 10min 3,①,w1+w2,w3,5351,xgb,252,227,0.8249
+window 10min 3,①,w1+w2,w3,5351,lgbm,252,228,0.8339
+window 10min 3,①,w1+w2,w3,5351,mlp,252,219,0.7767
+window 10min 3,①,w1+w2,w3,5374,usual,252,216,0.5000
+window 10min 3,①,w1+w2,w3,5374,logistic,252,223,0.7284
+window 10min 3,①,w1+w2,w3,5374,tree,252,196,0.6080
+window 10min 3,①,w1+w2,w3,5374,rf,252,201,0.6253
+window 10min 3,①,w1+w2,w3,5374,xgb,252,226,0.7975
+window 10min 3,①,w1+w2,w3,5374,lgbm,252,220,0.7395
+window 10min 3,①,w1+w2,w3,5374,mlp,252,221,0.6593
+window 10min 3,①,w1+w2,w3,5441,usual,216,180,0.5000
+window 10min 3,①,w1+w2,w3,5441,logistic,216,155,0.5753
+window 10min 3,①,w1+w2,w3,5441,tree,216,109,0.3926
+window 10min 3,①,w1+w2,w3,5441,rf,216,159,0.4660
+window 10min 3,①,w1+w2,w3,5441,xgb,216,147,0.4642
+window 10min 3,①,w1+w2,w3,5441,lgbm,216,139,0.4765
+window 10min 3,①,w1+w2,w3,5441,mlp,216,160,0.5963
+window 10min 3,①,w1+w2,w3,5451,usual,270,243,0.5000
+window 10min 3,①,w1+w2,w3,5451,logistic,270,232,0.8173
+window 10min 3,①,w1+w2,w3,5451,tree,270,234,0.5228
+window 10min 3,①,w1+w2,w3,5451,rf,270,234,0.8056
+window 10min 3,①,w1+w2,w3,5451,xgb,270,239,0.8025
+window 10min 3,①,w1+w2,w3,5451,lgbm,270,238,0.8519
+window 10min 3,①,w1+w2,w3,5451,mlp,270,234,0.7790
+window 10min 3,②,w1+w3,w2,5241,usual,225,117,0.5000
+window 10min 3,②,w1+w3,w2,5241,logistic,225,131,0.5015
+window 10min 3,②,w1+w3,w2,5241,tree,225,134,0.5641
+window 10min 3,②,w1+w3,w2,5241,rf,225,141,0.7737
+window 10min 3,②,w1+w3,w2,5241,xgb,225,155,0.7366
+window 10min 3,②,w1+w3,w2,5241,lgbm,225,157,0.7425
+window 10min 3,②,w1+w3,w2,5241,mlp,225,136,0.6079
+window 10min 3,②,w1+w3,w2,5242,usual,243,198,0.5000
+window 10min 3,②,w1+w3,w2,5242,logistic,243,173,0.6277
+window 10min 3,②,w1+w3,w2,5242,tree,243,177,0.5503
+window 10min 3,②,w1+w3,w2,5242,rf,243,208,0.7526
+window 10min 3,②,w1+w3,w2,5242,xgb,243,194,0.6182
+window 10min 3,②,w1+w3,w2,5242,lgbm,243,195,0.6904
+window 10min 3,②,w1+w3,w2,5242,mlp,243,196,0.7009
+window 10min 3,②,w1+w3,w2,5251,usual,270,243,0.5000
+window 10min 3,②,w1+w3,w2,5251,logistic,270,241,0.7202
+window 10min 3,②,w1+w3,w2,5251,tree,270,208,0.7248
+window 10min 3,②,w1+w3,w2,5251,rf,270,249,0.8575
+window 10min 3,②,w1+w3,w2,5251,xgb,270,250,0.7788
+window 10min 3,②,w1+w3,w2,5251,lgbm,270,251,0.7695
+window 10min 3,②,w1+w3,w2,5251,mlp,270,237,0.7490
+window 10min 3,②,w1+w3,w2,5261,usual,270,198,0.5000
+window 10min 3,②,w1+w3,w2,5261,logistic,270,216,0.8493
+window 10min 3,②,w1+w3,w2,5261,tree,270,144,0.3827
+window 10min 3,②,w1+w3,w2,5261,rf,270,192,0.8323
+window 10min 3,②,w1+w3,w2,5261,xgb,270,210,0.8241
+window 10min 3,②,w1+w3,w2,5261,lgbm,270,211,0.8287
+window 10min 3,②,w1+w3,w2,5261,mlp,270,215,0.7665
+window 10min 3,②,w1+w3,w2,5262,usual,252,171,0.5000
+window 10min 3,②,w1+w3,w2,5262,logistic,252,171,0.6387
+window 10min 3,②,w1+w3,w2,5262,tree,252,149,0.4646
+window 10min 3,②,w1+w3,w2,5262,rf,252,172,0.6700
+window 10min 3,②,w1+w3,w2,5262,xgb,252,170,0.6049
+window 10min 3,②,w1+w3,w2,5262,lgbm,252,174,0.6159
+window 10min 3,②,w1+w3,w2,5262,mlp,252,180,0.6847
+window 10min 3,②,w1+w3,w2,5274,usual,270,234,0.5000
+window 10min 3,②,w1+w3,w2,5274,logistic,270,224,0.8792
+window 10min 3,②,w1+w3,w2,5274,tree,270,191,0.6715
+window 10min 3,②,w1+w3,w2,5274,rf,270,222,0.6795
+window 10min 3,②,w1+w3,w2,5274,xgb,270,225,0.7619
+window 10min 3,②,w1+w3,w2,5274,lgbm,270,224,0.8104
+window 10min 3,②,w1+w3,w2,5274,mlp,270,231,0.8316
+window 10min 3,②,w1+w3,w2,5341,usual,234,189,0.5000
+window 10min 3,②,w1+w3,w2,5341,logistic,234,163,0.6693
+window 10min 3,②,w1+w3,w2,5341,tree,234,124,0.5247
+window 10min 3,②,w1+w3,w2,5341,rf,234,186,0.7540
+window 10min 3,②,w1+w3,w2,5341,xgb,234,160,0.6640
+window 10min 3,②,w1+w3,w2,5341,lgbm,234,144,0.6834
+window 10min 3,②,w1+w3,w2,5341,mlp,234,163,0.6808
+window 10min 3,②,w1+w3,w2,5342,usual,216,189,0.5000
+window 10min 3,②,w1+w3,w2,5342,logistic,216,154,0.3416
+window 10min 3,②,w1+w3,w2,5342,tree,216,138,0.6975
+window 10min 3,②,w1+w3,w2,5342,rf,216,172,0.3059
+window 10min 3,②,w1+w3,w2,5342,xgb,216,170,0.2099
+window 10min 3,②,w1+w3,w2,5342,lgbm,216,172,0.3224
+window 10min 3,②,w1+w3,w2,5342,mlp,216,159,0.3567
+window 10min 3,②,w1+w3,w2,5351,usual,270,243,0.5000
+window 10min 3,②,w1+w3,w2,5351,logistic,270,222,0.5514
+window 10min 3,②,w1+w3,w2,5351,tree,270,205,0.6548
+window 10min 3,②,w1+w3,w2,5351,rf,270,236,0.7680
+window 10min 3,②,w1+w3,w2,5351,xgb,270,249,0.9259
+window 10min 3,②,w1+w3,w2,5351,lgbm,270,241,0.8148
+window 10min 3,②,w1+w3,w2,5351,mlp,270,238,0.7088
+window 10min 3,②,w1+w3,w2,5374,usual,270,234,0.5000
+window 10min 3,②,w1+w3,w2,5374,logistic,270,230,0.5494
+window 10min 3,②,w1+w3,w2,5374,tree,270,201,0.5880
+window 10min 3,②,w1+w3,w2,5374,rf,270,223,0.5175
+window 10min 3,②,w1+w3,w2,5374,xgb,270,214,0.4064
+window 10min 3,②,w1+w3,w2,5374,lgbm,270,216,0.4681
+window 10min 3,②,w1+w3,w2,5374,mlp,270,233,0.7449
+window 10min 3,②,w1+w3,w2,5441,usual,216,171,0.5000
+window 10min 3,②,w1+w3,w2,5441,logistic,216,99,0.2399
+window 10min 3,②,w1+w3,w2,5441,tree,216,102,0.4118
+window 10min 3,②,w1+w3,w2,5441,rf,216,160,0.4431
+window 10min 3,②,w1+w3,w2,5441,xgb,216,124,0.3448
+window 10min 3,②,w1+w3,w2,5441,lgbm,216,125,0.3086
+window 10min 3,②,w1+w3,w2,5441,mlp,216,121,0.2769
+window 10min 3,②,w1+w3,w2,5451,usual,270,243,0.5000
+window 10min 3,②,w1+w3,w2,5451,logistic,270,235,0.7309
+window 10min 3,②,w1+w3,w2,5451,tree,270,245,0.7938
+window 10min 3,②,w1+w3,w2,5451,rf,270,249,0.9784
+window 10min 3,②,w1+w3,w2,5451,xgb,270,254,0.9296
+window 10min 3,②,w1+w3,w2,5451,lgbm,270,256,0.9568
+window 10min 3,②,w1+w3,w2,5451,mlp,270,234,0.7914
+window 10min 3,③,w2+w3,w1,5241,usual,243,144,0.5000
+window 10min 3,③,w2+w3,w1,5241,logistic,243,174,0.7047
+window 10min 3,③,w2+w3,w1,5241,tree,243,126,0.4457
+window 10min 3,③,w2+w3,w1,5241,rf,243,157,0.6260
+window 10min 3,③,w2+w3,w1,5241,xgb,243,153,0.5905
+window 10min 3,③,w2+w3,w1,5241,lgbm,243,156,0.5900
+window 10min 3,③,w2+w3,w1,5241,mlp,243,166,0.7155
+window 10min 3,③,w2+w3,w1,5242,usual,243,180,0.5000
+window 10min 3,③,w2+w3,w1,5242,logistic,243,183,0.5830
+window 10min 3,③,w2+w3,w1,5242,tree,243,156,0.3505
+window 10min 3,③,w2+w3,w1,5242,rf,243,192,0.3776
+window 10min 3,③,w2+w3,w1,5242,xgb,243,192,0.4047
+window 10min 3,③,w2+w3,w1,5242,lgbm,243,192,0.3978
+window 10min 3,③,w2+w3,w1,5242,mlp,243,171,0.4952
+window 10min 3,③,w2+w3,w1,5251,usual,261,234,0.5000
+window 10min 3,③,w2+w3,w1,5251,logistic,261,240,0.8103
+window 10min 3,③,w2+w3,w1,5251,tree,261,230,0.7525
+window 10min 3,③,w2+w3,w1,5251,rf,261,239,0.9355
+window 10min 3,③,w2+w3,w1,5251,xgb,261,238,0.7744
+window 10min 3,③,w2+w3,w1,5251,lgbm,261,238,0.7710
+window 10min 3,③,w2+w3,w1,5251,mlp,261,236,0.8721
+window 10min 3,③,w2+w3,w1,5261,usual,270,198,0.5000
+window 10min 3,③,w2+w3,w1,5261,logistic,270,212,0.7783
+window 10min 3,③,w2+w3,w1,5261,tree,270,192,0.6584
+window 10min 3,③,w2+w3,w1,5261,rf,270,196,0.6744
+window 10min 3,③,w2+w3,w1,5261,xgb,270,192,0.6199
+window 10min 3,③,w2+w3,w1,5261,lgbm,270,200,0.6816
+window 10min 3,③,w2+w3,w1,5261,mlp,270,216,0.7449
+window 10min 3,③,w2+w3,w1,5262,usual,270,189,0.5000
+window 10min 3,③,w2+w3,w1,5262,logistic,270,183,0.6243
+window 10min 3,③,w2+w3,w1,5262,tree,270,153,0.4431
+window 10min 3,③,w2+w3,w1,5262,rf,270,193,0.6978
+window 10min 3,③,w2+w3,w1,5262,xgb,270,193,0.6759
+window 10min 3,③,w2+w3,w1,5262,lgbm,270,186,0.6371
+window 10min 3,③,w2+w3,w1,5262,mlp,270,199,0.6821
+window 10min 3,③,w2+w3,w1,5274,usual,270,234,0.5000
+window 10min 3,③,w2+w3,w1,5274,logistic,270,210,0.5653
+window 10min 3,③,w2+w3,w1,5274,tree,270,195,0.4969
+window 10min 3,③,w2+w3,w1,5274,rf,270,223,0.4286
+window 10min 3,③,w2+w3,w1,5274,xgb,270,212,0.5185
+window 10min 3,③,w2+w3,w1,5274,lgbm,270,206,0.4330
+window 10min 3,③,w2+w3,w1,5274,mlp,270,211,0.5635
+window 10min 3,③,w2+w3,w1,5341,usual,234,180,0.5000
+window 10min 3,③,w2+w3,w1,5341,logistic,234,191,0.9218
+window 10min 3,③,w2+w3,w1,5341,tree,234,130,0.5144
+window 10min 3,③,w2+w3,w1,5341,rf,234,168,0.9547
+window 10min 3,③,w2+w3,w1,5341,xgb,234,175,0.8714
+window 10min 3,③,w2+w3,w1,5341,lgbm,234,173,0.9064
+window 10min 3,③,w2+w3,w1,5341,mlp,234,185,0.9362
+window 10min 3,③,w2+w3,w1,5342,usual,243,198,0.5000
+window 10min 3,③,w2+w3,w1,5342,logistic,243,157,0.5332
+window 10min 3,③,w2+w3,w1,5342,tree,243,139,0.5081
+window 10min 3,③,w2+w3,w1,5342,rf,243,181,0.4198
+window 10min 3,③,w2+w3,w1,5342,xgb,243,155,0.2762
+window 10min 3,③,w2+w3,w1,5342,lgbm,243,168,0.3079
+window 10min 3,③,w2+w3,w1,5342,mlp,243,181,0.5710
+window 10min 3,③,w2+w3,w1,5351,usual,261,243,0.5000
+window 10min 3,③,w2+w3,w1,5351,logistic,261,238,0.6636
+window 10min 3,③,w2+w3,w1,5351,tree,261,162,0.2901
+window 10min 3,③,w2+w3,w1,5351,rf,261,208,0.5509
+window 10min 3,③,w2+w3,w1,5351,xgb,261,204,0.4985
+window 10min 3,③,w2+w3,w1,5351,lgbm,261,202,0.4475
+window 10min 3,③,w2+w3,w1,5351,mlp,261,228,0.5910
+window 10min 3,③,w2+w3,w1,5374,usual,261,225,0.5000
+window 10min 3,③,w2+w3,w1,5374,logistic,261,199,0.4741
+window 10min 3,③,w2+w3,w1,5374,tree,261,199,0.5877
+window 10min 3,③,w2+w3,w1,5374,rf,261,227,0.7901
+window 10min 3,③,w2+w3,w1,5374,xgb,261,220,0.6877
+window 10min 3,③,w2+w3,w1,5374,lgbm,261,212,0.7346
+window 10min 3,③,w2+w3,w1,5374,mlp,261,216,0.5531
+window 10min 3,③,w2+w3,w1,5441,usual,225,180,0.5000
+window 10min 3,③,w2+w3,w1,5441,logistic,225,160,0.6852
+window 10min 3,③,w2+w3,w1,5441,tree,225,144,0.5710
+window 10min 3,③,w2+w3,w1,5441,rf,225,161,0.5710
+window 10min 3,③,w2+w3,w1,5441,xgb,225,175,0.6843
+window 10min 3,③,w2+w3,w1,5441,lgbm,225,180,0.7381
+window 10min 3,③,w2+w3,w1,5441,mlp,225,160,0.5944
+window 10min 3,③,w2+w3,w1,5451,usual,243,234,0.5000
+window 10min 3,③,w2+w3,w1,5451,logistic,243,204,0.1440
+window 10min 3,③,w2+w3,w1,5451,tree,243,168,0.3210
+window 10min 3,③,w2+w3,w1,5451,rf,243,218,0.4383
+window 10min 3,③,w2+w3,w1,5451,xgb,243,218,0.6214
+window 10min 3,③,w2+w3,w1,5451,lgbm,243,214,0.6091
+window 10min 3,③,w2+w3,w1,5451,mlp,243,209,0.2716
+window 10min 3,④,w1,w2,5241,usual,225,117,0.5000
+window 10min 3,④,w1,w2,5241,logistic,225,114,0.4515
+window 10min 3,④,w1,w2,5241,tree,225,118,0.5617
+window 10min 3,④,w1,w2,5241,rf,225,116,0.7193
+window 10min 3,④,w1,w2,5241,xgb,225,146,0.7643
+window 10min 3,④,w1,w2,5241,lgbm,225,142,0.7155
+window 10min 3,④,w1,w2,5241,mlp,225,115,0.4715
+window 10min 3,④,w1,w2,5242,usual,243,198,0.5000
+window 10min 3,④,w1,w2,5242,logistic,243,189,0.7132
+window 10min 3,④,w1,w2,5242,tree,243,171,0.4948
+window 10min 3,④,w1,w2,5242,rf,243,205,0.5888
+window 10min 3,④,w1,w2,5242,xgb,243,207,0.6496
+window 10min 3,④,w1,w2,5242,lgbm,243,198,0.5565
+window 10min 3,④,w1,w2,5242,mlp,243,203,0.6676
+window 10min 3,④,w1,w2,5251,usual,270,243,0.5000
+window 10min 3,④,w1,w2,5251,logistic,270,234,0.5062
+window 10min 3,④,w1,w2,5251,tree,270,235,0.7706
+window 10min 3,④,w1,w2,5251,rf,270,249,0.7644
+window 10min 3,④,w1,w2,5251,xgb,270,247,0.6862
+window 10min 3,④,w1,w2,5251,lgbm,270,243,0.7109
+window 10min 3,④,w1,w2,5251,mlp,270,233,0.6142
+window 10min 3,④,w1,w2,5261,usual,270,198,0.5000
+window 10min 3,④,w1,w2,5261,logistic,270,204,0.7973
+window 10min 3,④,w1,w2,5261,tree,270,128,0.3120
+window 10min 3,④,w1,w2,5261,rf,270,182,0.9010
+window 10min 3,④,w1,w2,5261,xgb,270,195,0.8904
+window 10min 3,④,w1,w2,5261,lgbm,270,197,0.8786
+window 10min 3,④,w1,w2,5261,mlp,270,219,0.7289
+window 10min 3,④,w1,w2,5262,usual,252,171,0.5000
+window 10min 3,④,w1,w2,5262,logistic,252,187,0.6534
+window 10min 3,④,w1,w2,5262,tree,252,146,0.5211
+window 10min 3,④,w1,w2,5262,rf,252,157,0.6208
+window 10min 3,④,w1,w2,5262,xgb,252,177,0.6676
+window 10min 3,④,w1,w2,5262,lgbm,252,169,0.5878
+window 10min 3,④,w1,w2,5262,mlp,252,182,0.6235
+window 10min 3,④,w1,w2,5274,usual,270,234,0.5000
+window 10min 3,④,w1,w2,5274,logistic,270,226,0.8668
+window 10min 3,④,w1,w2,5274,tree,270,201,0.5115
+window 10min 3,④,w1,w2,5274,rf,270,216,0.6698
+window 10min 3,④,w1,w2,5274,xgb,270,224,0.5882
+window 10min 3,④,w1,w2,5274,lgbm,270,222,0.4762
+window 10min 3,④,w1,w2,5274,mlp,270,232,0.8307
+window 10min 3,④,w1,w2,5341,usual,234,189,0.5000
+window 10min 3,④,w1,w2,5341,logistic,234,154,0.5591
+window 10min 3,④,w1,w2,5341,tree,234,111,0.2840
+window 10min 3,④,w1,w2,5341,rf,234,173,0.5498
+window 10min 3,④,w1,w2,5341,xgb,234,151,0.6393
+window 10min 3,④,w1,w2,5341,lgbm,234,157,0.5899
+window 10min 3,④,w1,w2,5341,mlp,234,147,0.5970
+window 10min 3,④,w1,w2,5342,usual,216,189,0.5000
+window 10min 3,④,w1,w2,5342,logistic,216,132,0.2867
+window 10min 3,④,w1,w2,5342,tree,216,106,0.6015
+window 10min 3,④,w1,w2,5342,rf,216,150,0.2853
+window 10min 3,④,w1,w2,5342,xgb,216,114,0.3786
+window 10min 3,④,w1,w2,5342,lgbm,216,108,0.3498
+window 10min 3,④,w1,w2,5342,mlp,216,147,0.2963
+window 10min 3,④,w1,w2,5351,usual,270,243,0.5000
+window 10min 3,④,w1,w2,5351,logistic,270,198,0.1348
+window 10min 3,④,w1,w2,5351,tree,270,185,0.6276
+window 10min 3,④,w1,w2,5351,rf,270,213,0.6569
+window 10min 3,④,w1,w2,5351,xgb,270,240,0.7263
+window 10min 3,④,w1,w2,5351,lgbm,270,227,0.5957
+window 10min 3,④,w1,w2,5351,mlp,270,219,0.1379
+window 10min 3,④,w1,w2,5374,usual,270,234,0.5000
+window 10min 3,④,w1,w2,5374,logistic,270,207,0.1842
+window 10min 3,④,w1,w2,5374,tree,270,201,0.5463
+window 10min 3,④,w1,w2,5374,rf,270,207,0.4383
+window 10min 3,④,w1,w2,5374,xgb,270,203,0.2634
+window 10min 3,④,w1,w2,5374,lgbm,270,201,0.3457
+window 10min 3,④,w1,w2,5374,mlp,270,213,0.3621
+window 10min 3,④,w1,w2,5441,usual,216,171,0.5000
+window 10min 3,④,w1,w2,5441,logistic,216,104,0.2302
+window 10min 3,④,w1,w2,5441,tree,216,116,0.5375
+window 10min 3,④,w1,w2,5441,rf,216,142,0.4850
+window 10min 3,④,w1,w2,5441,xgb,216,127,0.5062
+window 10min 3,④,w1,w2,5441,lgbm,216,121,0.4868
+window 10min 3,④,w1,w2,5441,mlp,216,108,0.2522
+window 10min 3,④,w1,w2,5451,usual,270,243,0.5000
+window 10min 3,④,w1,w2,5451,logistic,270,214,0.4654
+window 10min 3,④,w1,w2,5451,tree,270,196,0.4722
+window 10min 3,④,w1,w2,5451,rf,270,225,0.9198
+window 10min 3,④,w1,w2,5451,xgb,270,239,0.9407
+window 10min 3,④,w1,w2,5451,lgbm,270,237,0.8716
+window 10min 3,④,w1,w2,5451,mlp,270,231,0.3160
+window 10min 3,⑤,w1,w3,5241,usual,216,126,0.5000
+window 10min 3,⑤,w1,w3,5241,logistic,216,141,0.6302
+window 10min 3,⑤,w1,w3,5241,tree,216,132,0.6375
+window 10min 3,⑤,w1,w3,5241,rf,216,118,0.5828
+window 10min 3,⑤,w1,w3,5241,xgb,216,152,0.6897
+window 10min 3,⑤,w1,w3,5241,lgbm,216,136,0.6324
+window 10min 3,⑤,w1,w3,5241,mlp,216,136,0.6184
+window 10min 3,⑤,w1,w3,5242,usual,261,198,0.5000
+window 10min 3,⑤,w1,w3,5242,logistic,261,170,0.4302
+window 10min 3,⑤,w1,w3,5242,tree,261,193,0.6228
+window 10min 3,⑤,w1,w3,5242,rf,261,189,0.4608
+window 10min 3,⑤,w1,w3,5242,xgb,261,187,0.4216
+window 10min 3,⑤,w1,w3,5242,lgbm,261,191,0.3222
+window 10min 3,⑤,w1,w3,5242,mlp,261,195,0.5315
+window 10min 3,⑤,w1,w3,5251,usual,270,234,0.5000
+window 10min 3,⑤,w1,w3,5251,logistic,270,239,0.7619
+window 10min 3,⑤,w1,w3,5251,tree,270,208,0.7015
+window 10min 3,⑤,w1,w3,5251,rf,270,246,0.8585
+window 10min 3,⑤,w1,w3,5251,xgb,270,236,0.8536
+window 10min 3,⑤,w1,w3,5251,lgbm,270,240,0.8263
+window 10min 3,⑤,w1,w3,5251,mlp,270,236,0.7346
+window 10min 3,⑤,w1,w3,5261,usual,252,189,0.5000
+window 10min 3,⑤,w1,w3,5261,logistic,252,190,0.8343
+window 10min 3,⑤,w1,w3,5261,tree,252,162,0.5682
+window 10min 3,⑤,w1,w3,5261,rf,252,162,0.6637
+window 10min 3,⑤,w1,w3,5261,xgb,252,163,0.8337
+window 10min 3,⑤,w1,w3,5261,lgbm,252,164,0.8343
+window 10min 3,⑤,w1,w3,5261,mlp,252,193,0.8038
+window 10min 3,⑤,w1,w3,5262,usual,252,171,0.5000
+window 10min 3,⑤,w1,w3,5262,logistic,252,187,0.7293
+window 10min 3,⑤,w1,w3,5262,tree,252,118,0.4148
+window 10min 3,⑤,w1,w3,5262,rf,252,149,0.5959
+window 10min 3,⑤,w1,w3,5262,xgb,252,153,0.5997
+window 10min 3,⑤,w1,w3,5262,lgbm,252,145,0.6016
+window 10min 3,⑤,w1,w3,5262,mlp,252,185,0.7236
+window 10min 3,⑤,w1,w3,5274,usual,270,234,0.5000
+window 10min 3,⑤,w1,w3,5274,logistic,270,221,0.7231
+window 10min 3,⑤,w1,w3,5274,tree,270,156,0.3792
+window 10min 3,⑤,w1,w3,5274,rf,270,214,0.5851
+window 10min 3,⑤,w1,w3,5274,xgb,270,220,0.6693
+window 10min 3,⑤,w1,w3,5274,lgbm,270,208,0.5414
+window 10min 3,⑤,w1,w3,5274,mlp,270,228,0.6772
+window 10min 3,⑤,w1,w3,5341,usual,234,171,0.5000
+window 10min 3,⑤,w1,w3,5341,logistic,234,162,0.6714
+window 10min 3,⑤,w1,w3,5341,tree,234,97,0.2881
+window 10min 3,⑤,w1,w3,5341,rf,234,161,0.6443
+window 10min 3,⑤,w1,w3,5341,xgb,234,148,0.5920
+window 10min 3,⑤,w1,w3,5341,lgbm,234,138,0.4709
+window 10min 3,⑤,w1,w3,5341,mlp,234,158,0.6220
+window 10min 3,⑤,w1,w3,5342,usual,252,216,0.5000
+window 10min 3,⑤,w1,w3,5342,logistic,252,169,0.5024
+window 10min 3,⑤,w1,w3,5342,tree,252,159,0.4326
+window 10min 3,⑤,w1,w3,5342,rf,252,196,0.3756
+window 10min 3,⑤,w1,w3,5342,xgb,252,147,0.5878
+window 10min 3,⑤,w1,w3,5342,lgbm,252,146,0.5014
+window 10min 3,⑤,w1,w3,5342,mlp,252,194,0.3932
+window 10min 3,⑤,w1,w3,5351,usual,252,225,0.5000
+window 10min 3,⑤,w1,w3,5351,logistic,252,215,0.6857
+window 10min 3,⑤,w1,w3,5351,tree,252,140,0.7088
+window 10min 3,⑤,w1,w3,5351,rf,252,208,0.7856
+window 10min 3,⑤,w1,w3,5351,xgb,252,222,0.7273
+window 10min 3,⑤,w1,w3,5351,lgbm,252,213,0.7116
+window 10min 3,⑤,w1,w3,5351,mlp,252,218,0.6195
+window 10min 3,⑤,w1,w3,5374,usual,252,216,0.5000
+window 10min 3,⑤,w1,w3,5374,logistic,252,210,0.6086
+window 10min 3,⑤,w1,w3,5374,tree,252,196,0.7056
+window 10min 3,⑤,w1,w3,5374,rf,252,207,0.5944
+window 10min 3,⑤,w1,w3,5374,xgb,252,215,0.7728
+window 10min 3,⑤,w1,w3,5374,lgbm,252,206,0.7617
+window 10min 3,⑤,w1,w3,5374,mlp,252,215,0.6407
+window 10min 3,⑤,w1,w3,5441,usual,216,180,0.5000
+window 10min 3,⑤,w1,w3,5441,logistic,216,151,0.5160
+window 10min 3,⑤,w1,w3,5441,tree,216,95,0.4148
+window 10min 3,⑤,w1,w3,5441,rf,216,155,0.4117
+window 10min 3,⑤,w1,w3,5441,xgb,216,130,0.4840
+window 10min 3,⑤,w1,w3,5441,lgbm,216,128,0.5593
+window 10min 3,⑤,w1,w3,5441,mlp,216,154,0.6222
+window 10min 3,⑤,w1,w3,5451,usual,270,243,0.5000
+window 10min 3,⑤,w1,w3,5451,logistic,270,216,0.6716
+window 10min 3,⑤,w1,w3,5451,tree,270,148,0.4154
+window 10min 3,⑤,w1,w3,5451,rf,270,221,0.7333
+window 10min 3,⑤,w1,w3,5451,xgb,270,227,0.6667
+window 10min 3,⑤,w1,w3,5451,lgbm,270,225,0.5691
+window 10min 3,⑤,w1,w3,5451,mlp,270,228,0.6160
+window 10min 2,①,w1+w2,w3,5241,usual,216,126,0.5000
+window 10min 2,①,w1+w2,w3,5241,logistic,216,127,0.6414
+window 10min 2,①,w1+w2,w3,5241,tree,216,106,0.4663
+window 10min 2,①,w1+w2,w3,5241,rf,216,114,0.5763
+window 10min 2,①,w1+w2,w3,5241,xgb,216,122,0.5247
+window 10min 2,①,w1+w2,w3,5241,lgbm,216,124,0.4877
+window 10min 2,①,w1+w2,w3,5241,mlp,216,131,0.6167
+window 10min 2,①,w1+w2,w3,5242,usual,261,198,0.5000
+window 10min 2,①,w1+w2,w3,5242,logistic,261,164,0.4296
+window 10min 2,①,w1+w2,w3,5242,tree,261,133,0.4769
+window 10min 2,①,w1+w2,w3,5242,rf,261,196,0.5852
+window 10min 2,①,w1+w2,w3,5242,xgb,261,199,0.4969
+window 10min 2,①,w1+w2,w3,5242,lgbm,261,199,0.5000
+window 10min 2,①,w1+w2,w3,5242,mlp,261,199,0.5074
+window 10min 2,①,w1+w2,w3,5251,usual,270,234,0.5000
+window 10min 2,①,w1+w2,w3,5251,logistic,270,238,0.6808
+window 10min 2,①,w1+w2,w3,5251,tree,270,201,0.6001
+window 10min 2,①,w1+w2,w3,5251,rf,270,249,0.8325
+window 10min 2,①,w1+w2,w3,5251,xgb,270,245,0.7963
+window 10min 2,①,w1+w2,w3,5251,lgbm,270,246,0.7707
+window 10min 2,①,w1+w2,w3,5251,mlp,270,237,0.7072
+window 10min 2,①,w1+w2,w3,5261,usual,252,189,0.5000
+window 10min 2,①,w1+w2,w3,5261,logistic,252,191,0.7791
+window 10min 2,①,w1+w2,w3,5261,tree,252,167,0.5504
+window 10min 2,①,w1+w2,w3,5261,rf,252,162,0.6875
+window 10min 2,①,w1+w2,w3,5261,xgb,252,174,0.7375
+window 10min 2,①,w1+w2,w3,5261,lgbm,252,167,0.6504
+window 10min 2,①,w1+w2,w3,5261,mlp,252,186,0.6992
+window 10min 2,①,w1+w2,w3,5262,usual,252,171,0.5000
+window 10min 2,①,w1+w2,w3,5262,logistic,252,161,0.6406
+window 10min 2,①,w1+w2,w3,5262,tree,252,162,0.6223
+window 10min 2,①,w1+w2,w3,5262,rf,252,147,0.6268
+window 10min 2,①,w1+w2,w3,5262,xgb,252,151,0.5821
+window 10min 2,①,w1+w2,w3,5262,lgbm,252,151,0.5271
+window 10min 2,①,w1+w2,w3,5262,mlp,252,171,0.6600
+window 10min 2,①,w1+w2,w3,5274,usual,270,234,0.5000
+window 10min 2,①,w1+w2,w3,5274,logistic,270,221,0.6852
+window 10min 2,①,w1+w2,w3,5274,tree,270,183,0.5961
+window 10min 2,①,w1+w2,w3,5274,rf,270,217,0.5789
+window 10min 2,①,w1+w2,w3,5274,xgb,270,222,0.7257
+window 10min 2,①,w1+w2,w3,5274,lgbm,270,213,0.7072
+window 10min 2,①,w1+w2,w3,5274,mlp,270,220,0.5705
+window 10min 2,①,w1+w2,w3,5341,usual,234,171,0.5000
+window 10min 2,①,w1+w2,w3,5341,logistic,234,180,0.8348
+window 10min 2,①,w1+w2,w3,5341,tree,234,152,0.5988
+window 10min 2,①,w1+w2,w3,5341,rf,234,146,0.7928
+window 10min 2,①,w1+w2,w3,5341,xgb,234,173,0.7960
+window 10min 2,①,w1+w2,w3,5341,lgbm,234,177,0.8189
+window 10min 2,①,w1+w2,w3,5341,mlp,234,176,0.7560
+window 10min 2,①,w1+w2,w3,5342,usual,252,216,0.5000
+window 10min 2,①,w1+w2,w3,5342,logistic,252,191,0.6040
+window 10min 2,①,w1+w2,w3,5342,tree,252,131,0.5271
+window 10min 2,①,w1+w2,w3,5342,rf,252,196,0.5556
+window 10min 2,①,w1+w2,w3,5342,xgb,252,190,0.6515
+window 10min 2,①,w1+w2,w3,5342,lgbm,252,185,0.6087
+window 10min 2,①,w1+w2,w3,5342,mlp,252,202,0.5423
+window 10min 2,①,w1+w2,w3,5351,usual,252,225,0.5000
+window 10min 2,①,w1+w2,w3,5351,logistic,252,229,0.8788
+window 10min 2,①,w1+w2,w3,5351,tree,252,213,0.5836
+window 10min 2,①,w1+w2,w3,5351,rf,252,224,0.8659
+window 10min 2,①,w1+w2,w3,5351,xgb,252,226,0.8193
+window 10min 2,①,w1+w2,w3,5351,lgbm,252,232,0.8586
+window 10min 2,①,w1+w2,w3,5351,mlp,252,217,0.7003
+window 10min 2,①,w1+w2,w3,5374,usual,252,216,0.5000
+window 10min 2,①,w1+w2,w3,5374,logistic,252,222,0.7037
+window 10min 2,①,w1+w2,w3,5374,tree,252,197,0.6290
+window 10min 2,①,w1+w2,w3,5374,rf,252,203,0.6463
+window 10min 2,①,w1+w2,w3,5374,xgb,252,227,0.8198
+window 10min 2,①,w1+w2,w3,5374,lgbm,252,215,0.8284
+window 10min 2,①,w1+w2,w3,5374,mlp,252,222,0.6741
+window 10min 2,①,w1+w2,w3,5441,usual,216,180,0.5000
+window 10min 2,①,w1+w2,w3,5441,logistic,216,155,0.6469
+window 10min 2,①,w1+w2,w3,5441,tree,216,108,0.3704
+window 10min 2,①,w1+w2,w3,5441,rf,216,148,0.4463
+window 10min 2,①,w1+w2,w3,5441,xgb,216,148,0.4284
+window 10min 2,①,w1+w2,w3,5441,lgbm,216,139,0.5173
+window 10min 2,①,w1+w2,w3,5441,mlp,216,162,0.6235
+window 10min 2,①,w1+w2,w3,5451,usual,270,243,0.5000
+window 10min 2,①,w1+w2,w3,5451,logistic,270,233,0.8148
+window 10min 2,①,w1+w2,w3,5451,tree,270,223,0.5765
+window 10min 2,①,w1+w2,w3,5451,rf,270,232,0.8198
+window 10min 2,①,w1+w2,w3,5451,xgb,270,238,0.8420
+window 10min 2,①,w1+w2,w3,5451,lgbm,270,241,0.8778
+window 10min 2,①,w1+w2,w3,5451,mlp,270,232,0.7296
+window 10min 2,②,w1+w3,w2,5241,usual,225,117,0.5000
+window 10min 2,②,w1+w3,w2,5241,logistic,225,131,0.4944
+window 10min 2,②,w1+w3,w2,5241,tree,225,134,0.5641
+window 10min 2,②,w1+w3,w2,5241,rf,225,154,0.8471
+window 10min 2,②,w1+w3,w2,5241,xgb,225,158,0.7554
+window 10min 2,②,w1+w3,w2,5241,lgbm,225,167,0.7913
+window 10min 2,②,w1+w3,w2,5241,mlp,225,141,0.6243
+window 10min 2,②,w1+w3,w2,5242,usual,243,198,0.5000
+window 10min 2,②,w1+w3,w2,5242,logistic,243,170,0.5764
+window 10min 2,②,w1+w3,w2,5242,tree,243,174,0.5285
+window 10min 2,②,w1+w3,w2,5242,rf,243,213,0.6695
+window 10min 2,②,w1+w3,w2,5242,xgb,243,200,0.6249
+window 10min 2,②,w1+w3,w2,5242,lgbm,243,192,0.6752
+window 10min 2,②,w1+w3,w2,5242,mlp,243,196,0.6629
+window 10min 2,②,w1+w3,w2,5251,usual,270,243,0.5000
+window 10min 2,②,w1+w3,w2,5251,logistic,270,232,0.6553
+window 10min 2,②,w1+w3,w2,5251,tree,270,204,0.7181
+window 10min 2,②,w1+w3,w2,5251,rf,270,252,0.8714
+window 10min 2,②,w1+w3,w2,5251,xgb,270,247,0.7870
+window 10min 2,②,w1+w3,w2,5251,lgbm,270,249,0.8056
+window 10min 2,②,w1+w3,w2,5251,mlp,270,239,0.7428
+window 10min 2,②,w1+w3,w2,5261,usual,270,198,0.5000
+window 10min 2,②,w1+w3,w2,5261,logistic,270,215,0.8205
+window 10min 2,②,w1+w3,w2,5261,tree,270,144,0.3740
+window 10min 2,②,w1+w3,w2,5261,rf,270,190,0.7515
+window 10min 2,②,w1+w3,w2,5261,xgb,270,213,0.8138
+window 10min 2,②,w1+w3,w2,5261,lgbm,270,216,0.8030
+window 10min 2,②,w1+w3,w2,5261,mlp,270,216,0.7289
+window 10min 2,②,w1+w3,w2,5262,usual,252,171,0.5000
+window 10min 2,②,w1+w3,w2,5262,logistic,252,156,0.6064
+window 10min 2,②,w1+w3,w2,5262,tree,252,151,0.4817
+window 10min 2,②,w1+w3,w2,5262,rf,252,171,0.6567
+window 10min 2,②,w1+w3,w2,5262,xgb,252,166,0.6083
+window 10min 2,②,w1+w3,w2,5262,lgbm,252,166,0.5802
+window 10min 2,②,w1+w3,w2,5262,mlp,252,170,0.6382
+window 10min 2,②,w1+w3,w2,5274,usual,270,234,0.5000
+window 10min 2,②,w1+w3,w2,5274,logistic,270,227,0.8801
+window 10min 2,②,w1+w3,w2,5274,tree,270,191,0.6715
+window 10min 2,②,w1+w3,w2,5274,rf,270,221,0.7178
+window 10min 2,②,w1+w3,w2,5274,xgb,270,224,0.7910
+window 10min 2,②,w1+w3,w2,5274,lgbm,270,217,0.8563
+window 10min 2,②,w1+w3,w2,5274,mlp,270,229,0.8439
+window 10min 2,②,w1+w3,w2,5341,usual,234,189,0.5000
+window 10min 2,②,w1+w3,w2,5341,logistic,234,161,0.6614
+window 10min 2,②,w1+w3,w2,5341,tree,234,129,0.5344
+window 10min 2,②,w1+w3,w2,5341,rf,234,182,0.7460
+window 10min 2,②,w1+w3,w2,5341,xgb,234,160,0.6508
+window 10min 2,②,w1+w3,w2,5341,lgbm,234,149,0.6693
+window 10min 2,②,w1+w3,w2,5341,mlp,234,156,0.6861
+window 10min 2,②,w1+w3,w2,5342,usual,216,189,0.5000
+window 10min 2,②,w1+w3,w2,5342,logistic,216,152,0.3882
+window 10min 2,②,w1+w3,w2,5342,tree,216,159,0.6509
+window 10min 2,②,w1+w3,w2,5342,rf,216,169,0.3457
+window 10min 2,②,w1+w3,w2,5342,xgb,216,172,0.2401
+window 10min 2,②,w1+w3,w2,5342,lgbm,216,165,0.2867
+window 10min 2,②,w1+w3,w2,5342,mlp,216,159,0.3841
+window 10min 2,②,w1+w3,w2,5351,usual,270,243,0.5000
+window 10min 2,②,w1+w3,w2,5351,logistic,270,224,0.5195
+window 10min 2,②,w1+w3,w2,5351,tree,270,187,0.7464
+window 10min 2,②,w1+w3,w2,5351,rf,270,236,0.8292
+window 10min 2,②,w1+w3,w2,5351,xgb,270,249,0.9156
+window 10min 2,②,w1+w3,w2,5351,lgbm,270,237,0.7942
+window 10min 2,②,w1+w3,w2,5351,mlp,270,241,0.7191
+window 10min 2,②,w1+w3,w2,5374,usual,270,234,0.5000
+window 10min 2,②,w1+w3,w2,5374,logistic,270,235,0.6163
+window 10min 2,②,w1+w3,w2,5374,tree,270,203,0.5962
+window 10min 2,②,w1+w3,w2,5374,rf,270,225,0.5273
+window 10min 2,②,w1+w3,w2,5374,xgb,270,214,0.4259
+window 10min 2,②,w1+w3,w2,5374,lgbm,270,209,0.4496
+window 10min 2,②,w1+w3,w2,5374,mlp,270,221,0.6811
+window 10min 2,②,w1+w3,w2,5441,usual,216,171,0.5000
+window 10min 2,②,w1+w3,w2,5441,logistic,216,106,0.2399
+window 10min 2,②,w1+w3,w2,5441,tree,216,98,0.3347
+window 10min 2,②,w1+w3,w2,5441,rf,216,155,0.4471
+window 10min 2,②,w1+w3,w2,5441,xgb,216,128,0.3466
+window 10min 2,②,w1+w3,w2,5441,lgbm,216,118,0.3042
+window 10min 2,②,w1+w3,w2,5441,mlp,216,124,0.2840
+window 10min 2,②,w1+w3,w2,5451,usual,270,243,0.5000
+window 10min 2,②,w1+w3,w2,5451,logistic,270,233,0.6309
+window 10min 2,②,w1+w3,w2,5451,tree,270,245,0.7932
+window 10min 2,②,w1+w3,w2,5451,rf,270,254,0.9889
+window 10min 2,②,w1+w3,w2,5451,xgb,270,254,0.9753
+window 10min 2,②,w1+w3,w2,5451,lgbm,270,253,0.9556
+window 10min 2,②,w1+w3,w2,5451,mlp,270,237,0.7963
+window 10min 2,③,w2+w3,w1,5241,usual,243,144,0.5000
+window 10min 2,③,w2+w3,w1,5241,logistic,243,175,0.7130
+window 10min 2,③,w2+w3,w1,5241,tree,243,142,0.5872
+window 10min 2,③,w2+w3,w1,5241,rf,243,163,0.6875
+window 10min 2,③,w2+w3,w1,5241,xgb,243,151,0.6013
+window 10min 2,③,w2+w3,w1,5241,lgbm,243,151,0.5988
+window 10min 2,③,w2+w3,w1,5241,mlp,243,174,0.7047
+window 10min 2,③,w2+w3,w1,5242,usual,243,180,0.5000
+window 10min 2,③,w2+w3,w1,5242,logistic,243,181,0.6022
+window 10min 2,③,w2+w3,w1,5242,tree,243,156,0.3505
+window 10min 2,③,w2+w3,w1,5242,rf,243,192,0.3738
+window 10min 2,③,w2+w3,w1,5242,xgb,243,191,0.4136
+window 10min 2,③,w2+w3,w1,5242,lgbm,243,187,0.3759
+window 10min 2,③,w2+w3,w1,5242,mlp,243,174,0.4424
+window 10min 2,③,w2+w3,w1,5251,usual,261,234,0.5000
+window 10min 2,③,w2+w3,w1,5251,logistic,261,238,0.7946
+window 10min 2,③,w2+w3,w1,5251,tree,261,235,0.7879
+window 10min 2,③,w2+w3,w1,5251,rf,261,242,0.9040
+window 10min 2,③,w2+w3,w1,5251,xgb,261,236,0.8036
+window 10min 2,③,w2+w3,w1,5251,lgbm,261,234,0.8608
+window 10min 2,③,w2+w3,w1,5251,mlp,261,225,0.8081
+window 10min 2,③,w2+w3,w1,5261,usual,270,198,0.5000
+window 10min 2,③,w2+w3,w1,5261,logistic,270,216,0.8086
+window 10min 2,③,w2+w3,w1,5261,tree,270,192,0.6584
+window 10min 2,③,w2+w3,w1,5261,rf,270,193,0.7297
+window 10min 2,③,w2+w3,w1,5261,xgb,270,201,0.6806
+window 10min 2,③,w2+w3,w1,5261,lgbm,270,202,0.7042
+window 10min 2,③,w2+w3,w1,5261,mlp,270,210,0.7423
+window 10min 2,③,w2+w3,w1,5262,usual,270,189,0.5000
+window 10min 2,③,w2+w3,w1,5262,logistic,270,174,0.5763
+window 10min 2,③,w2+w3,w1,5262,tree,270,164,0.4832
+window 10min 2,③,w2+w3,w1,5262,rf,270,180,0.6071
+window 10min 2,③,w2+w3,w1,5262,xgb,270,193,0.7138
+window 10min 2,③,w2+w3,w1,5262,lgbm,270,182,0.6530
+window 10min 2,③,w2+w3,w1,5262,mlp,270,191,0.6671
+window 10min 2,③,w2+w3,w1,5274,usual,270,234,0.5000
+window 10min 2,③,w2+w3,w1,5274,logistic,270,205,0.5000
+window 10min 2,③,w2+w3,w1,5274,tree,270,180,0.4295
+window 10min 2,③,w2+w3,w1,5274,rf,270,221,0.4087
+window 10min 2,③,w2+w3,w1,5274,xgb,270,214,0.4877
+window 10min 2,③,w2+w3,w1,5274,lgbm,270,209,0.4929
+window 10min 2,③,w2+w3,w1,5274,mlp,270,214,0.5467
+window 10min 2,③,w2+w3,w1,5341,usual,234,180,0.5000
+window 10min 2,③,w2+w3,w1,5341,logistic,234,196,0.9239
+window 10min 2,③,w2+w3,w1,5341,tree,234,130,0.5201
+window 10min 2,③,w2+w3,w1,5341,rf,234,162,0.9388
+window 10min 2,③,w2+w3,w1,5341,xgb,234,168,0.8673
+window 10min 2,③,w2+w3,w1,5341,lgbm,234,173,0.8971
+window 10min 2,③,w2+w3,w1,5341,mlp,234,182,0.9383
+window 10min 2,③,w2+w3,w1,5342,usual,243,198,0.5000
+window 10min 2,③,w2+w3,w1,5342,logistic,243,161,0.5201
+window 10min 2,③,w2+w3,w1,5342,tree,243,136,0.4684
+window 10min 2,③,w2+w3,w1,5342,rf,243,175,0.4171
+window 10min 2,③,w2+w3,w1,5342,xgb,243,163,0.2809
+window 10min 2,③,w2+w3,w1,5342,lgbm,243,170,0.3866
+window 10min 2,③,w2+w3,w1,5342,mlp,243,173,0.5285
+window 10min 2,③,w2+w3,w1,5351,usual,261,243,0.5000
+window 10min 2,③,w2+w3,w1,5351,logistic,261,231,0.6698
+window 10min 2,③,w2+w3,w1,5351,tree,261,163,0.2971
+window 10min 2,③,w2+w3,w1,5351,rf,261,198,0.5139
+window 10min 2,③,w2+w3,w1,5351,xgb,261,203,0.5108
+window 10min 2,③,w2+w3,w1,5351,lgbm,261,202,0.4367
+window 10min 2,③,w2+w3,w1,5351,mlp,261,219,0.5664
+window 10min 2,③,w2+w3,w1,5374,usual,261,225,0.5000
+window 10min 2,③,w2+w3,w1,5374,logistic,261,201,0.4543
+window 10min 2,③,w2+w3,w1,5374,tree,261,199,0.5877
+window 10min 2,③,w2+w3,w1,5374,rf,261,221,0.7852
+window 10min 2,③,w2+w3,w1,5374,xgb,261,223,0.6802
+window 10min 2,③,w2+w3,w1,5374,lgbm,261,216,0.7790
+window 10min 2,③,w2+w3,w1,5374,mlp,261,213,0.5123
+window 10min 2,③,w2+w3,w1,5441,usual,225,180,0.5000
+window 10min 2,③,w2+w3,w1,5441,logistic,225,151,0.6993
+window 10min 2,③,w2+w3,w1,5441,tree,225,149,0.4656
+window 10min 2,③,w2+w3,w1,5441,rf,225,159,0.5886
+window 10min 2,③,w2+w3,w1,5441,xgb,225,174,0.7099
+window 10min 2,③,w2+w3,w1,5441,lgbm,225,180,0.7222
+window 10min 2,③,w2+w3,w1,5441,mlp,225,158,0.6120
+window 10min 2,③,w2+w3,w1,5451,usual,243,234,0.5000
+window 10min 2,③,w2+w3,w1,5451,logistic,243,203,0.1564
+window 10min 2,③,w2+w3,w1,5451,tree,243,161,0.3210
+window 10min 2,③,w2+w3,w1,5451,rf,243,222,0.5082
+window 10min 2,③,w2+w3,w1,5451,xgb,243,220,0.6790
+window 10min 2,③,w2+w3,w1,5451,lgbm,243,213,0.6461
+window 10min 2,③,w2+w3,w1,5451,mlp,243,202,0.2099
+window 10min 2,④,w1,w2,5241,usual,225,117,0.5000
+window 10min 2,④,w1,w2,5241,logistic,225,121,0.4744
+window 10min 2,④,w1,w2,5241,tree,225,118,0.5617
+window 10min 2,④,w1,w2,5241,rf,225,118,0.7005
+window 10min 2,④,w1,w2,5241,xgb,225,142,0.7372
+window 10min 2,④,w1,w2,5241,lgbm,225,139,0.6931
+window 10min 2,④,w1,w2,5241,mlp,225,121,0.5150
+window 10min 2,④,w1,w2,5242,usual,243,198,0.5000
+window 10min 2,④,w1,w2,5242,logistic,243,192,0.6610
+window 10min 2,④,w1,w2,5242,tree,243,164,0.4948
+window 10min 2,④,w1,w2,5242,rf,243,208,0.6154
+window 10min 2,④,w1,w2,5242,xgb,243,206,0.6059
+window 10min 2,④,w1,w2,5242,lgbm,243,200,0.5470
+window 10min 2,④,w1,w2,5242,mlp,243,198,0.6220
+window 10min 2,④,w1,w2,5251,usual,270,243,0.5000
+window 10min 2,④,w1,w2,5251,logistic,270,224,0.4280
+window 10min 2,④,w1,w2,5251,tree,270,235,0.7917
+window 10min 2,④,w1,w2,5251,rf,270,248,0.7973
+window 10min 2,④,w1,w2,5251,xgb,270,243,0.6852
+window 10min 2,④,w1,w2,5251,lgbm,270,241,0.6934
+window 10min 2,④,w1,w2,5251,mlp,270,230,0.5144
+window 10min 2,④,w1,w2,5261,usual,270,198,0.5000
+window 10min 2,④,w1,w2,5261,logistic,270,209,0.7973
+window 10min 2,④,w1,w2,5261,tree,270,155,0.4293
+window 10min 2,④,w1,w2,5261,rf,270,183,0.8665
+window 10min 2,④,w1,w2,5261,xgb,270,195,0.8524
+window 10min 2,④,w1,w2,5261,lgbm,270,198,0.8477
+window 10min 2,④,w1,w2,5261,mlp,270,220,0.7356
+window 10min 2,④,w1,w2,5262,usual,252,171,0.5000
+window 10min 2,④,w1,w2,5262,logistic,252,179,0.6078
+window 10min 2,④,w1,w2,5262,tree,252,147,0.4494
+window 10min 2,④,w1,w2,5262,rf,252,148,0.5829
+window 10min 2,④,w1,w2,5262,xgb,252,167,0.6700
+window 10min 2,④,w1,w2,5262,lgbm,252,167,0.6273
+window 10min 2,④,w1,w2,5262,mlp,252,188,0.6239
+window 10min 2,④,w1,w2,5274,usual,270,234,0.5000
+window 10min 2,④,w1,w2,5274,logistic,270,228,0.8651
+window 10min 2,④,w1,w2,5274,tree,270,201,0.5115
+window 10min 2,④,w1,w2,5274,rf,270,210,0.7870
+window 10min 2,④,w1,w2,5274,xgb,270,225,0.5573
+window 10min 2,④,w1,w2,5274,lgbm,270,217,0.5079
+window 10min 2,④,w1,w2,5274,mlp,270,226,0.8598
+window 10min 2,④,w1,w2,5341,usual,234,189,0.5000
+window 10min 2,④,w1,w2,5341,logistic,234,148,0.5511
+window 10min 2,④,w1,w2,5341,tree,234,120,0.3011
+window 10min 2,④,w1,w2,5341,rf,234,166,0.6927
+window 10min 2,④,w1,w2,5341,xgb,234,167,0.6817
+window 10min 2,④,w1,w2,5341,lgbm,234,152,0.5891
+window 10min 2,④,w1,w2,5341,mlp,234,141,0.6120
+window 10min 2,④,w1,w2,5342,usual,216,189,0.5000
+window 10min 2,④,w1,w2,5342,logistic,216,124,0.3224
+window 10min 2,④,w1,w2,5342,tree,216,111,0.4684
+window 10min 2,④,w1,w2,5342,rf,216,156,0.2579
+window 10min 2,④,w1,w2,5342,xgb,216,107,0.4431
+window 10min 2,④,w1,w2,5342,lgbm,216,112,0.2730
+window 10min 2,④,w1,w2,5342,mlp,216,142,0.3182
+window 10min 2,④,w1,w2,5351,usual,270,243,0.5000
+window 10min 2,④,w1,w2,5351,logistic,270,200,0.1132
+window 10min 2,④,w1,w2,5351,tree,270,185,0.6265
+window 10min 2,④,w1,w2,5351,rf,270,211,0.6173
+window 10min 2,④,w1,w2,5351,xgb,270,231,0.6883
+window 10min 2,④,w1,w2,5351,lgbm,270,213,0.6060
+window 10min 2,④,w1,w2,5351,mlp,270,211,0.1224
+window 10min 2,④,w1,w2,5374,usual,270,234,0.5000
+window 10min 2,④,w1,w2,5374,logistic,270,194,0.2377
+window 10min 2,④,w1,w2,5374,tree,270,203,0.5463
+window 10min 2,④,w1,w2,5374,rf,270,215,0.4367
+window 10min 2,④,w1,w2,5374,xgb,270,205,0.3014
+window 10min 2,④,w1,w2,5374,lgbm,270,206,0.3282
+window 10min 2,④,w1,w2,5374,mlp,270,215,0.3663
+window 10min 2,④,w1,w2,5441,usual,216,171,0.5000
+window 10min 2,④,w1,w2,5441,logistic,216,85,0.2284
+window 10min 2,④,w1,w2,5441,tree,216,99,0.2809
+window 10min 2,④,w1,w2,5441,rf,216,143,0.4546
+window 10min 2,④,w1,w2,5441,xgb,216,129,0.3413
+window 10min 2,④,w1,w2,5441,lgbm,216,121,0.4427
+window 10min 2,④,w1,w2,5441,mlp,216,100,0.2381
+window 10min 2,④,w1,w2,5451,usual,270,243,0.5000
+window 10min 2,④,w1,w2,5451,logistic,270,212,0.4123
+window 10min 2,④,w1,w2,5451,tree,270,229,0.7111
+window 10min 2,④,w1,w2,5451,rf,270,211,0.8475
+window 10min 2,④,w1,w2,5451,xgb,270,229,0.8432
+window 10min 2,④,w1,w2,5451,lgbm,270,219,0.8148
+window 10min 2,④,w1,w2,5451,mlp,270,228,0.2852
+window 10min 2,⑤,w1,w3,5241,usual,216,126,0.5000
+window 10min 2,⑤,w1,w3,5241,logistic,216,137,0.6066
+window 10min 2,⑤,w1,w3,5241,tree,216,132,0.6521
+window 10min 2,⑤,w1,w3,5241,rf,216,118,0.5645
+window 10min 2,⑤,w1,w3,5241,xgb,216,151,0.7054
+window 10min 2,⑤,w1,w3,5241,lgbm,216,135,0.6571
+window 10min 2,⑤,w1,w3,5241,mlp,216,132,0.6139
+window 10min 2,⑤,w1,w3,5242,usual,261,198,0.5000
+window 10min 2,⑤,w1,w3,5242,logistic,261,165,0.4340
+window 10min 2,⑤,w1,w3,5242,tree,261,183,0.5302
+window 10min 2,⑤,w1,w3,5242,rf,261,183,0.4602
+window 10min 2,⑤,w1,w3,5242,xgb,261,189,0.4327
+window 10min 2,⑤,w1,w3,5242,lgbm,261,191,0.3235
+window 10min 2,⑤,w1,w3,5242,mlp,261,183,0.4790
+window 10min 2,⑤,w1,w3,5251,usual,270,234,0.5000
+window 10min 2,⑤,w1,w3,5251,logistic,270,230,0.6252
+window 10min 2,⑤,w1,w3,5251,tree,270,169,0.6230
+window 10min 2,⑤,w1,w3,5251,rf,270,234,0.7716
+window 10min 2,⑤,w1,w3,5251,xgb,270,233,0.7945
+window 10min 2,⑤,w1,w3,5251,lgbm,270,231,0.7743
+window 10min 2,⑤,w1,w3,5251,mlp,270,229,0.6305
+window 10min 2,⑤,w1,w3,5261,usual,252,189,0.5000
+window 10min 2,⑤,w1,w3,5261,logistic,252,186,0.8220
+window 10min 2,⑤,w1,w3,5261,tree,252,163,0.5517
+window 10min 2,⑤,w1,w3,5261,rf,252,162,0.6397
+window 10min 2,⑤,w1,w3,5261,xgb,252,163,0.8057
+window 10min 2,⑤,w1,w3,5261,lgbm,252,166,0.7856
+window 10min 2,⑤,w1,w3,5261,mlp,252,191,0.7550
+window 10min 2,⑤,w1,w3,5262,usual,252,171,0.5000
+window 10min 2,⑤,w1,w3,5262,logistic,252,177,0.7450
+window 10min 2,⑤,w1,w3,5262,tree,252,123,0.3428
+window 10min 2,⑤,w1,w3,5262,rf,252,146,0.6040
+window 10min 2,⑤,w1,w3,5262,xgb,252,143,0.6334
+window 10min 2,⑤,w1,w3,5262,lgbm,252,140,0.6358
+window 10min 2,⑤,w1,w3,5262,mlp,252,189,0.7255
+window 10min 2,⑤,w1,w3,5274,usual,270,234,0.5000
+window 10min 2,⑤,w1,w3,5274,logistic,270,224,0.7743
+window 10min 2,⑤,w1,w3,5274,tree,270,156,0.3792
+window 10min 2,⑤,w1,w3,5274,rf,270,205,0.5564
+window 10min 2,⑤,w1,w3,5274,xgb,270,217,0.7037
+window 10min 2,⑤,w1,w3,5274,lgbm,270,207,0.6173
+window 10min 2,⑤,w1,w3,5274,mlp,270,225,0.7019
+window 10min 2,⑤,w1,w3,5341,usual,234,171,0.5000
+window 10min 2,⑤,w1,w3,5341,logistic,234,185,0.7701
+window 10min 2,⑤,w1,w3,5341,tree,234,93,0.3101
+window 10min 2,⑤,w1,w3,5341,rf,234,163,0.7193
+window 10min 2,⑤,w1,w3,5341,xgb,234,159,0.6966
+window 10min 2,⑤,w1,w3,5341,lgbm,234,146,0.5091
+window 10min 2,⑤,w1,w3,5341,mlp,234,168,0.7695
+window 10min 2,⑤,w1,w3,5342,usual,252,216,0.5000
+window 10min 2,⑤,w1,w3,5342,logistic,252,159,0.4929
+window 10min 2,⑤,w1,w3,5342,tree,252,173,0.6496
+window 10min 2,⑤,w1,w3,5342,rf,252,189,0.4065
+window 10min 2,⑤,w1,w3,5342,xgb,252,156,0.5299
+window 10min 2,⑤,w1,w3,5342,lgbm,252,155,0.5603
+window 10min 2,⑤,w1,w3,5342,mlp,252,191,0.4520
+window 10min 2,⑤,w1,w3,5351,usual,252,225,0.5000
+window 10min 2,⑤,w1,w3,5351,logistic,252,211,0.5556
+window 10min 2,⑤,w1,w3,5351,tree,252,142,0.5426
+window 10min 2,⑤,w1,w3,5351,rf,252,195,0.6403
+window 10min 2,⑤,w1,w3,5351,xgb,252,211,0.6779
+window 10min 2,⑤,w1,w3,5351,lgbm,252,211,0.7284
+window 10min 2,⑤,w1,w3,5351,mlp,252,209,0.5051
+window 10min 2,⑤,w1,w3,5374,usual,252,216,0.5000
+window 10min 2,⑤,w1,w3,5374,logistic,252,204,0.6012
+window 10min 2,⑤,w1,w3,5374,tree,252,196,0.7056
+window 10min 2,⑤,w1,w3,5374,rf,252,207,0.5654
+window 10min 2,⑤,w1,w3,5374,xgb,252,219,0.7568
+window 10min 2,⑤,w1,w3,5374,lgbm,252,208,0.7037
+window 10min 2,⑤,w1,w3,5374,mlp,252,214,0.6494
+window 10min 2,⑤,w1,w3,5441,usual,216,180,0.5000
+window 10min 2,⑤,w1,w3,5441,logistic,216,134,0.5259
+window 10min 2,⑤,w1,w3,5441,tree,216,127,0.4093
+window 10min 2,⑤,w1,w3,5441,rf,216,157,0.5278
+window 10min 2,⑤,w1,w3,5441,xgb,216,136,0.4988
+window 10min 2,⑤,w1,w3,5441,lgbm,216,126,0.5691
+window 10min 2,⑤,w1,w3,5441,mlp,216,143,0.6099
+window 10min 2,⑤,w1,w3,5451,usual,270,243,0.5000
+window 10min 2,⑤,w1,w3,5451,logistic,270,214,0.5642
+window 10min 2,⑤,w1,w3,5451,tree,270,189,0.6988
+window 10min 2,⑤,w1,w3,5451,rf,270,201,0.7593
+window 10min 2,⑤,w1,w3,5451,xgb,270,226,0.7111
+window 10min 2,⑤,w1,w3,5451,lgbm,270,214,0.5914
+window 10min 2,⑤,w1,w3,5451,mlp,270,231,0.4827
+raw sample,①,w1+w2,w3,5241,usual,4004,2336,0.5000
+raw sample,①,w1+w2,w3,5241,logistic,4004,2330,0.6871
+raw sample,①,w1+w2,w3,5241,tree,4004,1987,0.4451
+raw sample,①,w1+w2,w3,5241,rf,4004,2278,0.6639
+raw sample,①,w1+w2,w3,5241,xgb,4004,2194,0.6545
+raw sample,①,w1+w2,w3,5241,lgbm,4004,2239,0.6649
+raw sample,①,w1+w2,w3,5241,mlp,4004,2396,0.7130
+raw sample,①,w1+w2,w3,5242,usual,4838,3671,0.5000
+raw sample,①,w1+w2,w3,5242,logistic,4838,2707,0.3722
+raw sample,①,w1+w2,w3,5242,tree,4838,2308,0.3788
+raw sample,①,w1+w2,w3,5242,rf,4838,2836,0.4597
+raw sample,①,w1+w2,w3,5242,xgb,4838,2824,0.4403
+raw sample,①,w1+w2,w3,5242,lgbm,4838,2849,0.4115
+raw sample,①,w1+w2,w3,5242,mlp,4838,2976,0.3922
+raw sample,①,w1+w2,w3,5251,usual,5005,4338,0.5000
+raw sample,①,w1+w2,w3,5251,logistic,5005,3719,0.6157
+raw sample,①,w1+w2,w3,5251,tree,5005,3451,0.6530
+raw sample,①,w1+w2,w3,5251,rf,5005,3340,0.7097
+raw sample,①,w1+w2,w3,5251,xgb,5005,3402,0.8223
+raw sample,①,w1+w2,w3,5251,lgbm,5005,3439,0.7902
+raw sample,①,w1+w2,w3,5251,mlp,5005,3844,0.6801
+raw sample,①,w1+w2,w3,5261,usual,4672,3504,0.5000
+raw sample,①,w1+w2,w3,5261,logistic,4672,3038,0.6275
+raw sample,①,w1+w2,w3,5261,tree,4672,3176,0.6204
+raw sample,①,w1+w2,w3,5261,rf,4672,3104,0.5966
+raw sample,①,w1+w2,w3,5261,xgb,4672,3117,0.6052
+raw sample,①,w1+w2,w3,5261,lgbm,4672,3130,0.6159
+raw sample,①,w1+w2,w3,5261,mlp,4672,3203,0.7102
+raw sample,①,w1+w2,w3,5262,usual,4671,3170,0.5000
+raw sample,①,w1+w2,w3,5262,logistic,4671,2457,0.5680
+raw sample,①,w1+w2,w3,5262,tree,4671,2517,0.6080
+raw sample,①,w1+w2,w3,5262,rf,4671,2986,0.6748
+raw sample,①,w1+w2,w3,5262,xgb,4671,2637,0.6404
+raw sample,①,w1+w2,w3,5262,lgbm,4671,2720,0.6672
+raw sample,①,w1+w2,w3,5262,mlp,4671,2903,0.6567
+raw sample,①,w1+w2,w3,5274,usual,5005,4338,0.5000
+raw sample,①,w1+w2,w3,5274,logistic,5005,3702,0.5380
+raw sample,①,w1+w2,w3,5274,tree,5005,3348,0.4286
+raw sample,①,w1+w2,w3,5274,rf,5005,3507,0.4922
+raw sample,①,w1+w2,w3,5274,xgb,5005,3735,0.5796
+raw sample,①,w1+w2,w3,5274,lgbm,5005,3695,0.6246
+raw sample,①,w1+w2,w3,5274,mlp,5005,3853,0.5229
+raw sample,①,w1+w2,w3,5341,usual,4338,3170,0.5000
+raw sample,①,w1+w2,w3,5341,logistic,4338,2828,0.6409
+raw sample,①,w1+w2,w3,5341,tree,4338,2599,0.5844
+raw sample,①,w1+w2,w3,5341,rf,4338,2339,0.6405
+raw sample,①,w1+w2,w3,5341,xgb,4338,2715,0.6386
+raw sample,①,w1+w2,w3,5341,lgbm,4338,2654,0.6419
+raw sample,①,w1+w2,w3,5341,mlp,4338,2841,0.5945
+raw sample,①,w1+w2,w3,5342,usual,4671,4003,0.5000
+raw sample,①,w1+w2,w3,5342,logistic,4671,3212,0.5585
+raw sample,①,w1+w2,w3,5342,tree,4671,2333,0.3293
+raw sample,①,w1+w2,w3,5342,rf,4671,3207,0.4586
+raw sample,①,w1+w2,w3,5342,xgb,4671,3275,0.4987
+raw sample,①,w1+w2,w3,5342,lgbm,4671,3206,0.5540
+raw sample,①,w1+w2,w3,5342,mlp,4671,3359,0.5721
+raw sample,①,w1+w2,w3,5351,usual,4671,4171,0.5000
+raw sample,①,w1+w2,w3,5351,logistic,4671,3598,0.5694
+raw sample,①,w1+w2,w3,5351,tree,4671,3677,0.5493
+raw sample,①,w1+w2,w3,5351,rf,4671,3328,0.7078
+raw sample,①,w1+w2,w3,5351,xgb,4671,3894,0.7198
+raw sample,①,w1+w2,w3,5351,lgbm,4671,3805,0.6847
+raw sample,①,w1+w2,w3,5351,mlp,4671,3776,0.7165
+raw sample,①,w1+w2,w3,5374,usual,4671,4003,0.5000
+raw sample,①,w1+w2,w3,5374,logistic,4671,3653,0.5835
+raw sample,①,w1+w2,w3,5374,tree,4671,3371,0.6287
+raw sample,①,w1+w2,w3,5374,rf,4671,3343,0.5021
+raw sample,①,w1+w2,w3,5374,xgb,4671,3633,0.4702
+raw sample,①,w1+w2,w3,5374,lgbm,4671,3679,0.5058
+raw sample,①,w1+w2,w3,5374,mlp,4671,3668,0.6019
+raw sample,①,w1+w2,w3,5441,usual,4004,3336,0.5000
+raw sample,①,w1+w2,w3,5441,logistic,4004,2722,0.7827
+raw sample,①,w1+w2,w3,5441,tree,4004,2270,0.6186
+raw sample,①,w1+w2,w3,5441,rf,4004,2658,0.5045
+raw sample,①,w1+w2,w3,5441,xgb,4004,2687,0.5774
+raw sample,①,w1+w2,w3,5441,lgbm,4004,2701,0.5623
+raw sample,①,w1+w2,w3,5441,mlp,4004,2988,0.7382
+raw sample,①,w1+w2,w3,5451,usual,5005,4506,0.5000
+raw sample,①,w1+w2,w3,5451,logistic,5005,3461,0.6111
+raw sample,①,w1+w2,w3,5451,tree,5005,3634,0.6167
+raw sample,①,w1+w2,w3,5451,rf,5005,3499,0.6695
+raw sample,①,w1+w2,w3,5451,xgb,5005,3838,0.5502
+raw sample,①,w1+w2,w3,5451,lgbm,5005,3810,0.5928
+raw sample,①,w1+w2,w3,5451,mlp,5005,3805,0.6626
+raw sample,②,w1+w3,w2,5241,usual,4171,2169,0.5000
+raw sample,②,w1+w3,w2,5241,logistic,4171,2685,0.6779
+raw sample,②,w1+w3,w2,5241,tree,4171,2530,0.5749
+raw sample,②,w1+w3,w2,5241,rf,4171,2230,0.6032
+raw sample,②,w1+w3,w2,5241,xgb,4171,2248,0.5673
+raw sample,②,w1+w3,w2,5241,lgbm,4171,2301,0.5642
+raw sample,②,w1+w3,w2,5241,mlp,4171,2537,0.6206
+raw sample,②,w1+w3,w2,5242,usual,4505,3671,0.5000
+raw sample,②,w1+w3,w2,5242,logistic,4505,2609,0.5068
+raw sample,②,w1+w3,w2,5242,tree,4505,2209,0.3915
+raw sample,②,w1+w3,w2,5242,rf,4505,3118,0.5520
+raw sample,②,w1+w3,w2,5242,xgb,4505,3054,0.5215
+raw sample,②,w1+w3,w2,5242,lgbm,4505,3091,0.5800
+raw sample,②,w1+w3,w2,5242,mlp,4505,3208,0.4926
+raw sample,②,w1+w3,w2,5251,usual,5005,4505,0.5000
+raw sample,②,w1+w3,w2,5251,logistic,5005,4142,0.6592
+raw sample,②,w1+w3,w2,5251,tree,5005,3634,0.5367
+raw sample,②,w1+w3,w2,5251,rf,5005,4115,0.7243
+raw sample,②,w1+w3,w2,5251,xgb,5005,4314,0.7922
+raw sample,②,w1+w3,w2,5251,lgbm,5005,4289,0.7891
+raw sample,②,w1+w3,w2,5251,mlp,5005,3978,0.4700
+raw sample,②,w1+w3,w2,5261,usual,5005,3671,0.5000
+raw sample,②,w1+w3,w2,5261,logistic,5005,3897,0.7383
+raw sample,②,w1+w3,w2,5261,tree,5005,3479,0.6495
+raw sample,②,w1+w3,w2,5261,rf,5005,3654,0.6300
+raw sample,②,w1+w3,w2,5261,xgb,5005,3672,0.6425
+raw sample,②,w1+w3,w2,5261,lgbm,5005,3704,0.6318
+raw sample,②,w1+w3,w2,5261,mlp,5005,3839,0.7568
+raw sample,②,w1+w3,w2,5262,usual,4671,3170,0.5000
+raw sample,②,w1+w3,w2,5262,logistic,4671,3211,0.7167
+raw sample,②,w1+w3,w2,5262,tree,4671,2055,0.3744
+raw sample,②,w1+w3,w2,5262,rf,4671,2783,0.5614
+raw sample,②,w1+w3,w2,5262,xgb,4671,2868,0.5586
+raw sample,②,w1+w3,w2,5262,lgbm,4671,2980,0.5792
+raw sample,②,w1+w3,w2,5262,mlp,4671,3147,0.7395
+raw sample,②,w1+w3,w2,5274,usual,5005,4338,0.5000
+raw sample,②,w1+w3,w2,5274,logistic,5005,4071,0.9396
+raw sample,②,w1+w3,w2,5274,tree,5005,3254,0.5389
+raw sample,②,w1+w3,w2,5274,rf,5005,3933,0.5969
+raw sample,②,w1+w3,w2,5274,xgb,5005,4000,0.7883
+raw sample,②,w1+w3,w2,5274,lgbm,5005,3954,0.7537
+raw sample,②,w1+w3,w2,5274,mlp,5005,3995,0.9339
+raw sample,②,w1+w3,w2,5341,usual,4338,3503,0.5000
+raw sample,②,w1+w3,w2,5341,logistic,4338,2826,0.7541
+raw sample,②,w1+w3,w2,5341,tree,4338,2513,0.5280
+raw sample,②,w1+w3,w2,5341,rf,4338,3037,0.7295
+raw sample,②,w1+w3,w2,5341,xgb,4338,2902,0.7118
+raw sample,②,w1+w3,w2,5341,lgbm,4338,2890,0.7096
+raw sample,②,w1+w3,w2,5341,mlp,4338,3091,0.8479
+raw sample,②,w1+w3,w2,5342,usual,4004,3503,0.5000
+raw sample,②,w1+w3,w2,5342,logistic,4004,2394,0.4825
+raw sample,②,w1+w3,w2,5342,tree,4004,2290,0.4821
+raw sample,②,w1+w3,w2,5342,rf,4004,3149,0.3828
+raw sample,②,w1+w3,w2,5342,xgb,4004,2573,0.3953
+raw sample,②,w1+w3,w2,5342,lgbm,4004,2525,0.3840
+raw sample,②,w1+w3,w2,5342,mlp,4004,2666,0.5216
+raw sample,②,w1+w3,w2,5351,usual,5005,4505,0.5000
+raw sample,②,w1+w3,w2,5351,logistic,5005,4122,0.6867
+raw sample,②,w1+w3,w2,5351,tree,5005,3965,0.7599
+raw sample,②,w1+w3,w2,5351,rf,5005,3836,0.6683
+raw sample,②,w1+w3,w2,5351,xgb,5005,3891,0.5321
+raw sample,②,w1+w3,w2,5351,lgbm,5005,3836,0.5372
+raw sample,②,w1+w3,w2,5351,mlp,5005,3939,0.4934
+raw sample,②,w1+w3,w2,5374,usual,5005,4337,0.5000
+raw sample,②,w1+w3,w2,5374,logistic,5005,3300,0.4516
+raw sample,②,w1+w3,w2,5374,tree,5005,3538,0.4147
+raw sample,②,w1+w3,w2,5374,rf,5005,3686,0.3235
+raw sample,②,w1+w3,w2,5374,xgb,5005,3734,0.3237
+raw sample,②,w1+w3,w2,5374,lgbm,5005,3729,0.3582
+raw sample,②,w1+w3,w2,5374,mlp,5005,3712,0.5135
+raw sample,②,w1+w3,w2,5441,usual,4003,3170,0.5000
+raw sample,②,w1+w3,w2,5441,logistic,4003,1815,0.3183
+raw sample,②,w1+w3,w2,5441,tree,4003,2018,0.5014
+raw sample,②,w1+w3,w2,5441,rf,4003,2329,0.3286
+raw sample,②,w1+w3,w2,5441,xgb,4003,1776,0.2774
+raw sample,②,w1+w3,w2,5441,lgbm,4003,1796,0.3151
+raw sample,②,w1+w3,w2,5441,mlp,4003,2047,0.3720
+raw sample,②,w1+w3,w2,5451,usual,5005,4506,0.5000
+raw sample,②,w1+w3,w2,5451,logistic,5005,4184,0.8075
+raw sample,②,w1+w3,w2,5451,tree,5005,4246,0.8766
+raw sample,②,w1+w3,w2,5451,rf,5005,4365,0.9243
+raw sample,②,w1+w3,w2,5451,xgb,5005,4433,0.8734
+raw sample,②,w1+w3,w2,5451,lgbm,5005,4402,0.8332
+raw sample,②,w1+w3,w2,5451,mlp,5005,3990,0.4984
+raw sample,③,w2+w3,w1,5241,usual,4505,2670,0.5000
+raw sample,③,w2+w3,w1,5241,logistic,4505,2575,0.6361
+raw sample,③,w2+w3,w1,5241,tree,4505,3002,0.6763
+raw sample,③,w2+w3,w1,5241,rf,4505,2668,0.5978
+raw sample,③,w2+w3,w1,5241,xgb,4505,2648,0.5913
+raw sample,③,w2+w3,w1,5241,lgbm,4505,2686,0.5809
+raw sample,③,w2+w3,w1,5241,mlp,4505,2697,0.7241
+raw sample,③,w2+w3,w1,5242,usual,4504,3337,0.5000
+raw sample,③,w2+w3,w1,5242,logistic,4504,2718,0.4664
+raw sample,③,w2+w3,w1,5242,tree,4504,1970,0.5632
+raw sample,③,w2+w3,w1,5242,rf,4504,3008,0.3823
+raw sample,③,w2+w3,w1,5242,xgb,4504,2767,0.3835
+raw sample,③,w2+w3,w1,5242,lgbm,4504,2876,0.3828
+raw sample,③,w2+w3,w1,5242,mlp,4504,3006,0.4570
+raw sample,③,w2+w3,w1,5251,usual,4838,4338,0.5000
+raw sample,③,w2+w3,w1,5251,logistic,4838,3737,0.7082
+raw sample,③,w2+w3,w1,5251,tree,4838,3474,0.5731
+raw sample,③,w2+w3,w1,5251,rf,4838,3565,0.7434
+raw sample,③,w2+w3,w1,5251,xgb,4838,4083,0.8037
+raw sample,③,w2+w3,w1,5251,lgbm,4838,4115,0.8046
+raw sample,③,w2+w3,w1,5251,mlp,4838,3775,0.6166
+raw sample,③,w2+w3,w1,5261,usual,5005,3671,0.5000
+raw sample,③,w2+w3,w1,5261,logistic,5005,2912,0.6855
+raw sample,③,w2+w3,w1,5261,tree,5005,3252,0.6567
+raw sample,③,w2+w3,w1,5261,rf,5005,3312,0.5211
+raw sample,③,w2+w3,w1,5261,xgb,5005,2709,0.4815
+raw sample,③,w2+w3,w1,5261,lgbm,5005,2989,0.5387
+raw sample,③,w2+w3,w1,5261,mlp,5005,2776,0.6758
+raw sample,③,w2+w3,w1,5262,usual,5005,3504,0.5000
+raw sample,③,w2+w3,w1,5262,logistic,5005,2724,0.5886
+raw sample,③,w2+w3,w1,5262,tree,5005,2112,0.4005
+raw sample,③,w2+w3,w1,5262,rf,5005,2942,0.5203
+raw sample,③,w2+w3,w1,5262,xgb,5005,2719,0.5040
+raw sample,③,w2+w3,w1,5262,lgbm,5005,2741,0.5072
+raw sample,③,w2+w3,w1,5262,mlp,5005,2863,0.6163
+raw sample,③,w2+w3,w1,5274,usual,5005,4338,0.5000
+raw sample,③,w2+w3,w1,5274,logistic,5005,3762,0.5355
+raw sample,③,w2+w3,w1,5274,tree,5005,3316,0.7282
+raw sample,③,w2+w3,w1,5274,rf,5005,3549,0.6502
+raw sample,③,w2+w3,w1,5274,xgb,5005,3861,0.7240
+raw sample,③,w2+w3,w1,5274,lgbm,5005,3868,0.7284
+raw sample,③,w2+w3,w1,5274,mlp,5005,3836,0.4832
+raw sample,③,w2+w3,w1,5341,usual,4338,3336,0.5000
+raw sample,③,w2+w3,w1,5341,logistic,4338,3016,0.9001
+raw sample,③,w2+w3,w1,5341,tree,4338,2849,0.8642
+raw sample,③,w2+w3,w1,5341,rf,4338,2687,0.9231
+raw sample,③,w2+w3,w1,5341,xgb,4338,3066,0.9162
+raw sample,③,w2+w3,w1,5341,lgbm,4338,3089,0.9129
+raw sample,③,w2+w3,w1,5341,mlp,4338,3048,0.8634
+raw sample,③,w2+w3,w1,5342,usual,4504,3670,0.5000
+raw sample,③,w2+w3,w1,5342,logistic,4504,3253,0.7284
+raw sample,③,w2+w3,w1,5342,tree,4504,2203,0.4664
+raw sample,③,w2+w3,w1,5342,rf,4504,2825,0.4572
+raw sample,③,w2+w3,w1,5342,xgb,4504,2968,0.5211
+raw sample,③,w2+w3,w1,5342,lgbm,4504,2990,0.5520
+raw sample,③,w2+w3,w1,5342,mlp,4504,3162,0.5485
+raw sample,③,w2+w3,w1,5351,usual,4838,4505,0.5000
+raw sample,③,w2+w3,w1,5351,logistic,4838,3783,0.8137
+raw sample,③,w2+w3,w1,5351,tree,4838,3282,0.5974
+raw sample,③,w2+w3,w1,5351,rf,4838,3367,0.5722
+raw sample,③,w2+w3,w1,5351,xgb,4838,3810,0.7704
+raw sample,③,w2+w3,w1,5351,lgbm,4838,3725,0.7797
+raw sample,③,w2+w3,w1,5351,mlp,4838,3814,0.6522
+raw sample,③,w2+w3,w1,5374,usual,4838,4170,0.5000
+raw sample,③,w2+w3,w1,5374,logistic,4838,3444,0.4269
+raw sample,③,w2+w3,w1,5374,tree,4838,3112,0.5166
+raw sample,③,w2+w3,w1,5374,rf,4838,3357,0.5044
+raw sample,③,w2+w3,w1,5374,xgb,4838,3493,0.4537
+raw sample,③,w2+w3,w1,5374,lgbm,4838,3489,0.4249
+raw sample,③,w2+w3,w1,5374,mlp,4838,3703,0.5229
+raw sample,③,w2+w3,w1,5441,usual,4170,3336,0.5000
+raw sample,③,w2+w3,w1,5441,logistic,4170,2669,0.7715
+raw sample,③,w2+w3,w1,5441,tree,4170,2250,0.5191
+raw sample,③,w2+w3,w1,5441,rf,4170,2668,0.6588
+raw sample,③,w2+w3,w1,5441,xgb,4170,2752,0.7408
+raw sample,③,w2+w3,w1,5441,lgbm,4170,2730,0.7358
+raw sample,③,w2+w3,w1,5441,mlp,4170,2981,0.6990
+raw sample,③,w2+w3,w1,5451,usual,4505,4339,0.5000
+raw sample,③,w2+w3,w1,5451,logistic,4505,3698,0.3372
+raw sample,③,w2+w3,w1,5451,tree,4505,3546,0.5498
+raw sample,③,w2+w3,w1,5451,rf,4505,3703,0.4026
+raw sample,③,w2+w3,w1,5451,xgb,4505,3821,0.3867
+raw sample,③,w2+w3,w1,5451,lgbm,4505,3812,0.3861
+raw sample,③,w2+w3,w1,5451,mlp,4505,3515,0.3211
+raw sample,④,w1,w2,5241,usual,4171,2169,0.5000
+raw sample,④,w1,w2,5241,logistic,4171,2344,0.5398
+raw sample,④,w1,w2,5241,tree,4171,2804,0.7257
+raw sample,④,w1,w2,5241,rf,4171,2051,0.5187
+raw sample,④,w1,w2,5241,xgb,4171,2128,0.4565
+raw sample,④,w1,w2,5241,lgbm,4171,2006,0.4584
+raw sample,④,w1,w2,5241,mlp,4171,2346,0.5855
+raw sample,④,w1,w2,5242,usual,4505,3671,0.5000
+raw sample,④,w1,w2,5242,logistic,4505,3025,0.6030
+raw sample,④,w1,w2,5242,tree,4505,2067,0.5642
+raw sample,④,w1,w2,5242,rf,4505,3056,0.5941
+raw sample,④,w1,w2,5242,xgb,4505,2867,0.6694
+raw sample,④,w1,w2,5242,lgbm,4505,2930,0.6466
+raw sample,④,w1,w2,5242,mlp,4505,3309,0.5611
+raw sample,④,w1,w2,5251,usual,5005,4505,0.5000
+raw sample,④,w1,w2,5251,logistic,5005,3745,0.4584
+raw sample,④,w1,w2,5251,tree,5005,3847,0.6200
+raw sample,④,w1,w2,5251,rf,5005,3756,0.6713
+raw sample,④,w1,w2,5251,xgb,5005,4059,0.7163
+raw sample,④,w1,w2,5251,lgbm,5005,3932,0.7087
+raw sample,④,w1,w2,5251,mlp,5005,3728,0.5022
+raw sample,④,w1,w2,5261,usual,5005,3671,0.5000
+raw sample,④,w1,w2,5261,logistic,5005,3794,0.6731
+raw sample,④,w1,w2,5261,tree,5005,3099,0.4850
+raw sample,④,w1,w2,5261,rf,5005,3504,0.7105
+raw sample,④,w1,w2,5261,xgb,5005,3739,0.6836
+raw sample,④,w1,w2,5261,lgbm,5005,3757,0.6895
+raw sample,④,w1,w2,5261,mlp,5005,3812,0.6619
+raw sample,④,w1,w2,5262,usual,4671,3170,0.5000
+raw sample,④,w1,w2,5262,logistic,4671,3143,0.6827
+raw sample,④,w1,w2,5262,tree,4671,2285,0.4818
+raw sample,④,w1,w2,5262,rf,4671,2958,0.6538
+raw sample,④,w1,w2,5262,xgb,4671,3014,0.6591
+raw sample,④,w1,w2,5262,lgbm,4671,3073,0.6743
+raw sample,④,w1,w2,5262,mlp,4671,3092,0.6816
+raw sample,④,w1,w2,5274,usual,5005,4338,0.5000
+raw sample,④,w1,w2,5274,logistic,5005,4022,0.8704
+raw sample,④,w1,w2,5274,tree,5005,3188,0.6043
+raw sample,④,w1,w2,5274,rf,5005,3585,0.7439
+raw sample,④,w1,w2,5274,xgb,5005,3993,0.8139
+raw sample,④,w1,w2,5274,lgbm,5005,3855,0.8010
+raw sample,④,w1,w2,5274,mlp,5005,3893,0.8960
+raw sample,④,w1,w2,5341,usual,4338,3503,0.5000
+raw sample,④,w1,w2,5341,logistic,4338,2435,0.7503
+raw sample,④,w1,w2,5341,tree,4338,2614,0.5604
+raw sample,④,w1,w2,5341,rf,4338,2850,0.7240
+raw sample,④,w1,w2,5341,xgb,4338,2492,0.7040
+raw sample,④,w1,w2,5341,lgbm,4338,2433,0.7039
+raw sample,④,w1,w2,5341,mlp,4338,2434,0.7895
+raw sample,④,w1,w2,5342,usual,4004,3503,0.5000
+raw sample,④,w1,w2,5342,logistic,4004,2045,0.4397
+raw sample,④,w1,w2,5342,tree,4004,2181,0.5000
+raw sample,④,w1,w2,5342,rf,4004,3030,0.3797
+raw sample,④,w1,w2,5342,xgb,4004,2487,0.3794
+raw sample,④,w1,w2,5342,lgbm,4004,2607,0.3390
+raw sample,④,w1,w2,5342,mlp,4004,2412,0.4173
+raw sample,④,w1,w2,5351,usual,5005,4505,0.5000
+raw sample,④,w1,w2,5351,logistic,5005,3539,0.1794
+raw sample,④,w1,w2,5351,tree,5005,3266,0.2634
+raw sample,④,w1,w2,5351,rf,5005,3522,0.2287
+raw sample,④,w1,w2,5351,xgb,5005,3375,0.1082
+raw sample,④,w1,w2,5351,lgbm,5005,3296,0.0960
+raw sample,④,w1,w2,5351,mlp,5005,3513,0.2983
+raw sample,④,w1,w2,5374,usual,5005,4337,0.5000
+raw sample,④,w1,w2,5374,logistic,5005,3500,0.4439
+raw sample,④,w1,w2,5374,tree,5005,3340,0.3861
+raw sample,④,w1,w2,5374,rf,5005,3362,0.3264
+raw sample,④,w1,w2,5374,xgb,5005,3350,0.3467
+raw sample,④,w1,w2,5374,lgbm,5005,3414,0.4161
+raw sample,④,w1,w2,5374,mlp,5005,3643,0.4497
+raw sample,④,w1,w2,5441,usual,4003,3170,0.5000
+raw sample,④,w1,w2,5441,logistic,4003,1810,0.4190
+raw sample,④,w1,w2,5441,tree,4003,1556,0.2143
+raw sample,④,w1,w2,5441,rf,4003,2463,0.3432
+raw sample,④,w1,w2,5441,xgb,4003,1698,0.2787
+raw sample,④,w1,w2,5441,lgbm,4003,1714,0.3279
+raw sample,④,w1,w2,5441,mlp,4003,1698,0.4064
+raw sample,④,w1,w2,5451,usual,5005,4506,0.5000
+raw sample,④,w1,w2,5451,logistic,5005,3491,0.5524
+raw sample,④,w1,w2,5451,tree,5005,3201,0.6706
+raw sample,④,w1,w2,5451,rf,5005,3522,0.8327
+raw sample,④,w1,w2,5451,xgb,5005,3737,0.6250
+raw sample,④,w1,w2,5451,lgbm,5005,3568,0.5102
+raw sample,④,w1,w2,5451,mlp,5005,3724,0.3846
+raw sample,⑤,w1,w3,5241,usual,4004,2336,0.5000
+raw sample,⑤,w1,w3,5241,logistic,4004,2586,0.6478
+raw sample,⑤,w1,w3,5241,tree,4004,2164,0.4890
+raw sample,⑤,w1,w3,5241,rf,4004,2503,0.7029
+raw sample,⑤,w1,w3,5241,xgb,4004,2436,0.6068
+raw sample,⑤,w1,w3,5241,lgbm,4004,2471,0.6117
+raw sample,⑤,w1,w3,5241,mlp,4004,2749,0.7474
+raw sample,⑤,w1,w3,5242,usual,4838,3671,0.5000
+raw sample,⑤,w1,w3,5242,logistic,4838,2585,0.4515
+raw sample,⑤,w1,w3,5242,tree,4838,2645,0.6314
+raw sample,⑤,w1,w3,5242,rf,4838,2837,0.4625
+raw sample,⑤,w1,w3,5242,xgb,4838,2728,0.4684
+raw sample,⑤,w1,w3,5242,lgbm,4838,2813,0.4386
+raw sample,⑤,w1,w3,5242,mlp,4838,3047,0.5747
+raw sample,⑤,w1,w3,5251,usual,5005,4338,0.5000
+raw sample,⑤,w1,w3,5251,logistic,5005,3365,0.4268
+raw sample,⑤,w1,w3,5251,tree,5005,3316,0.5581
+raw sample,⑤,w1,w3,5251,rf,5005,3336,0.5673
+raw sample,⑤,w1,w3,5251,xgb,5005,3338,0.5991
+raw sample,⑤,w1,w3,5251,lgbm,5005,3339,0.5639
+raw sample,⑤,w1,w3,5251,mlp,5005,3371,0.6636
+raw sample,⑤,w1,w3,5261,usual,4672,3504,0.5000
+raw sample,⑤,w1,w3,5261,logistic,4672,2971,0.6424
+raw sample,⑤,w1,w3,5261,tree,4672,2751,0.4733
+raw sample,⑤,w1,w3,5261,rf,4672,3013,0.4496
+raw sample,⑤,w1,w3,5261,xgb,4672,2936,0.4577
+raw sample,⑤,w1,w3,5261,lgbm,4672,2906,0.4581
+raw sample,⑤,w1,w3,5261,mlp,4672,2961,0.6894
+raw sample,⑤,w1,w3,5262,usual,4671,3170,0.5000
+raw sample,⑤,w1,w3,5262,logistic,4671,2755,0.5991
+raw sample,⑤,w1,w3,5262,tree,4671,2451,0.5456
+raw sample,⑤,w1,w3,5262,rf,4671,2817,0.6876
+raw sample,⑤,w1,w3,5262,xgb,4671,2846,0.6053
+raw sample,⑤,w1,w3,5262,lgbm,4671,2857,0.6165
+raw sample,⑤,w1,w3,5262,mlp,4671,2860,0.7008
+raw sample,⑤,w1,w3,5274,usual,5005,4338,0.5000
+raw sample,⑤,w1,w3,5274,logistic,5005,3323,0.4270
+raw sample,⑤,w1,w3,5274,tree,5005,3342,0.6726
+raw sample,⑤,w1,w3,5274,rf,5005,3503,0.5567
+raw sample,⑤,w1,w3,5274,xgb,5005,3507,0.5965
+raw sample,⑤,w1,w3,5274,lgbm,5005,3527,0.5963
+raw sample,⑤,w1,w3,5274,mlp,5005,3715,0.4430
+raw sample,⑤,w1,w3,5341,usual,4338,3170,0.5000
+raw sample,⑤,w1,w3,5341,logistic,4338,2598,0.7125
+raw sample,⑤,w1,w3,5341,tree,4338,2069,0.4936
+raw sample,⑤,w1,w3,5341,rf,4338,2646,0.6421
+raw sample,⑤,w1,w3,5341,xgb,4338,2594,0.6384
+raw sample,⑤,w1,w3,5341,lgbm,4338,2493,0.6301
+raw sample,⑤,w1,w3,5341,mlp,4338,2525,0.6719
+raw sample,⑤,w1,w3,5342,usual,4671,4003,0.5000
+raw sample,⑤,w1,w3,5342,logistic,4671,2900,0.5128
+raw sample,⑤,w1,w3,5342,tree,4671,2804,0.4177
+raw sample,⑤,w1,w3,5342,rf,4671,3168,0.3636
+raw sample,⑤,w1,w3,5342,xgb,4671,3136,0.3781
+raw sample,⑤,w1,w3,5342,lgbm,4671,3194,0.3570
+raw sample,⑤,w1,w3,5342,mlp,4671,3323,0.5670
+raw sample,⑤,w1,w3,5351,usual,4671,4171,0.5000
+raw sample,⑤,w1,w3,5351,logistic,4671,3081,0.5539
+raw sample,⑤,w1,w3,5351,tree,4671,3399,0.6662
+raw sample,⑤,w1,w3,5351,rf,4671,3171,0.7011
+raw sample,⑤,w1,w3,5351,xgb,4671,3219,0.8027
+raw sample,⑤,w1,w3,5351,lgbm,4671,3189,0.7839
+raw sample,⑤,w1,w3,5351,mlp,4671,3216,0.6108
+raw sample,⑤,w1,w3,5374,usual,4671,4003,0.5000
+raw sample,⑤,w1,w3,5374,logistic,4671,3256,0.3997
+raw sample,⑤,w1,w3,5374,tree,4671,3291,0.5695
+raw sample,⑤,w1,w3,5374,rf,4671,3335,0.4992
+raw sample,⑤,w1,w3,5374,xgb,4671,3332,0.5606
+raw sample,⑤,w1,w3,5374,lgbm,4671,3319,0.5491
+raw sample,⑤,w1,w3,5374,mlp,4671,3444,0.3962
+raw sample,⑤,w1,w3,5441,usual,4004,3336,0.5000
+raw sample,⑤,w1,w3,5441,logistic,4004,2299,0.8441
+raw sample,⑤,w1,w3,5441,tree,4004,1852,0.5160
+raw sample,⑤,w1,w3,5441,rf,4004,2772,0.8039
+raw sample,⑤,w1,w3,5441,xgb,4004,2673,0.7629
+raw sample,⑤,w1,w3,5441,lgbm,4004,2668,0.8162
+raw sample,⑤,w1,w3,5441,mlp,4004,2817,0.8612
+raw sample,⑤,w1,w3,5451,usual,5005,4506,0.5000
+raw sample,⑤,w1,w3,5451,logistic,5005,2898,0.5098
+raw sample,⑤,w1,w3,5451,tree,5005,2659,0.4412
+raw sample,⑤,w1,w3,5451,rf,5005,2840,0.6443
+raw sample,⑤,w1,w3,5451,xgb,5005,2912,0.6246
+raw sample,⑤,w1,w3,5451,lgbm,5005,2853,0.5829
+raw sample,⑤,w1,w3,5451,mlp,5005,3226,0.5135
