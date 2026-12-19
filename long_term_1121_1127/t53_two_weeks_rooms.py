@@ -186,7 +186,8 @@ def summary(R, w, info):
     return R
 
 
-def figure(R, info, w):
+def figure(R, info, w, name=None, dashed=True):
+    """dashed=False: every booked period (class or other) gets the same solid box, as fig_sched_rooms_all (t46)"""
     import matplotlib.pyplot as plt
     from matplotlib.patches import Rectangle
     M._font()
@@ -219,6 +220,8 @@ def figure(R, info, w):
                     k = K.values[i, j]
                     if k == "授業":
                         ax.add_patch(Rectangle((j - 0.45, i - 0.45), 0.9, 0.9, fill=False, ec="#111111", lw=2.0))
+                    elif k == "授業以外" and not dashed:
+                        ax.add_patch(Rectangle((j - 0.45, i - 0.45), 0.9, 0.9, fill=False, ec="#111111", lw=2.0))
                     elif k == "授業以外":
                         ax.add_patch(Rectangle((j - 0.45, i - 0.45), 0.9, 0.9, fill=False, ec="#111111", lw=1.8,
                                                ls=(0, (2.2, 1.6))))
@@ -236,7 +239,7 @@ def figure(R, info, w):
             ax.set_title(f"{f}F {room}　上を通るリンク {len(info[room][0])} 本{inside}", fontsize=11, loc="left")
     for f, row in ((2, 0), (3, 2), (4, 3)):
         fig.text(0.004, 0.975 - (row + 0.5) * (0.945 / 4), f"{f} 階", fontsize=17, va="center")
-    common.save(fig, f"fig_sched_rooms_all_{w}")
+    common.save(fig, name or f"fig_sched_rooms_all_{w}")
 
 
 def pairs(t, X, d):
