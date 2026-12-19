@@ -126,7 +126,8 @@ def plan(ax, f, room, sid, now, other, title):
     ax.set_title(title, fontsize=11, loc="left")
 
 
-def page(R, B, f, room, sid):
+def page(R, B, f, room, sid, plan_fn=None, top_in=3.7):
+    """plan_fn draws one week's picture (default: the plan seen from above); top_in = its height in inches"""
     import matplotlib.pyplot as plt
     from matplotlib.colors import Normalize
     from matplotlib.lines import Line2D
@@ -161,13 +162,13 @@ def page(R, B, f, room, sid):
                 img[i, cx] = (1, 1, 1, 1)
     nr = max(len(order), 1)
     Hm = 0.19 * nr + 2.0
-    FH = 4.1 + Hm
+    FH = top_in + 0.4 + Hm
     fig = plt.figure(figsize=(21, FH))
-    top_h = 3.7 / FH
+    top_h = top_in / FH
     for k, w in enumerate(W.WEEKS):
-        ax = fig.add_axes([0.005 + k * 0.333, 1 - top_h, 0.325, top_h - 0.4 / FH])
+        ax = fig.add_axes([0.005 + k * 0.333, 1 - top_h, 0.325, top_h - 0.7 / FH])
         other = anyw - sets[w]
-        plan(ax, f, room, sid, sets[w], other, f"{WEEK_JA[w]}（{W.WEEKS[w][0][5:].replace('-', '/')}〜{W.WEEKS[w][-1][5:].replace('-', '/')}）："
+        (plan_fn or plan)(ax, f, room, sid, sets[w], other, f"{WEEK_JA[w]}（{W.WEEKS[w][0][5:].replace('-', '/')}〜{W.WEEKS[w][-1][5:].replace('-', '/')}）："
                                               f"上を通るリンク {len(sets[w])} 本")
     mat_top = 1 - top_h - 0.45 / FH
     mat_h = (0.19 * nr) / FH
