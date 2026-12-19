@@ -3,7 +3,7 @@ t94: every result of the 0/1 room answer shown per training/test pattern, never 
   ① train weeks 1+2 -> test week 3   ② 1+3 -> 2   ③ 2+3 -> 1   (two weeks to train)
   ④ week 1 -> week 2                 ⑤ 1 -> 3                   (one week to train)
 For each pattern: 0/1 accuracy over the scored room-periods of the test week, and the within-period AUC (mean over
-the rooms whose test week has both classes). Reads the result tables of t74, t81, t82, t83, t86, t87, t88, t90, t92
+the rooms whose test week has both classes). Reads the result tables of t74, t81, t82, t83, t86, t87, t88, t90, t92, t95, t96
 and writes LaTeX tables for docs/14_ml_data.tex and one CSV per table (also added to ml_data/ml_dataset.xlsx by t89).
 
 Output docs/14_tables.tex, ml_data/パターン別_*.csv, t94_per_pattern_numbers.txt
@@ -219,6 +219,32 @@ def main():
         T = models_table(P5, ["var_ja"], model_list=["usual", "logistic", "rf", "xgb", "lgbm", "mlp"])
         tabs["36秒ごとの判定"] = T
         tex.append(r"\newcommand{\TabPerWindow}{" + latex(T, ["var_ja", "model_ja"], "まとめずに36秒ごとに1つ答えたときの正解率（12部屋）．窓は10分の窓を36秒ずつずらす．重ねない窓は10分ごとに1つ．生データは36秒の1サンプル（148次元）．", ["入力", "モデル"], label="tab:perwin") + "}")
+    # 10. answers every 36 s with the missing-value variants (t95 + t96)
+    p96 = os.path.join(H, "t96_per_window_missing.csv")
+    if os.path.exists(p95) and os.path.exists(p96):
+        P6 = pd.read_csv(p96, dtype={"room": str})
+        done = P6.groupby("variant").pattern.nunique()
+        want = ["raw -105", "raw none", "window previous", "window -105", "window nan"]
+        if all(done.get(v, 0) == 5 for v in want):
+            P5 = pd.read_csv(p95, dtype={"room": str})
+            P5 = P5[P5.variant.isin(["raw sample", "window slide 3"])].copy()
+            P5["variant"] = P5.variant.map({"raw sample": "raw previous", "window slide 3": "window current"})
+            A = pd.concat([P5, P6], ignore_index=True)
+            A = A[A.model != "usual"]
+            for kind, fills, lab, cap in (
+                    ("raw", {"raw -105": "−105 dBm", "raw previous": "直前の値", "raw none": "NaN"}, "tab:perwin_raw",
+                     "36秒ごとに答えたとき，生データ（1サンプル148次元）の欠損の扱い3通り，12部屋．NaNは木のモデルだけ．"),
+                    ("window", {"window current": "①今の形", "window previous": "②直前の値", "window -105": "③−105 dBm",
+                                "window nan": "④NaN"}, "tab:perwin_proc",
+                     "36秒ごとに答えたとき，加工したデータ（36秒ずつずらした10分の窓，3つの値）の欠損の扱い4通り，12部屋．①サンプルを埋めずに揺れを計算し，求まらない窓は学習週の中央値．②③はサンプルを埋めてから計算（Tも作り直す）．④NaNは木のモデルだけ．")):
+                Z = A[A.variant.isin(fills)].copy()
+                Z["fill_ja"] = Z.variant.map(fills)
+                Z["_f"] = Z.variant.map({v: i for i, v in enumerate(fills)})
+                T = models_table(Z, ["fill_ja"], model_list=["logistic", "tree", "rf", "xgb", "lgbm", "mlp"])
+                name = "36秒ごと_生データの欠損" if kind == "raw" else "36秒ごと_加工データの欠損"
+                tabs[name] = T
+                macro = r"\TabPerWindowRawMissing" if kind == "raw" else r"\TabPerWindowProcMissing"
+                tex.append(r"\newcommand{" + macro + "}{" + latex(T, ["fill_ja", "model_ja"], cap, ["欠損", "モデル"], label=lab) + "}")
     open(os.path.join(H, "docs", "14_tables.tex"), "w", encoding="utf-8").write("\n".join(tex) + "\n")
     os.makedirs(os.path.join(H, "ml_data"), exist_ok=True)
     for name, T in tabs.items():
