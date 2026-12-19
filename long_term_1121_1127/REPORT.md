@@ -2042,6 +2042,9 @@ RSSI シートのうち 5 % 以上受け取れた 199 本（235 列のうち）�
 | `t88_sd_window.py` | 揺れの窓の長さ（2.4〜29.4 分）を変えて 0/1 の判定をくらべる。図 `fig_sd_window`、数値 `t88_sd_window_numbers.txt`、表 `t88_sd_window.csv`（`--figure` で図だけ描き直す） |
 | `t89_export_ml_data.py` | 機械学習に入れるデータ（正解ラベル、加工した入力、生データの入力、閾値 T、学習とテストの組、計算例）を `ml_data/` に Excel と CSV で書き出す。数値 `t89_export_numbers.txt` |
 | `t90_processed_missing.py` | 加工したデータで欠損の扱いを変える（今の形、直前の値で埋めてから計算、−105 dBm で埋めてから計算、NaN のまま）。図 `fig_processed_missing`、数値 `t90_processed_missing_numbers.txt`、表 `t90_processed_missing.csv`（`--figure` で図だけ描き直す） |
+| `t91_raw_no_before.py` | 生データの入力から時限の 10 分前を外す（時限の中だけ、166 サンプル、直前の値で埋める）。図 `fig_raw_no_before`、数値 `t91_raw_no_before_numbers.txt`、表 `t91_raw_no_before.csv` |
+| `t92_raw_period_missing.py` | 時限の中だけの生データで、欠損を −105 dBm・直前の値・NaN のままの 3 通り。図 `fig_raw_period_missing`、数値 `t92_raw_period_missing_numbers.txt`、表 `t92_raw_period_missing.csv` |
+| `t93_link_selection.py` | 148 本のリンクの選び方を % で（235 本すべて、週ごと・土日と平日ごとの揺れが計算できた窓の割合、受信率）。表 `t93_link_selection.csv`、数値 `t93_link_selection_numbers.txt` |
 | `keep_old_version.sh` | 地図・動画を描き直す前に、今の図・動画・数字（t30〜t32・t36 が同じ名前で上書きするもの）を `old_versions/<名前>/` に同じ並びで写す |
 | `old_versions/` | 描き直す前の地図・動画。`1_5steps/`（t26 の判定、コミット 64403e2）、`2_4steps/`（t34 の判定、コミット ab60ed3）。説明は `old_versions/README.md` |
 | `t19_report_figs.py` | 報告書用の日本語の図（`fig_r_activity`、`fig_r_presence`、`fig_r_rooms`、`fig_r_dbscan`） |

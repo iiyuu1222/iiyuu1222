@@ -1,0 +1,11 @@
+links in the RSSI sheet: 235
+  usable in all three weeks (used): 148 (62.98 %)
+  two weeks: 17 (7.23 %)
+  one week: 15 (6.38 %)
+  no week: 55 (23.40 %)
+  w1: usable 165 (70.21 %)
+  w2: usable 162 (68.94 %)
+  w3: usable 166 (70.64 %)
+used 148: the lowest share of computable windows over the 6 conditions: median 100.00 %, minimum 55.67 %; links whose lowest share is >= 90 %: 113, >= 99 %: 102
+used 148: samples received median 99.14 %, minimum 65.69 %
+not used 87: the lowest share: median 0.00 %; samples received median 12.37 %, maximum 84.55 %
