@@ -1,0 +1,35 @@
+links 199, pairs 19701; class time 15015 samples
+[class] pairs 19149: mean 0.022, median 0.015, mean |r| 0.107, r >= 0.5 0.82 %, r >= 0.3 3.53 %, r <= -0.3 1.39 %, |r| >= 0.3 4.92 %
+[class]   reciprocal (90): mean 0.510, mean |r| 0.516, |r| >= 0.3 74.44 %
+[class]   same sender (1027): mean 0.028, mean |r| 0.116, |r| >= 0.3 5.45 %
+[class]   same receiver (1039): mean 0.092, mean |r| 0.150, |r| >= 0.3 12.80 %
+[class]   share node (2046): mean 0.013, mean |r| 0.106, |r| >= 0.3 4.45 %
+[class]   none (14947): mean 0.015, mean |r| 0.101, |r| >= 0.3 3.98 %
+[break] pairs 17022: mean 0.023, median 0.017, mean |r| 0.100, r >= 0.5 0.53 %, r >= 0.3 3.18 %, r <= -0.3 1.27 %, |r| >= 0.3 4.45 %
+[break]   reciprocal (85): mean 0.471, mean |r| 0.479, |r| >= 0.3 71.76 %
+[break]   same sender (908): mean 0.030, mean |r| 0.105, |r| >= 0.3 4.74 %
+[break]   same receiver (924): mean 0.081, mean |r| 0.134, |r| >= 0.3 10.06 %
+[break]   share node (1812): mean 0.018, mean |r| 0.099, |r| >= 0.3 4.25 %
+[break]   none (13293): mean 0.016, mean |r| 0.095, |r| >= 0.3 3.64 %
+[weekend class] pairs 18523: mean 0.017, median 0.016, mean |r| 0.207, r >= 0.5 4.63 %, r >= 0.3 14.14 %, r <= -0.3 12.38 %, |r| >= 0.3 26.52 %
+[weekend class]   reciprocal (90): mean 0.453, mean |r| 0.476, |r| >= 0.3 63.33 %
+[weekend class]   same sender (984): mean 0.030, mean |r| 0.210, |r| >= 0.3 26.52 %
+[weekend class]   same receiver (1008): mean 0.070, mean |r| 0.233, |r| >= 0.3 31.15 %
+[weekend class]   share node (1979): mean 0.010, mean |r| 0.209, |r| >= 0.3 26.93 %
+[weekend class]   none (14462): mean 0.011, mean |r| 0.203, |r| >= 0.3 25.92 %
+[night] pairs 18720: mean 0.018, median 0.015, mean |r| 0.174, r >= 0.5 2.08 %, r >= 0.3 10.40 %, r <= -0.3 7.68 %, |r| >= 0.3 18.08 %
+[night]   reciprocal (90): mean 0.495, mean |r| 0.523, |r| >= 0.3 70.00 %
+[night]   same sender (993): mean 0.027, mean |r| 0.180, |r| >= 0.3 20.54 %
+[night]   same receiver (1020): mean 0.096, mean |r| 0.211, |r| >= 0.3 25.20 %
+[night]   share node (2002): mean 0.015, mean |r| 0.179, |r| >= 0.3 18.28 %
+[night]   none (14615): mean 0.009, mean |r| 0.169, |r| >= 0.3 17.06 %
+[class within] pairs 19149: mean 0.004, median 0.001, mean |r| 0.019, r >= 0.5 0.08 %, r >= 0.3 0.23 %, r <= -0.3 0.00 %, |r| >= 0.3 0.23 %
+[class within]   reciprocal (90): mean 0.245, mean |r| 0.246, |r| >= 0.3 31.11 %
+[class within]   same sender (1027): mean 0.002, mean |r| 0.022, |r| >= 0.3 0.10 %
+[class within]   same receiver (1039): mean 0.045, mean |r| 0.056, |r| >= 0.3 1.44 %
+[class within]   share node (2046): mean 0.001, mean |r| 0.019, |r| >= 0.3 0.05 %
+[class within]   none (14947): mean 0.000, mean |r| 0.015, |r| >= 0.3 0.00 %
+highest in class time: 4-10&10-4 0.98 (night 0.99), 17-18&18-17 0.93 (night 0.91), 4-14&14-4 0.91 (night 0.89), 7-24&24-7 0.91 (night 0.94), 3-23&23-3 0.90 (night 0.97), 9-13&13-9 0.89 (night 0.98), 9-16&16-9 0.88 (night 0.99), 6-17&17-6 0.88 (night 0.97), 15-16&16-15 0.87 (night 0.63), 8-9&9-8 0.87 (night 0.94), 6-18&18-6 0.86 (night 0.97), 13-16&16-13 0.85 (night 0.86)
+lowest in class time: 4-14&24-7 -0.64 (night -0.73), 4-14&7-24 -0.64 (night -0.74), 7-24&14-4 -0.64 (night -0.73), 14-4&24-7 -0.63 (night -0.72), 10-4&14-4 -0.59 (night -0.77), 4-14&10-4 -0.58 (night -0.77), 8-11&14-4 -0.56 (night -0.55), 11-22&11-24 -0.56 (night -0.03)
+highest inside a period: 3-23&23-3 0.77, 4-10&10-4 0.76, 3-12&12-3 0.67, 9-13&13-9 0.66, 15-16&16-15 0.63, 9-16&16-9 0.63, 17-18&18-17 0.62, 3-14&14-3 0.60, 8-9&9-8 0.60, 6-18&18-6 0.57, 7-24&24-7 0.54, 11-12&12-11 0.54
+class minus weekend: mean +0.005; pairs whose |r| is smaller in class time 65.79 %
