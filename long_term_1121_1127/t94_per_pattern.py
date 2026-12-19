@@ -123,7 +123,7 @@ def main():
         else:
             tex.append(r"\newcommand{\TabRawPeriodMissing}{\begin{table}[H]\centering 生データ（時限の中だけ）の欠損の扱い3通りは計算中．\caption{（計算中）}\label{tab:rawp}\end{table}}")
     # 2. processed, four ways (t90)
-    E = pd.read_csv(os.path.join(H, "t90_processed_missing.csv"), dtype={"room": str})
+    E = pd.read_csv(os.path.join(H, "t90_processed_missing.csv"), dtype={"room": str, "fill": str}, keep_default_na=False, na_values=[""])
     E = E[E.model != "usual"].copy()
     E["fill_ja"] = E.fill.map({"current": "①今の形", "previous": "②直前の値", "-105": "③−105 dBm", "nan": "④NaN"})
     E["_f"] = E.fill.map({"current": 0, "previous": 1, "-105": 2, "nan": 3})
