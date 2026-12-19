@@ -1,0 +1,66 @@
+input (90, 148, 166) (the period only, previous-value fill); still missing 0.00 %
+  w1+w2 -> w3 done
+  w1+w3 -> w2 done
+  w2+w3 -> w1 done
+  w1 -> w2 done
+  w1 -> w3 done
+[two weeks] all 12 rooms: usual: period only 80.76 % AUC 0.500 | with 10 min before 80.76 % AUC 0.500
+[two weeks] all 12 rooms: logistic: period only 73.48 % AUC 0.665 | with 10 min before 73.78 % AUC 0.674
+[two weeks] all 12 rooms: tree: period only 63.01 % AUC 0.561 | with 10 min before 62.01 % AUC 0.547
+[two weeks] all 12 rooms: rf: period only 71.59 % AUC 0.640 | with 10 min before 71.98 % AUC 0.651
+[two weeks] all 12 rooms: xgb: period only 72.08 % AUC 0.663 | with 10 min before 72.38 % AUC 0.638
+[two weeks] all 12 rooms: lgbm: period only 69.49 % AUC 0.642 | with 10 min before 70.79 % AUC 0.636
+[two weeks] all 12 rooms: svm: period only 67.10 % AUC 0.478 | with 10 min before 67.10 % AUC 0.513
+[two weeks] all 12 rooms: mlp: period only 74.28 % AUC 0.639 | with 10 min before 74.48 % AUC 0.643
+[two weeks] all 12 rooms: cnn: period only 67.70 % AUC 0.595 | with 10 min before 70.39 % AUC 0.577
+[two weeks] all 12 rooms: gru: period only 70.89 % AUC 0.627 | with 10 min before 71.19 % AUC 0.626
+[two weeks] node rooms: usual: period only 90.49 % AUC 0.500 | with 10 min before 90.49 % AUC 0.500
+[two weeks] node rooms: logistic: period only 81.75 % AUC 0.646 | with 10 min before 81.75 % AUC 0.663
+[two weeks] node rooms: tree: period only 74.14 % AUC 0.646 | with 10 min before 69.20 % AUC 0.574
+[two weeks] node rooms: rf: period only 82.89 % AUC 0.773 | with 10 min before 82.89 % AUC 0.801
+[two weeks] node rooms: xgb: period only 81.37 % AUC 0.693 | with 10 min before 81.37 % AUC 0.743
+[two weeks] node rooms: lgbm: period only 82.51 % AUC 0.739 | with 10 min before 80.61 % AUC 0.715
+[two weeks] node rooms: svm: period only 73.38 % AUC 0.471 | with 10 min before 73.38 % AUC 0.475
+[two weeks] node rooms: mlp: period only 81.75 % AUC 0.560 | with 10 min before 82.13 % AUC 0.606
+[two weeks] node rooms: cnn: period only 77.57 % AUC 0.475 | with 10 min before 77.19 % AUC 0.448
+[two weeks] node rooms: gru: period only 80.99 % AUC 0.627 | with 10 min before 80.23 % AUC 0.596
+[two weeks] other rooms: usual: period only 77.30 % AUC 0.500 | with 10 min before 77.30 % AUC 0.500
+[two weeks] other rooms: logistic: period only 70.54 % AUC 0.672 | with 10 min before 70.95 % AUC 0.677
+[two weeks] other rooms: tree: period only 59.05 % AUC 0.532 | with 10 min before 59.46 % AUC 0.537
+[two weeks] other rooms: rf: period only 67.57 % AUC 0.596 | with 10 min before 68.11 % AUC 0.601
+[two weeks] other rooms: xgb: period only 68.78 % AUC 0.652 | with 10 min before 69.19 % AUC 0.603
+[two weeks] other rooms: lgbm: period only 64.86 % AUC 0.610 | with 10 min before 67.30 % AUC 0.609
+[two weeks] other rooms: svm: period only 64.86 % AUC 0.481 | with 10 min before 64.86 % AUC 0.526
+[two weeks] other rooms: mlp: period only 71.62 % AUC 0.665 | with 10 min before 71.76 % AUC 0.656
+[two weeks] other rooms: cnn: period only 64.19 % AUC 0.635 | with 10 min before 67.97 % AUC 0.621
+[two weeks] other rooms: gru: period only 67.30 % AUC 0.627 | with 10 min before 67.97 % AUC 0.636
+[one week] all 12 rooms: usual: period only 80.96 % AUC 0.500 | with 10 min before 80.96 % AUC 0.500
+[one week] all 12 rooms: logistic: period only 70.31 % AUC 0.594 | with 10 min before 71.66 % AUC 0.599
+[one week] all 12 rooms: tree: period only 61.92 % AUC 0.567 | with 10 min before 59.52 % AUC 0.484
+[one week] all 12 rooms: rf: period only 67.32 % AUC 0.690 | with 10 min before 66.72 % AUC 0.647
+[one week] all 12 rooms: xgb: period only 70.31 % AUC 0.606 | with 10 min before 69.87 % AUC 0.614
+[one week] all 12 rooms: lgbm: period only 66.87 % AUC 0.599 | with 10 min before 62.67 % AUC 0.462
+[one week] all 12 rooms: svm: period only 63.42 % AUC 0.489 | with 10 min before 63.42 % AUC 0.497
+[one week] all 12 rooms: mlp: period only 69.12 % AUC 0.599 | with 10 min before 69.87 % AUC 0.635
+[one week] all 12 rooms: cnn: period only 68.67 % AUC 0.620 | with 10 min before 68.22 % AUC 0.639
+[one week] all 12 rooms: gru: period only 68.52 % AUC 0.634 | with 10 min before 67.17 % AUC 0.641
+[one week] node rooms: usual: period only 89.33 % AUC 0.500 | with 10 min before 89.33 % AUC 0.500
+[one week] node rooms: logistic: period only 71.91 % AUC 0.505 | with 10 min before 70.79 % AUC 0.532
+[one week] node rooms: tree: period only 71.91 % AUC 0.581 | with 10 min before 66.85 % AUC 0.536
+[one week] node rooms: rf: period only 73.03 % AUC 0.764 | with 10 min before 73.03 % AUC 0.799
+[one week] node rooms: xgb: period only 77.53 % AUC 0.672 | with 10 min before 78.65 % AUC 0.783
+[one week] node rooms: lgbm: period only 69.66 % AUC 0.532 | with 10 min before 75.28 % AUC 0.587
+[one week] node rooms: svm: period only 62.36 % AUC 0.541 | with 10 min before 62.36 % AUC 0.572
+[one week] node rooms: mlp: period only 70.22 % AUC 0.457 | with 10 min before 70.79 % AUC 0.623
+[one week] node rooms: cnn: period only 69.10 % AUC 0.433 | with 10 min before 68.54 % AUC 0.520
+[one week] node rooms: gru: period only 73.60 % AUC 0.531 | with 10 min before 72.47 % AUC 0.548
+[one week] other rooms: usual: period only 77.91 % AUC 0.500 | with 10 min before 77.91 % AUC 0.500
+[one week] other rooms: logistic: period only 69.73 % AUC 0.623 | with 10 min before 71.98 % AUC 0.621
+[one week] other rooms: tree: period only 58.28 % AUC 0.562 | with 10 min before 56.85 % AUC 0.466
+[one week] other rooms: rf: period only 65.24 % AUC 0.666 | with 10 min before 64.42 % AUC 0.596
+[one week] other rooms: xgb: period only 67.69 % AUC 0.584 | with 10 min before 66.67 % AUC 0.558
+[one week] other rooms: lgbm: period only 65.85 % AUC 0.621 | with 10 min before 58.08 % AUC 0.420
+[one week] other rooms: svm: period only 63.80 % AUC 0.471 | with 10 min before 63.80 % AUC 0.472
+[one week] other rooms: mlp: period only 68.71 % AUC 0.646 | with 10 min before 69.53 % AUC 0.639
+[one week] other rooms: cnn: period only 68.51 % AUC 0.682 | with 10 min before 68.10 % AUC 0.678
+[one week] other rooms: gru: period only 66.67 % AUC 0.669 | with 10 min before 65.24 % AUC 0.673
