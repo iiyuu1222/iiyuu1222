@@ -1,0 +1,148 @@
+"""
+t106: two figures for the seminar slides that explain the processed input of the machine learning, drawn exactly as
+the method is now (36-s samples, 10-min windows of 17 samples moved by one sample, SD from the samples received
+(>= 5 of 17, floored at 0.3 dB), one T per link = the 99th percentile of the SD of the weekend daytime windows).
+Example link 9->8 (node 9 inside classroom 5251 -> node 8 in the 2nd-floor central corridor). No titles (the slide has
+them); large labels.
+
+  fig_slide_threshold   left: share of the windows whose SD is above T, weekend days 9:00-18:40 against the weekday
+                        periods 1-5; right: the SD through a class day (12/9 Wed) and a Sunday (12/6) against T
+  fig_slide_three       the three values of one window on 12/9: 揺れ = log(SD/T) of the window, 強さの変化 = window
+                        mean minus the 7:00-8:30 median of the same day, 直前の10分の揺れ = 揺れ of the window just before
+
+Output fig_slide_threshold, fig_slide_three (.png/.pdf), t106_slide_figs_numbers.txt
+"""
+import os
+
+import numpy as np
+import pandas as pd
+
+import mlfeat
+import three_weeks as W
+from common import save
+
+mlfeat.ALIGN = "start"
+N = W.Notes(os.path.join(W.HERE, "t106_slide_figs_numbers.txt"))
+LINK = "9-8"
+DAY, SUN = "2026-12-09", "2026-12-06"
+ORANGE, BLUE, GREEN = "#E46C0A", "#2F6DB3", "#054E3C"
+
+
+def threshold_fig(plt, d, sec, sd, T, wk, cl):
+    from matplotlib.ticker import NullFormatter
+    fig, ax = plt.subplots(1, 2, figsize=(13.5, 4.6), gridspec_kw=dict(width_ratios=[0.8, 1.5], wspace=0.25))
+    a = ax[0]
+    shares = [100 * (sd[cl] > T).mean(), 100 * (sd[wk] > T).mean()]
+    a.barh([1, 0], shares, color=[ORANGE, BLUE], height=0.55)
+    for yy, v in zip([1, 0], shares):
+        a.text(v + 1.0, yy, f"{v:.2f} %", va="center", fontsize=15)
+    a.set_yticks([1, 0])
+    a.set_yticklabels(["平日の授業時間\n（1〜5限）", "土日の昼\n（人がほとんどいない）"], fontsize=13)
+    a.set_xlim(0, 42)
+    a.set_xticks([0, 10, 20, 30, 40]); a.set_xticklabels(["0", "10", "20", "30", "40 %"], fontsize=12)
+    a.set_xlabel("SD が T を超えた窓の割合", fontsize=13)
+    a.set_ylim(-0.6, 1.6)
+    b = ax[1]
+    for day, col, lab in ((DAY, ORANGE, "12/9（水）授業日"), (SUN, BLUE, "12/6（日）")):
+        m = (d == day) & (sec >= W.hm("08:00")) & (sec <= W.hm("14:00"))
+        hh = sec[m] / 3600
+        b.plot(hh, sd[m], color=col, lw=1.8, label=lab)
+        if day == DAY:
+            b.fill_between(hh, T, sd[m], where=sd[m] > T, color=col, alpha=0.25, lw=0)
+    b.axhline(T, color="#111111", lw=2.0, ls=(0, (5, 3)))
+    b.text(8.05, T * 0.93, f"T＝{T:.2f} dB", fontsize=14, ha="left", va="top")
+    for p in (1, 2, 3):
+        s0, s1 = (W.hm(v) / 3600 for v in W.PERIODS[p])
+        s1 = min(s1, 14.0)
+        b.axvspan(s0, s1, color="#E6E6E6", zorder=0, lw=0)
+        b.text((s0 + s1) / 2, 7.6, f"{p}限", ha="center", va="top", fontsize=12.5, color="#444444")
+    b.set_yscale("log")
+    b.set_ylim(0.25, 8)
+    b.yaxis.set_minor_formatter(NullFormatter())
+    b.set_yticks([0.3, 0.5, 1, 2, 4]); b.set_yticklabels(["0.3", "0.5", "1", "2", "4"], fontsize=12)
+    b.set_xticks(range(8, 15)); b.set_xticklabels([f"{h}:00" for h in range(8, 15)], fontsize=12)
+    b.set_xlim(8, 14)
+    b.set_ylabel("10分の窓の SD [dB]", fontsize=13)
+    b.legend(frameon=False, fontsize=12, loc="upper left", bbox_to_anchor=(0.0, 1.13), ncol=2)
+    for a_ in ax:
+        for s_ in ("top", "right"):
+            a_.spines[s_].set_visible(False)
+    fig.subplots_adjust(left=0.15, right=0.99, top=0.88, bottom=0.15)
+    save(fig, "fig_slide_threshold")
+    plt.close(fig)
+
+
+def three_fig(plt, t, d, sec, x, sd, T):
+    m = (d == DAY) & (sec >= W.hm("06:50")) & (sec <= W.hm("09:45"))
+    idx = np.where(m)[0]
+    w0 = idx[np.argmin(np.abs(sec[idx] - W.hm("09:20")))]      # the window that starts at about 9:20
+    wp = w0 - (W.L - 1)                                        # the window just before (ends where this one starts)
+    early = idx[(sec[idx] >= W.hm("07:00")) & (sec[idx] < W.hm("08:30"))]
+    base = float(np.nanmedian(x.values[early]))
+    wmean = float(np.nanmean(x.values[w0:w0 + W.L]))
+    v_now, v_prev = np.log(sd[w0] / T), np.log(sd[wp] / T)
+    N(f"window {DAY} {pd.Timestamp(t[w0]).strftime('%H:%M:%S')}: SD {sd[w0]:.3f} dB, 揺れ {v_now:.3f}; morning median {base:.1f}, "
+      f"window mean {wmean:.2f}, 強さの変化 {wmean - base:.2f} dB; previous window SD {sd[wp]:.3f}, 直前の10分の揺れ {v_prev:.3f}")
+    fig, a = plt.subplots(figsize=(13.5, 4.5))
+    hh = sec[idx] / 3600
+    top, lo = np.nanmax(x.values[idx]), np.nanmin(x.values[idx])
+    a.plot(hh, x.values[idx], "o-", color="#555555", ms=3.2, lw=0.8)
+    a.axvspan(7, 8.5, color="#DCEBE3", lw=0, zorder=0)
+    a.hlines(base, 7, 8.5, color=GREEN, lw=2.6)
+    a.text(7.75, base + 1.2, f"朝7:00〜8:30の中央値 {base:.0f} dBm".replace("-", "−"), ha="center", va="bottom", fontsize=13, color=GREEN)
+    s_now0, s_now1 = sec[w0] / 3600, sec[w0 + W.L - 1] / 3600
+    s_pr0, s_pr1 = sec[wp] / 3600, sec[wp + W.L - 1] / 3600
+    a.axvspan(s_pr0, s_pr1, color="#FBE3CF", lw=0, zorder=0)
+    a.axvspan(s_now0, s_now1, color="#F6B98A", lw=0, zorder=0, alpha=0.8)
+    a.hlines(wmean, s_now0, s_now1, color=ORANGE, lw=2.6)
+    a.hlines(base, 8.5, s_now1 + 0.08, color=GREEN, lw=1.2, ls=(0, (4, 3)))
+    a.annotate("", xy=(s_now1 + 0.04, wmean), xytext=(s_now1 + 0.04, base), arrowprops=dict(arrowstyle="<->", color="#111111", lw=1.6))
+    arrow = dict(arrowstyle="-|>", color="#111111", lw=1.2)
+    a.annotate(f"①揺れ  log(SD/T)＝{v_now:.2f}", xy=((s_now0 + s_now1) / 2, top + 0.4), xytext=(9.30, top + 4.3),
+               fontsize=13, ha="left", va="center", arrowprops=arrow)
+    a.annotate(f"③直前の10分の揺れ  {v_prev:.2f}", xy=((s_pr0 + s_pr1) / 2, top + 0.4), xytext=(8.35, top + 4.3),
+               fontsize=13, ha="left", va="center", arrowprops=dict(arrowstyle="-|>", color="#111111", lw=1.2))
+    a.annotate(f"②強さの変化\n{wmean - base:+.1f} dB".replace("-", "−"), xy=(s_now1 + 0.05, (wmean + base) / 2),
+               xytext=(9.80, base - 5.0), fontsize=13, ha="left", va="center", arrowprops=dict(arrowstyle="-|>", color="#111111", lw=1.2))
+    a.axvline(9.0, color="#999999", lw=1.0)
+    a.text(9.01, lo - 0.4, "1限 9:00〜", fontsize=12, color="#444444", va="top")
+    a.set_xlim(6.85, 10.25)
+    a.set_ylim(lo - 2.5, top + 5.8)
+    a.set_xticks([7, 7.5, 8, 8.5, 9, 9.5]); a.set_xticklabels(["7:00", "7:30", "8:00", "8:30", "9:00", "9:30"], fontsize=12)
+    yt = list(range(-95, -74, 5))
+    a.set_yticks(yt); a.set_yticklabels([str(v).replace("-", "−") for v in yt], fontsize=12)
+    a.set_ylabel("受信信号強度 [dBm]", fontsize=13)
+    for s_ in ("top", "right"):
+        a.spines[s_].set_visible(False)
+    fig.subplots_adjust(left=0.07, right=0.98, top=0.97, bottom=0.12)
+    save(fig, "fig_slide_three")
+    plt.close(fig)
+
+
+def main():
+    import matplotlib.pyplot as plt
+    import t29_map as M
+    M._font()
+    J = W.judgement()
+    t, X = W.data()
+    d = np.asarray(t.strftime("%Y-%m-%d"))
+    sec = np.asarray(t.hour * 3600 + t.minute * 60 + t.second)
+    x = X[LINK].astype(float)
+    sd = mlfeat.roll(x.to_frame(), W.L, W.MIN_VALID).std().clip(lower=W.FLOOR_DB)[LINK].values
+    T = float(J["T"][list(J["links"]).index(LINK)])
+    wk = np.isin(d, W.WEEKEND) & (sec >= W.hm("09:00")) & (sec + W.WIN < W.hm("18:40")) & np.isfinite(sd)
+    inper = np.zeros(len(sec), bool)
+    for p, (a, b) in W.PERIODS.items():
+        if p <= 5:
+            inper |= (sec >= W.hm(a)) & (sec + W.WIN <= W.hm(b))
+    cl = np.isin(d, W.CLASS_DAYS) & inper & np.isfinite(sd)
+    N(f"link {LINK}: T {T:.3f} dB; weekend daytime windows {int(wk.sum())}, share above T {100 * (sd[wk] > T).mean():.2f} %; "
+      f"weekday period windows {int(cl.sum())}, share above T {100 * (sd[cl] > T).mean():.2f} %; "
+      f"median SD weekend {np.median(sd[wk]):.3f}, weekday periods {np.median(sd[cl]):.3f}")
+    threshold_fig(plt, d, sec, sd, T, wk, cl)
+    three_fig(plt, t, d, sec, x, sd, T)
+    N.save()
+
+
+if __name__ == "__main__":
+    main()
