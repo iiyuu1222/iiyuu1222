@@ -14,7 +14,10 @@ them); large labels.
                         link also passes over another of the 12 rooms, grey when 5251 is the only one (t100 geometry);
                         rooms 5251, 5351, 5451 in yellow
 
-Output fig_slide_threshold, fig_slide_three, fig_slide_multiroom (.png/.pdf), t106_slide_figs_numbers.txt
+  fig_slide_threshold_ts the right panel of fig_slide_threshold alone (for a 3-minute talk with fewer slides)
+
+Output fig_slide_threshold, fig_slide_threshold_ts, fig_slide_three, fig_slide_multiroom (.png/.pdf),
+t106_slide_figs_numbers.txt
 """
 import os
 
@@ -72,6 +75,36 @@ def threshold_fig(plt, d, sec, sd, T, wk, cl):
             a_.spines[s_].set_visible(False)
     fig.subplots_adjust(left=0.17, right=0.99, top=0.87, bottom=0.17)
     save(fig, "fig_slide_threshold")
+    plt.close(fig)
+
+
+def threshold_ts_fig(plt, d, sec, sd, T):
+    from matplotlib.ticker import NullFormatter
+    fig, b = plt.subplots(figsize=(7.4, 3.7))
+    for day, col, lab in ((DAY, ORANGE, "12/9（水）授業日"), (SUN, BLUE, "12/6（日）")):
+        m = (d == day) & (sec >= W.hm("08:00")) & (sec <= W.hm("14:00"))
+        hh = sec[m] / 3600
+        b.plot(hh, sd[m], color=col, lw=1.6, label=lab)
+        if day == DAY:
+            b.fill_between(hh, T, sd[m], where=sd[m] > T, color=col, alpha=0.25, lw=0)
+    b.axhline(T, color="#111111", lw=1.8, ls=(0, (5, 3)), label=f"T＝{T:.2f} dB")
+    for p in (1, 2, 3):
+        s0, s1 = (W.hm(v) / 3600 for v in W.PERIODS[p])
+        s1 = min(s1, 14.0)
+        b.axvspan(s0, s1, color="#E6E6E6", zorder=0, lw=0)
+        b.text((s0 + s1) / 2, 7.6, f"{p}限", ha="center", va="top", fontsize=12, color="#444444")
+    b.set_yscale("log")
+    b.set_ylim(0.25, 8)
+    b.yaxis.set_minor_formatter(NullFormatter())
+    b.set_yticks([0.3, 0.5, 1, 2, 4]); b.set_yticklabels(["0.3", "0.5", "1", "2", "4"], fontsize=11.5)
+    b.set_xticks(range(8, 15)); b.set_xticklabels([f"{h}:00" for h in range(8, 15)], fontsize=11.5)
+    b.set_xlim(8, 14)
+    b.set_ylabel("10分の窓の SD [dB]", fontsize=12.5)
+    b.legend(frameon=False, fontsize=11.5, loc="upper left", bbox_to_anchor=(-0.02, 1.17), ncol=3, handlelength=2.4, columnspacing=1.2)
+    for s_ in ("top", "right"):
+        b.spines[s_].set_visible(False)
+    fig.subplots_adjust(left=0.11, right=0.99, top=0.86, bottom=0.12)
+    save(fig, "fig_slide_threshold_ts")
     plt.close(fig)
 
 
@@ -184,6 +217,7 @@ def main():
       f"weekday period windows {int(cl.sum())}, share above T {100 * (sd[cl] > T).mean():.2f} %; "
       f"median SD weekend {np.median(sd[wk]):.3f}, weekday periods {np.median(sd[cl]):.3f}")
     threshold_fig(plt, d, sec, sd, T, wk, cl)
+    threshold_ts_fig(plt, d, sec, sd, T)
     three_fig(plt, t, d, sec, x, sd, T)
     multiroom_fig(plt, J)
     N.save()
