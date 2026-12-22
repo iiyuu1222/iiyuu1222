@@ -21,6 +21,8 @@ received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 1
   fig_eq_std    standardisation of each input z (p_ijt or one of the f) with the mean and SD of the training data (same form as Eq. (4)-(6)
                 of the paper; StandardScaler before logistic regression, SVM and the networks, raw input as well)
 
+LATEX: the same equations in plain LaTeX for native PowerPoint equations (pptx_math); the images are their fallback.
+
 Output fig_eq_*.png
 """
 import os
@@ -49,6 +51,26 @@ EQ = {
     "std": r"$z'=\dfrac{z-\bar{z}}{\sigma_z}$",
     "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{444}$",
 }
+
+
+# the same equations in plain LaTeX, for the native PowerPoint equations (pptx_math: LaTeX -> OMML by pandoc); the
+# images above are the fallback of each equation
+LATEX = {
+    "raw": r"\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{148}",
+    "P": r"\mathcal{P}_{ijt}=\left\{p_{ijt},\ p_{ij,t+1},\ \ldots,\ p_{ij,t+w-1}\right\}",
+    "mu": r"\mu_{ijt}",
+    "v": r"v_{ijt}",
+    "sigma": r"\sigma_{ijt}=\sqrt{v_{ijt}}",
+    "T": r"T_{ij}=Q_{0.99}\left(\left\{\sigma_{ijt}\mid t\in\mathcal{T}_0\right\}\right)",
+    "T0": r"\mathcal{T}_0",
+    "m": r"m_{ijt}",
+    "f1": r"f^{(1)}_{ijt}=\ln\frac{\sigma_{ijt}}{T_{ij}}",
+    "f2": r"f^{(2)}_{ijt}=\mu_{ijt}-m_{ijt}",
+    "f3": r"f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}",
+    "std": r"z'=\frac{z-\bar{z}}{\sigma_z}",
+    "in": r"\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{444}",
+}
+assert set(LATEX) == set(EQ)
 
 
 def main():

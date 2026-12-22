@@ -1,0 +1,6 @@
+① train w1+w2 -> w3: weekend days for T ['2026-11-21', '2026-11-22', '2026-11-28', '2026-11-29']
+  received: T of link 9-8 1.704 dB (six days 1.811); median over the 148 links 1.215 (six days 1.371)
+  previous: T of link 9-8 1.704 dB, median 1.216
+  -105: T of link 9-8 6.306 dB, median 5.859
+  nan: T of link 9-8 1.704 dB, median 1.215
+  ① done
