@@ -1,3 +1,4 @@
-link 9-8: T 1.811 dB; weekend daytime windows 5706, share above T 0.96 %; weekday period windows 10556, share above T 29.98 %; median SD weekend 0.437, weekday periods 1.359
-window 2026-12-09 09:20:02: SD 2.291 dB, 揺れ 0.235; morning median -82.0, window mean -83.00, 強さの変化 -1.00 dB; previous window SD 2.783, 直前の10分の揺れ 0.430
+link 9-8: T from the weekends ['2026-11-21', '2026-11-22', '2026-11-28', '2026-11-29'] 1.704 dB (from all six weekend days 1.811 dB)
+test week: weekend daytime windows 1902, share above T 1.79 %; weekday period 1-5 windows 3770, share above T 48.06 %; median SD weekend 0.354, weekday periods 1.667
+window 2026-12-09 09:20:02: SD 2.291 dB, 揺れ 0.296; morning median -82.0, window mean -83.00, 強さの変化 -1.00 dB; previous window SD 2.783, 直前の10分の揺れ 0.490
 links of the 148 over 5251: 23, also over another room: 23; over any room: 46, over two or more: 43

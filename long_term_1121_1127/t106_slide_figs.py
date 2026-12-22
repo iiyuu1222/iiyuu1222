@@ -1,7 +1,8 @@
 """
 t106: two figures for the seminar slides that explain the processed input of the machine learning, drawn exactly as
 the method is now (36-s samples, 10-min windows of 17 samples moved by one sample, SD from the samples received
-(>= 5 of 17, floored at 0.3 dB), one T per link = the 99th percentile of the SD of the weekend daytime windows).
+(>= 5 of 17, floored at 0.3 dB), one T per link = the 99th percentile of the SD of the weekend daytime windows;
+for pattern ① T comes from the weekends of the training weeks 1 and 2 only, the bars are counted on test week 3).
 Example link 9->8 (node 9 inside classroom 5251 -> node 8 in the 2nd-floor central corridor). No titles (the slide has
 them); large labels.
 
@@ -44,9 +45,9 @@ def threshold_fig(plt, d, sec, sd, T, wk, cl):
     for yy, v in zip([1, 0], shares):
         a.text(v + 1.0, yy, f"{v:.2f} %", va="center", fontsize=15)
     a.set_yticks([1, 0])
-    a.set_yticklabels(["平日の授業時間\n（1〜5限）", "土日の昼\n（人がほとんどいない）"], fontsize=13)
-    a.set_xlim(0, 42)
-    a.set_xticks([0, 10, 20, 30, 40]); a.set_xticklabels(["0", "10", "20", "30", "40 %"], fontsize=12)
+    a.set_yticklabels(["第3週の平日の\n授業時間（1〜5限）", "第3週の土日の昼\n（T には使っていない）"], fontsize=13)
+    a.set_xlim(0, 75)
+    a.set_xticks([0, 20, 40, 60]); a.set_xticklabels(["0", "20", "40", "60 %"], fontsize=12)
     a.set_xlabel("$\\sigma$ が $T$ を超えた窓の割合", fontsize=13)
     a.set_ylim(-0.6, 1.6)
     b = ax[1]
@@ -206,15 +207,21 @@ def main():
     sec = np.asarray(t.hour * 3600 + t.minute * 60 + t.second)
     x = X[LINK].astype(float)
     sd = mlfeat.roll(x.to_frame(), W.L, W.MIN_VALID).std().clip(lower=W.FLOOR_DB)[LINK].values
-    T = float(J["T"][list(J["links"]).index(LINK)])
-    wk = np.isin(d, W.WEEKEND) & (sec >= W.hm("09:00")) & (sec + W.WIN < W.hm("18:40")) & np.isfinite(sd)
+    # pattern ① (w1 + w2 -> w3): T from the weekends of the training weeks only (11/21, 22, 28, 29); the bars are
+    # counted on the test week, whose weekend (12/5, 12/6) is not used for T
+    day_ok = (sec >= W.hm("09:00")) & (sec + W.WIN < W.hm("18:40")) & np.isfinite(sd)
+    T_days = W.W1[:2] + W.W2[:2]
+    T = float(np.nanpercentile(sd[np.isin(d, T_days) & day_ok], W.Q))
+    T6 = float(J["T"][list(J["links"]).index(LINK)])
+    wk = np.isin(d, W.W3[:2]) & day_ok
     inper = np.zeros(len(sec), bool)
     for p, (a, b) in W.PERIODS.items():
         if p <= 5:
             inper |= (sec >= W.hm(a)) & (sec + W.WIN <= W.hm(b))
-    cl = np.isin(d, W.CLASS_DAYS) & inper & np.isfinite(sd)
-    N(f"link {LINK}: T {T:.3f} dB; weekend daytime windows {int(wk.sum())}, share above T {100 * (sd[wk] > T).mean():.2f} %; "
-      f"weekday period windows {int(cl.sum())}, share above T {100 * (sd[cl] > T).mean():.2f} %; "
+    cl = np.isin(d, W.W3[2:]) & inper & np.isfinite(sd)
+    N(f"link {LINK}: T from the weekends {T_days} {T:.3f} dB (from all six weekend days {T6:.3f} dB)")
+    N(f"test week: weekend daytime windows {int(wk.sum())}, share above T {100 * (sd[wk] > T).mean():.2f} %; "
+      f"weekday period 1-5 windows {int(cl.sum())}, share above T {100 * (sd[cl] > T).mean():.2f} %; "
       f"median SD weekend {np.median(sd[wk]):.3f}, weekday periods {np.median(sd[cl]):.3f}")
     threshold_fig(plt, d, sec, sd, T, wk, cl)
     threshold_ts_fig(plt, d, sec, sd, T)
