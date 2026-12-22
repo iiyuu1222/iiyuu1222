@@ -9,11 +9,12 @@ received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 1
   fig_eq_raw    raw input x_t = (p_ijt) over the 148 links (paper Eq. (7) on the 148 links)
   fig_eq_P      the window of Eq. (2) of the paper. Written for the missing values filled with the previous
                 value (p_ijt of Eq. (1)), so every window has w values (the "直前の値" treatment of t96)
-  fig_eq_mu     mean of the w values of the window
-  fig_eq_sigma  SD of the w values of the window (floored at 0.3 dB in the code, written on the slide)
+  fig_eq_mu     mean of the w values of the window (written out: no extra index such as t' or k)
+  fig_eq_v      variance of the window (v_ijt of the paper), written out
+  fig_eq_sigma  SD = square root of v (floored at 0.3 dB in the code, written on the slide)
   fig_eq_T      T_ij = 99th percentile of sigma over T_0 (windows inside 9:00-18:40 of the six weekend days)
   fig_eq_f1     揺れ          f1 = ln(sigma / T)
-  fig_eq_f2     強さの変化    f2 = mu - median of the same day's 7:00-8:30 values (M_t)
+  fig_eq_f2     強さの変化    f2 = mu - m, m = median of p of the same day's 7:00-8:30 (defined in words on the slide)
   fig_eq_f3     直前の10分の揺れ f3 at t = f1 at t - w + 1 (the window that ends where this one starts)
   fig_eq_in     the processed input: 148 links x 3 = 444 values
   fig_eq_std    standardisation of each input z (p_ijt or one of the f) with the mean and SD of the training data (same form as Eq. (4)-(6)
@@ -32,17 +33,18 @@ plt.rcParams["mathtext.fontset"] = "stix"
 EQ = {
     # notation of the system model of the journal paper: directed link (i, j) in E, time slot t (Delta t = 36 s),
     # s_ijt = 1 when the message is received, p*_ijt its RSSI, p_ijt the RSSI complemented with the previous value,
-    # window size w = 17, sliding step delta = 1; E' = the 148 links usable in all three weeks
-    "raw": r"$\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{148}$",
+    # window size w = 17, sliding step delta = 1; E_u = the 148 links usable in all three weeks
+    "raw": r"$\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{148}$",
     "P": r"$\mathcal{P}_{ijt}=\left\{\,p_{ijt},\ p_{ij,t+1},\ \ldots,\ p_{ij,t+w-1}\,\right\}$",
-    "mu": r"$\mu_{ijt}=\dfrac{1}{w}\sum_{t'=t}^{t+w-1}p_{ijt'}$",
-    "sigma": r"$\sigma_{ijt}=\sqrt{\dfrac{1}{w-1}\sum_{t'=t}^{t+w-1}\left(p_{ijt'}-\mu_{ijt}\right)^2}$",
+    "mu": r"$\mu_{ijt}=\dfrac{p_{ijt}+p_{ij,t+1}+\cdots+p_{ij,t+w-1}}{w}$",
+    "v": r"$v_{ijt}=\dfrac{(p_{ijt}-\mu_{ijt})^2+\cdots+(p_{ij,t+w-1}-\mu_{ijt})^2}{w-1}$",
+    "sigma": r"$\sigma_{ijt}=\sqrt{v_{ijt}}$",
     "T": r"$T_{ij}=P_{99}\left\{\,\sigma_{ijt}\ \middle|\ t\in\mathcal{T}_0\,\right\}$",
     "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
-    "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-\mathrm{med}\left\{\,p_{ijt'}\ \middle|\ t'\in\mathcal{M}_t\,\right\}$",
+    "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-m_{ijt}$",
     "f3": r"$f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}$",
     "std": r"$z'=\dfrac{z-\bar{z}}{\sigma_z}$",
-    "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{444}$",
+    "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{444}$",
 }
 
 
