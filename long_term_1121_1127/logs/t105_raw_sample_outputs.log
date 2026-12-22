@@ -1,0 +1,6 @@
+input: 15015 samples x 148 values (148 links)
+①: usual 80.18 %, logistic 67.37 %, tree 62.41 %, rf 65.57 %, xgb 68.31 %, lgbm 68.27 %, mlp 71.30 % (55555 room-samples)
+②: usual 80.84 %, logistic 70.45 %, tree 64.12 %, rf 72.21 %, xgb 70.82 %, lgbm 70.88 %, mlp 72.05 % (55722 room-samples)
+③: usual 80.66 %, logistic 68.31 %, tree 61.31 %, rf 67.17 %, xgb 69.03 %, lgbm 69.77 %, mlp 69.89 % (56055 room-samples)
+④: usual 80.84 %, logistic 66.21 %, tree 60.03 %, rf 67.58 %, xgb 66.29 %, lgbm 65.66 %, mlp 67.49 % (55722 room-samples)
+⑤: usual 80.18 %, logistic 62.31 %, tree 58.94 %, rf 64.69 %, xgb 64.18 %, lgbm 64.13 %, mlp 67.06 % (55555 room-samples)
