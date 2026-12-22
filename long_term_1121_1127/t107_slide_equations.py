@@ -7,7 +7,8 @@ LaTeX look) at 18 pt and 300 dpi with a transparent background, so an image put 
 Notation as the system model of the journal paper (directed link (i, j), time slot t of 36 s, reception s_ijt,
 received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 17, sliding step 1):
   fig_eq_raw    raw input x_t = (p_ijt) over the 148 links (paper Eq. (7) on the 148 links)
-  fig_eq_K      the received slots of the window starting at t (|K| >= 5 for the SD to be computed)
+  fig_eq_K      the received slots of the window starting at t, as offsets k = 0..w-1 (t+k, as Eq. (3) of the
+                paper; |K| >= 5 for the SD to be computed)
   fig_eq_mu     mean of the received RSSI of the window
   fig_eq_sigma  SD of the received RSSI of the window (floored at 0.3 dB in the code, written on the slide)
   fig_eq_T      T_ij = 99th percentile of sigma over T_0 (windows inside 9:00-18:40 of the six weekend days)
@@ -31,12 +32,12 @@ EQ = {
     # s_ijt = 1 when the message is received, p*_ijt its RSSI, p_ijt the RSSI complemented with the previous value,
     # window size w = 17, sliding step delta = 1; E' = the 148 links usable in all three weeks
     "raw": r"$\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{148}$",
-    "K": r"$\mathcal{K}_{ijt}=\left\{\,k\ \middle|\ t\leq k\leq t+w-1,\ s_{ijk}=1\,\right\}$",
-    "mu": r"$\mu_{ijt}=\dfrac{1}{|\mathcal{K}_{ijt}|}\sum_{k\in\mathcal{K}_{ijt}}p^{*}_{ijk}$",
-    "sigma": r"$\sigma_{ijt}=\sqrt{\dfrac{1}{|\mathcal{K}_{ijt}|-1}\sum_{k\in\mathcal{K}_{ijt}}\left(p^{*}_{ijk}-\mu_{ijt}\right)^2}$",
+    "K": r"$\mathcal{K}_{ijt}=\left\{\,k\ \middle|\ 0\leq k\leq w-1,\ s_{ij,t+k}=1\,\right\}$",
+    "mu": r"$\mu_{ijt}=\dfrac{1}{|\mathcal{K}_{ijt}|}\sum_{k\in\mathcal{K}_{ijt}}p^{*}_{ij,t+k}$",
+    "sigma": r"$\sigma_{ijt}=\sqrt{\dfrac{1}{|\mathcal{K}_{ijt}|-1}\sum_{k\in\mathcal{K}_{ijt}}\left(p^{*}_{ij,t+k}-\mu_{ijt}\right)^2}$",
     "T": r"$T_{ij}=P_{99}\left\{\,\sigma_{ijt}\ \middle|\ t\in\mathcal{T}_0\,\right\}$",
     "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
-    "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-\mathrm{med}\left\{\,p^{*}_{ijk}\ \middle|\ k\in\mathcal{M}_t,\ s_{ijk}=1\,\right\}$",
+    "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-\mathrm{med}\left\{\,p^{*}_{ijt'}\ \middle|\ t'\in\mathcal{M}_t,\ s_{ijt'}=1\,\right\}$",
     "f3": r"$f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}$",
     "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{444}$",
 }
