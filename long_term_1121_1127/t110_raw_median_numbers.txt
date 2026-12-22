@@ -1,0 +1,3 @@
+raw samples (15015, 148), missing 5.57 %
+  ① done
+[raw median] pattern ① only (run stopped after ① on request): logistic 67.01 %, tree 61.21 %, rf 65.12 %, xgb 68.34 %, lgbm 67.61 %, mlp 71.18 %

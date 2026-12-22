@@ -1,6 +1,7 @@
 """
 t109: the accuracy tables of the answers every 36 s as an Excel workbook, plain tables to copy into slides or papers.
-Raw input: t95 (missing = last value received) and t96 (missing = -105 dBm, missing left as NaN).
+Raw input: t110 (missing = training median of the link), t95 (missing = last value received) and t96 (missing =
+-105 dBm, missing left as NaN).
 Threshold method: t108 (T from the weekends of the training weeks only), all four missing-value treatments.
 Accuracy = correct answers / answers over the test windows (or samples) of the 12 rooms, in %.
 
@@ -30,8 +31,9 @@ def tables():
     t95 = read("t95_per_window.csv")
     t96 = read("t96_per_window_missing.csv")
     t108 = read("t108_T_train_weekends.csv")
-    raw = {"直前の値": t95[t95.variant == "raw sample"], "−105 dBm": t96[t96.variant == "raw -105"],
-           "NaN": t96[t96.variant == "raw none"]}
+    t110 = read("t110_raw_median.csv")
+    raw = {"中央値で埋める": t110[t110.variant == "raw median"], "直前の値": t95[t95.variant == "raw sample"],
+           "−105 dBm": t96[t96.variant == "raw -105"], "NaN": t96[t96.variant == "raw none"]}
     thr = {"受け取れた値だけ": t108[t108.variant == "received"], "直前の値": t108[t108.variant == "previous"],
            "−105 dBm": t108[t108.variant == "-105"], "NaN": t108[t108.variant == "nan"]}
     return raw, thr
@@ -70,6 +72,7 @@ def main():
     r = put_table(ws, r + 1, 1, "閾値を用いた方法（3つの値，444個）　第1・2週で学習 → 第3週でテスト　正解率 [%]", ["モデル"] + list(thr),
                   [[ja] + [acc(z, k, "①") for z in thr.values()] for k, ja in MODELS])
     ws.cell(r + 1, 1, "列は欠損値の扱い方．−：NaN のまま扱えるのは木のモデルだけ．閾値 T は学習週の土日だけから決めた値．").font = Font(name=FONT, size=10)
+    ws.cell(r + 2, 1, "中央値で埋める：欠けた値を学習データでのその成分の中央値で埋める．閾値を用いた方法の「受け取れた値だけ」も，計算できなかった成分を同じように埋めている．").font = Font(name=FONT, size=10)
     # sheets 2 and 3: all patterns
     for name, group in (("生データ_全パターン", raw), ("閾値_全パターン", thr)):
         ws = wb.create_sheet(name)
@@ -78,6 +81,8 @@ def main():
             r = put_table(ws, r, 1, f"{'生データ' if group is raw else '閾値を用いた方法'}　欠損値：{treat}　正解率 [%]",
                           ["モデル"] + PATS, [[ja] + [acc(z, k, p) for p in PATS] for k, ja in MODELS]) + 1
         ws.cell(r, 1, "−：その扱い方では使えないモデル．パターンは「学習とテストの組」のシート．").font = Font(name=FONT, size=10)
+        if group is raw:
+            ws.cell(r + 1, 1, "中央値で埋めるは①だけ計算した（②〜⑤は −）．").font = Font(name=FONT, size=10)
     # sheet 4: patterns
     ws = wb.create_sheet("学習とテストの組")
     put_table(ws, 1, 1, "学習とテストの組", ["パターン", "学習", "テスト", "閾値 T に使った土日"],
@@ -85,7 +90,7 @@ def main():
                ["③", "第2・3週", "第1週", "11/28, 29, 12/5, 6"], ["④", "第1週", "第2週", "11/21, 22"],
                ["⑤", "第1週", "第3週", "11/21, 22"]])
     ws.cell(9, 1, "36秒ごとに12部屋それぞれの授業の有無を判定．正解率は12部屋のテストの答え全体で計算．").font = Font(name=FONT, size=10)
-    ws.cell(10, 1, "出典：t95_per_window.csv，t96_per_window_missing.csv（生データ），t108_T_train_weekends.csv（閾値を用いた方法）").font = Font(name=FONT, size=10)
+    ws.cell(10, 1, "出典：t110_raw_median.csv，t95_per_window.csv，t96_per_window_missing.csv（生データ），t108_T_train_weekends.csv（閾値を用いた方法）").font = Font(name=FONT, size=10)
     for w in wb.worksheets:
         w.column_dimensions["A"].width = 22
         for col in "BCDEFG":
