@@ -16,6 +16,8 @@ received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 1
   fig_eq_f2     強さの変化    f2 = mu - median of the same day's 7:00-8:30 values (M_t)
   fig_eq_f3     直前の10分の揺れ f3 at t = f1 at t - w + 1 (the window that ends where this one starts)
   fig_eq_in     the processed input: 148 links x 3 = 444 values
+  fig_eq_std    standardisation of each input z (p_ijt or one of the f) with the mean and SD of the training data (same form as Eq. (4)-(6)
+                of the paper; StandardScaler before logistic regression, SVM and the networks, raw input as well)
 
 Output fig_eq_*.png
 """
@@ -39,6 +41,7 @@ EQ = {
     "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
     "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-\mathrm{med}\left\{\,p_{ijt'}\ \middle|\ t'\in\mathcal{M}_t\,\right\}$",
     "f3": r"$f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}$",
+    "std": r"$z'=\dfrac{z-\bar{z}}{\sigma_z}$",
     "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{444}$",
 }
 
