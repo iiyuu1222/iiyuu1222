@@ -47,7 +47,7 @@ def threshold_fig(plt, d, sec, sd, T, wk, cl):
     a.set_yticklabels(["平日の授業時間\n（1〜5限）", "土日の昼\n（人がほとんどいない）"], fontsize=13)
     a.set_xlim(0, 42)
     a.set_xticks([0, 10, 20, 30, 40]); a.set_xticklabels(["0", "10", "20", "30", "40 %"], fontsize=12)
-    a.set_xlabel("SD が T を超えた窓の割合", fontsize=13)
+    a.set_xlabel("$\\sigma$ が $T$ を超えた窓の割合", fontsize=13)
     a.set_ylim(-0.6, 1.6)
     b = ax[1]
     for day, col, lab in ((DAY, ORANGE, "12/9（水）授業日"), (SUN, BLUE, "12/6（日）")):
@@ -56,7 +56,7 @@ def threshold_fig(plt, d, sec, sd, T, wk, cl):
         b.plot(hh, sd[m], color=col, lw=1.8, label=lab)
         if day == DAY:
             b.fill_between(hh, T, sd[m], where=sd[m] > T, color=col, alpha=0.25, lw=0)
-    b.axhline(T, color="#111111", lw=2.0, ls=(0, (5, 3)), label=f"T＝{T:.2f} dB")
+    b.axhline(T, color="#111111", lw=2.0, ls=(0, (5, 3)), label=f"$T$＝{T:.2f} dB")
     for p in (1, 2, 3):
         s0, s1 = (W.hm(v) / 3600 for v in W.PERIODS[p])
         s1 = min(s1, 14.0)
@@ -68,7 +68,7 @@ def threshold_fig(plt, d, sec, sd, T, wk, cl):
     b.set_yticks([0.3, 0.5, 1, 2, 4]); b.set_yticklabels(["0.3", "0.5", "1", "2", "4"], fontsize=12)
     b.set_xticks(range(8, 15)); b.set_xticklabels([f"{h}:00" for h in range(8, 15)], fontsize=12)
     b.set_xlim(8, 14)
-    b.set_ylabel("10分の窓の SD [dB]", fontsize=13)
+    b.set_ylabel("窓の標準偏差 $\\sigma$ [dB]", fontsize=13)
     b.legend(frameon=False, fontsize=12, loc="upper left", bbox_to_anchor=(0.0, 1.15), ncol=3, handlelength=2.6)
     for a_ in ax:
         for s_ in ("top", "right"):
@@ -87,7 +87,7 @@ def threshold_ts_fig(plt, d, sec, sd, T):
         b.plot(hh, sd[m], color=col, lw=1.6, label=lab)
         if day == DAY:
             b.fill_between(hh, T, sd[m], where=sd[m] > T, color=col, alpha=0.25, lw=0)
-    b.axhline(T, color="#111111", lw=1.8, ls=(0, (5, 3)), label=f"T＝{T:.2f} dB")
+    b.axhline(T, color="#111111", lw=1.8, ls=(0, (5, 3)), label=f"$T$＝{T:.2f} dB")
     for p in (1, 2, 3):
         s0, s1 = (W.hm(v) / 3600 for v in W.PERIODS[p])
         s1 = min(s1, 14.0)
@@ -99,7 +99,7 @@ def threshold_ts_fig(plt, d, sec, sd, T):
     b.set_yticks([0.3, 0.5, 1, 2, 4]); b.set_yticklabels(["0.3", "0.5", "1", "2", "4"], fontsize=11.5)
     b.set_xticks(range(8, 15)); b.set_xticklabels([f"{h}:00" for h in range(8, 15)], fontsize=11.5)
     b.set_xlim(8, 14)
-    b.set_ylabel("10分の窓の SD [dB]", fontsize=12.5)
+    b.set_ylabel("窓の標準偏差 $\\sigma$ [dB]", fontsize=12.5)
     b.legend(frameon=False, fontsize=11.5, loc="upper left", bbox_to_anchor=(-0.02, 1.17), ncol=3, handlelength=2.4, columnspacing=1.2)
     for s_ in ("top", "right"):
         b.spines[s_].set_visible(False)

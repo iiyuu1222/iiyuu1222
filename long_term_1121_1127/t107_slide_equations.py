@@ -4,13 +4,17 @@ math only (the Japanese labels are written on the slide in its own font). Render
 LaTeX look) at 18 pt and 300 dpi with a transparent background, so an image put on a slide at its natural size has
 18-pt characters.
 
-  fig_eq_sd    SD of the 10-min window of link l starting at sample t (K = the received samples of the 17, |K| >= 5;
-               in the code the SD is floored at 0.3 dB, written on the slide)
-  fig_eq_T     T_l = 99th percentile of the SD over the weekend daytime windows W
-  fig_eq_x1    揺れ          x1 = ln(SD / T) (natural logarithm, np.log in the code)
-  fig_eq_x2    強さの変化    x2 = window mean - median of the same day's 7:00-8:30 samples M
-  fig_eq_x3    直前の10分の揺れ x3(t) = x1(t - 16)
-  fig_eq_in    the input vector of one decision: 148 links x 3 = 444 values
+Notation as the system model of the journal paper (directed link (i, j), time slot t of 36 s, reception s_ijt,
+received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 17, sliding step 1):
+  fig_eq_raw    raw input x_t = (p_ijt) over the 148 links (paper Eq. (7) on the 148 links)
+  fig_eq_K      the received slots of the window starting at t (|K| >= 5 for the SD to be computed)
+  fig_eq_mu     mean of the received RSSI of the window
+  fig_eq_sigma  SD of the received RSSI of the window (floored at 0.3 dB in the code, written on the slide)
+  fig_eq_T      T_ij = 99th percentile of sigma over T_0 (windows inside 9:00-18:40 of the six weekend days)
+  fig_eq_f1     揺れ          f1 = ln(sigma / T)
+  fig_eq_f2     強さの変化    f2 = mu - median of the received RSSI of the same day's 7:00-8:30 (M_t)
+  fig_eq_f3     直前の10分の揺れ f3 at t = f1 at t - w + 1 (the window that ends where this one starts)
+  fig_eq_in     the processed input: 148 links x 3 = 444 values
 
 Output fig_eq_*.png
 """
@@ -23,12 +27,18 @@ import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__))
 plt.rcParams["mathtext.fontset"] = "stix"
 EQ = {
-    "sd": r"$\mathrm{SD}_\ell(t)=\sqrt{\dfrac{1}{|K|-1}\sum_{k\in K}\left(r_\ell(k)-\bar{r}_\ell(t)\right)^2}$",
-    "T": r"$T_\ell=P_{99}\left\{\,\mathrm{SD}_\ell(t)\ \middle|\ t\in W\,\right\}$",
-    "x1": r"$x^{(1)}_\ell(t)=\ln\dfrac{\mathrm{SD}_\ell(t)}{T_\ell}$",
-    "x2": r"$x^{(2)}_\ell(t)=\bar{r}_\ell(t)-\mathrm{med}\left\{\,r_\ell(k)\ \middle|\ k\in M\,\right\}$",
-    "x3": r"$x^{(3)}_\ell(t)=x^{(1)}_\ell(t-16)$",
-    "in": r"$\boldsymbol{x}(t)=\left[\,x^{(1)}_\ell(t),\ x^{(2)}_\ell(t),\ x^{(3)}_\ell(t)\,\right]_{\ell=1,\ldots,148}\in\mathbb{R}^{444}$",
+    # notation of the system model of the journal paper: directed link (i, j) in E, time slot t (Delta t = 36 s),
+    # s_ijt = 1 when the message is received, p*_ijt its RSSI, p_ijt the RSSI complemented with the previous value,
+    # window size w = 17, sliding step delta = 1; E' = the 148 links usable in all three weeks
+    "raw": r"$\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{148}$",
+    "K": r"$\mathcal{K}_{ijt}=\left\{\,k\ \middle|\ t\leq k\leq t+w-1,\ s_{ijk}=1\,\right\}$",
+    "mu": r"$\mu_{ijt}=\dfrac{1}{|\mathcal{K}_{ijt}|}\sum_{k\in\mathcal{K}_{ijt}}p^{*}_{ijk}$",
+    "sigma": r"$\sigma_{ijt}=\sqrt{\dfrac{1}{|\mathcal{K}_{ijt}|-1}\sum_{k\in\mathcal{K}_{ijt}}\left(p^{*}_{ijk}-\mu_{ijt}\right)^2}$",
+    "T": r"$T_{ij}=P_{99}\left\{\,\sigma_{ijt}\ \middle|\ t\in\mathcal{T}_0\,\right\}$",
+    "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
+    "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-\mathrm{med}\left\{\,p^{*}_{ijk}\ \middle|\ k\in\mathcal{M}_t,\ s_{ijk}=1\,\right\}$",
+    "f3": r"$f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}$",
+    "in": r"$\mathbf{f}_t=\left(f^{(1)}_{ijt},\ f^{(2)}_{ijt},\ f^{(3)}_{ijt}\right)_{(i,j)\in\mathcal{E}'}\in\mathbb{R}^{444}$",
 }
 
 
@@ -36,7 +46,7 @@ def main():
     for k, eq in EQ.items():
         fig = plt.figure(figsize=(8, 1.2))
         fig.text(0.0, 0.5, eq, fontsize=18, va="center", ha="left")
-        fig.savefig(os.path.join(HERE, f"fig_eq_{k}.png"), dpi=300, transparent=True, bbox_inches="tight", pad_inches=0.03)
+        fig.savefig(os.path.join(HERE, f"fig_eq_{k}.png"), dpi=300, transparent=True, bbox_inches="tight", pad_inches=0.07)
         plt.close(fig)
         print(k)
 
