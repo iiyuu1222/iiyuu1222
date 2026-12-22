@@ -9,9 +9,8 @@ received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 1
   fig_eq_raw    raw input x_t = (p_ijt) over the 148 links (paper Eq. (7) on the 148 links)
   fig_eq_P      the window of Eq. (2) of the paper. Written for the missing values filled with the previous
                 value (p_ijt of Eq. (1)), so every window has w values (the "直前の値" treatment of t96)
-  fig_eq_mu     mean of the w values of the window (written out: no extra index such as t' or k)
-  fig_eq_v      variance of the window (v_ijt of the paper), written out
-  fig_eq_sigma  SD = square root of v (floored at 0.3 dB in the code, written on the slide)
+  fig_eq_mu, fig_eq_v, fig_eq_sigma  mean, variance and SD of the window P_ijt, named only (as the paper names mu and v in words);
+                the SD is floored at 0.3 dB in the code, written on the slide
   fig_eq_T      T_ij = 99th percentile of sigma over T_0 (windows inside 9:00-18:40 of the six weekend days)
   fig_eq_f1     揺れ          f1 = ln(sigma / T)
   fig_eq_f2     強さの変化    f2 = mu - m, m = median of p of the same day's 7:00-8:30 (defined in words on the slide)
@@ -36,8 +35,8 @@ EQ = {
     # window size w = 17, sliding step delta = 1; E_u = the 148 links usable in all three weeks
     "raw": r"$\mathbf{x}_t=\left(p_{ijt}\right)_{(i,j)\in\mathcal{E}_\mathrm{u}}\in\mathbb{R}^{148}$",
     "P": r"$\mathcal{P}_{ijt}=\left\{\,p_{ijt},\ p_{ij,t+1},\ \ldots,\ p_{ij,t+w-1}\,\right\}$",
-    "mu": r"$\mu_{ijt}=\dfrac{p_{ijt}+p_{ij,t+1}+\cdots+p_{ij,t+w-1}}{w}$",
-    "v": r"$v_{ijt}=\dfrac{(p_{ijt}-\mu_{ijt})^2+\cdots+(p_{ij,t+w-1}-\mu_{ijt})^2}{w-1}$",
+    "mu": r"$\mu_{ijt}$",
+    "v": r"$v_{ijt}$",
     "sigma": r"$\sigma_{ijt}=\sqrt{v_{ijt}}$",
     "T": r"$T_{ij}=P_{99}\left\{\,\sigma_{ijt}\ \middle|\ t\in\mathcal{T}_0\,\right\}$",
     "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
