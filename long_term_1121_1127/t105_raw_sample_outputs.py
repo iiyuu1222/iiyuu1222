@@ -9,6 +9,7 @@ for every room and every 36-s sample of the test week is written out, for all fi
            the period the sample lies in (class = 1, no booking = 0, other bookings left out)
   models   logistic, tree, rf, xgb, lgbm (one per room), mlp (one network, 12 outputs), usual (no radio); settings t77
 
+Also ml_data/生データ148次元_36秒ごとの答え.xlsx (answers_xlsx(): per sample the 12-digit 0/1 answer of each model).
 Output t105_raw_sample_outputs.csv.gz (pattern, day, time, period, per room: truth and the probability of each model),
 fig_raw_sample_outputs.pdf (one page per pattern: the MLP probability every 36 s for the 12 rooms and the
 bookings; page ① also as fig_raw_sample_outputs_pattern1 .png/.pdf), t105_raw_sample_outputs_numbers.txt
@@ -138,3 +139,27 @@ if __name__ == "__main__":
         figure(R)
     else:
         main()
+
+
+def answers_xlsx():
+    """one sheet per pattern: per 36-s sample the 12-digit answer of each model (rooms in the order of ROOMS) and the truth"""
+    R = pd.read_csv(os.path.join(W.HERE, "t105_raw_sample_outputs.csv.gz"), dtype={"day": str})
+    names = {"usual": "電波なし", "logistic": "ロジスティック回帰", "tree": "決定木", "rf": "ランダムフォレスト", "xgb": "XGBoost",
+             "lgbm": "LightGBM", "mlp": "全結合ネットワーク"}
+    path = os.path.join(W.HERE, "ml_data", "生データ148次元_36秒ごとの答え.xlsx")
+    with pd.ExcelWriter(path) as xw:
+        pd.DataFrame({"説明": [
+            "入力：36 秒ごとの 1 サンプル＝148 本のリンクの受信信号強度（dBm、欠けたところは直前の値）。",
+            "出力：12 部屋それぞれの「授業ありの確率」を 0.5 で区切った 0/1 を、次の部屋の順に 12 桁で並べた。",
+            "部屋の順：" + "、".join(ROOMS),
+            "正解：1＝授業、0＝予約なし、-＝ほかの予約（数えない）。",
+            "パターン：① 第1・2週で学習→第3週、② 第1・3週→第2週、③ 第2・3週→第1週、④ 第1週→第2週、⑤ 第1週→第3週。",
+            "確率そのものは t105_raw_sample_outputs.csv.gz。"]}).to_excel(xw, sheet_name="説明", index=False)
+        for pj in T95.PAT_JA:
+            D = R[R.pattern == pj]
+            out = pd.DataFrame({"日付": D.day, "時刻": D.time, "時限": D.period})
+            out["正解"] = ["".join("-" if v < 0 else str(int(v)) for v in row) for row in D[[f"{r}|truth" for r in ROOMS]].values]
+            for k, nm in names.items():
+                out[nm] = ["".join(str(int(v >= 0.5)) for v in row) for row in D[[f"{r}|{k}" for r in ROOMS]].values]
+            out.to_excel(xw, sheet_name=f"パターン{pj}", index=False)
+    return path
