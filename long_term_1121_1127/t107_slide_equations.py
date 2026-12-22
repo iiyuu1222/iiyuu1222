@@ -13,6 +13,7 @@ received RSSI p*_ijt, complemented RSSI p_ijt (paper Eq. (1)), window size w = 1
                 the SD is floored at 0.3 dB in the code, written on the slide
   fig_eq_T      T_ij = Q_0.99 (quantile function, the 99th percentile) of sigma over T_0; P is not used as it is the
                 letter of the window and the RSSI (windows inside 9:00-18:40 of the six weekend days)
+  fig_eq_T0, fig_eq_m  the symbols alone, for their definitions in words on the slide
   fig_eq_f1     揺れ          f1 = ln(sigma / T)
   fig_eq_f2     強さの変化    f2 = mu - m, m = median of p of the same day's 7:00-8:30 (defined in words on the slide)
   fig_eq_f3     直前の10分の揺れ f3 at t = f1 at t - w + 1 (the window that ends where this one starts)
@@ -40,6 +41,8 @@ EQ = {
     "v": r"$v_{ijt}$",
     "sigma": r"$\sigma_{ijt}=\sqrt{v_{ijt}}$",
     "T": r"$T_{ij}=Q_{0.99}\left(\left\{\,\sigma_{ijt}\ \middle|\ t\in\mathcal{T}_0\,\right\}\right)$",
+    "T0": r"$\mathcal{T}_0$",
+    "m": r"$m_{ijt}$",
     "f1": r"$f^{(1)}_{ijt}=\ln\dfrac{\sigma_{ijt}}{T_{ij}}$",
     "f2": r"$f^{(2)}_{ijt}=\mu_{ijt}-m_{ijt}$",
     "f3": r"$f^{(3)}_{ijt}=f^{(1)}_{ij,t-w+1}$",
