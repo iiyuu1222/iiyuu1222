@@ -1,0 +1,11 @@
+inputs: table (90, 444) (periods x values), series (90, 296, 183) (periods x channels x steps)
+[usual] accuracy 80.18 % (333 room-periods); distinct probabilities 17
+[logistic] accuracy 81.68 % (333 room-periods); distinct probabilities 321
+[tree] accuracy 71.17 % (333 room-periods); distinct probabilities 13
+[rf] accuracy 81.08 % (333 room-periods); distinct probabilities 211
+[xgb] accuracy 82.28 % (333 room-periods); distinct probabilities 327
+[lgbm] accuracy 80.18 % (333 room-periods); distinct probabilities 192
+[svm] accuracy 76.58 % (333 room-periods); distinct probabilities 324
+[mlp] accuracy 80.78 % (333 room-periods); distinct probabilities 323
+[cnn] accuracy 80.48 % (333 room-periods); distinct probabilities 297
+[gru] accuracy 78.68 % (333 room-periods); distinct probabilities 322
