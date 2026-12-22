@@ -10,7 +10,11 @@ them); large labels.
   fig_slide_three       the three values of one window on 12/9: 揺れ = log(SD/T) of the window, 強さの変化 = window
                         mean minus the 7:00-8:30 median of the same day, 直前の10分の揺れ = 揺れ of the window just before
 
-Output fig_slide_threshold, fig_slide_three (.png/.pdf), t106_slide_figs_numbers.txt
+  fig_slide_multiroom   the building seen from the side: the links of the 148 that pass over classroom 5251, red when the
+                        link also passes over another of the 12 rooms, grey when 5251 is the only one (t100 geometry);
+                        rooms 5251, 5351, 5451 in yellow
+
+Output fig_slide_threshold, fig_slide_three, fig_slide_multiroom (.png/.pdf), t106_slide_figs_numbers.txt
 """
 import os
 
@@ -119,6 +123,47 @@ def three_fig(plt, t, d, sec, x, sd, T):
     plt.close(fig)
 
 
+def multiroom_fig(plt, J):
+    import matplotlib.patches as mp
+    import t29_map as M
+    import t44_video_lines3d as L4
+    import t46_rooms_all as R46
+    import t47_room_links_check as T47
+    O = pd.read_csv(os.path.join(W.HERE, "t100_room_links_status.csv"), dtype={"room": str})
+    over = O[O.week == "w1"].groupby("link").room.apply(set).to_dict()
+    use = set(J["links"][J["all"]])
+    links = sorted(l for l in use if "5251" in over.get(l, set()))
+    multi = [l for l in links if len(over[l]) >= 2]
+    N(f"links of the 148 over 5251: {len(links)}, also over another room: {len(multi)}; over any room: "
+      f"{sum(1 for l in use if over.get(l))}, over two or more: {sum(1 for l in use if len(over.get(l, ())) >= 2)}")
+    fig = plt.figure(figsize=(6.2, 6.0))
+    ax = fig.add_axes([0, 0, 1, 1])
+    n0 = len(ax.patches)
+    M.draw_3d(ax, names=True, fs=7, mute=True, nodes=False, floor_labels=True, floor_fs=15, floor_at=(-182, 30))
+    for ptc in ax.patches[n0:]:
+        if ptc.get_facecolor()[0] > 0.9:
+            ptc.set_facecolor("#eef1f5"); ptc.set_edgecolor("#b9c1cb")
+    sid = {room: sid for f, rs in R46.ROOMS.items() for room, sid in rs}
+    for room, f in (("5251", 2), ("5351", 3), ("5451", 4)):
+        r = T47.shape(sid[room])
+        u, v = M.proj([r["x0"], r["x1"], r["x1"], r["x0"]], [r["y0"], r["y0"], r["y1"], r["y1"]], f)
+        ax.add_patch(mp.Polygon(np.c_[u, v], closed=True, facecolor="#ffd54a", edgecolor="#a16207", lw=1.6, alpha=0.9, zorder=9))
+    pairs = {}
+    for l in links:
+        a, b = map(int, l.split("-"))
+        k = (min(a, b), max(a, b))
+        pairs[k] = pairs.get(k, False) or (l in multi)
+    for (a, b), mul in sorted(pairs.items(), key=lambda kv: kv[1]):
+        pth, _ = L4.path(a, b)
+        ax.plot(pth[:, 0], pth[:, 1], color="#C0262D" if mul else "#9AA4B1", lw=2.0 if mul else 1.4, zorder=14 if mul else 12, alpha=0.9)
+    M.draw_nodes_3d(ax, size=120, fs=7, zorder=30)
+    ax.set_xlim(-262, 312)
+    ax.set_ylim(M.proj(M.XLIM[0], M.YLIM[1], 2)[1] - 10, M.proj(M.XLIM[1], M.YLIM[0], 4)[1] + 14)
+    ax.set_aspect("equal"); ax.axis("off")
+    save(fig, "fig_slide_multiroom")
+    plt.close(fig)
+
+
 def main():
     import matplotlib.pyplot as plt
     import t29_map as M
@@ -141,6 +186,7 @@ def main():
       f"median SD weekend {np.median(sd[wk]):.3f}, weekday periods {np.median(sd[cl]):.3f}")
     threshold_fig(plt, d, sec, sd, T, wk, cl)
     three_fig(plt, t, d, sec, x, sd, T)
+    multiroom_fig(plt, J)
     N.save()
 
 
