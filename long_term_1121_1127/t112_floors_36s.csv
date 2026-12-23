@@ -1,0 +1,85 @@
+set,room,model,links,n,right
+room floor,5241,logistic,12,3620,1659
+room floor,5242,logistic,12,4374,3008
+room floor,5251,logistic,12,4525,3402
+room floor,5261,logistic,12,4224,2301
+room floor,5262,logistic,12,4223,2696
+room floor,5274,logistic,12,4525,3059
+room floor,5341,logistic,20,3922,1981
+room floor,5342,logistic,20,4223,2962
+room floor,5351,logistic,20,4223,2656
+room floor,5374,logistic,20,4223,2667
+room floor,5441,logistic,18,3620,2063
+room floor,5451,logistic,18,4525,3767
+same floor,5241,logistic,50,3620,2221
+same floor,5241,mlp,50,3620,2007
+same floor,5242,logistic,50,4374,2727
+same floor,5242,mlp,50,4374,3401
+same floor,5251,logistic,50,4525,3576
+same floor,5251,mlp,50,4525,3833
+same floor,5261,logistic,50,4224,2478
+same floor,5261,mlp,50,4224,2944
+same floor,5262,logistic,50,4223,2537
+same floor,5262,mlp,50,4223,2677
+same floor,5274,logistic,50,4525,3530
+same floor,5274,mlp,50,4525,3743
+same floor,5341,logistic,50,3922,2620
+same floor,5341,mlp,50,3922,2685
+same floor,5342,logistic,50,4223,2731
+same floor,5342,mlp,50,4223,3432
+same floor,5351,logistic,50,4223,3737
+same floor,5351,mlp,50,4223,3849
+same floor,5374,logistic,50,4223,3107
+same floor,5374,mlp,50,4223,3526
+same floor,5441,logistic,50,3620,2741
+same floor,5441,mlp,50,3620,2703
+same floor,5451,logistic,50,4525,3637
+same floor,5451,mlp,50,4525,3906
+between floors,5241,logistic,98,3620,2014
+between floors,5241,mlp,98,3620,2208
+between floors,5242,logistic,98,4374,2531
+between floors,5242,mlp,98,4374,3371
+between floors,5251,logistic,98,4525,3992
+between floors,5251,mlp,98,4525,3976
+between floors,5261,logistic,98,4224,3200
+between floors,5261,mlp,98,4224,3107
+between floors,5262,logistic,98,4223,2587
+between floors,5262,mlp,98,4223,2865
+between floors,5274,logistic,98,4525,3625
+between floors,5274,mlp,98,4525,3615
+between floors,5341,logistic,98,3922,2741
+between floors,5341,mlp,98,3922,2533
+between floors,5342,logistic,98,4223,3224
+between floors,5342,mlp,98,4223,3264
+between floors,5351,logistic,98,4223,3638
+between floors,5351,mlp,98,4223,3556
+between floors,5374,logistic,98,4223,3602
+between floors,5374,mlp,98,4223,3639
+between floors,5441,logistic,98,3620,2352
+between floors,5441,mlp,98,3620,2479
+between floors,5451,logistic,98,4525,3562
+between floors,5451,mlp,98,4525,3753
+all,5241,logistic,148,3620,2240
+all,5241,mlp,148,3620,2286
+all,5242,logistic,148,4374,2754
+all,5242,mlp,148,4374,3355
+all,5251,logistic,148,4525,4049
+all,5251,mlp,148,4525,4062
+all,5261,logistic,148,4224,3356
+all,5261,mlp,148,4224,3225
+all,5262,logistic,148,4223,2842
+all,5262,mlp,148,4223,3113
+all,5274,logistic,148,4525,3792
+all,5274,mlp,148,4525,3782
+all,5341,logistic,148,3922,3223
+all,5341,mlp,148,3922,2806
+all,5342,logistic,148,4223,3260
+all,5342,mlp,148,4223,3358
+all,5351,logistic,148,4223,3785
+all,5351,mlp,148,4223,3748
+all,5374,logistic,148,4223,3687
+all,5374,mlp,148,4223,3689
+all,5441,logistic,148,3620,2678
+all,5441,mlp,148,3620,2816
+all,5451,logistic,148,4525,3913
+all,5451,mlp,148,4525,3943

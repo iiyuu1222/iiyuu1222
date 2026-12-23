@@ -1,0 +1,9 @@
+① train w1+w2 -> w3: Sundays for T ['2026-11-22', '2026-11-29']
+  received: T of link 9-8 1.998 dB; median over the 148 links 1.185
+  previous: T of link 9-8 1.998 dB
+  -105: T of link 9-8 6.294 dB
+  nan: T of link 9-8 1.998 dB
+[received] logistic 78.80 %, tree 65.97 %, rf 74.41 %, xgb 77.49 %, lgbm 77.39 %, mlp 80.00 %
+[previous] logistic 78.26 %, tree 69.07 %, rf 73.95 %, xgb 77.80 %, lgbm 77.07 %, mlp 79.84 %
+[-105] logistic 74.81 %, tree 61.09 %, rf 72.22 %, xgb 75.56 %, lgbm 75.11 %, mlp 77.48 %
+[nan] tree 64.62 %, rf 73.92 %, xgb 77.45 %, lgbm 77.06 %

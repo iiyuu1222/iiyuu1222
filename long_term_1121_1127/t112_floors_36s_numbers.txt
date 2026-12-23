@@ -1,0 +1,5 @@
+links: same floor 50, between floors 98, all 148
+room floor: logistic 64.15 %
+same floor: logistic 70.96 %, mlp 77.06 %
+between floors: logistic 73.80 %, mlp 76.39 %
+all: logistic 78.80 %, mlp 80.00 %
