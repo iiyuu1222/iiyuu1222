@@ -5,6 +5,8 @@ Raw input: t110 (missing = training median of the link), t95 (missing = last val
 Threshold method: t108 (T from the weekends of the training weeks only), all four missing-value treatments.
 Accuracy = correct answers / answers over the test windows (or samples) of the 12 rooms, in %.
 
+Also pattern ① per room (with the number of test answers and the share of class in the test week).
+
 Output ml_data/正解率_36秒ごと.xlsx
 """
 import os
@@ -37,6 +39,40 @@ def tables():
     thr = {"受け取れた値だけ": t108[t108.variant == "received"], "直前の値": t108[t108.variant == "previous"],
            "−105 dBm": t108[t108.variant == "-105"], "NaN": t108[t108.variant == "nan"]}
     return raw, thr
+
+
+NODE_ROOMS = {"5251", "5351", "5451"}
+
+
+def class_share():
+    """pattern ① test week: per room the number of answers (windows / samples whose period is class or no booking) and
+    the share with a class, for the sliding windows and the raw samples"""
+    import numpy as np
+    import mlfeat
+    import three_weeks as W
+    import t70_room_all_links as T70
+    import t95_per_window as T95
+    mlfeat.ALIGN = "start"
+    J = W.judgement()
+    t, X = W.data()
+    S = W.schedule()
+    links = list(J["links"][np.where(J["all"])[0]])
+    data = T95.build(J, X, links)
+    pmeta = pd.DataFrame([(d_, p_) for d_ in W.CLASS_DAYS for p_ in W.PERIODS], columns=["day", "period"])
+    pmeta["week"] = pmeta.day.map(W.week_of)
+    Yp = T70.labels(S, pmeta)
+    key_p = {(r.day, r.period): i for i, r in enumerate(pmeta.itertuples())}
+    out = {}
+    for kind in ("window slide 3", "raw sample"):
+        meta = data[kind][0]
+        pidx = np.array([key_p[(d_, p_)] for d_, p_ in zip(meta.day, meta.period)])
+        tem = (meta.week == "w3").values
+        out[kind] = {}
+        for room in T70.ROOMS:
+            y = Yp[room][pidx][tem]
+            y = y[y >= 0]
+            out[kind][str(room)] = (int(len(y)), round(100 * float((y == 1).mean()), 2) if len(y) else None)
+    return out
 
 
 def acc(z, model, pat):
@@ -83,6 +119,30 @@ def main():
         ws.cell(r, 1, "−：その扱い方では使えないモデル．パターンは「学習とテストの組」のシート．").font = Font(name=FONT, size=10)
         if group is raw:
             ws.cell(r + 1, 1, "中央値で埋めるは①だけ計算した（②〜⑤は −）．").font = Font(name=FONT, size=10)
+    # sheets: pattern ① per room
+    share = class_share()
+    for name, group, kind in (("①部屋ごと_生データ", raw, "raw sample"), ("①部屋ごと_閾値", thr, "window slide 3")):
+        ws = wb.create_sheet(name)
+        r = 1
+        for treat, z in group.items():
+            z1 = z[z.pattern == "①"]
+            rooms = sorted(z1.room.astype(str).unique())
+            rows = []
+            for room in rooms:
+                zr = z1[z1.room.astype(str) == room]
+                n_, sh = share[kind][room]
+                rows.append([room + ("＊" if room in NODE_ROOMS else ""), n_, sh] +
+                            [round(100 * zr[zr.model == k].right.sum() / zr[zr.model == k].n.sum(), 2) if (zr.model == k).any() else None
+                             for k, _ in MODELS])
+            allz = [round(100 * z1[z1.model == k].right.sum() / z1[z1.model == k].n.sum(), 2) if (z1.model == k).any() else None for k, _ in MODELS]
+            rows.append(["12部屋全体", sum(share[kind][x][0] for x in rooms), round(100 * sum(share[kind][x][0] * share[kind][x][1] / 100 for x in rooms) / sum(share[kind][x][0] for x in rooms), 2)] + allz)
+            r = put_table(ws, r, 1, f"{'生データ' if group is raw else '閾値を用いた方法'}　欠損値：{treat}　①第1・2週→第3週　部屋ごとの正解率 [%]",
+                          ["部屋", "テストの答えの数", "授業ありの割合 [%]"] + [ja for _, ja in MODELS], rows) + 1
+        ws.cell(r, 1, "＊：ノードが部屋の中にある教室．授業ありの割合：テスト週の答えのうち授業ありの割合（いつも「なし」と答えたときの正解率は 100 − この値）．").font = Font(name=FONT, size=10)
+        ws.column_dimensions["B"].width = 12
+        ws.column_dimensions["C"].width = 12
+        for col in "DEFGHI":
+            ws.column_dimensions[col].width = 14
     # sheet 4: patterns
     ws = wb.create_sheet("学習とテストの組")
     put_table(ws, 1, 1, "学習とテストの組", ["パターン", "学習", "テスト", "閾値 T に使った土日"],
