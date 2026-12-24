@@ -83,3 +83,15 @@ all,5441,logistic,148,3620,2678
 all,5441,mlp,148,3620,2816
 all,5451,logistic,148,4525,3913
 all,5451,mlp,148,4525,3943
+room floor,5241,mlp,12,3620,1525
+room floor,5242,mlp,12,4374,3202
+room floor,5251,mlp,12,4525,3906
+room floor,5261,mlp,12,4224,2339
+room floor,5262,mlp,12,4223,2367
+room floor,5274,mlp,12,4525,3513
+room floor,5341,mlp,20,3922,2302
+room floor,5342,mlp,20,4223,3092
+room floor,5351,mlp,20,4223,3140
+room floor,5374,mlp,20,4223,3302
+room floor,5441,mlp,18,3620,2347
+room floor,5451,mlp,18,4525,3736

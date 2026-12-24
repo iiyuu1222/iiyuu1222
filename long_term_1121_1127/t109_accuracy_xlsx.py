@@ -202,8 +202,8 @@ def main():
     rows = [[x.lab] + [round(float(getattr(x, "_" + str(i + 2)) if False else ref.loc[x.Index, c]), 2) for i, c in enumerate(cols)] for x in ref.itertuples()]
     r = put_table(ws, r, 1, "参考：時限ごとの判定（時限の開始30分の時点，ロジスティック回帰，12部屋）の正解率 [%]",
                   ["使うリンク"] + [c.replace(" 正解率(%)", "") for c in cols], rows) + 1
-    note(ws, r, 1, "階をまたぐリンク：2つのノードが別の階にあるリンク．＊：ノードが部屋の中にある教室．全結合ネットワークは12部屋を1つで学習するため，部屋ごとに使うリンクが変わる「部屋のある階だけ」は計算していない．")
-    note(ws, r + 1, 1, "出典：t112_floors_36s.csv（36秒ごと），t74_floors_scores.csv（時限ごと）")
+    note(ws, r, 1, "階をまたぐリンク：2つのノードが別の階にあるリンク．＊：ノードが部屋の中にある教室．全結合ネットワークの「部屋のある階だけ」は，部屋ごとに入力が変わるため，階ごとに1つずつネットワークを作って計算した（入力はその階のリンク，出力はその階の部屋）．")
+    note(ws, r + 1, 1, "出典：t112_floors_36s.csv，t113（36秒ごと），t74_floors_scores.csv（時限ごと）")
     ws.column_dimensions["A"].width = 30
     for col in "BCDEF":
         ws.column_dimensions[col].width = 20
