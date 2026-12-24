@@ -10,6 +10,7 @@ Also whether the links between floors are needed (t112, and t74 per period for r
 Output ml_data/正解率_36秒ごと.xlsx
 """
 import os
+import re
 
 import pandas as pd
 from openpyxl import Workbook
@@ -21,6 +22,7 @@ MODELS = [("logistic", "ロジスティック回帰"), ("tree", "決定木"), ("
           ("lgbm", "LightGBM"), ("mlp", "全結合ネットワーク")]
 PATS = ["①", "②", "③", "④", "⑤"]
 FONT = "Arial"
+JFONT = "BIZ UDPゴシック"
 thin = Side(style="thin", color="000000")
 BOX = Border(left=thin, right=thin, top=thin, bottom=thin)
 
@@ -80,35 +82,68 @@ def acc(z, model, pat):
     return round(100 * a.right.sum() / a.n.sum(), 2) if len(a) else None
 
 
+JP = re.compile(r"[\u2460-\u24ff\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]")
+BLANK = ""          # a cell left empty on purpose (a column the method does not have)
+
+
+def font_for(v, size=11):
+    """as the user's own edit of the workbook: Japanese text in BIZ UDPゴシック, numbers and Latin text in Arial"""
+    return Font(name=JFONT if isinstance(v, str) and JP.search(v) else FONT, size=size)
+
+
+def note(ws, r, c, text, size=10):
+    ws.cell(r, c, text).font = font_for(text, size)
+
+
 def put_table(ws, r0, c0, title, head, rows):
-    ws.cell(r0, c0, title).font = Font(name=FONT, bold=True, size=11)
+    """a table in the style of the user's edit: no fill, a thin line above the header, below the header and below the
+    last row, one vertical line right of the first column; header rows 22 pt, body rows 14 pt; title optional"""
+    if title:
+        note(ws, r0, c0, title, 11)
+        r0 += 1
+    last = r0 + len(rows)
     for j, h in enumerate(head):
-        c = ws.cell(r0 + 1, c0 + j, h)
-        c.font, c.border = Font(name=FONT, size=11), BOX
+        c = ws.cell(r0, c0 + j, h)
+        c.font = font_for(h)
         c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+        c.border = Border(top=thin, bottom=thin, left=thin if j == 1 else None)
+    ws.row_dimensions[r0].height = 22
     for i, row in enumerate(rows):
+        r = r0 + 1 + i
+        ws.row_dimensions[r].height = 14
         for j, v in enumerate(row):
-            c = ws.cell(r0 + 2 + i, c0 + j, "−" if v is None else v)
-            c.font, c.border = Font(name=FONT, size=11), BOX
+            val = None if v is BLANK or v == BLANK else ("−" if v is None else v)
+            c = ws.cell(r, c0 + j, val)
+            c.font = font_for(val)
+            c.border = Border(top=thin if i == 0 else None, bottom=thin if r == last else None,
+                              left=thin if j == 1 else None)
             if j:
                 c.alignment = Alignment(horizontal="center")
                 if isinstance(v, float):
                     c.number_format = "0.00"
-    return r0 + 2 + len(rows) + 1
+                elif isinstance(v, int):
+                    c.number_format = "0"
+    return last + 2
 
 
 def main():
     raw, thr = tables()
     wb = Workbook()
-    # sheet 1: pattern 1, as on the slide
+    # sheet 1: pattern 1, laid out as the user's own edit of this sheet: both tables with the same columns (a method a
+    # table does not have is left empty), no titles, no notes; first the raw input, then the threshold method
     ws = wb.active
     ws.title = "①の表"
-    r = put_table(ws, 1, 1, "生データ（148個）　第1・2週で学習 → 第3週でテスト　正解率 [%]", ["モデル"] + list(raw),
-                  [[ja] + [acc(z, k, "①") for z in raw.values()] for k, ja in MODELS])
-    r = put_table(ws, r + 1, 1, "閾値を用いた方法（3つの値，444個）　第1・2週で学習 → 第3週でテスト　正解率 [%]", ["モデル"] + list(thr),
-                  [[ja] + [acc(z, k, "①") for z in thr.values()] for k, ja in MODELS])
-    ws.cell(r + 1, 1, "列は欠損値の扱い方．−：NaN のまま扱えるのは木のモデルだけ．閾値 T は学習週の土日だけから決めた値．").font = Font(name=FONT, size=10)
-    ws.cell(r + 2, 1, "中央値で埋める：欠けた値を学習データでのその成分の中央値で埋める．閾値を用いた方法の「受け取れた値だけ」も，計算できなかった成分を同じように埋めている．").font = Font(name=FONT, size=10)
+    head = ["モデル", "受け取れた値だけ", "中央値で埋める", "直前の値", "−105 dBm", "NaN"]
+    rows_raw = [[ja, BLANK] + [acc(z, k, "①") for z in raw.values()] for k, ja in MODELS]
+    rows_thr = [[ja, acc(thr["受け取れた値だけ"], k, "①"), BLANK] + [acc(thr[x], k, "①") for x in ("直前の値", "−105 dBm", "NaN")]
+                for k, ja in MODELS]
+    ws.row_dimensions[1].height = 22
+    put_table(ws, 2, 1, None, head, rows_raw)
+    ws.row_dimensions[11].height = 14
+    put_table(ws, 12, 1, None, head, rows_thr)
+    ws.sheet_view.zoomScale = 71
+    for col, w in zip("ABCDEF", (21.3, 18.2, 18.2, 12.2, 11.1, 11.1)):
+        ws.column_dimensions[col].width = w
     # sheets 2 and 3: all patterns
     for name, group in (("生データ_全パターン", raw), ("閾値_全パターン", thr)):
         ws = wb.create_sheet(name)
@@ -116,9 +151,9 @@ def main():
         for treat, z in group.items():
             r = put_table(ws, r, 1, f"{'生データ' if group is raw else '閾値を用いた方法'}　欠損値：{treat}　正解率 [%]",
                           ["モデル"] + PATS, [[ja] + [acc(z, k, p) for p in PATS] for k, ja in MODELS]) + 1
-        ws.cell(r, 1, "−：その扱い方では使えないモデル．パターンは「学習とテストの組」のシート．").font = Font(name=FONT, size=10)
+        note(ws, r, 1, "−：その扱い方では使えないモデル．パターンは「学習とテストの組」のシート．")
         if group is raw:
-            ws.cell(r + 1, 1, "中央値で埋めるは①だけ計算した（②〜⑤は −）．").font = Font(name=FONT, size=10)
+            note(ws, r + 1, 1, "中央値で埋めるは①だけ計算した（②〜⑤は −）．")
     # sheets: pattern ① per room
     share = class_share()
     for name, group, kind in (("①部屋ごと_生データ", raw, "raw sample"), ("①部屋ごと_閾値", thr, "window slide 3")):
@@ -138,7 +173,7 @@ def main():
             rows.append(["12部屋全体", sum(share[kind][x][0] for x in rooms), round(100 * sum(share[kind][x][0] * share[kind][x][1] / 100 for x in rooms) / sum(share[kind][x][0] for x in rooms), 2)] + allz)
             r = put_table(ws, r, 1, f"{'生データ' if group is raw else '閾値を用いた方法'}　欠損値：{treat}　①第1・2週→第3週　部屋ごとの正解率 [%]",
                           ["部屋", "テストの答えの数", "授業ありの割合 [%]"] + [ja for _, ja in MODELS], rows) + 1
-        ws.cell(r, 1, "＊：ノードが部屋の中にある教室．授業ありの割合：テスト週の答えのうち授業ありの割合（いつも「なし」と答えたときの正解率は 100 − この値）．").font = Font(name=FONT, size=10)
+        note(ws, r, 1, "＊：ノードが部屋の中にある教室．授業ありの割合：テスト週の答えのうち授業ありの割合（いつも「なし」と答えたときの正解率は 100 − この値）．")
         ws.column_dimensions["B"].width = 12
         ws.column_dimensions["C"].width = 12
         for col in "DEFGHI":
@@ -167,8 +202,8 @@ def main():
     rows = [[x.lab] + [round(float(getattr(x, "_" + str(i + 2)) if False else ref.loc[x.Index, c]), 2) for i, c in enumerate(cols)] for x in ref.itertuples()]
     r = put_table(ws, r, 1, "参考：時限ごとの判定（時限の開始30分の時点，ロジスティック回帰，12部屋）の正解率 [%]",
                   ["使うリンク"] + [c.replace(" 正解率(%)", "") for c in cols], rows) + 1
-    ws.cell(r, 1, "階をまたぐリンク：2つのノードが別の階にあるリンク．＊：ノードが部屋の中にある教室．全結合ネットワークは12部屋を1つで学習するため，部屋ごとに使うリンクが変わる「部屋のある階だけ」は計算していない．").font = Font(name=FONT, size=10)
-    ws.cell(r + 1, 1, "出典：t112_floors_36s.csv（36秒ごと），t74_floors_scores.csv（時限ごと）").font = Font(name=FONT, size=10)
+    note(ws, r, 1, "階をまたぐリンク：2つのノードが別の階にあるリンク．＊：ノードが部屋の中にある教室．全結合ネットワークは12部屋を1つで学習するため，部屋ごとに使うリンクが変わる「部屋のある階だけ」は計算していない．")
+    note(ws, r + 1, 1, "出典：t112_floors_36s.csv（36秒ごと），t74_floors_scores.csv（時限ごと）")
     ws.column_dimensions["A"].width = 30
     for col in "BCDEF":
         ws.column_dimensions[col].width = 20
@@ -178,9 +213,11 @@ def main():
               [["①", "第1・2週", "第3週", "11/21, 22, 28, 29"], ["②", "第1・3週", "第2週", "11/21, 22, 12/5, 6"],
                ["③", "第2・3週", "第1週", "11/28, 29, 12/5, 6"], ["④", "第1週", "第2週", "11/21, 22"],
                ["⑤", "第1週", "第3週", "11/21, 22"]])
-    ws.cell(9, 1, "36秒ごとに12部屋それぞれの授業の有無を判定．正解率は12部屋のテストの答え全体で計算．").font = Font(name=FONT, size=10)
-    ws.cell(10, 1, "出典：t110_raw_median.csv，t95_per_window.csv，t96_per_window_missing.csv（生データ），t108_T_train_weekends.csv（閾値を用いた方法）").font = Font(name=FONT, size=10)
+    note(ws, 9, 1, "36秒ごとに12部屋それぞれの授業の有無を判定．正解率は12部屋のテストの答え全体で計算．")
+    note(ws, 10, 1, "出典：t110_raw_median.csv，t95_per_window.csv，t96_per_window_missing.csv（生データ），t108_T_train_weekends.csv（閾値を用いた方法）")
     for w in wb.worksheets:
+        if w.title in ("①の表", "縦リンクの有無"):
+            continue
         w.column_dimensions["A"].width = 22
         for col in "BCDEFG":
             w.column_dimensions[col].width = 14 if w.title != "学習とテストの組" else 18
