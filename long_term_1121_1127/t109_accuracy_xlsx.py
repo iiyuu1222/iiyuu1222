@@ -5,7 +5,7 @@ Raw input: t110 (missing = training median of the link), t95 (missing = last val
 Threshold method: t108 (T from the weekends of the training weeks only), all four missing-value treatments.
 Accuracy = correct answers / answers over the test windows (or samples) of the 12 rooms, in %.
 
-Also pattern ① per room (with the number of test answers and the share of class in the test week).
+Also whether the links between floors are needed (t112, and t74 per period for reference), and pattern ① per room (with the number of test answers and the share of class in the test week).
 
 Output ml_data/正解率_36秒ごと.xlsx
 """
@@ -143,6 +143,35 @@ def main():
         ws.column_dimensions["C"].width = 12
         for col in "DEFGHI":
             ws.column_dimensions[col].width = 14
+    # sheet: are the links between floors needed? (t112, pattern ①, threshold method, samples received)
+    fl = read("t112_floors_36s.csv")
+    fl["room"] = fl.room.astype(str)
+    ws = wb.create_sheet("縦リンクの有無")
+    SETS = [("all", "全部（148本）"), ("between floors", "階をまたぐリンクだけ（98本）"),
+            ("same floor", "同じ階どうしだけ（50本）"), ("room floor", "部屋のある階のリンクだけ（平面）")]
+    def a_(z):
+        return round(100 * z.right.sum() / z.n.sum(), 2) if len(z) else None
+    rows = [[ja] + [a_(fl[(fl.set == k) & (fl.model == m)]) for m in ("logistic", "mlp")] for k, ja in SETS]
+    r = put_table(ws, 1, 1, "使うリンクを変えたときの正解率 [%]　閾値を用いた方法・受け取れた値だけ　①第1・2週→第3週",
+                  ["使うリンク", "ロジスティック回帰", "全結合ネットワーク"], rows) + 1
+    for m, mja in (("logistic", "ロジスティック回帰"), ("mlp", "全結合ネットワーク")):
+        sets = [(k, ja) for k, ja in SETS if (fl[(fl.set == k)].model == m).any()]
+        rows = []
+        for room in sorted(fl.room.unique()):
+            rows.append([room + ("＊" if room in NODE_ROOMS else "")] +
+                        [a_(fl[(fl.set == k) & (fl.model == m) & (fl.room == room)]) for k, _ in sets])
+        rows.append(["12部屋全体"] + [a_(fl[(fl.set == k) & (fl.model == m)]) for k, _ in sets])
+        r = put_table(ws, r, 1, f"部屋ごとの正解率 [%]　{mja}", ["部屋"] + [ja for _, ja in sets], rows) + 1
+    ref = pd.read_csv(os.path.join(HERE, "ml_data", "パターン別_立体の効果.csv"), encoding="utf-8-sig")
+    cols = [c for c in ref.columns if c.endswith("正解率(%)")]
+    rows = [[x.lab] + [round(float(getattr(x, "_" + str(i + 2)) if False else ref.loc[x.Index, c]), 2) for i, c in enumerate(cols)] for x in ref.itertuples()]
+    r = put_table(ws, r, 1, "参考：時限ごとの判定（時限の開始30分の時点，ロジスティック回帰，12部屋）の正解率 [%]",
+                  ["使うリンク"] + [c.replace(" 正解率(%)", "") for c in cols], rows) + 1
+    ws.cell(r, 1, "階をまたぐリンク：2つのノードが別の階にあるリンク．＊：ノードが部屋の中にある教室．全結合ネットワークは12部屋を1つで学習するため，部屋ごとに使うリンクが変わる「部屋のある階だけ」は計算していない．").font = Font(name=FONT, size=10)
+    ws.cell(r + 1, 1, "出典：t112_floors_36s.csv（36秒ごと），t74_floors_scores.csv（時限ごと）").font = Font(name=FONT, size=10)
+    ws.column_dimensions["A"].width = 30
+    for col in "BCDEF":
+        ws.column_dimensions[col].width = 20
     # sheet 4: patterns
     ws = wb.create_sheet("学習とテストの組")
     put_table(ws, 1, 1, "学習とテストの組", ["パターン", "学習", "テスト", "閾値 T に使った土日"],
