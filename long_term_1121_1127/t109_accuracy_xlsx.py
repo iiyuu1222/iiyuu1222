@@ -5,7 +5,7 @@ Raw input: t110 (missing = training median of the link), t95 (missing = last val
 Threshold method: t108 (T from the weekends of the training weeks only), all four missing-value treatments.
 Accuracy = correct answers / answers over the test windows (or samples) of the 12 rooms, in %.
 
-Also whether the links between floors are needed (t112, and t74 per period for reference), and pattern ① per room (with the number of test answers and the share of class in the test week).
+Also the days the threshold T comes from (t108, t111, t114), whether the links between floors are needed (t112, and t74 per period for reference), and pattern ① per room (with the number of test answers and the share of class in the test week).
 
 Output ml_data/正解率_36秒ごと.xlsx
 """
@@ -207,6 +207,28 @@ def main():
     ws.column_dimensions["A"].width = 30
     for col in "BCDEF":
         ws.column_dimensions[col].width = 20
+    # sheet: which days the threshold T comes from (pattern ①): t108 weekends of weeks 1+2, t111 their Sundays, t114 11/22
+    import re as _re
+    ws = wb.create_sheet("閾値の決め方")
+    ways = [("土日4日", "11/21, 22, 28, 29", "t108_T_train_weekends"), ("日曜2日", "11/22, 29", "t111_T_sundays"),
+            ("11/22だけ", "11/22", "t114_T_1122")]
+    trows = []
+    for ja, days, base in ways:
+        txt = open(os.path.join(HERE, base + "_numbers.txt"), encoding="utf-8").read()
+        m = _re.search(r"received: T of link 9-8 ([0-9.]+) dB.*?median over the 148 links ([0-9.]+)", txt)
+        trows.append([ja, days, round(float(m.group(1)), 2), round(float(m.group(2)), 2)])
+    r = put_table(ws, 1, 1, "閾値 T の決め方　①第1・2週→第3週", ["T の決め方", "使った日", "リンク (9, 8) の T [dB]", "148本の T の中央値 [dB]"], trows)
+    for ja, days, base in ways:
+        z = read(base + ".csv")
+        z = z[z.pattern == "①"]
+        rows = [[mja] + [acc(z[z.variant == v], k, "①") for v in ("received", "previous", "-105", "nan")] for k, mja in MODELS]
+        r = put_table(ws, r, 1, f"閾値を用いた方法　T：{ja}（{days}）　①第1・2週→第3週　正解率 [%]",
+                      ["モデル", "受け取れた値だけ", "直前の値", "−105 dBm", "NaN"], rows)
+    note(ws, r, 1, "11/22 は学習週で予約が1つもない日曜日．11/29 の日曜日は13部屋に終日の予約があった．土曜日には授業や部活の予約がある．")
+    note(ws, r + 1, 1, "出典：t108_T_train_weekends.csv，t111_T_sundays.csv，t114_T_1122.csv")
+    ws.column_dimensions["A"].width = 22
+    for col in "BCDE":
+        ws.column_dimensions[col].width = 18
     # sheet 4: patterns
     ws = wb.create_sheet("学習とテストの組")
     put_table(ws, 1, 1, "学習とテストの組", ["パターン", "学習", "テスト", "閾値 T に使った土日"],
@@ -216,7 +238,7 @@ def main():
     note(ws, 9, 1, "36秒ごとに12部屋それぞれの授業の有無を判定．正解率は12部屋のテストの答え全体で計算．")
     note(ws, 10, 1, "出典：t110_raw_median.csv，t95_per_window.csv，t96_per_window_missing.csv（生データ），t108_T_train_weekends.csv（閾値を用いた方法）")
     for w in wb.worksheets:
-        if w.title in ("①の表", "縦リンクの有無"):
+        if w.title in ("①の表", "縦リンクの有無", "閾値の決め方"):
             continue
         w.column_dimensions["A"].width = 22
         for col in "BCDEFG":
