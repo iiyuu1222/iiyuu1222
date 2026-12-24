@@ -1,0 +1,9 @@
+① train w1+w2 -> w3: day for T ['2026-11-22']
+  received: T of link 9-8 0.618 dB; median over the 148 links 0.981
+  previous: T of link 9-8 0.618 dB
+  -105: T of link 9-8 0.618 dB
+  nan: T of link 9-8 0.618 dB
+[received] logistic 78.80 %, tree 65.97 %, rf 74.41 %, xgb 77.49 %, lgbm 77.44 %, mlp 80.00 %
+[previous] logistic 78.26 %, tree 69.07 %, rf 74.09 %, xgb 77.59 %, lgbm 77.70 %, mlp 79.84 %
+[-105] logistic 74.81 %, tree 61.06 %, rf 72.25 %, xgb 75.58 %, lgbm 75.20 %, mlp 77.48 %
+[nan] tree 64.62 %, rf 73.90 %, xgb 77.32 %, lgbm 76.80 %
